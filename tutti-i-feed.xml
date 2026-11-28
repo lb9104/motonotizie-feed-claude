@@ -5,7 +5,35 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:22:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 14:22:48 +0000</lastBuildDate>
+    <item>
+      <title>Caos nella Sprint a Valencia: guai al semaforo, Ducati a fuoco e sanzione per Marquez. La situazione</title>
+      <link>https://www.corsedimoto.com/motogp/caos-nella-sprint-a-valencia-guai-al-semaforo-ducati-a-fuoco-e-sanzione-per-marquez-la-situazione</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/caos-nella-sprint-a-valencia-guai-al-semaforo-ducati-a-fuoco-e-sanzione-per-marquez-la-situazione</guid>
+      <pubDate>Sat, 28 Nov 2026 15:21:02 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
+    <item>
+      <title>Moto2 Valencia, la strategia delle scie Intact tradisce Gonzalez: Agius in pole col record, il leader del Mondiale parte 10°</title>
+      <link>https://www.corsedimoto.com/in-pista/moto2-valencia-la-strategia-delle-scie-intact-tradisce-gonzalez-agius-in-pole-col-record-il-leader-del-mondiale-parte</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/moto2-valencia-la-strategia-delle-scie-intact-tradisce-gonzalez-agius-in-pole-col-record-il-leader-del-mondiale-parte</guid>
+      <pubDate>Sat, 28 Nov 2026 15:21:02 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
+    <item>
+      <title>MotoGP, l'addio di Jack Miller: la sorpresa di amici e colleghi nel garage di Valencia</title>
+      <link>https://www.speedweek.com/a/motogp/jack-miller-motogp-abschied-valencia-garage-ueberraschung</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/jack-miller-motogp-abschied-valencia-garage-ueberraschung</guid>
+      <pubDate>Sat, 28 Nov 2026 15:14:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
+    <item>
+      <title>«Marc Márquez se ne va come il miglior pilota della storia sul giro secco: ecco la top 10 delle pole in MotoGP»</title>
+      <link>https://www.motosan.es/motogp/marc-marquez-se-va-como-el-mejor-piloto-de-la-historia-a-una-vuelta-este-es-el-top-10-de-motogp-en-poles/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/marc-marquez-se-va-como-el-mejor-piloto-de-la-historia-a-una-vuelta-este-es-el-top-10-de-motogp-en-poles/</guid>
+      <pubDate>Sat, 28 Nov 2026 14:30:33 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
     <item>
       <title>Bezzecchi sbriciola record e concorrenza: pole da favola a Valencia davanti a Marquez</title>
       <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/28-9340899/bezzecchi_sbriciola_record_e_concorrenza_pole_da_favola_a_valencia_davanti_a_marquez</link>
@@ -26,6 +54,13 @@
       <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/28/2026_valencia_moto3_qualifying_result.html</guid>
       <pubDate>Sat, 28 Nov 2026 13:48:29 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
+    <item>
+      <title>Moto3 Valencia: Brian Uriarte in pole nel finale di stagione, caduta per Almansa</title>
+      <link>https://www.speedweek.com/a/moto3/moto3-q2-in-valencia-uriarte-feiert-beim-finale-almansa-2-mit-sturz</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/moto3/moto3-q2-in-valencia-uriarte-feiert-beim-finale-almansa-2-mit-sturz</guid>
+      <pubDate>Sat, 28 Nov 2026 13:42:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
     <item>
       <title>L'ultimo guaio di Marc Márquez a Valentino Rossi con il suo ritiro: «Non possiamo cambiare i piloti come se fossero figurine»</title>
@@ -1370,41 +1405,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43608-joan-mir-llega-a-tiempo-para-su-despedida-de-honda.html</guid>
       <pubDate>Thu, 26 Nov 2026 11:14:18 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
-    </item>
-    <item>
-      <title>Due anni fa guidava il Mondiale Moto2. Oggi Sergio García Dols annuncia il ritiro</title>
-      <link>https://www.todocircuito.com/noticias/43607-hace-dos-anos-lideraba-el-mundial-de-moto2.-hoy-sergio-garcia-dols-anuncia-su-retirada.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43607-hace-dos-anos-lideraba-el-mundial-de-moto2.-hoy-sergio-garcia-dols-anuncia-su-retirada.html</guid>
-      <pubDate>Thu, 26 Nov 2026 10:57:58 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
-    </item>
-    <item>
-      <title>Marc Marquez, il segreto della rinascita secondo Alex: "La nave stava affondando"</title>
-      <link>https://www.corsedimoto.com/motogp/marc-marquez-il-segreto-della-rinascita-secondo-alex-la-nave-stava-affondando</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/marc-marquez-il-segreto-della-rinascita-secondo-alex-la-nave-stava-affondando</guid>
-      <pubDate>Thu, 26 Nov 2026 10:44:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
-    </item>
-    <item>
-      <title>Il responsabile corse KTM Pit Beirer: «Le porte per Brad Binder restano sempre aperte»</title>
-      <link>https://www.speedweek.com/a/motogp/ktm-rennsportchef-pit-beirer-tueren-fuer-brad-binder-bleiben-immer-offen</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/ktm-rennsportchef-pit-beirer-tueren-fuer-brad-binder-bleiben-immer-offen</guid>
-      <pubDate>Thu, 26 Nov 2026 10:44:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Boicottaggio del Qatar: Yamaha vuole discutere la multa «dietro le quinte»</title>
-      <link>https://www.motorsport-total.com/motogp/news/katar-boykott-yamaha-will-geldstrafe-hinter-den-kulissen-besprechen-26112602</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/katar-boykott-yamaha-will-geldstrafe-hinter-den-kulissen-besprechen-26112602</guid>
-      <pubDate>Thu, 26 Nov 2026 10:15:04 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
-    </item>
-    <item>
-      <title>Numeri incredibili: 190 milioni di cinesi seguono la Superbike!</title>
-      <link>https://www.speedweek.com/a/superbike-wm/190-millionen-chinesen-superbike-wm</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/190-millionen-chinesen-superbike-wm</guid>
-      <pubDate>Thu, 26 Nov 2026 10:10:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
   </channel>
 </rss>
