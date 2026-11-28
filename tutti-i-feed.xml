@@ -5,7 +5,35 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:22:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:24:13 +0000</lastBuildDate>
+    <item>
+      <title>MotoGP a Valencia, le pagelle dell'ultima Sprint Race della stagione</title>
+      <link>https://sport.sky.it/motogp/2026/11/28/motogp-gp-valencia-sprint-race-pagelle</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/28/motogp-gp-valencia-sprint-race-pagelle</guid>
+      <pubDate>Sat, 28 Nov 2026 21:20:42 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
+    </item>
+    <item>
+      <title>FOTO. Ducati in griglia, anzi... alla griglia! Fuoco sulla moto di Marquez prima del via della Sprint</title>
+      <link>https://sport.sky.it/motogp/2026/11/28/marc-marquez-ducati-fiamme-valencia-sprint-motogp-foto</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/28/marc-marquez-ducati-fiamme-valencia-sprint-motogp-foto</guid>
+      <pubDate>Sat, 28 Nov 2026 21:20:42 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
+    </item>
+    <item>
+      <title>Cambio al vertice: Jens Hainbach, responsabile dell'asfalto, lascia KTM Factory Racing</title>
+      <link>https://www.speedweek.com/a/motogp/management-wechsel-asphalt-chef-jens-hainbach-verlaesst-ktm-factory-racing</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/management-wechsel-asphalt-chef-jens-hainbach-verlaesst-ktm-factory-racing</guid>
+      <pubDate>Sat, 28 Nov 2026 21:10:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
+    <item>
+      <title>«Un po' ridicolo»: come il gruppo della MotoGP ha vissuto la partenza della Sprint di Valencia</title>
+      <link>https://www.motorsport-total.com/motogp/news/bisschen-laecherlich-wie-das-motogp-feld-den-start-des-valencia-sprint-erlebte-26112807</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/bisschen-laecherlich-wie-das-motogp-feld-den-start-des-valencia-sprint-erlebte-26112807</guid>
+      <pubDate>Sat, 28 Nov 2026 20:48:30 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
+    </item>
     <item>
       <title>Jason O'Halloran passa alla Ducati: il vincitore di 28 gare BSB firma con TAG Racing per il 2027</title>
       <link>https://www.corsedimoto.com/in-pista/jason-ohalloran-passa-alla-ducati-il-vincitore-di-28-gare-bsb-firma-con-tag-racing-per-il-2027</link>
@@ -1377,34 +1405,6 @@
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/haematom-im-kopf-darum-darf-bagnaia-in-valencia-nicht-fahren-26112605</guid>
       <pubDate>Thu, 26 Nov 2026 17:57:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
-    </item>
-    <item>
-      <title>Bagnaia rivela di avere un ematoma cerebrale e il suo debutto con l'Aprilia è in dubbio</title>
-      <link>https://www.todocircuito.com/noticias/43614-bagnaia-revela-que-sufre-un-hematoma-cerebral-y-su-debut-con-aprilia-esta-en-el-aire.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43614-bagnaia-revela-que-sufre-un-hematoma-cerebral-y-su-debut-con-aprilia-esta-en-el-aire.html</guid>
-      <pubDate>Thu, 26 Nov 2026 17:45:58 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
-    </item>
-    <item>
-      <title>Una Desmosedici tutta bianca per Bagnaia: le foto</title>
-      <link>https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/26-9334828/una_desmosedici_tutta_bianca_per_bagnaia_le_foto</link>
-      <guid isPermaLink="true">https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/26-9334828/una_desmosedici_tutta_bianca_per_bagnaia_le_foto</guid>
-      <pubDate>Thu, 26 Nov 2026 17:29:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Álex Márquez: «Gresini è stata come una seconda opportunità nella mia vita in MotoGP»</title>
-      <link>https://www.motosan.es/motogp/alex-marquez-gresini-ha-sido-como-una-segunda-oportunidad-en-mi-vida-en-motogp/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/alex-marquez-gresini-ha-sido-como-una-segunda-oportunidad-en-mi-vida-en-motogp/</guid>
-      <pubDate>Thu, 26 Nov 2026 17:15:22 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>Un'emorragia cerebrale impedisce a Bagnaia di salutare la Ducati in pista: «Non era il piede…»</title>
-      <link>https://www.motosan.es/motogp/una-hemorragia-cerebral-impide-que-bagnaia-pueda-despedirse-de-ducati-en-pista-hoy-he-estado-en-una-ruleta-de-emocion-bastante-dificil/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/una-hemorragia-cerebral-impide-que-bagnaia-pueda-despedirse-de-ducati-en-pista-hoy-he-estado-en-una-ruleta-de-emocion-bastante-dificil/</guid>
-      <pubDate>Thu, 26 Nov 2026 16:30:37 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
     </item>
   </channel>
 </rss>
