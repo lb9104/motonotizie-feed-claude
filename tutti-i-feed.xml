@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:24:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:27:49 +0000</lastBuildDate>
     <item>
       <title>MotoGP a Valencia, le pagelle dell'ultima Sprint Race della stagione</title>
       <link>https://sport.sky.it/motogp/2026/11/28/motogp-gp-valencia-sprint-race-pagelle</link>
@@ -182,6 +182,13 @@
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
     <item>
+      <title>2026 MotoGP Championship Standings After Round 22 Sprint, Valencia, Spain</title>
+      <link>https://motomatters.com/race_or_practice_result/2026/11/28/2026_motogp_championship_standings_after.html</link>
+      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/28/2026_motogp_championship_standings_after.html</guid>
+      <pubDate>Sat, 28 Nov 2026 16:35:23 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
+    <item>
       <title>Pedrosa mette in dubbio la sanzione a Márquez nella sprint: «Se aspetta qualche secondo in più, avrebbero ritardato la partenza per il semaforo»</title>
       <link>https://www.motosan.es/motogp/pedrosa-cuestiona-la-sancion-a-marquez-en-la-sprint-si-aguanta-unos-segundos-mas-habrian-retrasado-la-salida-por-el-semaforo/</link>
       <guid isPermaLink="true">https://www.motosan.es/motogp/pedrosa-cuestiona-la-sancion-a-marquez-en-la-sprint-si-aguanta-unos-segundos-mas-habrian-retrasado-la-salida-por-el-semaforo/</guid>
@@ -217,6 +224,13 @@
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
     </item>
     <item>
+      <title>2026 Valencia MotoGP Sprint Result: A Fiery Start And A Tame Finish</title>
+      <link>https://motomatters.com/race_or_practice_result/2026/11/28/2026_valencia_motogp_sprint_result_a.html</link>
+      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/28/2026_valencia_motogp_sprint_result_a.html</guid>
+      <pubDate>Sat, 28 Nov 2026 16:12:05 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
+    <item>
       <title>Caos nella Sprint a Valencia: guai al semaforo, Ducati a fuoco e sanzione per Marquez. La situazione</title>
       <link>https://www.corsedimoto.com/motogp/caos-nella-sprint-a-valencia-guai-al-semaforo-ducati-a-fuoco-e-sanzione-per-marquez-la-situazione</link>
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/caos-nella-sprint-a-valencia-guai-al-semaforo-ducati-a-fuoco-e-sanzione-per-marquez-la-situazione</guid>
@@ -236,6 +250,13 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/jack-miller-motogp-abschied-valencia-garage-ueberraschung</guid>
       <pubDate>Sat, 28 Nov 2026 15:14:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
+    <item>
+      <title>2026 Valencia Moto2 Qualifying Result: An Intriguing Scenario</title>
+      <link>https://motomatters.com/race_or_practice_result/2026/11/28/2026_valencia_moto2_qualifying_result_an.html</link>
+      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/28/2026_valencia_moto2_qualifying_result_an.html</guid>
+      <pubDate>Sat, 28 Nov 2026 14:41:18 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
     </item>
     <item>
       <title>«Marc Márquez se ne va come il miglior pilota della storia sul giro secco: ecco la top 10 delle pole in MotoGP»</title>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/26/bagnaia-oggi-ducati-intervista-guido-meda-video</guid>
       <pubDate>Thu, 26 Nov 2026 18:10:18 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
-    </item>
-    <item>
-      <title>SBK Test Jerez, Bassani leader con la Bimota: la classifica dei tempi del giorno 2</title>
-      <link>https://www.corsedimoto.com/superbike/superbike-test-jerez-bassani-leader-bimota-classifica-tempi-giorno2</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/superbike/superbike-test-jerez-bassani-leader-bimota-classifica-tempi-giorno2</guid>
-      <pubDate>Thu, 26 Nov 2026 18:05:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
-    </item>
-    <item>
-      <title>Joan Mir saluta la Honda: «In fondo so che non rimpiangerò le 1000cc»</title>
-      <link>https://www.motosan.es/motogp/joan-mir-se-despide-de-honda-en-el-fondo-se-que-no-echare-de-menos-las-1000cc/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/joan-mir-se-despide-de-honda-en-el-fondo-se-que-no-echare-de-menos-las-1000cc/</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:45 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>Ematoma alla testa: ecco perché Bagnaia non può correre a Valencia</title>
-      <link>https://www.motorsport-total.com/motogp/news/haematom-im-kopf-darum-darf-bagnaia-in-valencia-nicht-fahren-26112605</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/haematom-im-kopf-darum-darf-bagnaia-in-valencia-nicht-fahren-26112605</guid>
-      <pubDate>Thu, 26 Nov 2026 17:57:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
     </item>
   </channel>
 </rss>
