@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 28 Nov 2026 14:22:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:21:27 +0000</lastBuildDate>
+    <item>
+      <title>Sprint MotoGP Valencia, Bezzecchi domina e sorpassa Martin: la classifica piloti aggiornata</title>
+      <link>https://www.corsedimoto.com/motogp/sprint-motogp-valencia-bezzecchi-domina-martin-classifica-piloti-costruttori-aggiornate</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/sprint-motogp-valencia-bezzecchi-domina-martin-classifica-piloti-costruttori-aggiornate</guid>
+      <pubDate>Sat, 28 Nov 2026 16:20:30 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
+    <item>
+      <title>Bezzecchi vince in solitaria la Sprint di Valencia, 3° Bastianini</title>
+      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/28-9341417/bezzecchi_vince_in_solitaria_la_sprint_di_valencia_3_bastianini</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/28-9341417/bezzecchi_vince_in_solitaria_la_sprint_di_valencia_3_bastianini</guid>
+      <pubDate>Sat, 28 Nov 2026 16:20:30 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
+    <item>
+      <title>La Sprint di Marquez inizia con... le fiamme: la sequenza del problema tecnico a Valencia</title>
+      <link>https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/28-9341163/la_sprint_di_marquez_inizia_con_le_fiamme_la_sequenza_del_problema_tecnico_a_valencia</link>
+      <guid isPermaLink="true">https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/28-9341163/la_sprint_di_marquez_inizia_con_le_fiamme_la_sequenza_del_problema_tecnico_a_valencia</guid>
+      <pubDate>Sat, 28 Nov 2026 16:20:30 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
     <item>
       <title>Caos nella Sprint a Valencia: guai al semaforo, Ducati a fuoco e sanzione per Marquez. La situazione</title>
       <link>https://www.corsedimoto.com/motogp/caos-nella-sprint-a-valencia-guai-al-semaforo-ducati-a-fuoco-e-sanzione-per-marquez-la-situazione</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/moto2-sergio-garcia-ritiro-addio-amaro-ma-realizzato-sogno-moto3-sbk</guid>
       <pubDate>Thu, 26 Nov 2026 11:39:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
-    </item>
-    <item>
-      <title>Ducati Aruba festeggia il 2026 e pensa già al 2027</title>
-      <link>https://sport.sky.it/motogp/2026/11/26/ducati-aruba-superbike-bulega-lecuona-festa-video</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/26/ducati-aruba-superbike-bulega-lecuona-festa-video</guid>
-      <pubDate>Thu, 26 Nov 2026 11:33:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
-    </item>
-    <item>
-      <title>Aprilia su Bagnaia: «Lo riporteremo a essere il Pecco che tutti conosciamo»</title>
-      <link>https://www.speedweek.com/a/motogp/aprilia-bagnaia-motogp-850-projekt-strategie</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/aprilia-bagnaia-motogp-850-projekt-strategie</guid>
-      <pubDate>Thu, 26 Nov 2026 11:32:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Joan Mir arriva in tempo per il suo addio a Honda</title>
-      <link>https://www.todocircuito.com/noticias/43608-joan-mir-llega-a-tiempo-para-su-despedida-de-honda.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43608-joan-mir-llega-a-tiempo-para-su-despedida-de-honda.html</guid>
-      <pubDate>Thu, 26 Nov 2026 11:14:18 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
     </item>
   </channel>
 </rss>
