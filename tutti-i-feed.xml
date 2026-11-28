@@ -5,7 +5,56 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:22:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 17:21:41 +0000</lastBuildDate>
+    <item>
+      <title>Viñales esplode contro la KTM: «Ho messo soldi di tasca mia per evitare che affondassero»</title>
+      <link>https://www.todocircuito.com/noticias/43641-vinales-explota-contra-ktm:-puse-dinero-de-mi-bolsillo-para-evitar-que-se-hundieran.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43641-vinales-explota-contra-ktm:-puse-dinero-de-mi-bolsillo-para-evitar-que-se-hundieran.html</guid>
+      <pubDate>Sat, 28 Nov 2026 19:06:22 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Márquez ammette di aver voluto saltare il doppio Long Lap a Valencia: «Ho pensato: no, non lo faccio»</title>
+      <link>https://www.todocircuito.com/noticias/43640-marquez-reconoce-que-quiso-saltarse-la-doble-long-lap-en-valencia:-pense:-no-no-la-voy-a-hacer.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43640-marquez-reconoce-que-quiso-saltarse-la-doble-long-lap-en-valencia:-pense:-no-no-la-voy-a-hacer.html</guid>
+      <pubDate>Sat, 28 Nov 2026 19:01:37 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Jorge Martín si è spaventato vedendo bruciare la Ducati di Márquez: «Non potevamo fare nulla per avvisarlo»</title>
+      <link>https://www.todocircuito.com/noticias/43638-jorge-martin-se-asusto-al-ver-arder-la-ducati-de-marquez:-no-podiamos-hacer-nada-para-avisarle.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43638-jorge-martin-se-asusto-al-ver-arder-la-ducati-de-marquez:-no-podiamos-hacer-nada-para-avisarle.html</guid>
+      <pubDate>Sat, 28 Nov 2026 18:50:45 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Marc Marquez, la reazione alla penalità: "Ingiusta, regolamento da cambiare"</title>
+      <link>https://www.corsedimoto.com/motogp/marc-marquez-reazione-penalita-ingiusta-regolamento-sprint-motogp-valencia</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/marc-marquez-reazione-penalita-ingiusta-regolamento-sprint-motogp-valencia</guid>
+      <pubDate>Sat, 28 Nov 2026 18:20:24 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
+    <item>
+      <title>GP Valencia: ecco la griglia di partenza dell'ultimo GP dell'anno</title>
+      <link>https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/28-9341627/gp_valencia_ecco_la_griglia_di_partenza_dell_ultimo_gp_dell_anno</link>
+      <guid isPermaLink="true">https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/28-9341627/gp_valencia_ecco_la_griglia_di_partenza_dell_ultimo_gp_dell_anno</guid>
+      <pubDate>Sat, 28 Nov 2026 18:20:24 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
+    <item>
+      <title>Jorge Martin con l'argento a Valencia perde il 2° posto nel Mondiale ma aiuta l'Aprilia</title>
+      <link>https://www.speedweek.com/a/motogp/jorge-martin-mit-silber-in-valencia-wm-rang-2-verloren-aprilia-geholfen</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/jorge-martin-mit-silber-in-valencia-wm-rang-2-verloren-aprilia-geholfen</guid>
+      <pubDate>Sat, 28 Nov 2026 17:41:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
+    <item>
+      <title>Jorge Martín riconosce la superiorità di Bezzecchi: «Ha un passo in più di me in questo momento»</title>
+      <link>https://www.motosan.es/motogp/jorge-martin-reconoce-la-superioridad-de-bezzecchi-tiene-un-paso-mas-que-yo-ahora-mismo/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/jorge-martin-reconoce-la-superioridad-de-bezzecchi-tiene-un-paso-mas-que-yo-ahora-mismo/</guid>
+      <pubDate>Sat, 28 Nov 2026 17:31:29 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
     <item>
       <title>Uccio si infuria per il futuro dei suoi piloti dopo il ritiro di Márquez: «Non sono figurine»</title>
       <link>https://www.todocircuito.com/noticias/43637-uccio-rabia-por-el-futuro-de-sus-pilotos-tras-la-retirada-de-marquez:-no-son-cromos.html</link>
@@ -1356,55 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/bezzecchi-avisa-a-jorge-martin-lucharemos-con-fuerza-por-acabar-segundos/</guid>
       <pubDate>Thu, 26 Nov 2026 15:00:32 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>Luca Marini saluta la Honda: «Sei stata il mio sogno da bambino», ma lascia con un rimpianto</title>
-      <link>https://www.corsedimoto.com/motogp/luca-marini-saluta-la-honda-sei-stata-il-mio-sogno-da-bambino-ma-lascia-con-un-rimpianto</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/luca-marini-saluta-la-honda-sei-stata-il-mio-sogno-da-bambino-ma-lascia-con-un-rimpianto</guid>
-      <pubDate>Thu, 26 Nov 2026 14:49:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
-    </item>
-    <item>
-      <title>Marquez: "Costruttori? Il titolo più importante è già nostro". VIDEO</title>
-      <link>https://sport.sky.it/motogp/2026/11/26/marquez-oggi-gp-valencia-motogp-intervista</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/26/marquez-oggi-gp-valencia-motogp-intervista</guid>
-      <pubDate>Thu, 26 Nov 2026 14:26:40 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
-    </item>
-    <item>
-      <title>Di Giannantonio: «Una MotoGP dovrebbe far paura ogni volta»</title>
-      <link>https://www.speedweek.com/a/motogp/di-giannantonio-motogp-bike-angst-ktm-wechsel-2027-reglement</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/di-giannantonio-motogp-bike-angst-ktm-wechsel-2027-reglement</guid>
-      <pubDate>Thu, 26 Nov 2026 14:21:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Honda, Joan Mir rientra per il GP Valencia: correrà la sua ultima gara con Hrc</title>
-      <link>https://sport.sky.it/motogp/2026/11/26/honda-mir-rientro-gp-valencia-news</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/26/honda-mir-rientro-gp-valencia-news</guid>
-      <pubDate>Thu, 26 Nov 2026 14:00:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
-    </item>
-    <item>
-      <title>Test Superbike a Jerez, a metà del secondo giorno: Bimota davanti alla Honda, Lowes migliora</title>
-      <link>https://www.speedweek.com/a/superbike-wm/superbike-test-jerez-bimota-vor-honda</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/superbike-test-jerez-bimota-vor-honda</guid>
-      <pubDate>Thu, 26 Nov 2026 14:00:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Marini saluta Honda: "Sei stata il mio sogno"</title>
-      <link>https://sport.sky.it/motogp/2026/11/26/luca-marini-honda-saluto</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/26/luca-marini-honda-saluto</guid>
-      <pubDate>Thu, 26 Nov 2026 13:53:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
-    </item>
-    <item>
-      <title>Raul Fernandez critica l'organizzazione: «Sprechiamo troppa energia!»</title>
-      <link>https://www.speedweek.com/a/motogp/raul-fernandez-kritisiert-organisation-energieverschwendung</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/raul-fernandez-kritisiert-organisation-energieverschwendung</guid>
-      <pubDate>Thu, 26 Nov 2026 12:58:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
   </channel>
 </rss>
