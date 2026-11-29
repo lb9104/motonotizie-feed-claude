@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:22:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:22:04 +0000</lastBuildDate>
+    <item>
+      <title>Fernandez sulla pressione di Marquez: «Se mi raggiunge, non posso farci niente»</title>
+      <link>https://www.motorsport-total.com/motogp/news/fernandez-zum-druck-von-marquez-holt-er-mich-ein-kann-ich-nichts-tun-26112906</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/fernandez-zum-druck-von-marquez-holt-er-mich-ein-kann-ich-nichts-tun-26112906</guid>
+      <pubDate>Sun, 29 Nov 2026 19:38:24 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
+    </item>
+    <item>
+      <title>ÚLTIMA HORA | Marc Márquez potrebbe scendere in pista nel test di martedì per provare la Ducati 850cc</title>
+      <link>https://www.motosan.es/motogp/ultima-hora-marc-marquez-podria-estar-en-pista-en-el-test-del-martes-para-probar-la-ducati-850cc/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/ultima-hora-marc-marquez-podria-estar-en-pista-en-el-test-del-martes-para-probar-la-ducati-850cc/</guid>
+      <pubDate>Sun, 29 Nov 2026 19:35:17 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
+    <item>
+      <title>Finale di Valencia: il giorno più vincente della storia di Intact GP</title>
+      <link>https://www.speedweek.com/a/moto2/valencia-finale-der-erfolgreichste-tag-in-der-geschichte-von-intact-gp</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/moto2/valencia-finale-der-erfolgreichste-tag-in-der-geschichte-von-intact-gp</guid>
+      <pubDate>Sun, 29 Nov 2026 19:24:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
     <item>
       <title>Bagnaia, discorso da campione a Marquez: "Ammiro Rossi, ma sei una grande ispirazione"</title>
       <link>https://www.corsedimoto.com/motogp/pecco-bagnaia-discorso-campione-marc-marquez-valentino-rossi-motogp</link>
@@ -35,6 +56,13 @@
       <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
     </item>
     <item>
+      <title>Quartararo sorpreso: la separazione da Yamaha è più difficile del previsto</title>
+      <link>https://www.speedweek.com/a/motogp/fabio-quartararo-trennung-yamaha-schwerer-als-erwartet</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/fabio-quartararo-trennung-yamaha-schwerer-als-erwartet</guid>
+      <pubDate>Sun, 29 Nov 2026 18:33:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
+    <item>
       <title>Lucchinelli: «Chi ha vinto il Mondiale lo ha fatto perché Márquez non c'era, tranne Lorenzo, l'unico ad avere gli attributi»</title>
       <link>https://www.motosan.es/motogp/lucchinelli-los-que-han-ganado-el-mundial-lo-han-hecho-porque-marquez-no-estaba-excepto-lorenzo-que-ha-sido-el-unico-con-las-pelotas/</link>
       <guid isPermaLink="true">https://www.motosan.es/motogp/lucchinelli-los-que-han-ganado-el-mundial-lo-han-hecho-porque-marquez-no-estaba-excepto-lorenzo-que-ha-sido-el-unico-con-las-pelotas/</guid>
@@ -47,6 +75,13 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/moto3-valencia-il-campione-omaggia-luis-salom-kelso-in-ospedale-naufragio-italia</guid>
       <pubDate>Sun, 29 Nov 2026 18:21:22 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
+    <item>
+      <title>«Sono super felice»: l'addio emozionante di Marc Marquez alla MotoGP</title>
+      <link>https://www.motorsport-total.com/motogp/news/ich-bin-super-gluecklich-emotionaler-motogp-abschied-fuer-marc-marquez-26112905</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/ich-bin-super-gluecklich-emotionaler-motogp-abschied-fuer-marc-marquez-26112905</guid>
+      <pubDate>Sun, 29 Nov 2026 18:10:48 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
     </item>
     <item>
       <title>Martín: «Se ne va Márquez, l'unico che mi faceva tremare, e ora non ce n'è più nessuno che possa farlo»</title>
@@ -1370,41 +1405,6 @@
       <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto3/2026/11/27-9336638/la_moto3_parte_nel_segno_di_fernandez_adrian_al_comando_nelle_fp1_pini_9</guid>
       <pubDate>Fri, 27 Nov 2026 10:21:02 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Di Giannantonio saluta il team di Valentino Rossi: «Il meglio è avere la mente aperta e zero aspettative»</title>
-      <link>https://www.motosan.es/motogp/di-giannantonio-se-despide-del-equipo-de-valentino-rossi-lo-mejor-es-tener-la-mente-abierta-y-cero-expectativas/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/di-giannantonio-se-despide-del-equipo-de-valentino-rossi-lo-mejor-es-tener-la-mente-abierta-y-cero-expectativas/</guid>
-      <pubDate>Fri, 27 Nov 2026 09:56:41 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>2026 Valencia Moto3 Free Practice 1 Result: Fernandez Gets The Party Started</title>
-      <link>https://motomatters.com/race_or_practice_result/2026/11/27/2026_valencia_moto3_free_practice_1.html</link>
-      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/27/2026_valencia_moto3_free_practice_1.html</guid>
-      <pubDate>Fri, 27 Nov 2026 09:54:44 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
-    </item>
-    <item>
-      <title>Di Giannantonio sorpreso dal team VR46 con un regalo spiritoso in vista del passaggio a KTM</title>
-      <link>https://www.speedweek.com/a/motogp/vr46-orangen-fuer-ktm-pilot-di-giannantonio</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/vr46-orangen-fuer-ktm-pilot-di-giannantonio</guid>
-      <pubDate>Fri, 27 Nov 2026 09:42:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Jake Dixon e la nuova Honda Superbike 2027 a Jerez: nonostante la caduta, il pilota inglese è soddisfatto</title>
-      <link>https://www.speedweek.com/a/superbike-wm/jake-dixon-jerez-test-honda-sturz-superbike</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/jake-dixon-jerez-test-honda-sturz-superbike</guid>
-      <pubDate>Fri, 27 Nov 2026 09:19:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>MotoGP-Liveticker Valencia: finale di stagione! L'ultimo venerdì di prove del 2026</title>
-      <link>https://www.motorsport-total.com/motogp/news/motogp-liveticker-valencia-saisonfinale-der-letzte-trainingsfreitag-2026-26112702</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-liveticker-valencia-saisonfinale-der-letzte-trainingsfreitag-2026-26112702</guid>
-      <pubDate>Fri, 27 Nov 2026 09:06:06 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
     </item>
   </channel>
 </rss>
