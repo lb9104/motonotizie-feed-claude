@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:22:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:21:45 +0000</lastBuildDate>
+    <item>
+      <title>Manu González è campione del mondo Moto2 per 2,5 punti dopo un finale da infarto a Valencia</title>
+      <link>https://www.todocircuito.com/noticias/43645-manu-gonzalez-es-campeon-del-mundo-de-moto2-por-25-puntos-tras-un-final-de-infarto-en-valencia.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43645-manu-gonzalez-es-campeon-del-mundo-de-moto2-por-25-puntos-tras-un-final-de-infarto-en-valencia.html</guid>
+      <pubDate>Sun, 29 Nov 2026 14:01:29 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Manuel Gonzalez finalmente ce l'hai fatta, campione del mondo Moto2 2026!</title>
+      <link>https://www.corsedimoto.com/in-pista/manuel-gonzalez-ce-lha-fatta-e-campione-del-mondo-moto2-2026</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/manuel-gonzalez-ce-lha-fatta-e-campione-del-mondo-moto2-2026</guid>
+      <pubDate>Sun, 29 Nov 2026 13:20:47 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
+    <item>
+      <title>«2,5 punti decidono: Manuel Gonzalez è campione del mondo Moto2 2026»</title>
+      <link>https://www.motorsport-total.com/moto2/news/25-punkte-entscheiden-manuel-gonzalez-ist-moto2-weltmeister-2026-26112903</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/moto2/news/25-punkte-entscheiden-manuel-gonzalez-ist-moto2-weltmeister-2026-26112903</guid>
+      <pubDate>Sun, 29 Nov 2026 13:13:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
+    </item>
     <item>
       <title>MotoGP, diretta GP Valencia: griglia di partenza, risultati e gara LIVE</title>
       <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/29-9342610/motogp_diretta_gp_valencia_griglia_di_partenza_risultati_e_gara_live</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/acosta-cierra-su-etapa-de-seis-anos-en-ktm-en-valencia-estoy-muy-contento-de-que-sea-el-ultimo/</guid>
       <pubDate>Thu, 26 Nov 2026 18:45:48 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>La Ducati fa piangere Pecco Bagnaia con una sorpresa che l'italiano non dimenticherà mai</title>
-      <link>https://www.todocircuito.com/noticias/43615-ducati-hace-llorar-a-pecco-bagnaia-con-una-sorpresa-que-el-italiano-jamas-olvidara.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43615-ducati-hace-llorar-a-pecco-bagnaia-con-una-sorpresa-que-el-italiano-jamas-olvidara.html</guid>
-      <pubDate>Thu, 26 Nov 2026 18:29:57 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
-    </item>
-    <item>
-      <title>La Ducati ha detto «Goodbye» a un campione – Bagnaia commosso fino alle lacrime</title>
-      <link>https://www.speedweek.com/a/motogp/ducati-goodbye-champion-bagnaia-traenen</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/ducati-goodbye-champion-bagnaia-traenen</guid>
-      <pubDate>Thu, 26 Nov 2026 18:15:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Bagnaia: "Anche i migliori matrimoni finiscono, ultimi 2 anni non cancellano i primi sei"</title>
-      <link>https://sport.sky.it/motogp/2026/11/26/bagnaia-oggi-ducati-intervista-guido-meda-video</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/26/bagnaia-oggi-ducati-intervista-guido-meda-video</guid>
-      <pubDate>Thu, 26 Nov 2026 18:10:18 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
     </item>
   </channel>
 </rss>
