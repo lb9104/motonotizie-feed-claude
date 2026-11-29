@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:21:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:21:55 +0000</lastBuildDate>
+    <item>
+      <title>Dalle 11: dove vedere in diretta le gare del Mondiale MotoGP a Valencia</title>
+      <link>https://www.speedweek.com/a/motogp/motogp-valencia-live-uebertragung-uhrzeit</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-valencia-live-uebertragung-uhrzeit</guid>
+      <pubDate>Sun, 29 Nov 2026 06:17:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
     <item>
       <title>Valencia MotoGP Saturday Round Up: Chaos, Fire, Long Lap Penalties, And Faulty Lights</title>
       <link>https://motomatters.com/analysis/2026/11/29/valencia_motogp_saturday_round_up_chaos.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/26/luca-marini-honda-saluto</guid>
       <pubDate>Thu, 26 Nov 2026 13:53:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
-    </item>
-    <item>
-      <title>Raul Fernandez critica l'organizzazione: «Sprechiamo troppa energia!»</title>
-      <link>https://www.speedweek.com/a/motogp/raul-fernandez-kritisiert-organisation-energieverschwendung</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/raul-fernandez-kritisiert-organisation-energieverschwendung</guid>
-      <pubDate>Thu, 26 Nov 2026 12:58:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
   </channel>
 </rss>
