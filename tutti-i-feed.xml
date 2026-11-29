@@ -5,13 +5,41 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:21:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:21:48 +0000</lastBuildDate>
+    <item>
+      <title>«Di Giannantonio spiega a Marc Márquez la sua assenza: "Di sicuro leggerai qualche stupidaggine"»</title>
+      <link>https://www.todocircuito.com/noticias/43646-seguro-que-leeras-algunas-gilipolleces:-di-giannantonio-aclara-su-ausencia-a-marc-marquez.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43646-seguro-que-leeras-algunas-gilipolleces:-di-giannantonio-aclara-su-ausencia-a-marc-marquez.html</guid>
+      <pubDate>Sun, 29 Nov 2026 14:23:17 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Marquez e l’abbraccio della sua gente: “Il Marc pilota finisce oggi, ma la persona resta con voi”</title>
+      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/29-9342785/marquez_e_labbraccio_della_sua_gente_il_marc_pilota_finisce_oggi_ma_la_persona_resta_con_voi</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/29-9342785/marquez_e_labbraccio_della_sua_gente_il_marc_pilota_finisce_oggi_ma_la_persona_resta_con_voi</guid>
+      <pubDate>Sun, 29 Nov 2026 14:20:43 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
     <item>
       <title>Manu González è campione del mondo Moto2 per 2,5 punti dopo un finale da infarto a Valencia</title>
       <link>https://www.todocircuito.com/noticias/43645-manu-gonzalez-es-campeon-del-mundo-de-moto2-por-25-puntos-tras-un-final-de-infarto-en-valencia.html</link>
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43645-manu-gonzalez-es-campeon-del-mundo-de-moto2-por-25-puntos-tras-un-final-de-infarto-en-valencia.html</guid>
       <pubDate>Sun, 29 Nov 2026 14:01:29 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>2026 Moto2 Championship Standings After Round 22, Valencia, Spain</title>
+      <link>https://motomatters.com/standings/2026/11/29/2026_moto2_championship_standings_after.html</link>
+      <guid isPermaLink="true">https://motomatters.com/standings/2026/11/29/2026_moto2_championship_standings_after.html</guid>
+      <pubDate>Sun, 29 Nov 2026 13:25:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
+    <item>
+      <title>«Diggia, Marini e Bagnaia smentiscono le voci sulla loro assenza alla conferenza di Márquez: "La mia ragazza stava male"»</title>
+      <link>https://www.motosan.es/motogp/diggia-marini-y-bagnaia-desmienten-los-rumores-de-su-ausencia-en-la-rueda-de-prensa-de-marquez-mi-novia-estaba-enferma/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/diggia-marini-y-bagnaia-desmienten-los-rumores-de-su-ausencia-en-la-rueda-de-prensa-de-marquez-mi-novia-estaba-enferma/</guid>
+      <pubDate>Sun, 29 Nov 2026 13:23:08 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
     </item>
     <item>
       <title>Manuel Gonzalez finalmente ce l'hai fatta, campione del mondo Moto2 2026!</title>
@@ -1377,34 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/bagnaia-respekt-marquez-rang-ab</guid>
       <pubDate>Thu, 26 Nov 2026 19:33:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Jorge Martín chiude una tappa: «Il mio rapporto con Aprilia è stato un otto volante»</title>
-      <link>https://www.motosan.es/motogp/jorge-martin-pone-fin-a-una-etapa-mi-relacion-con-aprilia-ha-sido-una-montana-rusa/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/jorge-martin-pone-fin-a-una-etapa-mi-relacion-con-aprilia-ha-sido-una-montana-rusa/</guid>
-      <pubDate>Thu, 26 Nov 2026 19:30:17 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>La dipendenza di Jorge Martín dal GTA 6: «Mi sono fermato solo per andare in sauna»</title>
-      <link>https://www.todocircuito.com/noticias/43617-la-viciada-de-jorge-martin-al-gta-6:-solo-pare-para-ir-a-la-sauna.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43617-la-viciada-de-jorge-martin-al-gta-6:-solo-pare-para-ir-a-la-sauna.html</guid>
-      <pubDate>Thu, 26 Nov 2026 19:26:50 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
-    </item>
-    <item>
-      <title>Lo scherzo geniale del team di Valentino Rossi a Di Giannantonio prima del debutto con la KTM</title>
-      <link>https://www.todocircuito.com/noticias/43616-la-genial-broma-del-equipo-de-valentino-rossi-a-di-giannantonio-antes-de-su-debut-con-ktm.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43616-la-genial-broma-del-equipo-de-valentino-rossi-a-di-giannantonio-antes-de-su-debut-con-ktm.html</guid>
-      <pubDate>Thu, 26 Nov 2026 19:02:58 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
-    </item>
-    <item>
-      <title>Acosta chiude i sei anni in KTM a Valencia: «Sono molto contento che sia l'ultima»</title>
-      <link>https://www.motosan.es/motogp/acosta-cierra-su-etapa-de-seis-anos-en-ktm-en-valencia-estoy-muy-contento-de-que-sea-el-ultimo/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/acosta-cierra-su-etapa-de-seis-anos-en-ktm-en-valencia-estoy-muy-contento-de-que-sea-el-ultimo/</guid>
-      <pubDate>Thu, 26 Nov 2026 18:45:48 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
     </item>
   </channel>
 </rss>
