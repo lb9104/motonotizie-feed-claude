@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:22:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:22:15 +0000</lastBuildDate>
+    <item>
+      <title>Morbidelli, Miller e Binder: a Valencia tutto finisce e tutto inizia</title>
+      <link>https://www.corsedimoto.com/motogp/morbidelli-miller-binder-valencia-motogp-superbike</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/morbidelli-miller-binder-valencia-motogp-superbike</guid>
+      <pubDate>Sun, 29 Nov 2026 11:20:55 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
+    <item>
+      <title>La panne tecnica alla partenza della Sprint solleva dubbi sulla sicurezza della MotoGP</title>
+      <link>https://www.speedweek.com/a/motogp/technik-panne-beim-sprintstart-wirft-fragen-zur-sicherheit-der-motogp-auf-2026-11-29</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/technik-panne-beim-sprintstart-wirft-fragen-zur-sicherheit-der-motogp-auf-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 10:31:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
+    <item>
+      <title>Nuovo inizio di carriera per Brad Binder: la stagione BMW 2026 non gli fa paura</title>
+      <link>https://www.speedweek.com/a/superbike-wm/brad-binder-karriereneustart-bmw-superbike-2027</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/brad-binder-karriereneustart-bmw-superbike-2027</guid>
+      <pubDate>Sun, 29 Nov 2026 10:27:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
     <item>
       <title>MotoGP Warm Up Valencia: Marquez brilla nella livrea speciale Ducati, classifica e orari del GP</title>
       <link>https://www.corsedimoto.com/motogp/motogp-warm-up-valencia-marquez-brilla-nella-livrea-speciale-ducati-classifica-e-orari-del-gp</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/26-9334828/una_desmosedici_tutta_bianca_per_bagnaia_le_foto</guid>
       <pubDate>Thu, 26 Nov 2026 17:29:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Álex Márquez: «Gresini è stata come una seconda opportunità nella mia vita in MotoGP»</title>
-      <link>https://www.motosan.es/motogp/alex-marquez-gresini-ha-sido-como-una-segunda-oportunidad-en-mi-vida-en-motogp/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/alex-marquez-gresini-ha-sido-como-una-segunda-oportunidad-en-mi-vida-en-motogp/</guid>
-      <pubDate>Thu, 26 Nov 2026 17:15:22 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>Un'emorragia cerebrale impedisce a Bagnaia di salutare la Ducati in pista: «Non era il piede…»</title>
-      <link>https://www.motosan.es/motogp/una-hemorragia-cerebral-impide-que-bagnaia-pueda-despedirse-de-ducati-en-pista-hoy-he-estado-en-una-ruleta-de-emocion-bastante-dificil/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/una-hemorragia-cerebral-impide-que-bagnaia-pueda-despedirse-de-ducati-en-pista-hoy-he-estado-en-una-ruleta-de-emocion-bastante-dificil/</guid>
-      <pubDate>Thu, 26 Nov 2026 16:30:37 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>Bezzecchi: "Mondiale costruttori importante per Aprilia e per noi piloti, daremo il 100%"</title>
-      <link>https://sport.sky.it/motogp/2026/11/26/bezzecchi-oggi-gp-valencia-motogp-intervista-video</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/26/bezzecchi-oggi-gp-valencia-motogp-intervista-video</guid>
-      <pubDate>Thu, 26 Nov 2026 16:18:13 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
     </item>
   </channel>
 </rss>
