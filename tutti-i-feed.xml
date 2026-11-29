@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:21:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:23:27 +0000</lastBuildDate>
+    <item>
+      <title>Lecuona attacca: «Partenza folle». E difende Marquez sul doppio Long Lap</title>
+      <link>https://www.corsedimoto.com/motogp/lecuona-attacca-partenza-folle-e-difende-marquez-sul-doppio-long-lap</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/lecuona-attacca-partenza-folle-e-difende-marquez-sul-doppio-long-lap</guid>
+      <pubDate>Sun, 29 Nov 2026 08:20:36 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
     <item>
       <title>Dalle 11: dove vedere in diretta le gare del Mondiale MotoGP a Valencia</title>
       <link>https://www.speedweek.com/a/motogp/motogp-valencia-live-uebertragung-uhrzeit</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/superbike-test-jerez-bimota-vor-honda</guid>
       <pubDate>Thu, 26 Nov 2026 14:00:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Marini saluta Honda: "Sei stata il mio sogno"</title>
-      <link>https://sport.sky.it/motogp/2026/11/26/luca-marini-honda-saluto</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/26/luca-marini-honda-saluto</guid>
-      <pubDate>Thu, 26 Nov 2026 13:53:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
     </item>
   </channel>
 </rss>
