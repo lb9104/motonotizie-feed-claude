@@ -5,7 +5,35 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:22:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:22:11 +0000</lastBuildDate>
+    <item>
+      <title>MotoGP, le PAGELLE dell'ultima gara a Valencia</title>
+      <link>https://sport.sky.it/motogp/2026/11/29/motogp-gp-valencia-2026-pagelle</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/29/motogp-gp-valencia-2026-pagelle</guid>
+      <pubDate>Sun, 29 Nov 2026 21:21:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
+    </item>
+    <item>
+      <title>Marc Márquez e come essere campione dal suo arrivo fino al suo addio, l'unico così nella storia</title>
+      <link>https://www.motosan.es/motogp/marc-marquez-y-como-ser-campeon-desde-que-llego-hasta-que-se-fue-el-unico-asi-en-la-historia/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/marc-marquez-y-como-ser-campeon-desde-que-llego-hasta-que-se-fue-el-unico-asi-en-la-historia/</guid>
+      <pubDate>Sun, 29 Nov 2026 21:00:20 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
+    <item>
+      <title>Secondo posto nel Mondiale sfumato, ma Jorge Martin: «Ho ottenuto più del previsto!»</title>
+      <link>https://www.speedweek.com/a/motogp/jorge-martin-wm-kampf-valencia-yamaha-traum</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/jorge-martin-wm-kampf-valencia-yamaha-traum</guid>
+      <pubDate>Sun, 29 Nov 2026 20:47:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
+    <item>
+      <title>Rins sul suo addio alla MotoGP: «Appena i miei compagni partiranno per Sepang, sarà dura»</title>
+      <link>https://www.motosan.es/motogp/rins-en-su-marcha-de-motogp-en-cuanto-mis-companeros-se-vayan-a-sepang-se-me-hara-duro/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/rins-en-su-marcha-de-motogp-en-cuanto-mis-companeros-se-vayan-a-sepang-se-me-hara-duro/</guid>
+      <pubDate>Sun, 29 Nov 2026 20:15:34 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
     <item>
       <title>Fernandez sulla pressione di Marquez: «Se mi raggiunge, non posso farci niente»</title>
       <link>https://www.motorsport-total.com/motogp/news/fernandez-zum-druck-von-marquez-holt-er-mich-ein-kann-ich-nichts-tun-26112906</link>
@@ -1377,34 +1405,6 @@
       <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/27/2026_valencia_moto2_free_practice_1.html</guid>
       <pubDate>Fri, 27 Nov 2026 10:47:52 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
-    </item>
-    <item>
-      <title>ÚLTIMA HORA | Marc Márquez annuncia il ritiro dalla MotoGP</title>
-      <link>https://www.motosan.es/motogp/ultima-hora-marc-marquez-anuncia-su-retirada-de-motogp/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/ultima-hora-marc-marquez-anuncia-su-retirada-de-motogp/</guid>
-      <pubDate>Fri, 27 Nov 2026 10:43:56 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>Paolo Simoncelli: «Se Márquez non avesse vinto e Martín l'avesse fatto, sarebbe stata un'ingiustizia divina»</title>
-      <link>https://www.motosan.es/motogp/paolo-simoncelli-si-marquez-no-hubiera-ganado-y-martin-lo-hubiera-hecho-habria-sido-una-injusticia-divina/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/paolo-simoncelli-si-marquez-no-hubiera-ganado-y-martin-lo-hubiera-hecho-habria-sido-una-injusticia-divina/</guid>
-      <pubDate>Fri, 27 Nov 2026 10:30:25 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>Martin saluta Aprilia in lacrime: “Siete stati incredibili, il mio team e quello di Marco come una famiglia”</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9335945/martin_saluta_aprilia_in_lacrime_siete_stati_incredibili_il_mio_team_e_quello_di_marco_come_una_famiglia</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9335945/martin_saluta_aprilia_in_lacrime_siete_stati_incredibili_il_mio_team_e_quello_di_marco_come_una_famiglia</guid>
-      <pubDate>Fri, 27 Nov 2026 10:21:02 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>La Moto3 parte nel segno di Fernandez: Adrian al comando nelle FP1, Pini 9°</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto3/2026/11/27-9336638/la_moto3_parte_nel_segno_di_fernandez_adrian_al_comando_nelle_fp1_pini_9</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto3/2026/11/27-9336638/la_moto3_parte_nel_segno_di_fernandez_adrian_al_comando_nelle_fp1_pini_9</guid>
-      <pubDate>Fri, 27 Nov 2026 10:21:02 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
     </item>
   </channel>
 </rss>
