@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:21:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:21:47 +0000</lastBuildDate>
+    <item>
+      <title>Valencia MotoGP Saturday Round Up: Chaos, Fire, Long Lap Penalties, And Faulty Lights</title>
+      <link>https://motomatters.com/analysis/2026/11/29/valencia_motogp_saturday_round_up_chaos.html</link>
+      <guid isPermaLink="true">https://motomatters.com/analysis/2026/11/29/valencia_motogp_saturday_round_up_chaos.html</guid>
+      <pubDate>Sun, 29 Nov 2026 01:10:10 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
     <item>
       <title>Enea Bastianini è un ragazzo di parola: promessa mantenuta col team KTM Tech3</title>
       <link>https://www.corsedimoto.com/motogp/enea-bastianini-promessa-mantenuta-team-ktm-tech3-motogp-sprint</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/raul-fernandez-kritisiert-organisation-energieverschwendung</guid>
       <pubDate>Thu, 26 Nov 2026 12:58:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Marquez-Dall'Igna, il team radio dopo il trionfo MotoGP</title>
-      <link>https://sport.sky.it/motogp/2026/11/26/marquez-dall-igna-ducati-team-radio-video</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/26/marquez-dall-igna-ducati-team-radio-video</guid>
-      <pubDate>Thu, 26 Nov 2026 12:57:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
     </item>
   </channel>
 </rss>
