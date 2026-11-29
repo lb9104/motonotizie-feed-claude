@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:22:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:22:16 +0000</lastBuildDate>
+    <item>
+      <title>Bagnaia, discorso da campione a Marquez: "Ammiro Rossi, ma sei una grande ispirazione"</title>
+      <link>https://www.corsedimoto.com/motogp/pecco-bagnaia-discorso-campione-marc-marquez-valentino-rossi-motogp</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/pecco-bagnaia-discorso-campione-marc-marquez-valentino-rossi-motogp</guid>
+      <pubDate>Sun, 29 Nov 2026 19:21:11 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
     <item>
       <title>Jorge Martín si congeda in lacrime dall'Aprilia: «Nel 2025 li avrei voluti uccidere»</title>
       <link>https://www.todocircuito.com/noticias/43653-jorge-martin-se-despide-entre-lagrimas-de-aprilia:-en-2025-los-habria-querido-matar.html</link>
@@ -26,6 +33,13 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43651-eres-una-gran-inspiracion:-la-emotiva-despedida-de-bagnaia-a-marc-marquez.html</guid>
       <pubDate>Sun, 29 Nov 2026 18:36:33 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Lucchinelli: «Chi ha vinto il Mondiale lo ha fatto perché Márquez non c'era, tranne Lorenzo, l'unico ad avere gli attributi»</title>
+      <link>https://www.motosan.es/motogp/lucchinelli-los-que-han-ganado-el-mundial-lo-han-hecho-porque-marquez-no-estaba-excepto-lorenzo-que-ha-sido-el-unico-con-las-pelotas/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/lucchinelli-los-que-han-ganado-el-mundial-lo-han-hecho-porque-marquez-no-estaba-excepto-lorenzo-que-ha-sido-el-unico-con-las-pelotas/</guid>
+      <pubDate>Sun, 29 Nov 2026 18:30:18 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
     </item>
     <item>
       <title>Moto3 Valencia: il campione omaggia Luis Salom, Kelso in ospedale, naufragio Italia</title>
@@ -1390,20 +1404,6 @@
       <link>https://www.motorsport-total.com/motogp/news/motogp-liveticker-valencia-saisonfinale-der-letzte-trainingsfreitag-2026-26112702</link>
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-liveticker-valencia-saisonfinale-der-letzte-trainingsfreitag-2026-26112702</guid>
       <pubDate>Fri, 27 Nov 2026 09:06:06 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
-    </item>
-    <item>
-      <title>MotoGP al Sachsenring: la prevendita per il 2027 va molto bene</title>
-      <link>https://www.speedweek.com/a/motogp/motogp-sachsenring-vorverkauf-2027</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-sachsenring-vorverkauf-2027</guid>
-      <pubDate>Fri, 27 Nov 2026 08:05:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>«Joan Mir parte a Valencia: niente più paura per i problemi di salute»</title>
-      <link>https://www.motorsport-total.com/motogp/news/joan-mir-startet-in-valencia-keine-angst-mehr-vor-gesundheitlichen-problemen-26112701</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/joan-mir-startet-in-valencia-keine-angst-mehr-vor-gesundheitlichen-problemen-26112701</guid>
-      <pubDate>Fri, 27 Nov 2026 07:36:21 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
     </item>
   </channel>
