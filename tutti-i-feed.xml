@@ -5,7 +5,49 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:23:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:22:26 +0000</lastBuildDate>
+    <item>
+      <title>Jorge Martín si congeda in lacrime dall'Aprilia: «Nel 2025 li avrei voluti uccidere»</title>
+      <link>https://www.todocircuito.com/noticias/43653-jorge-martin-se-despide-entre-lagrimas-de-aprilia:-en-2025-los-habria-querido-matar.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43653-jorge-martin-se-despide-entre-lagrimas-de-aprilia:-en-2025-los-habria-querido-matar.html</guid>
+      <pubDate>Sun, 29 Nov 2026 19:08:53 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Marc Márquez si offre di fare un ultimo favore alla Ducati prima di andarsene</title>
+      <link>https://www.todocircuito.com/noticias/43652-marc-marquez-se-ofrece-a-hacerle-un-ultimo-favor-a-ducati-antes-de-marcharse.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43652-marc-marquez-se-ofrece-a-hacerle-un-ultimo-favor-a-ducati-antes-de-marcharse.html</guid>
+      <pubDate>Sun, 29 Nov 2026 18:53:28 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>«Sei una grande ispirazione»: l'emozionante addio di Bagnaia a Marc Márquez</title>
+      <link>https://www.todocircuito.com/noticias/43651-eres-una-gran-inspiracion:-la-emotiva-despedida-de-bagnaia-a-marc-marquez.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43651-eres-una-gran-inspiracion:-la-emotiva-despedida-de-bagnaia-a-marc-marquez.html</guid>
+      <pubDate>Sun, 29 Nov 2026 18:36:33 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Moto3 Valencia: il campione omaggia Luis Salom, Kelso in ospedale, naufragio Italia</title>
+      <link>https://www.corsedimoto.com/in-pista/moto3-valencia-il-campione-omaggia-luis-salom-kelso-in-ospedale-naufragio-italia</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/moto3-valencia-il-campione-omaggia-luis-salom-kelso-in-ospedale-naufragio-italia</guid>
+      <pubDate>Sun, 29 Nov 2026 18:21:22 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
+    <item>
+      <title>Martín: «Se ne va Márquez, l'unico che mi faceva tremare, e ora non ce n'è più nessuno che possa farlo»</title>
+      <link>https://www.motosan.es/motogp/martin-se-nos-va-marquez-el-unico-que-me-hacia-temblar-y-ahora-ya-no-hay-ninguno-que-lo-pueda-hacer/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/martin-se-nos-va-marquez-el-unico-que-me-hacia-temblar-y-ahora-ya-no-hay-ninguno-que-lo-pueda-hacer/</guid>
+      <pubDate>Sun, 29 Nov 2026 17:52:13 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
+    <item>
+      <title>Bezzecchi, vincitore della Sprint, battuto in gara da Fernandez, Marquez e Acosta</title>
+      <link>https://www.speedweek.com/a/motogp/sprint-sieger-bezzecchi-im-gp-von-fernandez-marquez-und-acosta-geschlagen</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/sprint-sieger-bezzecchi-im-gp-von-fernandez-marquez-und-acosta-geschlagen</guid>
+      <pubDate>Sun, 29 Nov 2026 17:46:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
     <item>
       <title>Marc Marquez confessa: "Ci sono tante cose che non potevo continuare ad accettare"</title>
       <link>https://www.corsedimoto.com/motogp/motogp-marc-marquez-ritiro-confessione-ultima-gara-valencia</link>
@@ -33,6 +75,13 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43650-alex-marquez-rompe-a-llorar-tras-la-retirada-de-marc:-hoy-se-me-rompe-algo-dentro-de-mi.html</guid>
       <pubDate>Sun, 29 Nov 2026 17:21:08 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Acosta dice addio alla KTM sul podio: «Sono molto contento per ciò che verrà, ma oggi voglio godermi ciò che è stato»</title>
+      <link>https://www.motosan.es/motogp/acosta-dice-adios-a-ktm-en-el-podio-estoy-muy-contento-por-lo-que-viene-pero-hoy-quiero-disfrutar-de-lo-que-fue/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/acosta-dice-adios-a-ktm-en-el-podio-estoy-muy-contento-por-lo-que-viene-pero-hoy-quiero-disfrutar-de-lo-que-fue/</guid>
+      <pubDate>Sun, 29 Nov 2026 17:20:41 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
     </item>
     <item>
       <title>Marc Marquez nell'addio di Valencia: rischio totale già in curva 1</title>
@@ -1356,55 +1405,6 @@
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/joan-mir-startet-in-valencia-keine-angst-mehr-vor-gesundheitlichen-problemen-26112701</guid>
       <pubDate>Fri, 27 Nov 2026 07:36:21 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
-    </item>
-    <item>
-      <title>Marc Marquez, decimo titolo mondiale in MotoGP nel 2026</title>
-      <link>https://www.speedweek.com/a/motogp/marc-marquez-zehnter-motogp-wm-titel-2026-2026-11-23</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marc-marquez-zehnter-motogp-wm-titel-2026-2026-11-23</guid>
-      <pubDate>Fri, 27 Nov 2026 07:21:03 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Black Friday: sconti per i fan della Superbike-WM tra streaming e merchandising</title>
-      <link>https://www.speedweek.com/a/superbike-wm/black-friday-superbike-wm</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/black-friday-superbike-wm</guid>
-      <pubDate>Fri, 27 Nov 2026 07:07:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Finale a Valencia: quando e dove seguire le sessioni di MotoGP, Moto2 e Moto3</title>
-      <link>https://www.speedweek.com/a/motogp/motogp-saisonfinale-valencia-2026-tv-zeiten</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-saisonfinale-valencia-2026-tv-zeiten</guid>
-      <pubDate>Fri, 27 Nov 2026 06:15:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Valencia MotoGP Thursday Round Up: Fond Farewells, And The Fear Of The 1000s</title>
-      <link>https://motomatters.com/analysis/2026/11/26/valencia_motogp_thursday_round_up_fond.html</link>
-      <guid isPermaLink="true">https://motomatters.com/analysis/2026/11/26/valencia_motogp_thursday_round_up_fond.html</guid>
-      <pubDate>Fri, 27 Nov 2026 00:40:46 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
-    </item>
-    <item>
-      <title>Aprilia, da Martin e Bezzecchi: dal clima di gelo alla squadra campione del mondo</title>
-      <link>https://www.speedweek.com/a/motogp/aprilia-martin-bezzecchi-von-der-eiszeit-stimmung-zum-weltmeisterteam</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/aprilia-martin-bezzecchi-von-der-eiszeit-stimmung-zum-weltmeisterteam</guid>
-      <pubDate>Thu, 26 Nov 2026 21:25:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Titolo in tasca ma concentrazione al massimo per Márquez: la missione Ducati e il messaggio a Bagnaia</title>
-      <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/26-9334274/titolo_in_tasca_ma_concentrazione_al_massimo_per_mrquez_la_missione_ducati_e_il_messaggio_a_bagnaia</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/26-9334274/titolo_in_tasca_ma_concentrazione_al_massimo_per_mrquez_la_missione_ducati_e_il_messaggio_a_bagnaia</guid>
-      <pubDate>Thu, 26 Nov 2026 21:21:09 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Bagnaia, lacrime e addio a Ducati: "Ci lascio il cuore, da martedì la mia missione sarà non farli vincere più"</title>
-      <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/26-9334275/bagnaia_lacrime_e_addio_a_ducati_ci_lascio_il_cuore_da_marted_la_mia_missione_sar_non_farli_vincere_pi</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/26-9334275/bagnaia_lacrime_e_addio_a_ducati_ci_lascio_il_cuore_da_marted_la_mia_missione_sar_non_farli_vincere_pi</guid>
-      <pubDate>Thu, 26 Nov 2026 21:21:09 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
     </item>
   </channel>
 </rss>
