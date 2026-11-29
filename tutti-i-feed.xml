@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:21:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:21:36 +0000</lastBuildDate>
+    <item>
+      <title>Pecco consegnato! La nuova vita di Bagnaia parte da Valencia</title>
+      <link>https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/29-9344288/pecco_consegnato_la_nuova_vita_di_bagnaia_parte_da_valencia</link>
+      <guid isPermaLink="true">https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/29-9344288/pecco_consegnato_la_nuova_vita_di_bagnaia_parte_da_valencia</guid>
+      <pubDate>Sun, 29 Nov 2026 23:20:48 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
     <item>
       <title>Quale futuro per Marc Márquez? Spunta l'idea della Academy come Rossi</title>
       <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/29-9343374/quale_futuro_per_marc_mrquez_spunta_l_idea_della_academy_come_rossi</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-liveticker-valencia-marc-marquez-verkuendet-ruecktritt-26112702</guid>
       <pubDate>Fri, 27 Nov 2026 11:17:51 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
-    </item>
-    <item>
-      <title>Marc Marquez annuncia a sorpresa il ritiro: la più grande sensazione della storia della MotoGP</title>
-      <link>https://www.speedweek.com/a/motogp/marc-marquez-laesst-bombe-platzen-rueckritt-valencia-im-schockzustand</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marc-marquez-laesst-bombe-platzen-rueckritt-valencia-im-schockzustand</guid>
-      <pubDate>Fri, 27 Nov 2026 11:08:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
   </channel>
 </rss>
