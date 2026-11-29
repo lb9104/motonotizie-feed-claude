@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:21:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:22:09 +0000</lastBuildDate>
+    <item>
+      <title>Paddock Pass Podcast Episode 593: Valencia Grand Prix Review - Crashing The Party</title>
+      <link>https://motomatters.com/podcast/2026/11/29/paddock_pass_podcast_episode_593.html</link>
+      <guid isPermaLink="true">https://motomatters.com/podcast/2026/11/29/paddock_pass_podcast_episode_593.html</guid>
+      <pubDate>Sun, 29 Nov 2026 23:39:08 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
     <item>
       <title>Pecco consegnato! La nuova vita di Bagnaia parte da Valencia</title>
       <link>https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/29-9344288/pecco_consegnato_la_nuova_vita_di_bagnaia_parte_da_valencia</link>
@@ -26,6 +33,13 @@
       <guid isPermaLink="true">https://www.motosprint.it/news/english-version/motogp/2026/11/29-9343541/bezzecchi_secondo_in_classifica_meglio_di_terzo_ma_chi_se_ne_frega_delle_statistiche</guid>
       <pubDate>Sun, 29 Nov 2026 22:20:39 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
+    <item>
+      <title>Farsa Moto2 a Valencia: il fragile sistema di penalità ha messo a rischio il titolo mondiale!</title>
+      <link>https://www.speedweek.com/a/moto2/moto2-valencia-strafchaos-wm-titel</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/moto2/moto2-valencia-strafchaos-wm-titel</guid>
+      <pubDate>Sun, 29 Nov 2026 22:04:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
     <item>
       <title>Valencia mette fine a due tappe in Moto2: Zonta van den Goorbergh e Ayumu Sasaki</title>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9336893/clamoroso_marc_marquez_ha_annunciato_il_ritiro_a_valencia</guid>
       <pubDate>Fri, 27 Nov 2026 11:21:02 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Marc Márquez annuncia il ritiro dopo il decimo titolo, tutte le foto</title>
-      <link>https://www.motosprint.it/foto/eventi/gp-valencia/2026/11/27-9336891/clamoroso_a_valencia_marc_ma_rquez_annuncia_il_ritiro_dopo_il_decimo_titolo_tutte_le_foto</link>
-      <guid isPermaLink="true">https://www.motosprint.it/foto/eventi/gp-valencia/2026/11/27-9336891/clamoroso_a_valencia_marc_ma_rquez_annuncia_il_ritiro_dopo_il_decimo_titolo_tutte_le_foto</guid>
-      <pubDate>Fri, 27 Nov 2026 11:21:02 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>«MotoGP-Liveticker Valencia: Marc Marquez annuncia il ritiro»</title>
-      <link>https://www.motorsport-total.com/motogp/news/motogp-liveticker-valencia-marc-marquez-verkuendet-ruecktritt-26112702</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-liveticker-valencia-marc-marquez-verkuendet-ruecktritt-26112702</guid>
-      <pubDate>Fri, 27 Nov 2026 11:17:51 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
     </item>
   </channel>
 </rss>
