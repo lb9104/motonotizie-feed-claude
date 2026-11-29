@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:22:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:21:44 +0000</lastBuildDate>
+    <item>
+      <title>Quale futuro per Marc Márquez? Spunta l'idea della Academy come Rossi</title>
+      <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/29-9343374/quale_futuro_per_marc_mrquez_spunta_l_idea_della_academy_come_rossi</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/29-9343374/quale_futuro_per_marc_mrquez_spunta_l_idea_della_academy_come_rossi</guid>
+      <pubDate>Sun, 29 Nov 2026 22:20:39 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
+    <item>
+      <title>Bezzecchi: "Secondo in classifica? Meglio di terzo, ma chi se ne frega delle statistiche"</title>
+      <link>https://www.motosprint.it/news/english-version/motogp/2026/11/29-9343541/bezzecchi_secondo_in_classifica_meglio_di_terzo_ma_chi_se_ne_frega_delle_statistiche</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/english-version/motogp/2026/11/29-9343541/bezzecchi_secondo_in_classifica_meglio_di_terzo_ma_chi_se_ne_frega_delle_statistiche</guid>
+      <pubDate>Sun, 29 Nov 2026 22:20:39 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
+    <item>
+      <title>Valencia mette fine a due tappe in Moto2: Zonta van den Goorbergh e Ayumu Sasaki</title>
+      <link>https://www.motosan.es/motos/valencia-pone-fin-a-dos-etapas-en-moto2-zonta-van-den-goorbergh-y-ayumu-sasaki/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motos/valencia-pone-fin-a-dos-etapas-en-moto2-zonta-van-den-goorbergh-y-ayumu-sasaki/</guid>
+      <pubDate>Sun, 29 Nov 2026 22:00:51 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
     <item>
       <title>MotoGP, le PAGELLE dell'ultima gara a Valencia</title>
       <link>https://sport.sky.it/motogp/2026/11/29/motogp-gp-valencia-2026-pagelle</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marc-marquez-laesst-bombe-platzen-rueckritt-valencia-im-schockzustand</guid>
       <pubDate>Fri, 27 Nov 2026 11:08:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Marc Marquez To Retire After The Valencia GP - His Last Race On Sunday</title>
-      <link>https://motomatters.com/news/2026/11/27/marc_marquez_to_retire_after_the.html</link>
-      <guid isPermaLink="true">https://motomatters.com/news/2026/11/27/marc_marquez_to_retire_after_the.html</guid>
-      <pubDate>Fri, 27 Nov 2026 11:06:34 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
-    </item>
-    <item>
-      <title>«"La mia ultima gara in MotoGP": Marc Marquez annuncia la fine della carriera!»</title>
-      <link>https://www.motorsport-total.com/motogp/news/mein-letztes-motogp-rennen-marc-marquez-verkuendet-karriereende-26112703</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/mein-letztes-motogp-rennen-marc-marquez-verkuendet-karriereende-26112703</guid>
-      <pubDate>Fri, 27 Nov 2026 10:52:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
-    </item>
-    <item>
-      <title>2026 Valencia Moto2 Free Practice 1 Result: Fast Start For Agius</title>
-      <link>https://motomatters.com/race_or_practice_result/2026/11/27/2026_valencia_moto2_free_practice_1.html</link>
-      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/27/2026_valencia_moto2_free_practice_1.html</guid>
-      <pubDate>Fri, 27 Nov 2026 10:47:52 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
     </item>
   </channel>
 </rss>
