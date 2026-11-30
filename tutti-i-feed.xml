@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:24:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:22:09 +0000</lastBuildDate>
+    <item>
+      <title>Manu González bussa alla porta di Valentino Rossi dopo aver vinto in Moto2: «Sono più che preparato»</title>
+      <link>https://www.todocircuito.com/noticias/43662-manu-gonzalez-llama-a-la-puerta-de-valentino-rossi-tras-ganar-moto2:-estoy-mas-que-preparado.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43662-manu-gonzalez-llama-a-la-puerta-de-valentino-rossi-tras-ganar-moto2:-estoy-mas-que-preparado.html</guid>
+      <pubDate>Mon, 30 Nov 2026 15:21:01 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Il pensionato Rins: «È da tanto che non bevo un gin tonic»</title>
+      <link>https://www.speedweek.com/a/motogp/motogp-rentner-alex-rins-gin-tonic</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-rentner-alex-rins-gin-tonic</guid>
+      <pubDate>Mon, 30 Nov 2026 14:33:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
     <item>
       <title>Pecco Bagnaia, finalmente una buona notizia: può salire sull'Aprilia nel test a Valencia</title>
       <link>https://www.corsedimoto.com/motogp/pecco-bagnaia-buona-notizia-aprilia-test-motogp-valencia</link>
@@ -1390,20 +1404,6 @@
       <link>https://www.motosprint.it/news/motomondiale/moto3/2026/11/27-9337966/il_ritorno_al_top_di_almansa_david_davanti_a_tutti_nelle_practice_della_moto3_a_valencia</link>
       <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto3/2026/11/27-9337966/il_ritorno_al_top_di_almansa_david_davanti_a_tutti_nelle_practice_della_moto3_a_valencia</guid>
       <pubDate>Fri, 27 Nov 2026 16:20:59 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Ducati ora che fai? Aldeguer in pole per la sella di Marquez, ma Bulega resta in scia</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9338143/ducati_ora_che_fai_aldeguer_in_pole_per_la_sella_di_marquez_ma_bulega_resta_in_scia</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9338143/ducati_ora_che_fai_aldeguer_in_pole_per_la_sella_di_marquez_ma_bulega_resta_in_scia</guid>
-      <pubDate>Fri, 27 Nov 2026 15:20:45 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Ritiro Marc Marquez, chi prenderà il suo posto in Ducati? GLI AGGIORNAMENTI LIVE</title>
-      <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9338451/ritiro_marc_marquez_chi_prender_il_suo_posto_in_ducati_gli_aggiornamenti_live</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9338451/ritiro_marc_marquez_chi_prender_il_suo_posto_in_ducati_gli_aggiornamenti_live</guid>
-      <pubDate>Fri, 27 Nov 2026 15:20:45 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
     </item>
   </channel>
