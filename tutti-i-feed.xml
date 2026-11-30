@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:22:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:22:14 +0000</lastBuildDate>
+    <item>
+      <title>«Pedro Acosta e Fabio Quartararo distruggono le loro moto nell'addio a KTM e Yamaha»</title>
+      <link>https://www.todocircuito.com/noticias/43660-pedro-acosta-y-fabio-quartararo-revientan-sus-motos-en-su-despedida-de-ktm-y-yamaha.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43660-pedro-acosta-y-fabio-quartararo-revientan-sus-motos-en-su-despedida-de-ktm-y-yamaha.html</guid>
+      <pubDate>Mon, 30 Nov 2026 13:21:25 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
     <item>
       <title>«La MotoGP cambia completamente martedì a Valencia: orari, nuovi piloti e dove vederla»</title>
       <link>https://www.todocircuito.com/noticias/43656-motogp-cambia-por-completo-este-martes-en-valencia:-horarios-nuevos-pilotos-y-donde-verlo.html</link>
@@ -1397,13 +1404,6 @@
       <link>https://www.speedweek.com/a/moto2/moto2-zeittraining-valencia-agius-schnellste-zeit</link>
       <guid isPermaLink="true">https://www.speedweek.com/a/moto2/moto2-zeittraining-valencia-agius-schnellste-zeit</guid>
       <pubDate>Fri, 27 Nov 2026 14:52:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Nuovi piloti, nuova speranza: primo test Supersport positivo per Kawasaki</title>
-      <link>https://www.speedweek.com/a/supersport-wm/kawasaki-masia-salvador-supersport-test-2027</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/supersport-wm/kawasaki-masia-salvador-supersport-test-2027</guid>
-      <pubDate>Fri, 27 Nov 2026 14:41:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
   </channel>
