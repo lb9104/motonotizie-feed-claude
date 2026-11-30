@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:22:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:21:34 +0000</lastBuildDate>
+    <item>
+      <title>Zarco sugli infortuni a 36 anni e sul ritiro di Marc Marquez</title>
+      <link>https://www.speedweek.com/a/motogp/motogp-zarco-ueber-verletzungen-und-marquez-ruecktritt</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-zarco-ueber-verletzungen-und-marquez-ruecktritt</guid>
+      <pubDate>Mon, 30 Nov 2026 06:15:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
     <item>
       <title>Paddock Pass Podcast Episode 593: Valencia Grand Prix Review - Crashing The Party</title>
       <link>https://motomatters.com/podcast/2026/11/29/paddock_pass_podcast_episode_593.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/bimota-axel-bassani-schnellster-jerez-test-superbike</guid>
       <pubDate>Fri, 27 Nov 2026 11:22:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Clamoroso: Marc Marquez ha annunciato il ritiro a Valencia</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9336893/clamoroso_marc_marquez_ha_annunciato_il_ritiro_a_valencia</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9336893/clamoroso_marc_marquez_ha_annunciato_il_ritiro_a_valencia</guid>
-      <pubDate>Fri, 27 Nov 2026 11:21:02 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
     </item>
   </channel>
 </rss>
