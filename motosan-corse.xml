@@ -5,8 +5,14 @@
     <link>https://www.motosan.es/</link>
     <description>Notizie di corse di moto da motosan.es, titoli tradotti in italiano, esclusi prodotti e altre notizie non legate alle corse (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:22:04 +0100</lastBuildDate>
-    <item>
+    <lastBuildDate>Mon, 30 Nov 2026 12:22:10 +0100</lastBuildDate>
+<item>
+<title>«ULTIMA ORA | Confermato: Márquez farà il test domani con la Ducati 850cc, compagno di Acosta per un giorno»</title>
+<link>https://www.motosan.es/motogp/ultima-hora-se-confirma-que-marquez-hara-el-test-manana-con-la-ducati-850cc-companero-de-acosta-por-un-dia/</link>
+<guid isPermaLink="true">https://www.motosan.es/motogp/ultima-hora-se-confirma-que-marquez-hara-el-test-manana-con-la-ducati-850cc-companero-de-acosta-por-un-dia/</guid>
+<pubDate>Mon, 30 Nov 2026 12:02:25 +0100</pubDate>
+</item>
+<item>
 <title>«Bezzecchi, calmo in vista del 2027: “La vera prova sarà a Sepang”»</title>
 <link>https://www.motosan.es/motogp/bezzecchi-calmado-de-cara-a-2027-la-verdadera-prueba-sera-en-sepang/</link>
 <guid isPermaLink="true">https://www.motosan.es/motogp/bezzecchi-calmado-de-cara-a-2027-la-verdadera-prueba-sera-en-sepang/</guid>
@@ -324,5 +330,4 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/video-el-emocionante-video-de-ducati-con-marquez-campeon-gracias-por-darme-esta-moto-gigi/</guid>
       <pubDate>Wed, 25 Nov 2026 20:00:33 +0100</pubDate>
     </item>
-  </channel>
-</rss>
+</channel></rss>

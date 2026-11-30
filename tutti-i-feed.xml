@@ -5,13 +5,48 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:22:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:22:10 +0000</lastBuildDate>
+    <item>
+      <title>«La MotoGP cambia completamente martedì a Valencia: orari, nuovi piloti e dove vederla»</title>
+      <link>https://www.todocircuito.com/noticias/43656-motogp-cambia-por-completo-este-martes-en-valencia:-horarios-nuevos-pilotos-y-donde-verlo.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43656-motogp-cambia-por-completo-este-martes-en-valencia:-horarios-nuevos-pilotos-y-donde-verlo.html</guid>
+      <pubDate>Mon, 30 Nov 2026 12:53:57 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>«Fabio Quartararo confessa di guardare un video di Marc Márquez quando le cose vanno male»</title>
+      <link>https://www.todocircuito.com/noticias/43655-fabio-quartararo-confiesa-que-recurre-a-un-video-de-marc-marquez-cuando-las-cosas-van-mal.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43655-fabio-quartararo-confiesa-que-recurre-a-un-video-de-marc-marquez-cuando-las-cosas-van-mal.html</guid>
+      <pubDate>Mon, 30 Nov 2026 12:29:38 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Dal 2027 nuova era in MotoGP con le 850, ma che fine faranno le 1000?</title>
+      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9345346/dal_2027_un_nuova_era_in_motogp_con_le_850_ma_che_fine_faranno_le_1000_</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9345346/dal_2027_un_nuova_era_in_motogp_con_le_850_ma_che_fine_faranno_le_1000_</guid>
+      <pubDate>Mon, 30 Nov 2026 12:20:44 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
+    <item>
+      <title>«ULTIMA ORA | Confermato: Márquez farà il test domani con la Ducati 850cc, compagno di Acosta per un giorno»</title>
+      <link>https://www.motosan.es/motogp/ultima-hora-se-confirma-que-marquez-hara-el-test-manana-con-la-ducati-850cc-companero-de-acosta-por-un-dia/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/ultima-hora-se-confirma-que-marquez-hara-el-test-manana-con-la-ducati-850cc-companero-de-acosta-por-un-dia/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:02:25 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
     <item>
       <title>«MotoGP perde una delle sue voci più amate in Spagna: Carles Pérez annuncia l'addio a DAZN»</title>
       <link>https://www.todocircuito.com/noticias/43654-motogp-pierde-una-de-sus-voces-mas-queridas-en-espana:-carles-perez-anuncia-su-adios-a-dazn.html</link>
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43654-motogp-pierde-una-de-sus-voces-mas-queridas-en-espana:-carles-perez-anuncia-su-adios-a-dazn.html</guid>
       <pubDate>Mon, 30 Nov 2026 11:51:56 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Coronamento: l'Aprilia festeggia la «migliore e più veloce MotoGP di tutti i tempi»</title>
+      <link>https://www.speedweek.com/a/motogp/kroenung-aprilia-feiert-das-beste-und-schnellste-motogp-bike-aller-zeiten</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/kroenung-aprilia-feiert-das-beste-und-schnellste-motogp-bike-aller-zeiten</guid>
+      <pubDate>Mon, 30 Nov 2026 11:34:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
     <item>
       <title>Terremoto Ducati dopo l'addio di Marquez: le ammissioni di Grassili e Domenicali</title>
@@ -1370,41 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/supersport-wm/kawasaki-masia-salvador-supersport-test-2027</guid>
       <pubDate>Fri, 27 Nov 2026 14:41:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>«"ChatGPT mi ha aiutato a fare i cartelli": così Marc Márquez ha preparato il suo addio alla MotoGP»</title>
-      <link>https://www.todocircuito.com/noticias/43624-chatgpt-me-ayudo-a-hacer-los-carteles:-asi-preparo-marc-marquez-su-adios-a-motogp.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43624-chatgpt-me-ayudo-a-hacer-los-carteles:-asi-preparo-marc-marquez-su-adios-a-motogp.html</guid>
-      <pubDate>Fri, 27 Nov 2026 14:16:39 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
-    </item>
-    <item>
-      <title>2026 Valencia Moto3 Practice Result: Almansa Claims The Lap Record</title>
-      <link>https://motomatters.com/race_or_practice_result/2026/11/27/2026_valencia_moto3_practice_result.html</link>
-      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/27/2026_valencia_moto3_practice_result.html</guid>
-      <pubDate>Fri, 27 Nov 2026 14:10:17 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
-    </item>
-    <item>
-      <title>Prove Moto3 a Valencia: Almansa con il giro record, Rammerstorfer cade</title>
-      <link>https://www.speedweek.com/a/moto3/zeittraining-valencia-almansa-mit-rekordrunde-rammerstorfer-mit-sturz</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/moto3/zeittraining-valencia-almansa-mit-rekordrunde-rammerstorfer-mit-sturz</guid>
-      <pubDate>Fri, 27 Nov 2026 14:02:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Pedrosa: «Ha imparato da me, lo stesso ha fatto con Rossi e con Lorenzo; ha fuso tutto con la grazia che ha Márquez»</title>
-      <link>https://www.motosan.es/motogp/pedrosa-aprendio-de-mi-lo-mismo-hizo-con-rossi-y-con-lorenzo-lo-fusiono-todo-con-la-gracia-que-tiene-marquez/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/pedrosa-aprendio-de-mi-lo-mismo-hizo-con-rossi-y-con-lorenzo-lo-fusiono-todo-con-la-gracia-que-tiene-marquez/</guid>
-      <pubDate>Fri, 27 Nov 2026 13:58:07 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>Marc Márquez confessa i motivi del ritiro: «Ho iniziato a sentire la paura, ho avuto di nuovo la diplopia»</title>
-      <link>https://www.motosan.es/motogp/marc-marquez-confiesa-los-motivos-de-su-retirada-he-empezado-a-sentir-el-miedo-volvi-a-tener-diplopia/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/marc-marquez-confiesa-los-motivos-de-su-retirada-he-empezado-a-sentir-el-miedo-volvi-a-tener-diplopia/</guid>
-      <pubDate>Fri, 27 Nov 2026 12:40:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
     </item>
   </channel>
 </rss>
