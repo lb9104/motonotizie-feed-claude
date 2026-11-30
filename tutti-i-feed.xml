@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:21:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:22:10 +0000</lastBuildDate>
+    <item>
+      <title>Valencia MotoGP Post-Race Subscriber Notes: Passing The Torch</title>
+      <link>https://motomatters.com/analysis/2026/11/30/valencia_motogp_post_race_subscriber.html</link>
+      <guid isPermaLink="true">https://motomatters.com/analysis/2026/11/30/valencia_motogp_post_race_subscriber.html</guid>
+      <pubDate>Mon, 30 Nov 2026 23:19:34 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
     <item>
       <title>Dall'Igna saluta Márquez: «È entrato nel Mondiale essendo Marc e se ne va essendo Marc»</title>
       <link>https://www.motosan.es/motogp/dalligna-despide-a-marquez-entro-en-el-mundial-siendo-marc-y-se-va-siendo-marc/</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/aldeguer-tras-el-adios-de-marquez-aqui-es-un-mundo-muy-egoista-si-tengo-la-oportunidad-de-crecer-en-la-marca-lo-prefiero/</guid>
       <pubDate>Fri, 27 Nov 2026 18:45:10 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>Bezzecchi: “Avrei voluto continuare ad imparare da Márquez”</title>
-      <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9340178/bezzecchi_avrei_voluto_continuare_ad_imparare_da_mrquez</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9340178/bezzecchi_avrei_voluto_continuare_ad_imparare_da_mrquez</guid>
-      <pubDate>Fri, 27 Nov 2026 18:20:57 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
     </item>
   </channel>
 </rss>
