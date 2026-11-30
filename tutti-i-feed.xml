@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:22:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:21:36 +0000</lastBuildDate>
+    <item>
+      <title>Rivola rimpiangerà Márquez: «Chi alza l'asticella ti motiva moltissimo»</title>
+      <link>https://www.motosan.es/motogp/rivola-echara-de-menos-a-marquez-quien-pone-el-liston-alto-te-motiva-muchisimo/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/rivola-echara-de-menos-a-marquez-quien-pone-el-liston-alto-te-motiva-muchisimo/</guid>
+      <pubDate>Mon, 30 Nov 2026 20:00:12 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
     <item>
       <title>Moto2, penalità nel finale di Valencia: il responsabile Pirelli Giorgio Barbier spiega i retroscena</title>
       <link>https://www.speedweek.com/a/moto2/moto2-strafen-im-valencia-finale-pirelli-sportchef-giorgio-barbier-erklaert</link>
@@ -1396,13 +1403,6 @@
       <title>GP Valencia, Fermin Aldeguer: "Lunedi sarò con VR46, il resto non dipende da me"</title>
       <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9339781/gp_valencia_fermin_aldeguer_lunedi_sar_con_vr46_il_resto_non_dipende_da_me</link>
       <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9339781/gp_valencia_fermin_aldeguer_lunedi_sar_con_vr46_il_resto_non_dipende_da_me</guid>
-      <pubDate>Fri, 27 Nov 2026 18:20:57 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Marini sul ritiro di Márquez: “C'è il rischio che i prossimi Mondiali valgano meno”</title>
-      <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9339780/marini_sul_ritiro_di_mrquez_c_il_rischio_che_i_prossimi_mondiali_valgano_meno</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9339780/marini_sul_ritiro_di_mrquez_c_il_rischio_che_i_prossimi_mondiali_valgano_meno</guid>
       <pubDate>Fri, 27 Nov 2026 18:20:57 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
     </item>
