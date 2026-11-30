@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:21:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:22:00 +0000</lastBuildDate>
+    <item>
+      <title>Dovizioso e Simon inaugurano la rivoluzione Yamaha Moto3: il 2028 inizia a Cervesina</title>
+      <link>https://www.corsedimoto.com/in-pista/dovizioso-e-simon-inaugurano-la-rivoluzione-yamaha-moto3-il-2028-inizia-a-cervesina</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/dovizioso-e-simon-inaugurano-la-rivoluzione-yamaha-moto3-il-2028-inizia-a-cervesina</guid>
+      <pubDate>Mon, 30 Nov 2026 08:21:04 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
     <item>
       <title>Zarco sugli infortuni a 36 anni e sul ritiro di Marc Marquez</title>
       <link>https://www.speedweek.com/a/motogp/motogp-zarco-ueber-verletzungen-und-marquez-ruecktritt</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43619-quartararo-cuenta-las-horas-para-subirse-a-la-honda:-es-un-cambio-que-necesito.html</guid>
       <pubDate>Fri, 27 Nov 2026 11:32:49 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
-    </item>
-    <item>
-      <title>Il più veloce al test di Jerez: l'asso Bimota Axel Bassani le ha provate tutte</title>
-      <link>https://www.speedweek.com/a/superbike-wm/bimota-axel-bassani-schnellster-jerez-test-superbike</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/bimota-axel-bassani-schnellster-jerez-test-superbike</guid>
-      <pubDate>Fri, 27 Nov 2026 11:22:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
   </channel>
 </rss>
