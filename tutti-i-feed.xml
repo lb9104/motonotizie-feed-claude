@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:21:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:21:50 +0000</lastBuildDate>
+    <item>
+      <title>Dall'Igna saluta Márquez: «È entrato nel Mondiale essendo Marc e se ne va essendo Marc»</title>
+      <link>https://www.motosan.es/motogp/dalligna-despide-a-marquez-entro-en-el-mundial-siendo-marc-y-se-va-siendo-marc/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/dalligna-despide-a-marquez-entro-en-el-mundial-siendo-marc-y-se-va-siendo-marc/</guid>
+      <pubDate>Mon, 30 Nov 2026 21:00:15 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
+    <item>
+      <title>Stefan Bradl verso una nuova vita: «Due mondi si sono scontrati»</title>
+      <link>https://www.speedweek.com/a/motogp/stefan-bradl-neuer-lebensabschnitt-servustv-experte</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/stefan-bradl-neuer-lebensabschnitt-servustv-experte</guid>
+      <pubDate>Mon, 30 Nov 2026 20:13:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
     <item>
       <title>Rivola rimpiangerà Márquez: «Chi alza l'asticella ti motiva moltissimo»</title>
       <link>https://www.motosan.es/motogp/rivola-echara-de-menos-a-marquez-quien-pone-el-liston-alto-te-motiva-muchisimo/</link>
@@ -1389,20 +1403,6 @@
       <title>Bezzecchi: “Avrei voluto continuare ad imparare da Márquez”</title>
       <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9340178/bezzecchi_avrei_voluto_continuare_ad_imparare_da_mrquez</link>
       <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9340178/bezzecchi_avrei_voluto_continuare_ad_imparare_da_mrquez</guid>
-      <pubDate>Fri, 27 Nov 2026 18:20:57 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Morbidelli e il ritiro di Marquez: "Una sella libera? Non ho la velocità per aspirare a una Ducati ufficiale"</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9339769/morbidelli_e_il_ritiro_di_marquez_una_sella_libera_non_ho_la_velocit_per_aspirare_a_una_ducati_ufficiale</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9339769/morbidelli_e_il_ritiro_di_marquez_una_sella_libera_non_ho_la_velocit_per_aspirare_a_una_ducati_ufficiale</guid>
-      <pubDate>Fri, 27 Nov 2026 18:20:57 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>GP Valencia, Fermin Aldeguer: "Lunedi sarò con VR46, il resto non dipende da me"</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9339781/gp_valencia_fermin_aldeguer_lunedi_sar_con_vr46_il_resto_non_dipende_da_me</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9339781/gp_valencia_fermin_aldeguer_lunedi_sar_con_vr46_il_resto_non_dipende_da_me</guid>
       <pubDate>Fri, 27 Nov 2026 18:20:57 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
     </item>
