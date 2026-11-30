@@ -5,7 +5,49 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:22:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:22:04 +0000</lastBuildDate>
+    <item>
+      <title>«MotoGP perde una delle sue voci più amate in Spagna: Carles Pérez annuncia l'addio a DAZN»</title>
+      <link>https://www.todocircuito.com/noticias/43654-motogp-pierde-una-de-sus-voces-mas-queridas-en-espana:-carles-perez-anuncia-su-adios-a-dazn.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43654-motogp-pierde-una-de-sus-voces-mas-queridas-en-espana:-carles-perez-anuncia-su-adios-a-dazn.html</guid>
+      <pubDate>Mon, 30 Nov 2026 11:51:56 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>Terremoto Ducati dopo l'addio di Marquez: le ammissioni di Grassili e Domenicali</title>
+      <link>https://www.corsedimoto.com/motogp/terremoto-ducati-dopo-laddio-di-marquez-le-ammissioni-di-grassili-e-domenicali</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/terremoto-ducati-dopo-laddio-di-marquez-le-ammissioni-di-grassili-e-domenicali</guid>
+      <pubDate>Mon, 30 Nov 2026 11:22:04 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
+    <item>
+      <title>Acosta favorito per il 2027: riuscirà a raccogliere l'eredità di Márquez in MotoGP?</title>
+      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9344682/acosta_favorito_per_il_2027_riuscir_a_raccogliere_l_eredit_di_mrquez_in_motogp_</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9344682/acosta_favorito_per_il_2027_riuscir_a_raccogliere_l_eredit_di_mrquez_in_motogp_</guid>
+      <pubDate>Mon, 30 Nov 2026 11:22:04 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
+    <item>
+      <title>La fine di un'era: il dopo Marc Marquez è già iniziato</title>
+      <link>https://sport.sky.it/motogp/2026/11/30/motogp-valencia-ultima-gara-stagione-commento</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/30/motogp-valencia-ultima-gara-stagione-commento</guid>
+      <pubDate>Mon, 30 Nov 2026 11:22:04 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
+    </item>
+    <item>
+      <title>«Bezzecchi, calmo in vista del 2027: “La vera prova sarà a Sepang”»</title>
+      <link>https://www.motosan.es/motogp/bezzecchi-calmado-de-cara-a-2027-la-verdadera-prueba-sera-en-sepang/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/bezzecchi-calmado-de-cara-a-2027-la-verdadera-prueba-sera-en-sepang/</guid>
+      <pubDate>Mon, 30 Nov 2026 11:00:53 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
+    <item>
+      <title>Lecuona, sette volte sostituto in MotoGP: la caduta con la Ducati davanti al pubblico di casa a Valencia</title>
+      <link>https://www.speedweek.com/a/superbike-wm/iker-lecuona-sturz-valencia-gp-druck-motogp-superbike</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/iker-lecuona-sturz-valencia-gp-druck-motogp-superbike</guid>
+      <pubDate>Mon, 30 Nov 2026 10:56:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
     <item>
       <title>Aprilia, risultati storici nel 2026: Bezzecchi non era ancora pronto per diventare campione</title>
       <link>https://www.corsedimoto.com/motogp/aprilia-risultati-storici-2026-bezzecchi-non-pronto-diventare-campione-motogp</link>
@@ -19,6 +61,13 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/ritorno-in-ducati-jorge-martin-spiazza-i-giornalisti</guid>
       <pubDate>Mon, 30 Nov 2026 10:21:35 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
+    <item>
+      <title>«Ciò che Marc Márquez non ha detto in TV: “Sono arrivato in MotoGP nel 2013 sul podio e me ne vado nel 2026 sul podio”»</title>
+      <link>https://www.motosan.es/motogp/lo-que-marc-marquez-no-dijo-en-tv-llegue-a-motogp-en-2013-en-el-podio-y-me-voy-en-2026-en-el-podio/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/lo-que-marc-marquez-no-dijo-en-tv-llegue-a-motogp-en-2013-en-el-podio-y-me-voy-en-2026-en-el-podio/</guid>
+      <pubDate>Mon, 30 Nov 2026 10:08:53 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
     </item>
     <item>
       <title>Vincitore a Valencia Senna Agius: «Jürgen e il team meritano il successo!»</title>
@@ -1356,55 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/marc-marquez-confiesa-los-motivos-de-su-retirada-he-empezado-a-sentir-el-miedo-volvi-a-tener-diplopia/</guid>
       <pubDate>Fri, 27 Nov 2026 12:40:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>Alberto Puig si rallegra del ritiro di Marc Márquez e spiega perché: «È la decisione giusta»</title>
-      <link>https://www.todocircuito.com/noticias/43621-alberto-puig-se-alegra-de-la-retirada-de-marc-marquez-y-explica-por-que:-es-la-decision-correcta.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43621-alberto-puig-se-alegra-de-la-retirada-de-marc-marquez-y-explica-por-que:-es-la-decision-correcta.html</guid>
-      <pubDate>Fri, 27 Nov 2026 12:22:40 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
-    </item>
-    <item>
-      <title>Svelato il nuovo motore Triumph: tutte le novità per la Moto2 2027</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto2/2026/11/27-9336877/svelato_il_nuovo_motore_triumph_tutte_le_novit_per_la_moto2_2027</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto2/2026/11/27-9336877/svelato_il_nuovo_motore_triumph_tutte_le_novit_per_la_moto2_2027</guid>
-      <pubDate>Fri, 27 Nov 2026 12:20:56 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>L'omaggio di Rivola: “Márquez ci ha spinto oltre i nostri limiti, ci mancherà”</title>
-      <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9337489/l_omaggio_di_rivola_mrquez_ci_ha_spinto_oltre_i_nostri_limiti_ci_mancher</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9337489/l_omaggio_di_rivola_mrquez_ci_ha_spinto_oltre_i_nostri_limiti_ci_mancher</guid>
-      <pubDate>Fri, 27 Nov 2026 12:20:56 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Dal debutto ai dieci titoli mondiali: tutti i passi della carriera di Marc Marquez</title>
-      <link>https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/27-9337487/dal_debutto_ai_dieci_titoli_mondiali_tutti_i_passi_della_carriera_di_marc_marquez</link>
-      <guid isPermaLink="true">https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/27-9337487/dal_debutto_ai_dieci_titoli_mondiali_tutti_i_passi_della_carriera_di_marc_marquez</guid>
-      <pubDate>Fri, 27 Nov 2026 12:20:56 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Puig sull'annuncio shock di Márquez: “Verrà ricordato come il più grande di tutti i tempi”</title>
-      <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9337243/puig_sull_annuncio_shock_di_mrquez_verr_ricordato_come_il_pi_grande_di_tutti_i_tempi</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9337243/puig_sull_annuncio_shock_di_mrquez_verr_ricordato_come_il_pi_grande_di_tutti_i_tempi</guid>
-      <pubDate>Fri, 27 Nov 2026 12:20:56 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Moto2 Valencia: Senna Agius apre le danze, Izan Guevara mette subito pressione a Manuel Gonzalez</title>
-      <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9337241/moto2_valencia_senna_agius_apre_le_danze_izan_guevara_mette_subito_pressione_a_manuel_gonzalez</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9337241/moto2_valencia_senna_agius_apre_le_danze_izan_guevara_mette_subito_pressione_a_manuel_gonzalez</guid>
-      <pubDate>Fri, 27 Nov 2026 12:20:56 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Ritiro di Marc Marquez (33): da dove arrivava il presentimento di Stefan Bradl</title>
-      <link>https://www.speedweek.com/a/motogp/marc-marquez-ruecktritt-bradl-vorahnung</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marc-marquez-ruecktritt-bradl-vorahnung</guid>
-      <pubDate>Fri, 27 Nov 2026 12:07:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
   </channel>
 </rss>
