@@ -3,7 +3,7 @@
 <link>https://www.speedweek.com/</link>
 <description>Notizie dei mondiali di velocità (MotoGP, Moto2, Moto3, Superbike, Supersport, MotoE) da speedweek.com, titoli tradotti in italiano (feed non ufficiale)</description>
 <language>it</language>
-<lastBuildDate>Tue, 01 Dec 2026 11:20:31 +0100</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 12:22:54 +0100</lastBuildDate>
 
     
     
@@ -63,6 +63,12 @@
     
     
     
+    <item>
+      <title>Un veterano e un rookie: QJ Motor Ten Kate con piloti forti</title>
+      <link>https://www.speedweek.com/a/supersport-wm/qj-motor-ten-kate-oncu-van-den-goorbergh-supersport</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/supersport-wm/qj-motor-ten-kate-oncu-van-den-goorbergh-supersport</guid>
+      <pubDate>Tue, 01 Dec 2026 12:12:00 +0100</pubDate>
+    </item>
     <item>
       <title>Test 850 a Valencia: quale strategia segue Ducati con il materiale</title>
       <link>https://www.speedweek.com/a/motogp/ducati-850er-test-valencia-material-strategie</link>
@@ -126,5 +132,4 @@
     <item><title>Jake Dixon e la nuova Honda Superbike 2027 a Jerez: nonostante la caduta, il pilota inglese è soddisfatto</title><link>https://www.speedweek.com/a/superbike-wm/jake-dixon-jerez-test-honda-sturz-superbike</link><guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/jake-dixon-jerez-test-honda-sturz-superbike</guid><pubDate>Fri, 27 Nov 2026 09:19:00 +0100</pubDate></item>
     <item><title>MotoGP al Sachsenring: la prevendita per il 2027 va molto bene</title><link>https://www.speedweek.com/a/motogp/motogp-sachsenring-vorverkauf-2027</link><guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-sachsenring-vorverkauf-2027</guid><pubDate>Fri, 27 Nov 2026 08:05:00 +0100</pubDate></item>
     <item><title>Marc Marquez, decimo titolo mondiale in MotoGP nel 2026</title><link>https://www.speedweek.com/a/motogp/marc-marquez-zehnter-motogp-wm-titel-2026-2026-11-23</link><guid isPermaLink="true">https://www.speedweek.com/a/motogp/marc-marquez-zehnter-motogp-wm-titel-2026-2026-11-23</guid><pubDate>Fri, 27 Nov 2026 07:21:03 +0100</pubDate></item>
-    <item><title>Black Friday: sconti per i fan della Superbike-WM tra streaming e merchandising</title><link>https://www.speedweek.com/a/superbike-wm/black-friday-superbike-wm</link><guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/black-friday-superbike-wm</guid><pubDate>Fri, 27 Nov 2026 07:07:00 +0100</pubDate></item>
-    <item><title>Finale a Valencia: quando e dove seguire le sessioni di MotoGP, Moto2 e Moto3</title><link>https://www.speedweek.com/a/motogp/motogp-saisonfinale-valencia-2026-tv-zeiten</link><guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-saisonfinale-valencia-2026-tv-zeiten</guid><pubDate>Fri, 27 Nov 2026 06:15:00 +0100</pubDate></item></channel></rss>
+    <item><title>Black Friday: sconti per i fan della Superbike-WM tra streaming e merchandising</title><link>https://www.speedweek.com/a/superbike-wm/black-friday-superbike-wm</link><guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/black-friday-superbike-wm</guid><pubDate>Fri, 27 Nov 2026 07:07:00 +0100</pubDate></item></channel></rss>
