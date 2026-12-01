@@ -15,6 +15,7 @@ SRC = {
     "todocircuito-velocita.xml": "Todocircuito",
     "motorsport-total-motorrad.xml": "Motorsport-Total",
     "motosan-corse.xml": "Motosan",
+    "mowmag-motogp.xml": "MowMag",
 }
 OUT = "tutti-i-feed.xml"
 MAX = 200

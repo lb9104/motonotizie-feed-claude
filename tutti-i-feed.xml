@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:22:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:03:18 +0000</lastBuildDate>
+    <item>
+      <title>Prime storie dai test di Valencia: Marquez velocissimo, Fernandez vuole il suo posto. Aprilia viaggia, Bagnaia è lontano, arrivano i team radio</title>
+      <link>https://mowmag.com/sport/prime-storie-dai-test-di-valencia-marquez-velocissimo-fernandez-vuole-il-suo-posto-aprilia-viaggia-bagnaia-e-lontano</link>
+      <guid isPermaLink="true">https://mowmag.com/sport/prime-storie-dai-test-di-valencia-marquez-velocissimo-fernandez-vuole-il-suo-posto-aprilia-viaggia-bagnaia-e-lontano</guid>
+      <pubDate>Tue, 01 Dec 2026 14:37:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/mowmag-motogp.xml">MowMag</source>
+    </item>
     <item>
       <title>I test 2027 partono nel segno di Aldeguer: Fermin al comando a metà giornata</title>
       <link>https://www.motosprint.it/news/motomondiale/moto-gp/test-motogp/2026/12/01-9349957/i_test_2027_partono_nel_segno_di_aldeguer_fermin_al_comando_a_met_giornata</link>
@@ -700,6 +707,13 @@
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
     </item>
     <item>
+      <title>L’ultimo ballo della MotoGP a Valencia</title>
+      <link>https://mowmag.com/sport/l-ultimo-ballo-della-motogp-a-valencia</link>
+      <guid isPermaLink="true">https://mowmag.com/sport/l-ultimo-ballo-della-motogp-a-valencia</guid>
+      <pubDate>Sun, 29 Nov 2026 20:12:10 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/mowmag-motogp.xml">MowMag</source>
+    </item>
+    <item>
       <title>2026 Motomutterers Standings After Round 22, Valencia, Spain</title>
       <link>https://motomatters.com/predictioncontest/2024/2026_motomutterers_standings_after_round_20</link>
       <guid isPermaLink="true">https://motomatters.com/predictioncontest/2024/2026_motomutterers_standings_after_round_20</guid>
@@ -1218,6 +1232,13 @@
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
     <item>
+      <title>Quello che non si è visto in TV nel sabato di Valencia: fuoco, mercato e penalità per Marc Marquez [VIDEO]</title>
+      <link>https://mowmag.com/sport/quello-che-non-si-e-visto-in-tv-nel-sabato-di-valencia-fuoco-mercato-e-penalita-per-marc-marquez-video</link>
+      <guid isPermaLink="true">https://mowmag.com/sport/quello-che-non-si-e-visto-in-tv-nel-sabato-di-valencia-fuoco-mercato-e-penalita-per-marc-marquez-video</guid>
+      <pubDate>Sat, 28 Nov 2026 20:08:55 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/mowmag-motogp.xml">MowMag</source>
+    </item>
+    <item>
       <title>Pedro Acosta, con voglia di chiudere il 2026: «Grazie a Dio, una e basta domani»</title>
       <link>https://www.motosan.es/motogp/pedro-acosta-con-ganas-de-terminar-el-2026-gracias-a-dios-una-y-no-mas-manana/</link>
       <guid isPermaLink="true">https://www.motosan.es/motogp/pedro-acosta-con-ganas-de-terminar-el-2026-gracias-a-dios-una-y-no-mas-manana/</guid>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/28-9340899/bezzecchi_sbriciola_record_e_concorrenza_pole_da_favola_a_valencia_davanti_a_marquez</guid>
       <pubDate>Sat, 28 Nov 2026 14:21:04 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Diretta Sprint MotoGP Valencia: risultati Q1, Q2 e gara LIVE</title>
-      <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/28-9340908/diretta_sprint_motogp_valencia_risultati_q1_q2_e_gara_live</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/28-9340908/diretta_sprint_motogp_valencia_risultati_q1_q2_e_gara_live</guid>
-      <pubDate>Sat, 28 Nov 2026 14:21:04 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>2026 Valencia Moto3 Qualifying Result: The Usual Suspects Battle It Out</title>
-      <link>https://motomatters.com/race_or_practice_result/2026/11/28/2026_valencia_moto3_qualifying_result.html</link>
-      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/28/2026_valencia_moto3_qualifying_result.html</guid>
-      <pubDate>Sat, 28 Nov 2026 13:48:29 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
-    </item>
-    <item>
-      <title>Moto3 Valencia: Brian Uriarte in pole nel finale di stagione, caduta per Almansa</title>
-      <link>https://www.speedweek.com/a/moto3/moto3-q2-in-valencia-uriarte-feiert-beim-finale-almansa-2-mit-sturz</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/moto3/moto3-q2-in-valencia-uriarte-feiert-beim-finale-almansa-2-mit-sturz</guid>
-      <pubDate>Sat, 28 Nov 2026 13:42:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
   </channel>
 </rss>
