@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:05:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:22:16 +0000</lastBuildDate>
+    <item>
+      <title>2026 Valencia MotoGP Test Preview - A New Era Dawns</title>
+      <link>https://motomatters.com/analysis/2026/11/30/2026_valencia_motogp_test_preview_a_new.html</link>
+      <guid isPermaLink="true">https://motomatters.com/analysis/2026/11/30/2026_valencia_motogp_test_preview_a_new.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:23:36 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
     <item>
       <title>Valencia MotoGP Post-Race Subscriber Notes: Passing The Torch</title>
       <link>https://motomatters.com/analysis/2026/11/30/valencia_motogp_post_race_subscriber.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43629-triumph-ha-hecho-su-motor-de-moto2-mas-grande-y-potente.-y-encima-pesa-dos-kilos-menos.html</guid>
       <pubDate>Fri, 27 Nov 2026 20:35:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
-    </item>
-    <item>
-      <title>Sorrisi, risate e lacrime di commozione: tutte le foto della conferenza di addio di Marc Márquez</title>
-      <link>https://www.motosprint.it/foto/eventi/gp-valencia/2026/11/27-9340324/sorrisi_risate_e_lacrime_di_commozione_tutte_le_foto_della_conferenza_di_addio_di_marc_ma_rquez</link>
-      <guid isPermaLink="true">https://www.motosprint.it/foto/eventi/gp-valencia/2026/11/27-9340324/sorrisi_risate_e_lacrime_di_commozione_tutte_le_foto_della_conferenza_di_addio_di_marc_ma_rquez</guid>
-      <pubDate>Fri, 27 Nov 2026 20:20:27 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
     </item>
   </channel>
 </rss>
