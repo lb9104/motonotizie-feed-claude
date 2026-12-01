@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:22:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:22:42 +0000</lastBuildDate>
+    <item>
+      <title>I test 2027 partono nel segno di Aldeguer: Fermin al comando a metà giornata</title>
+      <link>https://www.motosprint.it/news/motomondiale/moto-gp/test-motogp/2026/12/01-9349957/i_test_2027_partono_nel_segno_di_aldeguer_fermin_al_comando_a_met_giornata</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/test-motogp/2026/12/01-9349957/i_test_2027_partono_nel_segno_di_aldeguer_fermin_al_comando_a_met_giornata</guid>
+      <pubDate>Tue, 01 Dec 2026 14:21:28 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
+    <item>
+      <title>BUONA VITA, MARC</title>
+      <link>https://www.motosprint.it/news/edicola/2026/12/01-9350222/buona_vita_marc</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/edicola/2026/12/01-9350222/buona_vita_marc</guid>
+      <pubDate>Tue, 01 Dec 2026 14:21:28 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
+    </item>
     <item>
       <title>MotoGP Test Valencia, ore 13: sorrisi, novità e una caduta, primo contatto con la rivoluzione 850</title>
       <link>https://www.corsedimoto.com/motogp/motogp-test-valencia-ducati-aprilia-yamaha-honda-ktm-midday</link>
@@ -54,6 +68,13 @@
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-wintertest-valencia-2026-die-rundenzeiten-in-der-uebersicht-26120104</guid>
       <pubDate>Tue, 01 Dec 2026 13:19:16 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
+    </item>
+    <item>
+      <title>2026 Valencia MotoGP Test Morning Session Results: Aldeguer Leads Fernandez As Times Drop Into 1'29s</title>
+      <link>https://motomatters.com/race_or_practice_result/2026/12/01/2026_valencia_motogp_test_morning.html</link>
+      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/12/01/2026_valencia_motogp_test_morning.html</guid>
+      <pubDate>Tue, 01 Dec 2026 13:16:12 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
     </item>
     <item>
       <title>Test MotoGP, ore 13: Aldeguer (Ducati) davanti – Acosta 7°, Bagnaia 10°</title>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/moto3/moto3-q2-in-valencia-uriarte-feiert-beim-finale-almansa-2-mit-sturz</guid>
       <pubDate>Sat, 28 Nov 2026 13:42:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>L'ultimo guaio di Marc Márquez a Valentino Rossi con il suo ritiro: «Non possiamo cambiare i piloti come se fossero figurine»</title>
-      <link>https://www.motosan.es/motogp/el-ultimo-lio-de-marc-marquez-a-valentino-rossi-con-su-retirada-no-podemos-cambiar-de-pilotos-como-si-fueran-cromos/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/el-ultimo-lio-de-marc-marquez-a-valentino-rossi-con-su-retirada-no-podemos-cambiar-de-pilotos-como-si-fueran-cromos/</guid>
-      <pubDate>Sat, 28 Nov 2026 13:30:24 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>«Marini e Bagnaia chiariscono perché mancavano nella foto d'addio di Marc Márquez»</title>
-      <link>https://www.todocircuito.com/noticias/43634-marini-y-bagnaia-aclaran-por-que-faltaron-en-la-foto-de-despedida-de-marc-marquez.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43634-marini-y-bagnaia-aclaran-por-que-faltaron-en-la-foto-de-despedida-de-marc-marquez.html</guid>
-      <pubDate>Sat, 28 Nov 2026 13:28:05 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
-    </item>
-    <item>
-      <title>«Liveticker MotoGP Valencia: Bezzecchi strappa a Marquez l'ultima pole»</title>
-      <link>https://www.motorsport-total.com/motogp/news/motogp-liveticker-valencia-bezzecchi-schnappt-marquez-die-letzte-pole-weg-26112802</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-liveticker-valencia-bezzecchi-schnappt-marquez-die-letzte-pole-weg-26112802</guid>
-      <pubDate>Sat, 28 Nov 2026 13:06:45 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
     </item>
   </channel>
 </rss>
