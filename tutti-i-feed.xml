@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:21:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:22:22 +0000</lastBuildDate>
+    <item>
+      <title>Cosa abbiamo visto nei test di Valencia: 850 già veloci come le 1000 e Honda davanti</title>
+      <link>https://www.corsedimoto.com/motogp/cosa-abbiamo-visto-nei-test-di-valencia-850-gia-veloci-come-le-1000-e-honda-davanti</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/cosa-abbiamo-visto-nei-test-di-valencia-850-gia-veloci-come-le-1000-e-honda-davanti</guid>
+      <pubDate>Tue, 01 Dec 2026 20:22:11 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
+    </item>
+    <item>
+      <title>Aldeguer, un altro possibile pilota per il posto di Marc Márquez: «Il mio contratto ce l'ho»</title>
+      <link>https://www.motosan.es/motogp/aldeguer-otro-posible-piloto-para-ocupar-el-sitio-de-marc-marquez-mi-contrato-lo-tengo/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/aldeguer-otro-posible-piloto-para-ocupar-el-sitio-de-marc-marquez-mi-contrato-lo-tengo/</guid>
+      <pubDate>Tue, 01 Dec 2026 20:15:04 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
+    <item>
+      <title>Senna Agius, un debutto tutt'altro che timido: il più veloce delle KTM 850 a metà giornata con Tech3</title>
+      <link>https://www.speedweek.com/a/motogp/rookie-senna-agius-18-koerperlich-waere-ich-schon-bereit-fuer-ein-rennen</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/rookie-senna-agius-18-koerperlich-waere-ich-schon-bereit-fuer-ein-rennen</guid>
+      <pubDate>Tue, 01 Dec 2026 20:15:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
     <item>
       <title>Bulega dribbla i rumors di mercato: "Voglio parlare solo della squadra gialla"</title>
       <link>https://www.corsedimoto.com/motogp/bulega-mercato-piloti-ducati-motogp-test-valencia</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/bisschen-laecherlich-wie-das-motogp-feld-den-start-des-valencia-sprint-erlebte-26112807</guid>
       <pubDate>Sat, 28 Nov 2026 20:48:30 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
-    </item>
-    <item>
-      <title>Jason O'Halloran passa alla Ducati: il vincitore di 28 gare BSB firma con TAG Racing per il 2027</title>
-      <link>https://www.corsedimoto.com/in-pista/jason-ohalloran-passa-alla-ducati-il-vincitore-di-28-gare-bsb-firma-con-tag-racing-per-il-2027</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/jason-ohalloran-passa-alla-ducati-il-vincitore-di-28-gare-bsb-firma-con-tag-racing-per-il-2027</guid>
-      <pubDate>Sat, 28 Nov 2026 20:21:12 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
-    </item>
-    <item>
-      <title>Ultimo sabato fumante per Márquez: “Ho pensato di non scontare i Long Lap”</title>
-      <link>https://www.motosprint.it/news/eventi/gp-valencia/2026/11/28-9341656/ultimo_sabato_fumante_per_mrquez_ho_pensato_di_non_scontare_i_long_lap</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/28-9341656/ultimo_sabato_fumante_per_mrquez_ho_pensato_di_non_scontare_i_long_lap</guid>
-      <pubDate>Sat, 28 Nov 2026 20:21:12 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Pernat sul ritiro di Marquez: "Ducati ha preso un pugno in faccia: il colpo lascia incoscienti"</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/28-9339434/pernat_sul_ritiro_di_marquez_ducati_ha_preso_un_pugno_in_faccia_il_colpo_lascia_incoscienti</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/28-9339434/pernat_sul_ritiro_di_marquez_ducati_ha_preso_un_pugno_in_faccia_il_colpo_lascia_incoscienti</guid>
-      <pubDate>Sat, 28 Nov 2026 20:21:12 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
     </item>
   </channel>
 </rss>
