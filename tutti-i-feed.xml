@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:22:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:22:03 +0000</lastBuildDate>
     <item>
       <title>Dani Pedrosa spiega la tecnica in curva di Marc Márquez che lo rendeva imbattibile</title>
       <link>https://www.corsedimoto.com/motogp/dani-pedrosa-spiega-la-tecnica-in-curva-di-marc-marquez-che-lo-rendeva-imbattibile</link>
@@ -180,6 +180,13 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43673-fabio-quartararo-vuelve-a-sonreir-sobre-una-motogp-y-en-honda-cuentan-como-ha-sido-su-estreno.html</guid>
       <pubDate>Tue, 01 Dec 2026 17:31:44 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/todocircuito-velocita.xml">Todocircuito</source>
+    </item>
+    <item>
+      <title>«Test MotoGP 2027 a Valencia: Honda firma il primo, forte miglior tempo delle 850»</title>
+      <link>https://www.motorsport-total.com/motogp/news/motogp-test-fuer-2027-in-valencia-honda-setzt-starke-erste-850er-bestzeit-26120105</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-test-fuer-2027-in-valencia-honda-setzt-starke-erste-850er-bestzeit-26120105</guid>
+      <pubDate>Tue, 01 Dec 2026 17:24:48 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
     </item>
     <item>
       <title>Nicolò Bulega era vicino al ritiro: nel 2027 sarà pilota MotoGP</title>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://motomatters.com/analysis/2026/11/29/valencia_motogp_saturday_round_up_chaos.html</guid>
       <pubDate>Sun, 29 Nov 2026 01:10:10 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
-    </item>
-    <item>
-      <title>Enea Bastianini è un ragazzo di parola: promessa mantenuta col team KTM Tech3</title>
-      <link>https://www.corsedimoto.com/motogp/enea-bastianini-promessa-mantenuta-team-ktm-tech3-motogp-sprint</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/enea-bastianini-promessa-mantenuta-team-ktm-tech3-motogp-sprint</guid>
-      <pubDate>Sat, 28 Nov 2026 22:20:30 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
     </item>
   </channel>
 </rss>
