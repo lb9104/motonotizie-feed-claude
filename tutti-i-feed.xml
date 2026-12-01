@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:22:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:05:14 +0000</lastBuildDate>
     <item>
       <title>Valencia MotoGP Post-Race Subscriber Notes: Passing The Torch</title>
       <link>https://motomatters.com/analysis/2026/11/30/valencia_motogp_post_race_subscriber.html</link>
@@ -110,6 +110,13 @@
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/alex-marquez-am-gluecklichsten-macht-mich-dass-marc-gesund-aufhoert-26113005</guid>
       <pubDate>Mon, 30 Nov 2026 17:03:55 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
+    </item>
+    <item>
+      <title>Pirelli Press Release: Pirelli Explains Tire Allocation For Valencia Test And 2027</title>
+      <link>https://motomatters.com/press_release/2026/11/30/pirelli_press_release_pirelli_explains.html</link>
+      <guid isPermaLink="true">https://motomatters.com/press_release/2026/11/30/pirelli_press_release_pirelli_explains.html</guid>
+      <pubDate>Mon, 30 Nov 2026 16:50:57 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
     </item>
     <item>
       <title>MotoGP, a Valencia inizia l'era Pirelli: svelate le gomme a disposizione dei team</title>
@@ -351,6 +358,13 @@
     </item>
     <item>
       <title>Paddock Pass Podcast Episode 593: Valencia Grand Prix Review - Crashing The Party</title>
+      <link>https://motomatters.com/podcast/2026/11/30/paddock_pass_podcast_episode_593.html</link>
+      <guid isPermaLink="true">https://motomatters.com/podcast/2026/11/30/paddock_pass_podcast_episode_593.html</guid>
+      <pubDate>Sun, 29 Nov 2026 23:39:08 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
+    <item>
+      <title>Paddock Pass Podcast Episode 593: Valencia Grand Prix Review - Crashing The Party</title>
       <link>https://motomatters.com/podcast/2026/11/29/paddock_pass_podcast_episode_593.html</link>
       <guid isPermaLink="true">https://motomatters.com/podcast/2026/11/29/paddock_pass_podcast_episode_593.html</guid>
       <pubDate>Sun, 29 Nov 2026 23:39:08 +0100</pubDate>
@@ -418,6 +432,13 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/rins-en-su-marcha-de-motogp-en-cuanto-mis-companeros-se-vayan-a-sepang-se-me-hara-duro/</guid>
       <pubDate>Sun, 29 Nov 2026 20:15:34 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
+    <item>
+      <title>2026 Motomutterers Standings After Round 22, Valencia, Spain</title>
+      <link>https://motomatters.com/predictioncontest/2024/2026_motomutterers_standings_after_round_20</link>
+      <guid isPermaLink="true">https://motomatters.com/predictioncontest/2024/2026_motomutterers_standings_after_round_20</guid>
+      <pubDate>Sun, 29 Nov 2026 19:50:13 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
     </item>
     <item>
       <title>Fernandez sulla pressione di Marquez: «Se mi raggiunge, non posso farci niente»</title>
@@ -595,6 +616,13 @@
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
     </item>
     <item>
+      <title>2026 Valencia MotoGP Race Result: A Fine Farewell To a Fantastic Era</title>
+      <link>https://motomatters.com/race_or_practice_result/2026/11/29/2026_valencia_motogp_race_result_a_fine.html</link>
+      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/29/2026_valencia_motogp_race_result_a_fine.html</guid>
+      <pubDate>Sun, 29 Nov 2026 15:21:13 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
+    <item>
       <title>MotoGP Valencia: solo Fernandez meglio di Marquez, Aprilia vince il titolo costruttori</title>
       <link>https://www.corsedimoto.com/motogp/gara-motogp-valencia-fernandez-marquez-aprilia-titolo-costruttori-classifica</link>
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/gara-motogp-valencia-fernandez-marquez-aprilia-titolo-costruttori-classifica</guid>
@@ -658,6 +686,13 @@
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
     </item>
     <item>
+      <title>2026 Valencia Moto2 Race Result: A Third Party Decides The Title Party *UPDATED*</title>
+      <link>https://motomatters.com/race_or_practice_result/2026/11/29/2026_valencia_moto2_race_result_a_third.html</link>
+      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/29/2026_valencia_moto2_race_result_a_third.html</guid>
+      <pubDate>Sun, 29 Nov 2026 13:21:19 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
+    <item>
       <title>Manuel Gonzalez finalmente ce l'hai fatta, campione del mondo Moto2 2026!</title>
       <link>https://www.corsedimoto.com/in-pista/manuel-gonzalez-ce-lha-fatta-e-campione-del-mondo-moto2-2026</link>
       <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/manuel-gonzalez-ce-lha-fatta-e-campione-del-mondo-moto2-2026</guid>
@@ -697,6 +732,13 @@
       <link>https://motomatters.com/standings/2026/11/29/2026_moto3_championship_standings_after.html</link>
       <guid isPermaLink="true">https://motomatters.com/standings/2026/11/29/2026_moto3_championship_standings_after.html</guid>
       <pubDate>Sun, 29 Nov 2026 12:15:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
+    </item>
+    <item>
+      <title>2026 Valencia Moto3 Race Result: Some Last Lap Fun To End The Season</title>
+      <link>https://motomatters.com/race_or_practice_result/2026/11/29/2026_valencia_moto3_race_result_some.html</link>
+      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/29/2026_valencia_moto3_race_result_some.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:03:20 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motomatters-velocita.xml">MotoMatters</source>
     </item>
     <item>
@@ -1363,48 +1405,6 @@
       <guid isPermaLink="true">https://www.motosprint.it/foto/eventi/gp-valencia/2026/11/27-9340324/sorrisi_risate_e_lacrime_di_commozione_tutte_le_foto_della_conferenza_di_addio_di_marc_ma_rquez</guid>
       <pubDate>Fri, 27 Nov 2026 20:20:27 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>La reazione di Carlos Alcaraz al ritiro di Marquez</title>
-      <link>https://www.motosprint.it/news/social/2026/11/27-9339111/la_reazione_di_carlos_alcaraz_al_ritiro_di_marquez</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/social/2026/11/27-9339111/la_reazione_di_carlos_alcaraz_al_ritiro_di_marquez</guid>
-      <pubDate>Fri, 27 Nov 2026 20:20:27 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Quartararo e il messaggio per Marquez: “Sei sempre stato un’ispirazione per me”</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9338944/quartararo_e_il_messaggio_per_marquez_sei_sempre_stato_unispirazione_per_me</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9338944/quartararo_e_il_messaggio_per_marquez_sei_sempre_stato_unispirazione_per_me</guid>
-      <pubDate>Fri, 27 Nov 2026 20:20:27 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Pedro e la visita al compagno mancato: il saluto di Acosta a Marquez sul camion Ducati</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9338926/pedro_e_la_visita_al_compagno_mancato_il_saluto_di_acosta_a_marquez_sul_camion_ducati</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/27-9338926/pedro_e_la_visita_al_compagno_mancato_il_saluto_di_acosta_a_marquez_sul_camion_ducati</guid>
-      <pubDate>Fri, 27 Nov 2026 20:20:27 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosprint-velocita.xml">Motosprint</source>
-    </item>
-    <item>
-      <title>Lecuona si candida per la Ducati libera in MotoGP: «C'è un'opportunità? Suppongo di sì, ora tocca a loro muovere»</title>
-      <link>https://www.motosan.es/motogp/lecuona-se-postula-para-la-ducati-libre-en-motogp-hay-oportunidad-supongo-que-si-ahora-les-toca-mover-ficha/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/lecuona-se-postula-para-la-ducati-libre-en-motogp-hay-oportunidad-supongo-que-si-ahora-les-toca-mover-ficha/</guid>
-      <pubDate>Fri, 27 Nov 2026 20:15:52 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>«Nessun duello in Ducati»: cosa dice Acosta sul ritiro di Marquez</title>
-      <link>https://www.motorsport-total.com/motogp/news/kein-duell-bei-ducati-das-sagt-acosta-zum-marquez-ruecktritt-26112708</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/kein-duell-bei-ducati-das-sagt-acosta-zum-marquez-ruecktritt-26112708</guid>
-      <pubDate>Fri, 27 Nov 2026 20:12:29 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
-    </item>
-    <item>
-      <title>Aldeguer, dopo l'addio di Márquez: «Qui è un mondo molto egoista, se ho l'opportunità di crescere nel marchio, la preferisco»</title>
-      <link>https://www.motosan.es/motogp/aldeguer-tras-el-adios-de-marquez-aqui-es-un-mundo-muy-egoista-si-tengo-la-oportunidad-de-crecer-en-la-marca-lo-prefiero/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/aldeguer-tras-el-adios-de-marquez-aqui-es-un-mundo-muy-egoista-si-tengo-la-oportunidad-de-crecer-en-la-marca-lo-prefiero/</guid>
-      <pubDate>Fri, 27 Nov 2026 18:45:10 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
     </item>
   </channel>
 </rss>
