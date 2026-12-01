@@ -5,7 +5,42 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:22:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:22:24 +0000</lastBuildDate>
+    <item>
+      <title>MotoGP, Zarco dopo i test a Valencia: "Con la 850 Honda ha voltato pagina"</title>
+      <link>https://sport.sky.it/motogp/2026/12/01/zarco-honda-test-motogp-valencia-850-intervista</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/01/zarco-honda-test-motogp-valencia-850-intervista</guid>
+      <pubDate>Tue, 01 Dec 2026 21:21:09 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
+    </item>
+    <item>
+      <title>Bulega: "In Ducati al posto di Marquez? Felice in VR, parlo solo della squadra gialla"</title>
+      <link>https://sport.sky.it/motogp/2026/12/01/bulega-ducati-vr46-news-test-motogp-intervista</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/01/bulega-ducati-vr46-news-test-motogp-intervista</guid>
+      <pubDate>Tue, 01 Dec 2026 21:21:09 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
+    </item>
+    <item>
+      <title>Bezzecchi dopo i test MotoGP: Aprilia 850 moto divertente, buon inizio". VIDEO</title>
+      <link>https://sport.sky.it/motogp/2026/12/01/bezzecchi-oggi-test-motogp-aprilia-850-intervista</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/01/bezzecchi-oggi-test-motogp-aprilia-850-intervista</guid>
+      <pubDate>Tue, 01 Dec 2026 21:21:09 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
+    </item>
+    <item>
+      <title>Alex Marquez: "Non sto ancora bene, ma la prima impressione della Ktm è buona"</title>
+      <link>https://sport.sky.it/motogp/2026/12/01/alex-marquez-ktm-test-valencia-intervista-video</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/01/alex-marquez-ktm-test-valencia-intervista-video</guid>
+      <pubDate>Tue, 01 Dec 2026 21:21:09 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
+    </item>
+    <item>
+      <title>Álex Márquez: «La radio va bene, non sono un gran appassionato, ma…»</title>
+      <link>https://www.motosan.es/motogp/alex-marquez-la-radio-va-bien-no-soy-gran-aficionado-pero/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/alex-marquez-la-radio-va-bien-no-soy-gran-aficionado-pero/</guid>
+      <pubDate>Tue, 01 Dec 2026 21:10:17 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
+    </item>
     <item>
       <title>Cosa abbiamo visto nei test di Valencia: 850 già veloci come le 1000 e Honda davanti</title>
       <link>https://www.corsedimoto.com/motogp/cosa-abbiamo-visto-nei-test-di-valencia-850-gia-veloci-come-le-1000-e-honda-davanti</link>
@@ -1370,41 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/stefan-bradl-letzter-job-servustv-motogp-experte</guid>
       <pubDate>Sat, 28 Nov 2026 22:15:00 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>MotoGP a Valencia, le pagelle dell'ultima Sprint Race della stagione</title>
-      <link>https://sport.sky.it/motogp/2026/11/28/motogp-gp-valencia-sprint-race-pagelle</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/28/motogp-gp-valencia-sprint-race-pagelle</guid>
-      <pubDate>Sat, 28 Nov 2026 21:20:42 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
-    </item>
-    <item>
-      <title>FOTO. Ducati in griglia, anzi... alla griglia! Fuoco sulla moto di Marquez prima del via della Sprint</title>
-      <link>https://sport.sky.it/motogp/2026/11/28/marc-marquez-ducati-fiamme-valencia-sprint-motogp-foto</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/28/marc-marquez-ducati-fiamme-valencia-sprint-motogp-foto</guid>
-      <pubDate>Sat, 28 Nov 2026 21:20:42 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/skysport-motogp.xml">Sky Sport</source>
-    </item>
-    <item>
-      <title>Cambio al vertice: Jens Hainbach, responsabile dell'asfalto, lascia KTM Factory Racing</title>
-      <link>https://www.speedweek.com/a/motogp/management-wechsel-asphalt-chef-jens-hainbach-verlaesst-ktm-factory-racing</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/management-wechsel-asphalt-chef-jens-hainbach-verlaesst-ktm-factory-racing</guid>
-      <pubDate>Sat, 28 Nov 2026 21:10:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
-    </item>
-    <item>
-      <title>Il braccio di ferro di Liberty Media con Marc Márquez finisce con il suo ritiro</title>
-      <link>https://www.motosan.es/motogp/el-pulso-de-liberty-media-a-marc-marquez-acaba-con-su-retirada/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/el-pulso-de-liberty-media-a-marc-marquez-acaba-con-su-retirada/</guid>
-      <pubDate>Sat, 28 Nov 2026 21:00:46 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>«Un po' ridicolo»: come il gruppo della MotoGP ha vissuto la partenza della Sprint di Valencia</title>
-      <link>https://www.motorsport-total.com/motogp/news/bisschen-laecherlich-wie-das-motogp-feld-den-start-des-valencia-sprint-erlebte-26112807</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/bisschen-laecherlich-wie-das-motogp-feld-den-start-des-valencia-sprint-erlebte-26112807</guid>
-      <pubDate>Sat, 28 Nov 2026 20:48:30 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motorsport-total-motorrad.xml">Motorsport-Total</source>
     </item>
   </channel>
 </rss>
