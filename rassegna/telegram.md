@@ -3,3 +3,15 @@ MotoGP
 https://www.moto.it/MotoGP/motogp-ecco-le-nuove-850-cc-ai-test-di-valencia-gallery.html  
 🚫 Alex Marquez esclude un passaggio in Ducati per il 2027: «Completamente escluso»  
 https://www.crash.net/motogp/news/1111775/1/late-alex-marquez-ducati-motogp-switch-completely-ruled-out-after-ktm-debut  
+💶 Ducati: sponsor chiedono di rinegoziare i contratti dopo l'addio di Marquez  
+https://www.racesport.nl/afscheid-marc-marquez-raakt-motogp-en-ducati-sponsors-willen-opnieuw-onderhandelen/  
+
+Moto2  
+🏁 Sergio Garcia (Gresini) si ritira a 23 anni per un problema alla spalla  
+https://www.motosprint.it/news/motomondiale/moto2/2026/12/02-9353129/laltro_ritiro_sergio_garcia_appende_il_casco_al_chiodo_a_soli_23_anni  
+
+WSBK  
+🏭 PHR di Hickman diventa team ufficiale Triumph nel Mondiale Sportbike 2027  
+https://www.crash.net/wsbk/news/1111779/1/peter-hickmans-team-hits-major-milestone-ahead-second-world-championship-season  
+👩 Roberta Ponziani al via del Mondiale Femminile 2027 con Prata Motorsport  
+https://www.gpone.com/it/2026/12/02/wsbk/roberta-ponziani-al-via-del-mondiale-femminile-2027-con-il-team-prata-motorsport.html  
