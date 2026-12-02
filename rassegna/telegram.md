@@ -1,4 +1,6 @@
 MotoGP  
+⏱️ Le 850 battono già il record sul giro in gara di Valencia  
+https://www.todocircuito.com/noticias/43685-las-motogp-de-850-cc-ya-baten-el-record-de-vuelta-en-carrera-de-valencia:-asi-son-los-nuevos-pirelli.html  
 📸 Test Valencia, le foto delle nuove 850: livree di Bagnaia, Acosta, Quartararo e Martin  
 https://www.moto.it/MotoGP/motogp-ecco-le-nuove-850-cc-ai-test-di-valencia-gallery.html  
 🚫 Alex Marquez esclude un passaggio in Ducati per il 2027: «Completamente escluso»  
