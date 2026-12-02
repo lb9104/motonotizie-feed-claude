@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:24:05 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:56:46 +0100</lastBuildDate>
     <item>
       <title>Le 850 sui tempi delle 1000: quanto incidono le Pirelli?</title>
       <link>https://www.corsedimoto.com/motogp/le-850-sui-tempi-delle-1000-quanto-incidono-le-pirelli</link>
@@ -1141,6 +1141,13 @@
       <category>Speedweek</category>
     </item>
     <item>
+      <title>Márquez's business beyond motorcycles: sponsorships, bonuses and an agency</title>
+      <link>https://palco23.mundodeportivo.com/entorno/los-negocios-de-marquez-mas-alla-de-las-motos-patrocinios-bonus-y-una-agencia</link>
+      <guid isPermaLink="true">https://palco23.mundodeportivo.com/entorno/los-negocios-de-marquez-mas-alla-de-las-motos-patrocinios-bonus-y-una-agencia</guid>
+      <pubDate>Tue, 01 Dec 2026 05:00:01 +0100</pubDate>
+      <category>Palco23</category>
+    </item>
+    <item>
       <title>2026 Valencia MotoGP Test Preview - A New Era Dawns</title>
       <link>https://motomatters.com/analysis/2026/11/30/2026_valencia_motogp_test_preview_a_new.html</link>
       <guid isPermaLink="true">https://motomatters.com/analysis/2026/11/30/2026_valencia_motogp_test_preview_a_new.html</guid>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/ultima-hora-se-confirma-que-marquez-hara-el-test-manana-con-la-ducati-850cc-companero-de-acosta-por-un-dia/</guid>
       <pubDate>Mon, 30 Nov 2026 12:02:25 +0100</pubDate>
       <category>Motosan</category>
-    </item>
-    <item>
-      <title>«MotoGP perde una delle sue voci più amate in Spagna: Carles Pérez annuncia l'addio a DAZN»</title>
-      <link>https://www.todocircuito.com/noticias/43654-motogp-pierde-una-de-sus-voces-mas-queridas-en-espana:-carles-perez-anuncia-su-adios-a-dazn.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43654-motogp-pierde-una-de-sus-voces-mas-queridas-en-espana:-carles-perez-anuncia-su-adios-a-dazn.html</guid>
-      <pubDate>Mon, 30 Nov 2026 11:51:56 +0100</pubDate>
-      <category>Todocircuito</category>
     </item>
   </channel>
 </rss>

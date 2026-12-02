@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:24:05 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:56:46 +0100</lastBuildDate>
     <item>
       <title>Le 850 sui tempi delle 1000: quanto incidono le Pirelli?</title>
       <link>https://www.corsedimoto.com/motogp/le-850-sui-tempi-delle-1000-quanto-incidono-le-pirelli</link>
@@ -1225,6 +1225,13 @@
       <category>Speedweek</category>
     </item>
     <item>
+      <title>Márquez's business beyond motorcycles: sponsorships, bonuses and an agency</title>
+      <link>https://palco23.mundodeportivo.com/entorno/los-negocios-de-marquez-mas-alla-de-las-motos-patrocinios-bonus-y-una-agencia</link>
+      <guid isPermaLink="true">https://palco23.mundodeportivo.com/entorno/los-negocios-de-marquez-mas-alla-de-las-motos-patrocinios-bonus-y-una-agencia</guid>
+      <pubDate>Tue, 01 Dec 2026 05:00:01 +0100</pubDate>
+      <category>Palco23</category>
+    </item>
+    <item>
       <title>2026 Valencia MotoGP Test Preview - A New Era Dawns</title>
       <link>https://motomatters.com/analysis/2026/11/30/2026_valencia_motogp_test_preview_a_new.html</link>
       <guid isPermaLink="true">https://motomatters.com/analysis/2026/11/30/2026_valencia_motogp_test_preview_a_new.html</guid>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-valencia-live-uebertragung-uhrzeit</guid>
       <pubDate>Sun, 29 Nov 2026 06:17:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Valencia MotoGP Saturday Round Up: Chaos, Fire, Long Lap Penalties, And Faulty Lights</title>
-      <link>https://motomatters.com/analysis/2026/11/29/valencia_motogp_saturday_round_up_chaos.html</link>
-      <guid isPermaLink="true">https://motomatters.com/analysis/2026/11/29/valencia_motogp_saturday_round_up_chaos.html</guid>
-      <pubDate>Sun, 29 Nov 2026 01:10:10 +0100</pubDate>
-      <category>MotoMatters</category>
     </item>
   </channel>
 </rss>
