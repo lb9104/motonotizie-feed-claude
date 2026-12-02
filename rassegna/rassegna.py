@@ -75,6 +75,15 @@ def telegram_lines(r):
         lines.append("")
     return lines[:-1] if lines else []
 
+def _blocks(lines):
+    """Raggruppa le righe in blocchi per sezione (separati da riga vuota); in Markdown ogni riga va a capo con due spazi."""
+    out, cur = [], []
+    for l in lines + [""]:
+        if l == "":
+            if cur: out.append(cur); cur = []
+        else: cur.append(l + "  ")
+    return out
+
 def cmd_applica(args):
     p = json.load(open(args[0], encoding="utf-8"))
     wb = open_wb(); ws = wb["Notizie"]
@@ -94,6 +103,7 @@ def cmd_applica(args):
     for l in lines: tg.append([l])
     tg.column_dimensions["A"].width = 120
     wb.save(XLSX)
+    open(os.path.join(HERE, "telegram.md"), "w", encoding="utf-8").write("\n\n".join("\n".join(b) for b in _blocks(lines)) + "\n" if lines else "Nessuna notizia in attesa.\n")
     up = p.get("ultimo_pubdate")
     if not up:
         ds = [parsedate_to_datetime(i.findtext("pubDate")) for i in ET.parse(FEED).getroot().find("channel").findall("item")]
@@ -129,7 +139,14 @@ def cmd_word(args):
             lp = d.add_paragraph(); add_link(lp, n["link"], n["link"])
     out = os.path.join(HERE, "substack", p["data"] + ".docx")
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    d.save(out); print(out)
+    d.save(out)
+    md = [f"# {p['titolo']}", ""]
+    if p.get("intro"): md += [p["intro"], ""]
+    for s_ in order:
+        md += [f"## {s_}", ""]
+        for n in sez[s_]: md += [f"**{n['titolo']}**", "", n["testo"], "", n["link"], ""]
+    open(out[:-5] + ".md", "w", encoding="utf-8").write("\n".join(md))
+    print(out, out[:-5] + ".md")
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
