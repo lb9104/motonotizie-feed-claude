@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:11:21 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:22:03 +0100</lastBuildDate>
+    <item>
+      <title>Ducati, chi al posto di Marquez? La Rossa ha due problemi: sponsor e diplomazia</title>
+      <link>https://www.corsedimoto.com/motogp/ducati-chi-al-posto-di-marquez-la-rossa-ha-due-problemi-sponsor-e-diplomazia</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/ducati-chi-al-posto-di-marquez-la-rossa-ha-due-problemi-sponsor-e-diplomazia</guid>
+      <pubDate>Wed, 02 Dec 2026 09:20:57 +0100</pubDate>
+      <category>Corsedimoto</category>
+    </item>
+    <item>
+      <title>Justin Marks on Fernandez's win at Marquez's farewell: "It was an honour!"</title>
+      <link>https://www.speedweek.com/a/motogp/justin-marks-fernandez-sieg-marquez-abschied</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/justin-marks-fernandez-sieg-marquez-abschied</guid>
+      <pubDate>Wed, 02 Dec 2026 08:33:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Maria Herrera, da tempo impegnata nel sostegno alle giovani pilote: quest'anno la campionessa del mondo è stata aiutata dalle colleghe della WorldWCR</title>
       <link>https://www.speedweek.com/a/motorrad-frauen-wm/maria-herrera-foerdert-worldwcr-nachwuchs-pilotinnen</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.motosprint.it/news/eventi/gp-valencia/2026/11/27-9339185/moto2_valencia_agius_ancora_il_pi_veloce_quinto_lunetta_gonzalez_e_guevara_vicini</guid>
       <pubDate>Fri, 27 Nov 2026 17:21:21 +0100</pubDate>
       <category>Motosprint</category>
-    </item>
-    <item>
-      <title>Alzamora, emozionato: «Márquez è stato molto coraggioso a dire ‘fin qui’»</title>
-      <link>https://www.motosan.es/motogp/alzamora-emocionado-marquez-ha-sido-muy-valiente-de-decir-hasta-aqui/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/alzamora-emocionado-marquez-ha-sido-muy-valiente-de-decir-hasta-aqui/</guid>
-      <pubDate>Fri, 27 Nov 2026 17:15:56 +0100</pubDate>
-      <category>Motosan</category>
-    </item>
-    <item>
-      <title>Dall’Igna reagisce all’addio di Marc Márquez: «È il più grande campione che esista, quindi semplicemente lo rispettiamo»</title>
-      <link>https://www.motosan.es/motogp/gigi-dalligna-reacciona-al-adios-de-marc-marquez-es-el-mayor-campeon-que-existe-asi-que-sencillamente-lo-respetamos/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/gigi-dalligna-reacciona-al-adios-de-marc-marquez-es-el-mayor-campeon-que-existe-asi-que-sencillamente-lo-respetamos/</guid>
-      <pubDate>Fri, 27 Nov 2026 16:45:20 +0100</pubDate>
-      <category>Motosan</category>
     </item>
   </channel>
 </rss>

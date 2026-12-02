@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:11:21 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:22:03 +0100</lastBuildDate>
+    <item>
+      <title>Ducati, chi al posto di Marquez? La Rossa ha due problemi: sponsor e diplomazia</title>
+      <link>https://www.corsedimoto.com/motogp/ducati-chi-al-posto-di-marquez-la-rossa-ha-due-problemi-sponsor-e-diplomazia</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/ducati-chi-al-posto-di-marquez-la-rossa-ha-due-problemi-sponsor-e-diplomazia</guid>
+      <pubDate>Wed, 02 Dec 2026 09:20:57 +0100</pubDate>
+      <category>Corsedimoto</category>
+    </item>
+    <item>
+      <title>Justin Marks on Fernandez's win at Marquez's farewell: "It was an honour!"</title>
+      <link>https://www.speedweek.com/a/motogp/justin-marks-fernandez-sieg-marquez-abschied</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/justin-marks-fernandez-sieg-marquez-abschied</guid>
+      <pubDate>Wed, 02 Dec 2026 08:33:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Maria Herrera, da tempo impegnata nel sostegno alle giovani pilote: quest'anno la campionessa del mondo è stata aiutata dalle colleghe della WorldWCR</title>
       <link>https://www.speedweek.com/a/motorrad-frauen-wm/maria-herrera-foerdert-worldwcr-nachwuchs-pilotinnen</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/lecuona-attacca-partenza-folle-e-difende-marquez-sul-doppio-long-lap</guid>
       <pubDate>Sun, 29 Nov 2026 08:20:36 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>«Nuovo capitolo, nuova sfida: Milan Pawelec debutterà in Moto2 con il Momoven Racing»</title>
-      <link>https://www.motosan.es/motos/nuevo-capitulo-nuevo-desafio-milan-pawelec-debutara-en-moto2-junto-a-momoven-racing/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motos/nuevo-capitulo-nuevo-desafio-milan-pawelec-debutara-en-moto2-junto-a-momoven-racing/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:39 +0100</pubDate>
-      <category>Motosan</category>
-    </item>
-    <item>
-      <title>Dalle 11: dove vedere in diretta le gare del Mondiale MotoGP a Valencia</title>
-      <link>https://www.speedweek.com/a/motogp/motogp-valencia-live-uebertragung-uhrzeit</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-valencia-live-uebertragung-uhrzeit</guid>
-      <pubDate>Sun, 29 Nov 2026 06:17:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
