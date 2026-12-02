@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:22:52 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:23:21 +0100</lastBuildDate>
+    <item>
+      <title>Brad Binder's last MotoGP race: why his career took a dip</title>
+      <link>https://www.speedweek.com/a/motogp/brad-binder-letztes-motogp-rennen-karriereknick</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/brad-binder-letztes-motogp-rennen-karriereknick</guid>
+      <pubDate>Wed, 02 Dec 2026 21:55:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Dani Holgado: «I could only do one lap with Márquez; he got away from me right away, but it was incredible»</title>
       <link>https://www.motosan.es/motogp/dani-holgado-solo-pude-rodar-una-vuelta-con-marquez-enseguida-se-me-escapo-pero-fue-increible/</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/stefan-bradl-neuer-lebensabschnitt-servustv-experte</guid>
       <pubDate>Mon, 30 Nov 2026 20:13:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Rivola rimpiangerà Márquez: «Chi alza l'asticella ti motiva moltissimo»</title>
-      <link>https://www.motosan.es/motogp/rivola-echara-de-menos-a-marquez-quien-pone-el-liston-alto-te-motiva-muchisimo/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/rivola-echara-de-menos-a-marquez-quien-pone-el-liston-alto-te-motiva-muchisimo/</guid>
-      <pubDate>Mon, 30 Nov 2026 20:00:12 +0100</pubDate>
-      <category>Motosan</category>
     </item>
   </channel>
 </rss>
