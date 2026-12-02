@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie dei feed di motociclismo riunite in uno solo, ordinate per data; la fonte è indicata nell'elemento source di ogni notizia (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:22:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:21:50 +0000</lastBuildDate>
+    <item>
+      <title>Maria Herrera, da tempo impegnata nel sostegno alle giovani pilote: quest'anno la campionessa del mondo è stata aiutata dalle colleghe della WorldWCR</title>
+      <link>https://www.speedweek.com/a/motorrad-frauen-wm/maria-herrera-foerdert-worldwcr-nachwuchs-pilotinnen</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motorrad-frauen-wm/maria-herrera-foerdert-worldwcr-nachwuchs-pilotinnen</guid>
+      <pubDate>Wed, 02 Dec 2026 07:02:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
+    <item>
+      <title>ServusTV, dal prossimo anno Nella Knauß entra nel gruppo delle conduttrici MotoGP: la stiriana ha un background interessante</title>
+      <link>https://www.speedweek.com/a/motogp/motogp-servustv-2027-nella-knauss-moderatorin</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-servustv-2027-nella-knauss-moderatorin</guid>
+      <pubDate>Wed, 02 Dec 2026 06:39:00 +0100</pubDate>
+      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
+    </item>
     <item>
       <title>Valencia MotoGP Test Notes: This Is What MotoGP's New Era Looks Like</title>
       <link>https://motomatters.com/analysis/2026/12/01/valencia_motogp_test_notes_this_is_what.html</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/lecuona-attacca-partenza-folle-e-difende-marquez-sul-doppio-long-lap</guid>
       <pubDate>Sun, 29 Nov 2026 08:20:36 +0100</pubDate>
       <source url="https://lb9104.github.io/motonotizie-feed-claude/corsedimoto-velocita.xml">Corsedimoto</source>
-    </item>
-    <item>
-      <title>«Nuovo capitolo, nuova sfida: Milan Pawelec debutterà in Moto2 con il Momoven Racing»</title>
-      <link>https://www.motosan.es/motos/nuevo-capitulo-nuevo-desafio-milan-pawelec-debutara-en-moto2-junto-a-momoven-racing/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motos/nuevo-capitulo-nuevo-desafio-milan-pawelec-debutara-en-moto2-junto-a-momoven-racing/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:39 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/motosan-corse.xml">Motosan</source>
-    </item>
-    <item>
-      <title>Dalle 11: dove vedere in diretta le gare del Mondiale MotoGP a Valencia</title>
-      <link>https://www.speedweek.com/a/motogp/motogp-valencia-live-uebertragung-uhrzeit</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-valencia-live-uebertragung-uhrzeit</guid>
-      <pubDate>Sun, 29 Nov 2026 06:17:00 +0100</pubDate>
-      <source url="https://lb9104.github.io/motonotizie-feed-claude/speedweek-velocita.xml">Speedweek</source>
     </item>
   </channel>
 </rss>
