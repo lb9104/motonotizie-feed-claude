@@ -100,6 +100,7 @@ def cmd_applica(args):
         up = max(ds).strftime("%a, %d %b %Y %H:%M:%S %z")
     json.dump({"ultimo_pubdate": up}, open(STATO, "w"))
     print(f"cancellate {deleted}, aggiunte {added}, in Excel ora {len(keep)}, stato = {up}")
+    print("--- BOZZA TELEGRAM ---"); print("\n".join(lines))
 
 def add_link(par, url, text):
     from docx.oxml import OxmlElement
