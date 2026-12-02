@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:23:51 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:22:52 +0100</lastBuildDate>
+    <item>
+      <title>Dani Holgado: «I could only do one lap with Márquez; he got away from me right away, but it was incredible»</title>
+      <link>https://www.motosan.es/motogp/dani-holgado-solo-pude-rodar-una-vuelta-con-marquez-enseguida-se-me-escapo-pero-fue-increible/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/dani-holgado-solo-pude-rodar-una-vuelta-con-marquez-enseguida-se-me-escapo-pero-fue-increible/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:00:40 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
+    <item>
+      <title>Holgado forgets about being a 'rookie'</title>
+      <link>https://as.com/motor/motociclismo/holgado-se-olvida-de-ser-rookie-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/holgado-se-olvida-de-ser-rookie-f202612-n/</guid>
+      <pubDate>Wed, 02 Dec 2026 20:28:48 +0100</pubDate>
+      <category>AS</category>
+    </item>
     <item>
       <title>Quattro piloti Moto2 in MotoGP, non il campione: Manu Gonzalez fa un appello ai team</title>
       <link>https://www.corsedimoto.com/motogp/quattro-piloti-moto2-motogp-campione-manu-gonzalez-appello-team</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/rivola-echara-de-menos-a-marquez-quien-pone-el-liston-alto-te-motiva-muchisimo/</guid>
       <pubDate>Mon, 30 Nov 2026 20:00:12 +0100</pubDate>
       <category>Motosan</category>
-    </item>
-    <item>
-      <title>Moto2, penalità nel finale di Valencia: il responsabile Pirelli Giorgio Barbier spiega i retroscena</title>
-      <link>https://www.speedweek.com/a/moto2/moto2-strafen-im-valencia-finale-pirelli-sportchef-giorgio-barbier-erklaert</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/moto2/moto2-strafen-im-valencia-finale-pirelli-sportchef-giorgio-barbier-erklaert</guid>
-      <pubDate>Mon, 30 Nov 2026 18:44:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Márquez e Ducati, non è ancora finita: Marc sulla nuova Desmosedici 850 ai test di Valencia</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9347352/mrquez_e_ducati_non_e_ancora_finita_marc_sulla_nuova_desmosedici_850_ai_test_di_valencia</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/11/30-9347352/mrquez_e_ducati_non_e_ancora_finita_marc_sulla_nuova_desmosedici_850_ai_test_di_valencia</guid>
-      <pubDate>Mon, 30 Nov 2026 18:20:42 +0100</pubDate>
-      <category>Motosprint</category>
     </item>
   </channel>
 </rss>
