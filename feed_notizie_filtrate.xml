@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:40:56 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:22:23 +0100</lastBuildDate>
     <item>
       <title>La nuova ERA: L'EMOZIONE più GROSSA in 30 anni di MotoGP | EP.18 Andrea Dovizioso</title>
       <link>https://www.youtube.com/watch?v=fRx_iZ2EfRU</link>
@@ -19,6 +19,20 @@
       <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-aprilia-la-rs-gp-e-un-puzzle-con-lobiettivo-di-trovare-linterconnessione-delle-idee/10880167/</guid>
       <pubDate>Wed, 03 Dec 2026 15:35:39 +0100</pubDate>
       <category>Motorsport.com</category>
+    </item>
+    <item>
+      <title>Un altro anno di Marc!: la richiesta impossibile di Alex Marquez a Babbo Natale</title>
+      <link>https://www.gpone.com/it/2026/12/03/motogp/un-altro-anno-di-marc-la-richiesta-impossibile-di-alex-marquez-a-babbo-natale.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/03/motogp/un-altro-anno-di-marc-la-richiesta-impossibile-di-alex-marquez-a-babbo-natale.html</guid>
+      <pubDate>Thu, 03 Dec 2026 13:28:07 +0100</pubDate>
+      <category>gpone</category>
+    </item>
+    <item>
+      <title>Marc Marquez: il momento in cui ha comunicato il ritiro a Ducati a Valencia</title>
+      <link>https://www.gpone.com/it/2026/12/03/motogp/marc-marquez-ecco-il-momento-in-cui-ha-comunicato-il-ritiro-a-ducati.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/03/motogp/marc-marquez-ecco-il-momento-in-cui-ha-comunicato-il-ritiro-a-ducati.html</guid>
+      <pubDate>Thu, 03 Dec 2026 12:15:29 +0100</pubDate>
+      <category>gpone</category>
     </item>
     <item>
       <title>Gonzalez come Biaggi: campione per mezzo punto, ma la MotoGP resta un sogno</title>
@@ -40,6 +54,13 @@
       <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9355310/fogarty_sostituto_di_marquez_in_ducati_non_ti_preoccupare_marc_ho_preso_il_tuo_posto</guid>
       <pubDate>Wed, 03 Dec 2026 09:41:21 +0100</pubDate>
       <category>Motosprint</category>
+    </item>
+    <item>
+      <title>Eight Things We Learned From Day One of MotoGP 2027</title>
+      <link>https://www.the-race.com/motogp/eight-things-we-learned-from-day-one-of-motogp-2027/</link>
+      <guid isPermaLink="true">https://www.the-race.com/motogp/eight-things-we-learned-from-day-one-of-motogp-2027/</guid>
+      <pubDate>Tue, 01 Dec 2026 23:30:11 +0100</pubDate>
+      <category>the-race</category>
     </item>
   </channel>
 </rss>
