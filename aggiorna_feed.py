@@ -27,6 +27,18 @@ def load(path, title, desc):
     ET.SubElement(c, "lastBuildDate")
     return r
 
+def is_valid_title(title, link):
+    """Check if title is valid (not too short, not matching first word of URL, not just link)."""
+    if not title or len(title) < 10:
+        return False
+    if title == link:  # title is same as link
+        return False
+    # Check if title is just the first word of the URL slug
+    link_slug = link.split("/")[-1].split("-")[0] if link else ""
+    if link_slug and title.lower() == link_slug.lower():
+        return False
+    return True
+
 def main(src):
     new = json.load(open(src, encoding="utf-8"))
     now = format_datetime(datetime.now(ZoneInfo("Europe/Rome")))

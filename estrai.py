@@ -69,6 +69,22 @@ def youtube(t):
         m = RX.search(block)
         if m: yield "https://www.youtube.com/watch?v=" + block[:11], parse_date(m[0]), clean(block[:m.start()])[-220:]
 
+def is_valid_title(title, url):
+    """Validate if title is acceptable (minimum length, not URL slug, etc)."""
+    if not title or len(title) < 15:
+        return False
+    # Reject if title is just underscores or hyphens
+    if re.sub(r"[_\-\s]", "", title) == "":
+        return False
+    # Reject if title is just one or two short words (likely incomplete)
+    words = title.split()
+    if len(words) <= 2 and all(len(w) < 8 for w in words):
+        return False
+    # Reject if too many underscores/hyphens (malformed)
+    if title.count("_") > 3 or title.count("-") > 5:
+        return False
+    return True
+
 def rss(t, host):
     t = t.replace("\\_", "_").replace("&amp;", "&")
     base = ".".join(host.split(".")[-2:])
@@ -109,7 +125,9 @@ def rss(t, host):
                 # Fallback: concatena comunque ma più pulito
                 ctx = (title_after or title_before or clean(before)[-150:])[:160]
 
-            yield v, parse_date(m[0]), ctx
+            # Validate title before yielding
+            if is_valid_title(ctx, v):
+                yield v, parse_date(m[0]), ctx
             prev = m.end()
 
 def piano(d):
