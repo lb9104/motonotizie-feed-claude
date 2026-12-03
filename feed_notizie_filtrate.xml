@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:22:59 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:23:47 +0100</lastBuildDate>
+    <item>
+      <title>?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS MOTOGP&amp;utm_term=News&amp;utm_content=it</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-zarco-benedice-la-nuova-honda-850cc-buone-sensazioni-fin-dal-primo-momento/10880024/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-zarco-benedice-la-nuova-honda-850cc-buone-sensazioni-fin-dal-primo-momento/10880024/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Thu, 03 Dec 2026 12:22:59 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
     <item>
       <title>Alberto Vergani escapes hospital after eight months fighting pancreatic cancer</title>
       <link>https://www.todocircuito.com/noticias/43687-alberto-vergani-sale-del-hospital-tras-ocho-meses-de-lucha-contra-el-cancer-de-pancreas.html</link>
@@ -96,6 +103,48 @@
       <guid isPermaLink="true">https://www.elperiodico.com/es/deportes/20261203/alex-marquez-balance-2026-vivo-137122865</guid>
       <pubDate>Thu, 03 Dec 2026 05:59:01 +0100</pubDate>
       <category>El Periodico</category>
+    </item>
+    <item>
+      <title>2027 applications are now open</title>
+      <link>https://fimmotojunior.com/news/2026/2027-applications-are-now-open</link>
+      <guid isPermaLink="true">https://fimmotojunior.com/news/2026/2027-applications-are-now-open</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0100</pubDate>
+      <category>MotoJunior</category>
+    </item>
+    <item>
+      <title>gonzalez_come_biaggi_campione_per_mezzo_punto_ma_la_motogp_resta_un_sogno</title>
+      <link>https://www.motosprint.it/news/motomondiale/moto2/2026/12/03-9355745/gonzalez_come_biaggi_campione_per_mezzo_punto_ma_la_motogp_resta_un_sogno</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto2/2026/12/03-9355745/gonzalez_come_biaggi_campione_per_mezzo_punto_ma_la_motogp_resta_un_sogno</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Motosprint</category>
+    </item>
+    <item>
+      <title>a_valencia_debuttano_i_team_radio_rivoluzioneranno_la_motogp_</title>
+      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9356008/a_valencia_debuttano_i_team_radio_rivoluzioneranno_la_motogp_</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9356008/a_valencia_debuttano_i_team_radio_rivoluzioneranno_la_motogp_</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Motosprint</category>
+    </item>
+    <item>
+      <title>fogarty_sostituto_di_marquez_in_ducati_non_ti_preoccupare_marc_ho_preso_il_tuo_posto</title>
+      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9355310/fogarty_sostituto_di_marquez_in_ducati_non_ti_preoccupare_marc_ho_preso_il_tuo_posto</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9355310/fogarty_sostituto_di_marquez_in_ducati_non_ti_preoccupare_marc_ho_preso_il_tuo_posto</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Motosprint</category>
+    </item>
+    <item>
+      <title>ducati_851_dal_rischio_di_fallimento_al_tetto_del_mondo_ducati_100_racing_story</title>
+      <link>https://www.motosprint.it/news/mondo-racing/2026/12/03-9354902/ducati_851_dal_rischio_di_fallimento_al_tetto_del_mondo_ducati_100_racing_story</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/mondo-racing/2026/12/03-9354902/ducati_851_dal_rischio_di_fallimento_al_tetto_del_mondo_ducati_100_racing_story</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Motosprint</category>
+    </item>
+    <item>
+      <title>ducati_851_sbk_1990_le_foto</title>
+      <link>https://www.motosprint.it/foto/mondo-racing/2026/12/03-9355210/ducati_851_sbk_1990_le_foto</link>
+      <guid isPermaLink="true">https://www.motosprint.it/foto/mondo-racing/2026/12/03-9355210/ducati_851_sbk_1990_le_foto</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Motosprint</category>
     </item>
     <item>
       <title>Brad Binder's last MotoGP race: why his career took a dip</title>
@@ -1356,55 +1405,6 @@
       <guid isPermaLink="true">https://www.moto.it/MotoGP/dopogp-valencia-test-che-rock-and-roll-diretta-stasera-alle-18-video.html</guid>
       <pubDate>Tue, 01 Dec 2026 11:06:00 +0100</pubDate>
       <category>Moto.it motogp</category>
-    </item>
-    <item>
-      <title>«Le MotoGP girano già nel test con Pirelli al posto di Michelin: «Bisognerà vedere nelle gare lunghe…»»</title>
-      <link>https://www.motosan.es/motogp/las-motogp-ya-estan-rodando-en-el-test-con-pirelli-en-vez-de-michelin-habra-que-ver-en-las-carreras-largas/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/las-motogp-ya-estan-rodando-en-el-test-con-pirelli-en-vez-de-michelin-habra-que-ver-en-las-carreras-largas/</guid>
-      <pubDate>Tue, 01 Dec 2026 10:49:01 +0100</pubDate>
-      <category>Motosan</category>
-    </item>
-    <item>
-      <title>Test 850 a Valencia: quale strategia segue Ducati con il materiale</title>
-      <link>https://www.speedweek.com/a/motogp/ducati-850er-test-valencia-material-strategie</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/ducati-850er-test-valencia-material-strategie</guid>
-      <pubDate>Tue, 01 Dec 2026 10:33:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>MotoGP DIRETTA test Valencia: novità e tempi della nuova era 850cc</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/01-9348132/motogp_diretta_test_valencia_novit_e_tempi_della_nuova_era_850cc</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/01-9348132/motogp_diretta_test_valencia_novit_e_tempi_della_nuova_era_850cc</guid>
-      <pubDate>Tue, 01 Dec 2026 10:20:57 +0100</pubDate>
-      <category>Motosprint</category>
-    </item>
-    <item>
-      <title>Ducati schiera Marquez nei test di Valencia, ma prende tempo sul nome del suo sostituto</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/01-9348420/ducati_schiera_marquez_nei_test_di_valencia_ma_prende_tempo_sul_nome_del_suo_sostituto</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/01-9348420/ducati_schiera_marquez_nei_test_di_valencia_ma_prende_tempo_sul_nome_del_suo_sostituto</guid>
-      <pubDate>Tue, 01 Dec 2026 10:20:57 +0100</pubDate>
-      <category>Motosprint</category>
-    </item>
-    <item>
-      <title>MotoGP, l'ultima griglia del 2026: ecco dove saranno i piloti nel 2027</title>
-      <link>https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/30-9345938/motogp_l_ultima_griglia_del_2026_ecco_dove_saranno_i_piloti_nel_2027</link>
-      <guid isPermaLink="true">https://www.motosprint.it/foto/motomondiale/moto-gp/2026/11/30-9345938/motogp_l_ultima_griglia_del_2026_ecco_dove_saranno_i_piloti_nel_2027</guid>
-      <pubDate>Tue, 01 Dec 2026 10:20:57 +0100</pubDate>
-      <category>Motosprint</category>
-    </item>
-    <item>
-      <title>MotoGP, Honda cambia nome dopo 14 anni per l'inizio dell'era 850</title>
-      <link>https://sport.sky.it/motogp/2026/12/01/honda-motogp-850-nuovo-nome</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/01/honda-motogp-850-nuovo-nome</guid>
-      <pubDate>Tue, 01 Dec 2026 10:20:57 +0100</pubDate>
-      <category>Sky Sport MotoGP</category>
-    </item>
-    <item>
-      <title>MotoGP, test Valencia: risultati, tempi e news in diretta LIVE</title>
-      <link>https://sport.sky.it/motogp/2026/12/01/test-motogp-2026-valencia-spagna-diretta</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/01/test-motogp-2026-valencia-spagna-diretta</guid>
-      <pubDate>Tue, 01 Dec 2026 10:20:57 +0100</pubDate>
-      <category>Sky Sport MotoGP</category>
     </item>
   </channel>
 </rss>

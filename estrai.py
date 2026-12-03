@@ -37,13 +37,18 @@ def state():
     for i in feed("feed_notizie_totale.xml"):
         l = i.findtext("link"); known.add(norm(l))
         h = hkey(l); d = eu.parsedate_to_datetime(i.findtext("pubDate"))
+        if d.tzinfo is None: d = d.replace(tzinfo=ROME)
         if h not in th or d > th[h]: th[h] = d
     return known, th
 
 def parse_date(s):
-    if s[:4].isdigit(): return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
-    s = s.replace("CEST", "+0200").replace("CET", "+0100")
-    return eu.parsedate_to_datetime(s)
+    if s[:4].isdigit():
+        d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    else:
+        s = s.replace("CEST", "+0200").replace("CET", "+0100")
+        d = eu.parsedate_to_datetime(s)
+    if d.tzinfo is None: d = d.replace(tzinfo=ROME)
+    return d
 
 def clean(s):
     s = html.unescape(re.sub(r"<!\[CDATA\[|\]\]>|<[^>]+>", " ", s)).replace("\\", "")
