@@ -55,7 +55,14 @@ def cmd_leggi(args):
     wb = open_wb(); r = rows(wb); have = {norm(x[4]) for x in r}
     new = []
     for it in ET.parse(FEED).getroot().find("channel").findall("item"):
-        d = parsedate_to_datetime(it.findtext("pubDate"))
+        pubdate_str = it.findtext("pubDate")
+        # Normalize timezone format: +01:00 -> +0100 for parsedate_to_datetime
+        pubdate_str = pubdate_str.replace("+01:00", "+0100").replace("+02:00", "+0200").replace("+03:00", "+0300").replace("+04:00", "+0400").replace("+05:00", "+0500").replace("-01:00", "-0100").replace("-02:00", "-0200").replace("-03:00", "-0300").replace("-04:00", "-0400").replace("-05:00", "-0500").replace("-06:00", "-0600").replace("-07:00", "-0700").replace("-08:00", "-0800").replace("-09:00", "-0900").replace("-10:00", "-1000").replace("-11:00", "-1100").replace("-12:00", "-1200")
+        d = parsedate_to_datetime(pubdate_str)
+        if d.tzinfo is None:
+            from zoneinfo import ZoneInfo
+            ROME = ZoneInfo("Europe/Rome")
+            d = d.replace(tzinfo=ROME)
         if dopo and d <= dopo: continue
         if norm(it.findtext("link")) in have: continue
         new.append({"title": it.findtext("title"), "link": it.findtext("link"), "pubDate": it.findtext("pubDate"), "source": it.findtext("category") or ""})
@@ -106,7 +113,17 @@ def cmd_applica(args):
     open(os.path.join(HERE, "telegram.md"), "w", encoding="utf-8").write("\n\n".join("\n".join(b) for b in _blocks(lines)) + "\n" if lines else "Nessuna notizia in attesa.\n")
     up = p.get("ultimo_pubdate")
     if not up:
-        ds = [parsedate_to_datetime(i.findtext("pubDate")) for i in ET.parse(FEED).getroot().find("channel").findall("item")]
+        ds = []
+        for i in ET.parse(FEED).getroot().find("channel").findall("item"):
+            pubdate_str = i.findtext("pubDate")
+            # Normalize timezone format: +01:00 -> +0100 for parsedate_to_datetime
+            pubdate_str = pubdate_str.replace("+01:00", "+0100").replace("+02:00", "+0200").replace("+03:00", "+0300").replace("+04:00", "+0400").replace("+05:00", "+0500").replace("-01:00", "-0100").replace("-02:00", "-0200").replace("-03:00", "-0300").replace("-04:00", "-0400").replace("-05:00", "-0500").replace("-06:00", "-0600").replace("-07:00", "-0700").replace("-08:00", "-0800").replace("-09:00", "-0900").replace("-10:00", "-1000").replace("-11:00", "-1100").replace("-12:00", "-1200")
+            d = parsedate_to_datetime(pubdate_str)
+            if d.tzinfo is None:
+                from zoneinfo import ZoneInfo
+                ROME = ZoneInfo("Europe/Rome")
+                d = d.replace(tzinfo=ROME)
+            ds.append(d)
         up = max(ds).strftime("%a, %d %b %Y %H:%M:%S %z")
     json.dump({"ultimo_pubdate": up}, open(STATO, "w"))
     print(f"cancellate {deleted}, aggiunte {added}, in Excel ora {len(keep)}, stato = {up}")
