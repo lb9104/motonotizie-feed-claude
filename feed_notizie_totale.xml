@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:22:40 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:22:34 +0100</lastBuildDate>
     <item>
       <title>Quanto sono veloci le MotoGP 850? Honda la più rapida, ma la differenza con le 1000 è evidente</title>
       <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/03-9357473/quanto_sono_veloci_le_motogp_850_honda_la_pi_rapida_ma_la_differenza_con_le_1000_evidente</link>
@@ -175,11 +175,25 @@
       <category>Motorsport-Total</category>
     </item>
     <item>
+      <title>PICTURES: 850cc MotoGP front wing designs revealed at 2026 Valencia test</title>
+      <link>https://www.crash.net/motogp/news/1111811/1/pictures-850cc-motogp-front-wing-designs-revealed-2026-valencia-test</link>
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1111811/1/pictures-850cc-motogp-front-wing-designs-revealed-2026-valencia-test</guid>
+      <pubDate>Thu, 03 Dec 2026 17:38:17 +0100</pubDate>
+      <category>Crash</category>
+    </item>
+    <item>
       <title>Pedrosa spiega la conversazione con Marc Márquez</title>
       <link>https://www.mundodeportivo.com/motor/motogp/20261203/1004258850/pedrosa-explica-conversacion-marc-marquez-le-veia-sufrir-administrarse-le-dije-necesitaba-extra-habia-manera-conseguirlo.html</link>
       <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261203/1004258850/pedrosa-explica-conversacion-marc-marquez-le-veia-sufrir-administrarse-le-dije-necesitaba-extra-habia-manera-conseguirlo.html</guid>
       <pubDate>Thu, 03 Dec 2026 17:32:59 +0100</pubDate>
       <category>Mundo Deportivo</category>
+    </item>
+    <item>
+      <title>Marc Márquez's emotional farewell from the inside: tears, laughter and a thousand confessions</title>
+      <link>https://www.marca.com/motor/motogp/gp-valencia/2026/12/03/emotiva-despedida-marc-marquez-lagrimas-risas-mil-confesiones.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/gp-valencia/2026/12/03/emotiva-despedida-marc-marquez-lagrimas-risas-mil-confesiones.html</guid>
+      <pubDate>Thu, 03 Dec 2026 17:17:06 +0100</pubDate>
+      <category>Marca</category>
     </item>
     <item>
       <title>Can it get any better? Yari Montella faces a big challenge</title>
@@ -336,11 +350,32 @@
       <category>Crash</category>
     </item>
     <item>
+      <title>Aprilia wants to be "Italy's national team on motorcycles" and Pecco Bagnaia wants to "kick ass"</title>
+      <link>https://www.marca.com/motor/motogp/gp-valencia/2026/12/03/aprilia-quiere-seleccion-italia-motos-pecco-bagnaia-patear-culos.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/gp-valencia/2026/12/03/aprilia-quiere-seleccion-italia-motos-pecco-bagnaia-patear-culos.html</guid>
+      <pubDate>Thu, 03 Dec 2026 13:33:21 +0100</pubDate>
+      <category>Marca</category>
+    </item>
+    <item>
       <title>Un altro anno di Marc!: la richiesta impossibile di Alex Marquez a Babbo Natale</title>
       <link>https://www.gpone.com/it/2026/12/03/motogp/un-altro-anno-di-marc-la-richiesta-impossibile-di-alex-marquez-a-babbo-natale.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/03/motogp/un-altro-anno-di-marc-la-richiesta-impossibile-di-alex-marquez-a-babbo-natale.html</guid>
       <pubDate>Thu, 03 Dec 2026 13:28:07 +0100</pubDate>
       <category>gpone</category>
+    </item>
+    <item>
+      <title>Max Verstappen backs the surprise retirement: "I do understand Marc Márquez's decision"</title>
+      <link>https://www.marca.com/motor/formula1/gp-abu-dhabi/2026/12/03/max-verstappen-justifica-retirada-sorpresa-entiendo-decision-marc-marquez.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/formula1/gp-abu-dhabi/2026/12/03/max-verstappen-justifica-retirada-sorpresa-entiendo-decision-marc-marquez.html</guid>
+      <pubDate>Thu, 03 Dec 2026 13:23:42 +0100</pubDate>
+      <category>Marca</category>
+    </item>
+    <item>
+      <title>Ducati believes Marc Márquez reached an "unsustainable" point</title>
+      <link>https://www.marca.com/motor/motogp/gp-valencia/2026/12/03/ducati-cree-marc-marquez-llego-punto-insostenible.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/gp-valencia/2026/12/03/ducati-cree-marc-marquez-llego-punto-insostenible.html</guid>
+      <pubDate>Thu, 03 Dec 2026 12:50:31 +0100</pubDate>
+      <category>Marca</category>
     </item>
     <item>
       <title>100 years of the Sachsenring: will Valentino Rossi come to the MotoGP event?</title>
