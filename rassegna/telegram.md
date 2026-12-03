@@ -7,6 +7,8 @@ https://www.moto.it/MotoGP/motogp-ecco-le-nuove-850-cc-ai-test-di-valencia-galle
 https://www.crash.net/motogp/news/1111775/1/late-alex-marquez-ducati-motogp-switch-completely-ruled-out-after-ktm-debut  
 💶 Ducati: sponsor chiedono di rinegoziare i contratti dopo l'addio di Marquez  
 https://www.racesport.nl/afscheid-marc-marquez-raakt-motogp-en-ducati-sponsors-willen-opnieuw-onderhandelen/  
+🎉 Marquez, festa per il 10° titolo il 12/12 a Barcellona (gratis), non a Cervera  
+https://www.mundodeportivo.com/motor/motogp/20261202/1004258440/celebracion-decima-corona-motogp-marc-marquez-traslada-nuevo-escenario.html  
 
 Moto2  
 🏁 Sergio Garcia (Gresini) si ritira a 23 anni per un problema alla spalla  
