@@ -78,7 +78,32 @@ def rss(t, host):
         if good:
             v, pos = good; used.add(norm(v))
             if "elperiodico" in host: v = v.split("?")[0]
-            ctx = clean(seg[:pos])[-220:] + " || DOPO: " + clean(t[m.end():m.end()+200])[:110]
+            # Estrai titolo: cerca il testo più significativo prima dell'URL
+            before = clean(seg[:pos])
+            # Prendi il testo più recente (ultimi 220 car) che non sia un frammento HTML/menu
+            title_before = before[-220:] if before else ""
+            # Rimuovi comuni frammenti di menu/footer che finiscono prima dell'URL
+            title_before = re.sub(r".*(?:homepage|newsroom|RSS bot|scritto da|published by|per|ricerca|notizie|news|archivio|archivos|MOTOGP|MOTOCICLISMO|Life is Racing|content/uploads[^|]*\|?)", "", title_before, flags=re.IGNORECASE).strip()
+
+            # Se il titolo è vuoto, usa il testo prima dell'URL
+            if not title_before or len(title_before) < 15:
+                title_before = before[-160:] if before else ""
+
+            # Estrai titolo dal testo dopo la data: prendi fino al primo "||" o fine della frase
+            after_date = clean(t[m.end():m.end()+300])
+            # Estrai fino al primo "||" o punto seguido da maiuscola/numero (fine frase logica)
+            title_after_match = re.search(r"^([^|]{20,180}?)(?:\s+\|\||\.(?=\s+[A-Z0-9])|$)", after_date)
+            title_after = title_after_match.group(1).strip() if title_after_match else ""
+
+            # Scegli il titolo più significativo: preferisci quello dopo se è più pulito e non è un frammento
+            if title_after and not re.search(r"^(content|http|www|\[|<|=)", title_after, re.IGNORECASE) and len(title_after) > 20:
+                ctx = title_after
+            elif title_before and not re.search(r"^(content|http|www|logo|\d+x\d+|transparent|\[|<|=)", title_before, re.IGNORECASE):
+                ctx = title_before
+            else:
+                # Fallback: concatena comunque ma più pulito
+                ctx = (title_after or title_before or clean(before)[-150:])[:160]
+
             yield v, parse_date(m[0]), ctx
             prev = m.end()
 
