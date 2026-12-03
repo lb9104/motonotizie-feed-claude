@@ -19,5 +19,7 @@ https://www.motosprint.it/news/motomondiale/moto2/2026/12/02-9353129/laltro_riti
 WSBK  
 🏭 PHR di Hickman diventa team ufficiale Triumph nel Mondiale Sportbike 2027  
 https://www.crash.net/wsbk/news/1111779/1/peter-hickmans-team-hits-major-milestone-ahead-second-world-championship-season  
+💪 Alberto Vergani vince la sua battaglia contro il tumore al pancreas  
+https://www.gpone.com/it/2026/12/02/wsbk/alberto-vergani-vince-la-sua-battaglia-contro-il-tumore-al-pancreas.html  
 👩 Roberta Ponziani al via del Mondiale Femminile 2027 con Prata Motorsport  
 https://www.gpone.com/it/2026/12/02/wsbk/roberta-ponziani-al-via-del-mondiale-femminile-2027-con-il-team-prata-motorsport.html  
