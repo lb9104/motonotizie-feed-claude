@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:22:06 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:24:22 +0100</lastBuildDate>
+    <item>
+      <title>Holgado surprises at Valencia Test: opportunities for MotoGP rookies in 2027</title>
+      <link>https://www.racesport.nl/holgado-verrast-tijdens-valencia-test-kansen-voor-de-motogp-debutanten-in-2027/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/holgado-verrast-tijdens-valencia-test-kansen-voor-de-motogp-debutanten-in-2027/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:21:23 +0100</pubDate>
+      <category>Racesport</category>
+    </item>
+    <item>
+      <title>Fogarty si candida al posto di Marquez: "Tranquillo Marc, ci penso io!"</title>
+      <link>https://www.gpone.com/it/2026/12/03/motogp/fogarty-si-candida-al-posto-di-marquez-tranquillo-marc-ci-penso-io.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/03/motogp/fogarty-si-candida-al-posto-di-marquez-tranquillo-marc-ci-penso-io.html</guid>
+      <pubDate>Thu, 03 Dec 2026 08:53:44 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
+    <item>
+      <title>MTM Kawasaki complete for 2027 Sportbike World Championship: Fernandez replaces Veneman</title>
+      <link>https://www.speedweek.com/a/sportbike-wm/sportbike-wm-2027-mtm-kawasaki-fernandez-statt-veneman</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/sportbike-wm/sportbike-wm-2027-mtm-kawasaki-fernandez-statt-veneman</guid>
+      <pubDate>Thu, 03 Dec 2026 07:03:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Johann Zarco on the 850cc Honda: «Everything seems to be easier»</title>
       <link>https://www.speedweek.com/a/motogp/johann-zarco-850er-honda-valencia-test</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/pirelli-diablo-gp-motogp-reifen-deutschland</guid>
       <pubDate>Tue, 01 Dec 2026 07:01:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Márquez's business beyond motorcycles: sponsorships, bonuses and an agency</title>
-      <link>https://palco23.mundodeportivo.com/entorno/los-negocios-de-marquez-mas-alla-de-las-motos-patrocinios-bonus-y-una-agencia</link>
-      <guid isPermaLink="true">https://palco23.mundodeportivo.com/entorno/los-negocios-de-marquez-mas-alla-de-las-motos-patrocinios-bonus-y-una-agencia</guid>
-      <pubDate>Tue, 01 Dec 2026 05:00:01 +0100</pubDate>
-      <category>Palco23</category>
-    </item>
-    <item>
-      <title>2026 Valencia MotoGP Test Preview - A New Era Dawns</title>
-      <link>https://motomatters.com/analysis/2026/11/30/2026_valencia_motogp_test_preview_a_new.html</link>
-      <guid isPermaLink="true">https://motomatters.com/analysis/2026/11/30/2026_valencia_motogp_test_preview_a_new.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:23:36 +0100</pubDate>
-      <category>MotoMatters</category>
-    </item>
-    <item>
-      <title>Valencia MotoGP Post-Race Subscriber Notes: Passing The Torch</title>
-      <link>https://motomatters.com/analysis/2026/11/30/valencia_motogp_post_race_subscriber.html</link>
-      <guid isPermaLink="true">https://motomatters.com/analysis/2026/11/30/valencia_motogp_post_race_subscriber.html</guid>
-      <pubDate>Mon, 30 Nov 2026 23:19:34 +0100</pubDate>
-      <category>MotoMatters</category>
     </item>
   </channel>
 </rss>
