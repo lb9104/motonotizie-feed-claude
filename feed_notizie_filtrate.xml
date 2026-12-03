@@ -5,7 +5,35 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:24:22 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:22:38 +0100</lastBuildDate>
+    <item>
+      <title>Esordio di Bagnaia in Aprilia: le prime impressioni di Bezzecchi</title>
+      <link>https://www.corsedimoto.com/motogp/esordio-di-bagnaia-in-aprilia-le-prime-impressioni-di-bezzecchi</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/esordio-di-bagnaia-in-aprilia-le-prime-impressioni-di-bezzecchi</guid>
+      <pubDate>Thu, 03 Dec 2026 10:20:51 +0100</pubDate>
+      <category>Corsedimoto</category>
+    </item>
+    <item>
+      <title>Meregalli (Yamaha) on Ai Ogura: «He talks more than I was told»</title>
+      <link>https://www.speedweek.com/a/motogp/meregalli-yamaha-ogura-motogp-test-pirelli</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/meregalli-yamaha-ogura-motogp-test-pirelli</guid>
+      <pubDate>Thu, 03 Dec 2026 10:15:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>L'addio di Marquez spiegato da Dall'Igna: "Era semplicemente insostenibile"</title>
+      <link>https://www.moto.it/MotoGP/addio-marquez-motogp-spiegato-dall-igna-semplicemente-insostenibile.html</link>
+      <guid isPermaLink="true">https://www.moto.it/MotoGP/addio-marquez-motogp-spiegato-dall-igna-semplicemente-insostenibile.html</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:38 +0100</pubDate>
+      <category>Moto.it motogp</category>
+    </item>
+    <item>
+      <title>Senna Agius after his debut on the KTM 850cc: «Physically, I'd already be ready for a race»</title>
+      <link>https://www.motosan.es/motogp/senna-agius-avisa-tras-estrenarse-con-la-ktm-850cc-fisicamente-ya-estaria-preparado-para-una-carrera/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/senna-agius-avisa-tras-estrenarse-con-la-ktm-850cc-fisicamente-ya-estaria-preparado-para-una-carrera/</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:08 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Holgado surprises at Valencia Test: opportunities for MotoGP rookies in 2027</title>
       <link>https://www.racesport.nl/holgado-verrast-tijdens-valencia-test-kansen-voor-de-motogp-debutanten-in-2027/</link>
@@ -1377,34 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/alex-marquez-se-despide-de-marc-hoy-se-me-rompe-algo-dentro-de-mi-en-las-motos-todos-estamos-de-paso/</guid>
       <pubDate>Tue, 01 Dec 2026 10:00:36 +0100</pubDate>
       <category>Motosan</category>
-    </item>
-    <item>
-      <title>«Gigi Dall'Igna: Ducati inizia l'era delle 850 con quattro moto ufficiali»</title>
-      <link>https://www.motorsport-total.com/motogp/news/gigi-dalligna-ducati-beginnt-die-850er-aera-mit-vier-werksmaschinen-26120102</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/gigi-dalligna-ducati-beginnt-die-850er-aera-mit-vier-werksmaschinen-26120102</guid>
-      <pubDate>Tue, 01 Dec 2026 09:28:24 +0100</pubDate>
-      <category>Motorsport-Total</category>
-    </item>
-    <item>
-      <title>«Vertice MotoGP a Valencia: Liberty Media imposta la rotta per il futuro»</title>
-      <link>https://www.motorsport-total.com/motogp/news/motogp-gipfel-in-valencia-liberty-media-stellt-die-weichen-fuer-die-zukunft-26120101</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-gipfel-in-valencia-liberty-media-stellt-die-weichen-fuer-die-zukunft-26120101</guid>
-      <pubDate>Tue, 01 Dec 2026 08:37:04 +0100</pubDate>
-      <category>Motorsport-Total</category>
-    </item>
-    <item>
-      <title>Terzo team Honda per la Sportbike-WM 2027 ufficiale: AG Motorsport con un teenager</title>
-      <link>https://www.speedweek.com/a/sportbike-wm/honda-ag-motorsport-sportbike-wm-2027-teenager</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/sportbike-wm/honda-ag-motorsport-sportbike-wm-2027-teenager</guid>
-      <pubDate>Tue, 01 Dec 2026 07:07:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Pirelli DIABLO GP: i nuovi pneumatici MotoGP vengono prodotti in Germania</title>
-      <link>https://www.speedweek.com/a/motogp/pirelli-diablo-gp-motogp-reifen-deutschland</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/pirelli-diablo-gp-motogp-reifen-deutschland</guid>
-      <pubDate>Tue, 01 Dec 2026 07:01:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
