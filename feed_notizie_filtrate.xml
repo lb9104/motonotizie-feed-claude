@@ -5,13 +5,20 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:23:29 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:22:59 +0100</lastBuildDate>
     <item>
       <title>Alberto Vergani escapes hospital after eight months fighting pancreatic cancer</title>
       <link>https://www.todocircuito.com/noticias/43687-alberto-vergani-sale-del-hospital-tras-ocho-meses-de-lucha-contra-el-cancer-de-pancreas.html</link>
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43687-alberto-vergani-sale-del-hospital-tras-ocho-meses-de-lucha-contra-el-cancer-de-pancreas.html</guid>
       <pubDate>Thu, 03 Dec 2026 10:53:20 +0000</pubDate>
       <category>Todocircuito</category>
+    </item>
+    <item>
+      <title>Riccardo Guglielmetti 209279 La Ducati Panigale V4 R di Michael Dunlop è in vendita!</title>
+      <link>https://www.gpone.com/it/2026/12/03/moto-news/la-ducati-panigale-v4-r-di-michael-dunlop-e-in-vendita.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/03/moto-news/la-ducati-panigale-v4-r-di-michael-dunlop-e-in-vendita.html</guid>
+      <pubDate>Thu, 03 Dec 2026 10:52:01 +01:00</pubDate>
+      <category>gpone</category>
     </item>
     <item>
       <title>Pedro Acosta's Ducati MotoGP career started in a perfect way</title>
@@ -1396,13 +1403,6 @@
       <title>MotoGP, test Valencia: risultati, tempi e news in diretta LIVE</title>
       <link>https://sport.sky.it/motogp/2026/12/01/test-motogp-2026-valencia-spagna-diretta</link>
       <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/01/test-motogp-2026-valencia-spagna-diretta</guid>
-      <pubDate>Tue, 01 Dec 2026 10:20:57 +0100</pubDate>
-      <category>Sky Sport MotoGP</category>
-    </item>
-    <item>
-      <title>Bagnaia fit per il primo test con l'Aprilia</title>
-      <link>https://sport.sky.it/motogp/2026/11/30/motogp-bagnaia-aprilia-850cc-primo-test-news</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/11/30/motogp-bagnaia-aprilia-850cc-primo-test-news</guid>
       <pubDate>Tue, 01 Dec 2026 10:20:57 +0100</pubDate>
       <category>Sky Sport MotoGP</category>
     </item>
