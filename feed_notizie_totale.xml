@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:22:56 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:22:30 +0100</lastBuildDate>
+    <item>
+      <title>Johann Zarco on the 850cc Honda: «Everything seems to be easier»</title>
+      <link>https://www.speedweek.com/a/motogp/johann-zarco-850er-honda-valencia-test</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/johann-zarco-850er-honda-valencia-test</guid>
+      <pubDate>Thu, 03 Dec 2026 06:39:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Brad Binder's last MotoGP race: why his career took a dip</title>
       <link>https://www.speedweek.com/a/motogp/brad-binder-letztes-motogp-rennen-karriereknick</link>
@@ -2097,13 +2104,6 @@
       <link>https://motomatters.com/standings/2026/11/29/2026_motogp_championship_standings_after.html</link>
       <guid isPermaLink="true">https://motomatters.com/standings/2026/11/29/2026_motogp_championship_standings_after.html</guid>
       <pubDate>Sun, 29 Nov 2026 15:28:09 +0100</pubDate>
-      <category>MotoMatters</category>
-    </item>
-    <item>
-      <title>2026 Valencia MotoGP Race Result: A Fine Farewell To a Fantastic Era</title>
-      <link>https://motomatters.com/race_or_practice_result/2026/11/29/2026_valencia_motogp_race_result_a_fine.html</link>
-      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/11/29/2026_valencia_motogp_race_result_a_fine.html</guid>
-      <pubDate>Sun, 29 Nov 2026 15:21:13 +0100</pubDate>
       <category>MotoMatters</category>
     </item>
   </channel>

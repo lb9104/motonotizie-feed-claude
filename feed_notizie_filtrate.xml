@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:22:56 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:22:30 +0100</lastBuildDate>
+    <item>
+      <title>Johann Zarco on the 850cc Honda: «Everything seems to be easier»</title>
+      <link>https://www.speedweek.com/a/motogp/johann-zarco-850er-honda-valencia-test</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/johann-zarco-850er-honda-valencia-test</guid>
+      <pubDate>Thu, 03 Dec 2026 06:39:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Brad Binder's last MotoGP race: why his career took a dip</title>
       <link>https://www.speedweek.com/a/motogp/brad-binder-letztes-motogp-rennen-karriereknick</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/dalligna-despide-a-marquez-entro-en-el-mundial-siendo-marc-y-se-va-siendo-marc/</guid>
       <pubDate>Mon, 30 Nov 2026 21:00:15 +0100</pubDate>
       <category>Motosan</category>
-    </item>
-    <item>
-      <title>Stefan Bradl verso una nuova vita: «Due mondi si sono scontrati»</title>
-      <link>https://www.speedweek.com/a/motogp/stefan-bradl-neuer-lebensabschnitt-servustv-experte</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/stefan-bradl-neuer-lebensabschnitt-servustv-experte</guid>
-      <pubDate>Mon, 30 Nov 2026 20:13:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
