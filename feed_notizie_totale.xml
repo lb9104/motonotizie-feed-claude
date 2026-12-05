@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:53:13 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:51:41 +0100</lastBuildDate>
+    <item>
+      <title>The doctor treating Marc Márquez's diplopia: "If it became permanent, we would have a serious problem"</title>
+      <link>https://www.motosan.es/motogp/el-medico-que-trata-la-diplopia-de-marc-marquez-si-se-volviera-permanente-tendriamos-un-problema-serio/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/el-medico-que-trata-la-diplopia-de-marc-marquez-si-se-volviera-permanente-tendriamos-un-problema-serio/</guid>
+      <pubDate>Sat, 05 Dec 2026 17:00:44 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Furto a casa di Quartararo durante il GP Valencia: indaga la polizia</title>
       <link>https://www.corsedimoto.com/motogp/motogp-furto-casa-quartararo-durante-gp-valencia-indaga-polizia</link>
@@ -42,13 +49,6 @@
       <category>Motorsport.com</category>
     </item>
     <item>
-      <title>Fabio Quartararo’s home burgled while he was racing in Valencia MotoGP finale</title>
-      <link>https://www.crash.net/motogp/news/1112025/1/fabio-quartararos-home-burgled-while-he-was-racing-valencia-motogp-finale</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112025/1/fabio-quartararos-home-burgled-while-he-was-racing-valencia-motogp-finale</guid>
-      <pubDate>Sat, 05 Dec 2026 14:12:06 +0100</pubDate>
-      <category>Crash</category>
-    </item>
-    <item>
       <title>MotoGP | Quartararo rapinato: la sua casa ad Andorra è stata svaligiata durante il GP di Valencia</title>
       <link>https://it.motorsport.com/motogp/news/motogp-quartararo-rapinato-la-sua-casa-ad-andorra-e-stata-svaligiata-durante-il-gp-di-valencia/10880677/</link>
       <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-quartararo-rapinato-la-sua-casa-ad-andorra-e-stata-svaligiata-durante-il-gp-di-valencia/10880677/</guid>
@@ -75,6 +75,13 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/superbike-duell-lowes-zwillinge-sam-triumphiert-2026</guid>
       <pubDate>Sat, 05 Dec 2026 14:14:00 +0100</pubDate>
       <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Fabio Quartararo’s home burgled while he was racing in Valencia MotoGP finale</title>
+      <link>https://www.crash.net/motogp/news/1112025/1/fabio-quartararos-home-burgled-while-he-was-racing-valencia-motogp-finale</link>
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112025/1/fabio-quartararos-home-burgled-while-he-was-racing-valencia-motogp-finale</guid>
+      <pubDate>Sat, 05 Dec 2026 14:12:06 +0100</pubDate>
+      <category>Crash</category>
     </item>
     <item>
       <title>Aprilia warns of the 850cc challenge: "At Mugello, Sepang or Barcelona it will be almost impossible to reach the same level"</title>
@@ -441,13 +448,6 @@
       <category>Corsedimoto</category>
     </item>
     <item>
-      <title>Marc Marquez su Valentino Rossi: "Il rivale più intelligente". E sull'erede: "Quartararo vincerà ancora"</title>
-      <link>https://www.moto.it/MotoGP/marc-marquez-su-valentino-rossi-il-rivale-piu-intelligente-e-sull-erede-quartararo-vincera-ancora.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/marc-marquez-su-valentino-rossi-il-rivale-piu-intelligente-e-sull-erede-quartararo-vincera-ancora.html</guid>
-      <pubDate>Fri, 04 Dec 2026 16:50:09 +0100</pubDate>
-      <category>Moto.it motogp</category>
-    </item>
-    <item>
       <title>Honda gives a different impression</title>
       <link>https://as.com/motor/motociclismo/honda-da-otra-impresion-f202612-n/</link>
       <guid isPermaLink="true">https://as.com/motor/motociclismo/honda-da-otra-impresion-f202612-n/</guid>
@@ -488,6 +488,13 @@
       <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/04-9360896/marc_mrquez-ducati_il_retroscena_come_ha_potuto_liberarsi_dal_contratto_senza_penali_</guid>
       <pubDate>Fri, 04 Dec 2026 16:51:00 +0100</pubDate>
       <category>Motosprint</category>
+    </item>
+    <item>
+      <title>Marc Marquez su Valentino Rossi: "Il rivale più intelligente". E sull'erede: "Quartararo vincerà ancora"</title>
+      <link>https://www.moto.it/MotoGP/marc-marquez-su-valentino-rossi-il-rivale-piu-intelligente-e-sull-erede-quartararo-vincera-ancora.html</link>
+      <guid isPermaLink="true">https://www.moto.it/MotoGP/marc-marquez-su-valentino-rossi-il-rivale-piu-intelligente-e-sull-erede-quartararo-vincera-ancora.html</guid>
+      <pubDate>Fri, 04 Dec 2026 16:50:09 +0100</pubDate>
+      <category>Moto.it motogp</category>
     </item>
     <item>
       <title>"Bodywork and paint" for Martín</title>
@@ -581,13 +588,6 @@
       <category>Crash</category>
     </item>
     <item>
-      <title>MotoGP, Giorgio Barbier soddisfatto del debutto delle Pirelli: "Il sorriso di Quartararo è stata la cosa più bella per me"</title>
-      <link>https://www.moto.it/MotoGP/motogp-giorgio-barbier-soddisfatto-debutto-pirelli-sorriso-quartararo.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/motogp-giorgio-barbier-soddisfatto-debutto-pirelli-sorriso-quartararo.html</guid>
-      <pubDate>Fri, 04 Dec 2026 12:11:08 +0100</pubDate>
-      <category>Moto.it motogp</category>
-    </item>
-    <item>
       <title>Poggiali: "The Márquez we have always known would never have had a race like that at Honda"</title>
       <link>https://www.motosan.es/motogp/poggiali-el-marquez-que-siempre-hemos-conocido-en-honda-nunca-habria-hecho-una-carrera-asi/</link>
       <guid isPermaLink="true">https://www.motosan.es/motogp/poggiali-el-marquez-que-siempre-hemos-conocido-en-honda-nunca-habria-hecho-una-carrera-asi/</guid>
@@ -637,6 +637,13 @@
       <category>Speedweek</category>
     </item>
     <item>
+      <title>MotoGP, Giorgio Barbier soddisfatto del debutto delle Pirelli: "Il sorriso di Quartararo è stata la cosa più bella per me"</title>
+      <link>https://www.moto.it/MotoGP/motogp-giorgio-barbier-soddisfatto-debutto-pirelli-sorriso-quartararo.html</link>
+      <guid isPermaLink="true">https://www.moto.it/MotoGP/motogp-giorgio-barbier-soddisfatto-debutto-pirelli-sorriso-quartararo.html</guid>
+      <pubDate>Fri, 04 Dec 2026 12:11:08 +0100</pubDate>
+      <category>Moto.it motogp</category>
+    </item>
+    <item>
       <title>Marquez retirement: Major consequences for Ducati and the whole of MotoGP</title>
       <link>https://www.motorsport-total.com/motogp/news/marquez-ruecktritt-grosse-folgen-fuer-ducati-und-die-gesamte-motogp-26120401</link>
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/marquez-ruecktritt-grosse-folgen-fuer-ducati-und-die-gesamte-motogp-26120401</guid>
@@ -670,13 +677,6 @@
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1111881/1/850cc-vs-1000cc-first-sprint-comparison-valencia-motogp-test</guid>
       <pubDate>Fri, 04 Dec 2026 11:50:33 +0100</pubDate>
       <category>Crash</category>
-    </item>
-    <item>
-      <title>MotoGP, Jorge Martin operato alla clavicola dopo il debutto con Yamaha: "Carrozzeria e verniciatura!"</title>
-      <link>https://www.moto.it/MotoGP/motogp-jorge-martin-operato-clavicola-dopo-debutto-yamaha-carrozzeria-verniciatura.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/motogp-jorge-martin-operato-clavicola-dopo-debutto-yamaha-carrozzeria-verniciatura.html</guid>
-      <pubDate>Fri, 04 Dec 2026 10:45:37 +0100</pubDate>
-      <category>Moto.it motogp</category>
     </item>
     <item>
       <title>Izan Guevara is amazed by his new Yamaha MotoGP: "It's basically a completely new bike"</title>
@@ -740,6 +740,13 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43697-jorge-martin-pasa-por-el-quirofano-dos-dias-despues-de-estrenarse-con-yamaha.html</guid>
       <pubDate>Fri, 04 Dec 2026 10:58:02 +0100</pubDate>
       <category>Todocircuito</category>
+    </item>
+    <item>
+      <title>MotoGP, Jorge Martin operato alla clavicola dopo il debutto con Yamaha: "Carrozzeria e verniciatura!"</title>
+      <link>https://www.moto.it/MotoGP/motogp-jorge-martin-operato-clavicola-dopo-debutto-yamaha-carrozzeria-verniciatura.html</link>
+      <guid isPermaLink="true">https://www.moto.it/MotoGP/motogp-jorge-martin-operato-clavicola-dopo-debutto-yamaha-carrozzeria-verniciatura.html</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:37 +0100</pubDate>
+      <category>Moto.it motogp</category>
     </item>
     <item>
       <title>Marc Márquez could get his own corner at Jerez, the circuit that changed his life in 2020</title>
