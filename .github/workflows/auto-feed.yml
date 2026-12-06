@@ -1,0 +1,26 @@
+name: auto-feed
+on:
+  schedule:
+    - cron: "12 * * * *"
+  workflow_dispatch:
+concurrency: auto-feed
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Aggiorna e pubblica
+        run: |
+          git config user.name "auto-feed"
+          git config user.email "auto-feed@users.noreply.github.com"
+          for i in 1 2 3; do
+            python3 -I auto_feed.py
+            git add -A
+            git diff --cached --quiet && exit 0
+            git commit -qm "Aggiorna feed (fonti RSS automatiche)"
+            git push origin HEAD:main && exit 0
+            git fetch -q origin && git reset -q --hard origin/main
+          done
+          exit 1

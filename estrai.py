@@ -15,11 +15,13 @@ RX = re.compile(r"(?:(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun), )?\b\d{1,2} (?:Jan|Feb|Mar
                 r"|\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:[+-]\d\d:?\d\d|Z)")
 URL = re.compile(r"https?://[^\s<>\"'\]\[)(]+")
 
+AUTO = {a["url"] for a in json.load(open(os.path.join(REPO, "fonti_auto.json")))}  # gestite da auto_feed.py (GitHub Actions)
+
 def sources(d):
     out = []
     for f in glob.glob(d + "/**/*.json", recursive=True):
         x = json.load(open(f)); x = x.get("data", x)
-        if "url" in x and "type" in x and x.get("enabled", True):
+        if "url" in x and "type" in x and x.get("enabled", True) and x["url"] not in AUTO:
             out.append(x)
     return sorted(out, key=lambda x: x["name"])
 

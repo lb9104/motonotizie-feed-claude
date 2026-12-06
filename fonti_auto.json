@@ -1,0 +1,19 @@
+[
+ {
+  "name": "04Bar",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqYpByDkk4zrkuN16JIPVYg",
+  "exclude": "/shorts/"
+ },
+ {
+  "name": "MotoMatters",
+  "url": "https://motomatters.com/rss.xml"
+ },
+ {
+  "name": "Motorsport.com",
+  "url": "https://it.motorsport.com/rss/motogp/news/"
+ },
+ {
+  "name": "The Race",
+  "url": "https://www.the-race.com/category/motogp/RSS"
+ }
+]
