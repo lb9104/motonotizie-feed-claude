@@ -6,9 +6,9 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime, format_datetime
 from zoneinfo import ZoneInfo
-import aggiorna_feed
-
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import aggiorna_feed
 ROME = ZoneInfo("Europe/Rome")
 ATOM = "{http://www.w3.org/2005/Atom}"
 
