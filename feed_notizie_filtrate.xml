@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:52:15 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:51:12 +0100</lastBuildDate>
+    <item>
+      <title>Marcos Ruda firma con il SRT Prodina Junior Team per il CIV Sportbike 2027</title>
+      <link>https://www.gpone.com/it/2026/12/06/civ/marcos-ruda-firma-con-il-srt-prodina-junior-team-per-il-civ-sportbike-2027.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/06/civ/marcos-ruda-firma-con-il-srt-prodina-junior-team-per-il-civ-sportbike-2027.html</guid>
+      <pubDate>Sun, 06 Dec 2026 16:13:51 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>MotoGP 2027, Bastianini e Trackhouse: perché il matrimonio può funzionare</title>
       <link>https://www.corsedimoto.com/motogp/bastianini-trackhouse-perche-matrimonio-puo-funzionare</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/meregalli-yamaha-ogura-motogp-test-pirelli</guid>
       <pubDate>Thu, 03 Dec 2026 10:15:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Gonzalez come Biaggi: campione per mezzo punto, ma la MotoGP resta un sogno</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto2/2026/12/03-9355745/gonzalez_come_biaggi_campione_per_mezzo_punto_ma_la_motogp_resta_un_sogno</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto2/2026/12/03-9355745/gonzalez_come_biaggi_campione_per_mezzo_punto_ma_la_motogp_resta_un_sogno</guid>
-      <pubDate>Wed, 03 Dec 2026 10:13:30 +0100</pubDate>
-      <category>Motosprint</category>
     </item>
   </channel>
 </rss>
