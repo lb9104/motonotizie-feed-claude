@@ -5,13 +5,20 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 07 Dec 2026 17:52:21 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:12:36 +0100</lastBuildDate>
     <item>
       <title>This is what the 2027 MotoGP bikes will be like: more agile, with more overtaking and double the tyre degradation</title>
       <link>https://www.todocircuito.com/noticias/43725-asi-seran-las-motogp-de-2027:-mas-agiles-con-mas-adelantamientos-y-una-degradacion-del-doble.html</link>
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43725-asi-seran-las-motogp-de-2027:-mas-agiles-con-mas-adelantamientos-y-una-degradacion-del-doble.html</guid>
       <pubDate>Mon, 07 Dec 2026 18:00:25 +0100</pubDate>
       <category>Todocircuito</category>
+    </item>
+    <item>
+      <title>Il Presidente FMI Giovanni Copiolieletto nel Board of Directorse nominato Vice Presidente FIM</title>
+      <link>https://it.motorsport.com/motogp/news/il-presidente-fmi-giovanni-copiolieletto-nel-board-of-directorse-nominato-vice-presidente-fim-/10881204/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/il-presidente-fmi-giovanni-copiolieletto-nel-board-of-directorse-nominato-vice-presidente-fim-/10881204/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:08 +0100</pubDate>
+      <category>Motorsport.com</category>
     </item>
     <item>
       <title>Pecco Bagnaia: Aprilia può essere il posto giusto, ma Jorge Martin lo mette in guardia</title>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/sportbike-wm/suzuki-sportbike-wm-2027-vlr</guid>
       <pubDate>Fri, 04 Dec 2026 07:04:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Collin Veijer a guest at the Ziggo Sport Race Café tonight: a few places still available</title>
-      <link>https://www.racesport.nl/collin-veijer-vanavond-te-gast-in-ziggo-sport-race-cafe-nog-enkele-plaatsen-beschikbaar/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/collin-veijer-vanavond-te-gast-in-ziggo-sport-race-cafe-nog-enkele-plaatsen-beschikbaar/</guid>
-      <pubDate>Fri, 04 Dec 2026 06:22:26 +0100</pubDate>
-      <category>Racesport</category>
     </item>
   </channel>
 </rss>
