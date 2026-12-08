@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:51:54 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:01:47 +0100</lastBuildDate>
+    <item>
+      <title>Motomutterers 2026 Season Ending Wrapup</title>
+      <link>https://motomatters.com/predictioncontest/2024/motomutterers_2026_season_ending_wrapup</link>
+      <guid isPermaLink="true">https://motomatters.com/predictioncontest/2024/motomutterers_2026_season_ending_wrapup</guid>
+      <pubDate>Tue, 08 Dec 2026 20:53:27 +0100</pubDate>
+      <category>MotoMatters</category>
+    </item>
     <item>
       <title>Superbike, test di Valencia: Ducati riparte dal flussometro a 44 chili</title>
       <link>https://www.corsedimoto.com/superbike/superbike-test-di-valencia-ducati-riparte-dal-flussometro-a-44-chili</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/dani-pedrosa-sobre-marc-marquez-no-miedo-hasta-dia-clic_337216_102.html</guid>
       <pubDate>Thu, 03 Dec 2026 22:21:08 +0100</pubDate>
       <category>Motociclismo</category>
-    </item>
-    <item>
-      <title>Dovizioso: "I think Marc Márquez's goal is to lead his brother to win the world title"</title>
-      <link>https://www.motosan.es/motogp/dovizioso-creo-que-el-objetivo-de-marc-marquez-es-llevar-a-su-hermano-a-ganar-el-titulo-mundial/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/dovizioso-creo-que-el-objetivo-de-marc-marquez-es-llevar-a-su-hermano-a-ganar-el-titulo-mundial/</guid>
-      <pubDate>Thu, 03 Dec 2026 21:00:33 +0100</pubDate>
-      <category>Motosan</category>
     </item>
   </channel>
 </rss>
