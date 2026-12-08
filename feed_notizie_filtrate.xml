@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:09:18 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:18:34 +0100</lastBuildDate>
+    <item>
+      <title>What MotoGP's brake masters have already learned about 2027 bikes</title>
+      <link>https://www.the-race.com/promoted/what-motogp-brake-masters-have-already-learned-about-2027-bikes/</link>
+      <guid isPermaLink="true">https://www.the-race.com/promoted/what-motogp-brake-masters-have-already-learned-about-2027-bikes/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:26:06 +0100</pubDate>
+      <category>The Race</category>
+    </item>
     <item>
       <title>Paddock Pass Podcast Episode 595: Has A WorldSBK Rider Ever 'Done A Marquez'? What We're Looking Forward To In 2027</title>
       <link>https://motomatters.com/podcast/2026/12/08/paddock_pass_podcast_episode_595_has_a.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/bagnaia-ducati-abschied-marquez-inspiration</guid>
       <pubDate>Fri, 04 Dec 2026 14:15:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Yamaha needed a change of riders: "You can imagine how eager we were"</title>
-      <link>https://www.motosan.es/motogp/yamaha-necesitaba-un-cambio-de-pilotos-podeis-imaginar-las-ganas-que-teniamos/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/yamaha-necesitaba-un-cambio-de-pilotos-podeis-imaginar-las-ganas-que-teniamos/</guid>
-      <pubDate>Fri, 04 Dec 2026 14:00:01 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
