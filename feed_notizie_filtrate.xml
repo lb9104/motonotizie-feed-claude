@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:52:05 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:21:23 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP | Guidotti esclusivo: "Il 2027 ha tante incognite, ma è anche un'opportunità. Trackhouse non deve porsi limiti"</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-guidotti-esclusivo-il-2027-ha-tante-incognite-ma-e-anche-unopportunita-trackhouse-non-deve-p/10881318/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-guidotti-esclusivo-il-2027-ha-tante-incognite-ma-e-anche-unopportunita-trackhouse-non-deve-p/10881318/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Tue, 08 Dec 2026 09:35:28 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
     <item>
       <title>Superbike Advocates, un incendio devasta il camion del team: distrutta anche la Ducati di Bridewell</title>
       <link>https://www.corsedimoto.com/superbike/superbike-advocates-incendio-devasta-camion-team-distrutta-ducati-bridewell</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://motomatters.com/podcast/2026/12/04/paddock_pass_podcast_episode_594_2027.html</guid>
       <pubDate>Fri, 04 Dec 2026 12:03:17 +0100</pubDate>
       <category>MotoMatters</category>
-    </item>
-    <item>
-      <title>MotoGP rookie claims 850cc bikes “easier” than Moto2</title>
-      <link>https://www.crash.net/motogp/news/1111882/1/motogp-rookie-claims-850cc-bikes-easier-moto2</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1111882/1/motogp-rookie-claims-850cc-bikes-easier-moto2</guid>
-      <pubDate>Fri, 04 Dec 2026 12:03:02 +0100</pubDate>
-      <category>Crash</category>
     </item>
   </channel>
 </rss>
