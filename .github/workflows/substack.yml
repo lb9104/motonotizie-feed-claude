@@ -1,0 +1,32 @@
+name: substack
+# Crea la bozza (o pubblica) dell'articolo Substack quando il task di pubblicazione
+# aggiunge rassegna/substack/AAAA-MM-GG.md.
+on:
+  push:
+    branches: [main]
+    paths: ["rassegna/substack/*.md"]
+  workflow_dispatch:
+concurrency: substack
+permissions:
+  contents: write
+jobs:
+  bozza:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q python-substack
+      - name: Crea la bozza su Substack
+        env:
+          SUBSTACK_COOKIES: ${{ secrets.SUBSTACK_COOKIES }}
+          SUBSTACK_EMAIL: ${{ secrets.SUBSTACK_EMAIL }}
+          SUBSTACK_PASSWORD: ${{ secrets.SUBSTACK_PASSWORD }}
+          SUBSTACK_PUBBLICA: ${{ vars.SUBSTACK_PUBBLICA }}
+        run: python3 rassegna/substack_bozza.py
+      - name: Registra l'esito
+        if: always()
+        run: |
+          git config user.name "substack"; git config user.email "substack@users.noreply.github.com"
+          git add rassegna/substack/*.esito.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "Esito bozza Substack [skip ci]"
+          for i in 1 2 3; do git push origin HEAD:main && exit 0; git pull -q --rebase origin main; done
