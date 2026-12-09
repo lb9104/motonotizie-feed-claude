@@ -1,5 +1,8 @@
 name: Pubblica rassegna su Telegram
 on:
+  push:
+    branches: [main]
+    paths: ["rassegna/telegram/da_pubblicare.txt"]
   workflow_dispatch:
     inputs:
       forza:
@@ -28,6 +31,7 @@ jobs:
           DOC_ID: "1O_52xQpMDPq1vPG0qq_Lo55_IsupbaglvJzKwb6IdLU"
           FORZA: ${{ inputs.forza && '1' || '0' }}
           PROVA: ${{ inputs.prova && '1' || '0' }}
+          SORGENTE: ${{ github.event_name == 'push' && 'file' || 'doc' }}
         run: python3 -I rassegna/telegram_pubblica.py
       - name: Registra la pubblicazione
         if: ${{ !inputs.prova }}

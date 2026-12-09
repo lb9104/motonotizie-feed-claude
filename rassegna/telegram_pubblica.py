@@ -73,6 +73,18 @@ def messaggi(intest, blocchi):
     return out
 
 
+def da_file(oggi):
+    """Bozza approvata dalla pagina 'Rassegna del mattino', gia' nel formato finale."""
+    f = os.path.join(HERE, "telegram", "da_pubblicare.txt")
+    righe = open(f, encoding="utf-8").read().replace("\r", "").split("\n")
+    if not righe or righe[0].strip() != f"DATA: {oggi.isoformat()}":
+        print(f"La bozza nel file non e' di oggi ({righe[0] if righe else 'vuoto'}): non pubblico.")
+        return None
+    testo = "\n".join(righe[1:]).strip()
+    blocchi = [b.strip() for b in testo.split("\n\n") if b.strip()]
+    return messaggi(blocchi[0], blocchi[1:]) if blocchi else None
+
+
 def invia(token, chat, testo):
     dati = urllib.parse.urlencode({
         "chat_id": chat, "text": testo,
@@ -96,11 +108,16 @@ def main():
         if json.load(open(REGISTRO)).get("data") == oggi.isoformat():
             print("Rassegna di oggi gia' pubblicata: niente da fare (usa FORZA=1 per ripubblicare).")
             return
-    risultato = componi(scarica_doc(os.environ["DOC_ID"]), oggi)
-    if not risultato:
-        print("Nessuna notizia nel documento: non pubblico nulla.")
-        return
-    testi = messaggi(*risultato)
+    if os.environ.get("SORGENTE") == "file":
+        testi = da_file(oggi)
+        if not testi:
+            return
+    else:
+        risultato = componi(scarica_doc(os.environ["DOC_ID"]), oggi)
+        if not risultato:
+            print("Nessuna notizia nel documento: non pubblico nulla.")
+            return
+        testi = messaggi(*risultato)
     if prova:
         print("\n\n----- messaggio successivo -----\n\n".join(testi))
         return
