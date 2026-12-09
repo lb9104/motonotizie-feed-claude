@@ -44,7 +44,7 @@
   "list": "black",
   "max": 5,
   "criteria": "Solo sezioni URL motogp/, superbike/, in-pista/. Escludi motocross, supercross, enduro, trial, formula-1, auto, barsport, novita e altri campionati non di velocità.",
-  "hints": "Non dà notizie originali: aprire l'articolo (links true), cercare la fonte originale citata o linkata, e se l'URL è esatto aggiungere anche l'articolo originale (titolo tradotto in inglese se non it/en). Aggiungere comunque l'item corsedimoto.",
+  "hints": "Elenco di soli URL dal più recente: fermarsi al primo già noto. Titoli dalla sitemap https://www.corsedimoto.com/sitemap/news.xml (una sola fetch, mai insieme ad altre pagine di corsedimoto); se il titolo non c'è scarta l'URL. Non dà notizie originali: aprire l'articolo (links true), cercare la fonte originale citata o linkata, e se l'URL è esatto aggiungere anche l'articolo originale (titolo tradotto in inglese se non it/en). Aggiungere comunque l'item corsedimoto. Senza orario: GRAB.",
   "enabled": true
  },
  {
@@ -188,7 +188,7 @@
   "list": "white",
   "max": 20,
   "criteria": "Solo articoli su campionati di velocità.",
-  "hints": "",
+  "hints": "RSS con orario esatto in UTC (converti a Europe/Rome). Nuova solo se l'URL non è nel feed e l'orario è successivo alla notizia più recente già presente.",
   "enabled": true
  },
  {
@@ -212,7 +212,7 @@
   "list": "white",
   "max": 5,
   "criteria": "Solo MotoGP e motociclismo. Scarta F1 e altro.",
-  "hints": "",
+  "hints": "fetch_content con links true. Elenco dal più recente: fermarsi al primo URL già noto. Senza orario: GRAB.",
   "enabled": true
  },
  {
@@ -224,7 +224,7 @@
   "list": "black",
   "max": 10,
   "criteria": "Nessun filtro tematico. Ignora i link che puntano alla sola homepage.",
-  "hints": "",
+  "hints": "RSS con orari già in Europe/Rome (+0100). Nel testo la data segue il link dell'item.",
   "enabled": true
  },
  {
@@ -236,7 +236,7 @@
   "list": "black",
   "max": 10,
   "criteria": "Solo corse di moto (campionati, gare, piloti, team, test, mercato piloti, ritiri). Escludi novità di prodotto e gamme, caschi, abbigliamento, accessori, componenti, prove, guide all'acquisto, reportage su fabbriche.",
-  "hints": "",
+  "hints": "RSS con orari UTC. Ignorare i link ?p=ID.",
   "enabled": true
  },
  {
@@ -248,7 +248,7 @@
   "list": "black",
   "max": 5,
   "criteria": "Solo velocità: tutti i campionati internazionali motociclistici di velocità (MotoGP, Moto2, Moto3, MotoE, Superbike/WSBK, Supersport, mondiale femminile, endurance moto e altri), GP ed eventi di gara, CIV. Ignora auto, F1, motocross, video brevi e altro.",
-  "hints": "",
+  "hints": "fetch_content con links true. Elenco dalla homepage; scartare gli URL con data /AAAA/MM/GG/ precedente al giorno dell'ultima notizia già nel feed. Senza orario: usa il GRAB.",
   "enabled": true
  },
  {
@@ -296,7 +296,7 @@
   "list": "white",
   "max": 5,
   "criteria": "Articoli sport.sky.it/motogp/AAAA/MM/GG/slug. Solo motociclismo di velocità.",
-  "hints": "",
+  "hints": "Le pagine di sezione danno errore ai fetch: usare TinyFish search con query 'sport.sky.it motogp ultime notizie', include_domains sport.sky.it, domain_type news, recency_minutes 180. Aggiungere i link correlati 'Moto GP: Altre Notizie' dalla pagina aperta. Senza orario: GRAB.",
   "enabled": true
  },
  {
@@ -308,7 +308,7 @@
   "list": "black",
   "max": 10,
   "criteria": "Solo campionati internazionali motociclistici di velocità (tra cui MotoGP, Moto2, Moto3, Superbike-WM, Supersport-WM, MotoE, mondiale femminile) e relativi GP/eventi. Escludi Formel 1, DTM, Sportwagen, WEC, Produkte, motocross e il resto.",
-  "hints": "",
+  "hints": "Il testo della homepage non contiene i link: solo se ci sono titoli nuovi rifare UNA fetch_content della homepage con links true. Orari dalla lista (GG.MM.AAAA HH:MM, Europe/Rome). URL originale esatto, anche con refusi.",
   "enabled": true
  },
  {
@@ -316,7 +316,7 @@
   "name": "Sportico",
   "type": "rss",
   "url": "https://www.sportico.com/c/business/sports/feed/",
-  "lang": "es",
+  "lang": "en",
   "list": "white",
   "max": 5,
   "criteria": "Solo notizie inerenti a campionati motociclistici di velocità",
@@ -344,7 +344,7 @@
   "list": "black",
   "max": 10,
   "criteria": "Escludi solo ciò che è chiaramente estraneo alle corse di moto in pista (prodotti e moto stradali, auto, F1, altri sport). Nel dubbio includi.",
-  "hints": "",
+  "hints": "RSS con orari UTC. URL originale esatto (può contenere due punti). Se il feed non è leggibile, ripiega su https://www.todocircuito.com/noticias (senza ora: GRAB).",
   "enabled": true
  }
 ]

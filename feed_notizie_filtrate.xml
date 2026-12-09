@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:50:16 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:51:00 +0100</lastBuildDate>
+    <item>
+      <title>FIM MotoJunior World Championship: 2027 applications are now open</title>
+      <link>https://fimmotojunior.com/news/2026/2027-applications-are-now-open</link>
+      <guid isPermaLink="true">https://fimmotojunior.com/news/2026/2027-applications-are-now-open</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <category>MotoJunior</category>
+    </item>
     <item>
       <title>MotoGP, classifica incidenti: Alex Marquez maglia nera 2026</title>
       <link>https://www.corsedimoto.com/motogp/motogp-classifica-incidenti-alex-marquez-maglia-nera-2026</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/marc-marquez-e-una-storia-da-cinema-e-il-soggetto-lha-gia-scritto-lui</guid>
       <pubDate>Sat, 05 Dec 2026 12:52:13 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>È già 2027: la nuova MotoGP convince nel primo test di Valencia</title>
-      <link>https://sport.sky.it/motogp/2026/12/05/motogp-test-valencia-bilancio</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/05/motogp-test-valencia-bilancio</guid>
-      <pubDate>Sat, 05 Dec 2026 12:44:03 +0100</pubDate>
-      <category>Sky Sport MotoGP</category>
     </item>
   </channel>
 </rss>
