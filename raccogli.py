@@ -1,0 +1,234 @@
+#!/usr/bin/env python3
+"""Raccolta automatica delle notizie da tutte le fonti (gira su GitHub Actions, senza Claude).
+
+Fonti: fonti.json (copia del database "sources" della pagina Centrale Feed Moto)
+Regole tecniche per fonte: fonti_regole.json (come leggere la pagina, filtri sugli URL, ecc.)
+Stato: stato_fonti.json (link gia' visti per fonte, errori)
+
+Per ogni fonte abilitata (tranne type "search", che resta al task Claude):
+  - legge RSS/Atom, sitemap o pagina HTML e ricava titolo, link e data;
+  - scarta link gia' nel feed o gia' visti, applica i filtri sugli URL;
+  - notizie "dirette" (fonte whitelist, lingua it/en, nessun criterio da valutare o regola auto)
+    -> entrano subito in feed_notizie_totale.xml e feed_notizie_filtrate.xml;
+  - fonti blacklist in it/en senza criteri -> entrano subito nel totale, e vanno in coda solo
+    per decidere il filtrato;
+  - tutto il resto (titoli da tradurre, criteri tematici, blacklist) -> coda/AAAAMMGG-HHMM.json,
+    che il task Claude smaltisce ogni 3 ore con coda.py.
+
+Uso: python3 -I raccogli.py [--prova]   (--prova: non scrive nulla, stampa un resoconto per fonte)
+"""
+import hashlib, html, json, os, re, sys, tempfile, urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime, format_datetime
+from html.parser import HTMLParser
+from urllib.parse import urljoin, urlsplit, parse_qsl, urlencode
+from zoneinfo import ZoneInfo
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+ROMA = ZoneInfo("Europe/Rome")
+ATOM = "{http://www.w3.org/2005/Atom}"
+NEWS = "{http://www.google.com/schemas/sitemap-news/0.9}"
+SM = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+TRACK = {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid", "gclid", "ref"}
+PROVA = "--prova" in sys.argv
+ADESSO = datetime.now(ROMA).replace(second=0, microsecond=0)
+
+
+def norm(u):
+    s = urlsplit(u.strip())
+    host = s.netloc.lower()
+    host = host[4:] if host.startswith("www.") else host
+    q = urlencode([(k, v) for k, v in parse_qsl(s.query) if k.lower() not in TRACK])
+    return host + s.path.rstrip("/") + ("?" + q if q else "")
+
+
+def quando(s):
+    s = (s or "").strip()
+    if not s:
+        return None
+    try:
+        d = parsedate_to_datetime(s.replace("CEST", "+0200").replace("CET", "+0100"))
+    except Exception:
+        try:
+            d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    return d if d.tzinfo else d.replace(tzinfo=ROMA)
+
+
+def testo(s):
+    s = html.unescape(re.sub(r"<[^>]+>", " ", s or ""))
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def scarica(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*", "Accept-Language": "it,en;q=0.8"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return r.read()
+
+
+def da_rss(raw, base):
+    root = ET.fromstring(raw)
+    for it in root.iter("item"):
+        yield testo(it.findtext("title")), html.unescape(it.findtext("link") or "").strip(), quando(
+            it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date"))
+    for e in root.iter(ATOM + "entry"):
+        l = next((x.get("href") for x in e.findall(ATOM + "link") if x.get("rel", "alternate") == "alternate"), "")
+        yield testo(e.findtext(ATOM + "title")), l, quando(e.findtext(ATOM + "published") or e.findtext(ATOM + "updated"))
+
+
+def da_sitemap(raw, base):
+    root = ET.fromstring(raw)
+    for u in root.iter(SM + "url"):
+        loc = (u.findtext(SM + "loc") or "").strip()
+        n = u.find(NEWS + "news")
+        tit = testo(n.findtext(NEWS + "title")) if n is not None else ""
+        d = quando((n.findtext(NEWS + "publication_date") if n is not None else None) or u.findtext(SM + "lastmod"))
+        yield tit, loc, d
+
+
+class Ancore(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.cur = [], None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.cur = [dict(attrs).get("href") or "", [], dict(attrs).get("title") or ""]
+
+    def handle_data(self, data):
+        if self.cur is not None:
+            self.cur[1].append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.cur is not None:
+            self.out.append((self.cur[0], re.sub(r"\s+", " ", "".join(self.cur[1])).strip() or self.cur[2].strip()))
+            self.cur = None
+
+
+def da_html(raw, base):
+    p = Ancore()
+    p.feed(raw.decode("utf-8", "replace"))
+    migliori = {}
+    for href, t in p.out:
+        if not href or href.startswith(("#", "javascript:", "mailto:")):
+            continue
+        u = urljoin(base, href)
+        if len(t) > len(migliori.get(u, "")):
+            migliori[u] = t
+    for u, t in migliori.items():
+        m = re.search(r"/(20\d\d)[/-](\d\d)[/-](\d\d)(?:[/-]|$)", u)
+        # la data nell'URL serve solo a scartare le notizie vecchie: l'orario resta quello della raccolta
+        d = datetime(int(m[1]), int(m[2]), int(m[3]), 23, 59, tzinfo=ROMA) if m else None
+        yield t, u, d
+
+
+LETTORI = {"rss": da_rss, "sitemap": da_sitemap, "html": da_html}
+
+
+def main():
+    fonti = json.load(open(os.path.join(HERE, "fonti.json"), encoding="utf-8"))
+    regole = json.load(open(os.path.join(HERE, "fonti_regole.json"), encoding="utf-8"))
+    p_stato = os.path.join(HERE, "stato_fonti.json")
+    stato = json.load(open(p_stato, encoding="utf-8")) if os.path.exists(p_stato) else {}
+    feed = ET.parse(os.path.join(HERE, "feed_notizie_totale.xml")).findall(".//item")
+    noti = {norm(i.findtext("link") or "") for i in feed}
+    ultima = {}
+    for i in feed:
+        c, d = i.findtext("category"), quando(i.findtext("pubDate"))
+        if d and (c not in ultima or d > ultima[c]):
+            ultima[c] = d
+    dirette, coda, report = [], [], []
+    for f in fonti:
+        r = regole.get(f["sid"], {})
+        if not f.get("enabled", True) or r.get("salta") or r.get("claude") or (f.get("type") in ("search", "html") and not r):
+            continue
+        lettore = LETTORI.get(r.get("parser") or f["type"], da_html)
+        url = r.get("url") or f["url"]
+        st = stato.setdefault(f["sid"], {"visti": [], "errori": 0})
+        try:
+            items = list(lettore(scarica(url), url))
+        except Exception as e:
+            st["errori"] = st.get("errori", 0) + 1
+            st["ultimo_errore"] = f"{ADESSO:%d/%m %H:%M} {type(e).__name__}: {str(e)[:120]}"
+            report.append(f"ERRORE {f['name']}: {st['ultimo_errore']}")
+            continue
+        if f["sid"] in os.environ.get("DUMP", "").split(","):
+            report.append(f"DUMP {f['name']} ({len(items)}):\n    " + "\n    ".join(f"{t[:70]} | {l}" for t, l, _ in items[:80]))
+        tinc = re.compile(r["titolo_includi"], re.I) if r.get("titolo_includi") else None
+        inc = re.compile(r["includi"]) if r.get("includi") else None
+        esc = re.compile(r["escludi"]) if r.get("escludi") else None
+        visti, aggiunti = set(st["visti"]), []
+        prima_volta = not st["visti"]
+        soglia = ultima.get(f["name"], ADESSO - timedelta(hours=48))
+        nuovi, letti = [], 0
+        for tit, link, d in items:
+            if not link or not link.startswith("http"):
+                continue
+            if r.get("solo_dominio", True) and norm(link).split("/")[0].split(".")[-2:] != norm(url).split("/")[0].split(".")[-2:]:
+                continue
+            if (inc and not inc.search(link)) or (esc and esc.search(link)):
+                continue
+            if len(tit) < r.get("titolo_min", 15) or (tinc and not tinc.search(tit + " " + link)):
+                continue
+            letti += 1
+            k = norm(link)
+            if k in noti or k in visti:
+                continue
+            visti.add(k); aggiunti.append(k)
+            if prima_volta and d is None:
+                continue  # prima lettura di una pagina senza date: segna i link come visti e basta
+            solo_data = lettore is da_html
+            if d is not None and not r.get("ignora_soglia") and (d.date() < soglia.date() if solo_data else d <= soglia):
+                continue
+            if d is not None and d < ADESSO - timedelta(days=4):
+                continue
+            nuovi.append({"title": tit, "link": link.strip(), "d": None if solo_data else d})
+        st["visti"] = (st["visti"] + aggiunti)[-600:]
+        st["errori"] = 0
+        st["ultimo_ok"] = f"{ADESSO:%d/%m %H:%M}"
+        nuovi.sort(key=lambda x: x["d"] or ADESSO, reverse=True)
+        diretta = f["list"] == "white" and f["lang"] in ("it", "en") and (not f.get("criteria") or r.get("auto"))
+        solo_filtrato = f["list"] == "black" and f["lang"] in ("it", "en") and not f.get("criteria")
+        lim = f.get("max", 5) * (1 if diretta else 2)
+        if r.get("ignora_soglia"):
+            lim = 50
+        for x in nuovi[:lim]:
+            pd = format_datetime((x["d"] or ADESSO).astimezone(ROMA))
+            voce = {"title": x["title"], "link": x["link"], "pubDate": pd, "source": f["name"]}
+            if diretta:
+                dirette.append(voce)
+            else:
+                coda.append({**voce, "id": hashlib.sha1(norm(x["link"]).encode()).hexdigest()[:7], "sid": f["sid"],
+                             "lang": f["lang"], "list": f["list"], "grab": x["d"] is None, "in_totale": solo_filtrato})
+                if solo_filtrato:
+                    dirette.append({**voce, "_solo_totale": True})
+        report.append(f"{f['name']}: letti {letti}, nuovi {len(nuovi[:lim])} ({'diretti' if diretta else 'in coda'})"
+                      + (" [prima lettura]" if prima_volta else "")
+                      + ("" if not PROVA else "\n    " + "\n    ".join(f"{t[:90]} | {l}" for t, l, _ in items[:3])))
+    print("\n".join(report))
+    if PROVA:
+        print(f"\nTOTALE dirette {len(dirette)}, in coda {len(coda)}")
+        for x in coda[:40]:
+            print(f"  coda {x['source']}: {x['title'][:90]}")
+        return
+    json.dump(stato, open(p_stato, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    if coda:
+        os.makedirs(os.path.join(HERE, "coda"), exist_ok=True)
+        json.dump(coda, open(os.path.join(HERE, "coda", f"{ADESSO:%Y%m%d-%H%M}.json"), "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=0)
+    tot = [{k: v for k, v in x.items() if k != "_solo_totale"} for x in dirette]
+    fil = [{k: v for k, v in x.items() if k != "_solo_totale"} for x in dirette if not x.get("_solo_totale")]
+    if tot:
+        import aggiorna_feed
+        tmp = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8")
+        json.dump({"totale": tot, "filtrate": fil}, tmp, ensure_ascii=False)
+        tmp.close()
+        aggiorna_feed.main(tmp.name)
+
+
+if __name__ == "__main__":
+    main()

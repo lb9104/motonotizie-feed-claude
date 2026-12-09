@@ -1,4 +1,6 @@
 name: auto-feed
+# Raccolta automatica da tutte le fonti (raccogli.py): le notizie "dirette" entrano subito nei feed,
+# le altre vanno in coda/ per il task Claude "Feed RSS moto" (coda.py).
 on:
   schedule:
     - cron: "12 * * * *"
@@ -11,15 +13,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Aggiorna e pubblica
+      - name: Raccogli e pubblica
         run: |
           git config user.name "auto-feed"
           git config user.email "auto-feed@users.noreply.github.com"
           for i in 1 2 3; do
-            python3 -I auto_feed.py
-            git add -A
+            python3 -I raccogli.py
+            git add -A feed_notizie_totale.xml feed_notizie_filtrate.xml stato_fonti.json coda
             git diff --cached --quiet && exit 0
-            git commit -qm "Aggiorna feed (fonti RSS automatiche)"
+            git commit -qm "Aggiorna feed (raccolta automatica)"
             git push origin HEAD:main && exit 0
             git fetch -q origin && git reset -q --hard origin/main
           done

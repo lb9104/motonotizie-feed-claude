@@ -1,0 +1,69 @@
+{
+ "04bar": {
+  "auto": true,
+  "escludi": "/shorts/",
+  "solo_dominio": false
+ },
+ "dura-la-vita": {
+  "escludi": "/shorts/",
+  "solo_dominio": false
+ },
+ "motomatters": {
+  "auto": true,
+  "ignora_soglia": true
+ },
+ "motorsport-com": {
+  "auto": true
+ },
+ "the-race": {
+  "auto": true
+ },
+ "corsedimoto": {
+  "parser": "sitemap",
+  "includi": "corsedimoto\\.com/(motogp|superbike|in-pista)/"
+ },
+ "fim": {
+  "claude": true
+ },
+ "motociclismo": {
+  "parser": "html",
+  "includi": "motociclismo\\.es/(mundial-motogp|motogp|competicion|moto2|moto3|superbike)/.+"
+ },
+ "motojunior": {
+  "claude": true
+ },
+ "motorsport-magazine": {
+  "parser": "html",
+  "includi": "motorsportmagazine\\.com/articles/motorcycles/motogp/[^/]+/?$",
+  "titolo_min": 25
+ },
+ "motosan": {
+  "escludi": "[?&]p=\\d|/(motocicleta|equipamiento|pruebas|novedades|guias|accesorios)/"
+ },
+ "motosprint": {
+  "parser": "html",
+  "includi": "motosprint\\.it/(news|foto)/",
+  "escludi": "/(off-road|formula|auto|motocross|enduro|trial)",
+  "titolo_min": 25
+ },
+ "speedweek": {
+  "parser": "html",
+  "includi": "speedweek\\.com/a/(motogp|moto2|moto3|motoe|superbike-wm|supersport-wm|sportbike-wm|worldwcr|red-bull-rookies|langstrecken-wm|motorrad)/",
+  "titolo_min": 25
+ },
+ "sky-sport-motogp": {
+  "parser": "html",
+  "url": "https://sport.sky.it/motogp",
+  "includi": "sport\\.sky\\.it/motogp/\\d{4}/\\d\\d/\\d\\d/",
+  "titolo_min": 25
+ },
+ "crash": {
+  "includi": "crash\\.net/(motogp|wsbk|wss|bsb|moto2|moto3|motoe|endurance|worldwcr|british-superbike|road-racing|motoamerica)/"
+ },
+ "palco23": {
+  "titolo_includi": "moto|dorna|ducati|aprilia|ktm|yamaha|honda|m[aá]rquez|liberty media|superbike|mundial de motociclismo"
+ },
+ "sportico": {
+  "titolo_includi": "motogp|dorna|ducati|superbike|motorcycle|liberty media"
+ }
+}

@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""La parte del feed che resta al task Claude: smaltire la coda preparata da raccogli.py.
+
+  python3 -I coda.py mostra
+      Stampa in forma compatta le notizie in coda (cartella coda/), raggruppate per fonte con i
+      criteri e gli hint della fonte, piu' i titoli it/en recenti del filtrato (per la regola
+      blacklist). Salva in /tmp/coda_mostrata.json gli id mostrati.
+
+  python3 -I coda.py applica DECISIONI.json
+      DECISIONI.json = {"tieni": {"<id>": "<titolo finale, '' = invariato>", ...},
+                        "filtrate": ["<id>", ...],
+                        "extra": [{"title","link","pubDate","source","filtrate":true|false}, ...]}
+      - "tieni": notizie da mettere nel feed totale (con titolo tradotto in inglese se serve);
+      - "filtrate": quali di queste (o di quelle gia' nel totale) vanno anche nel filtrato;
+      - "extra": notizie trovate dal task stesso (fonti lette con TinyFish, articoli originali).
+      Tutto cio' che era mostrato e non e' in "tieni" viene scartato. Toglie dalla coda gli id
+      mostrati, aggiorna i due feed con aggiorna_feed.py. Si puo' rilanciare dopo un git reset.
+
+  python3 -I coda.py filtra URL [URL ...]
+      Stampa solo gli URL non ancora nel feed totale (per le fonti lette con TinyFish).
+
+  python3 -I coda.py sync CARTELLA
+      Rigenera fonti.json dai file JSON del database "sources" (out_dir di ArtifactData).
+"""
+import glob, json, os, sys, tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CODA = os.path.join(HERE, "coda")
+MOSTRATA = "/tmp/coda_mostrata.json"
+CAMPI = ["sid", "name", "type", "url", "lang", "list", "max", "criteria", "hints", "enabled"]
+
+
+def voci():
+    for f in sorted(glob.glob(os.path.join(CODA, "*.json"))):
+        for v in json.load(open(f, encoding="utf-8")):
+            yield f, v
+
+
+def mostra():
+    fonti = {f["sid"]: f for f in json.load(open(os.path.join(HERE, "fonti.json"), encoding="utf-8"))}
+    gruppi, ids = {}, []
+    for _, v in voci():
+        if v["id"] in ids:
+            continue
+        ids.append(v["id"])
+        gruppi.setdefault(v["sid"], []).append(v)
+    if not ids:
+        print("CODA VUOTA")
+    for sid, vv in gruppi.items():
+        f = fonti.get(sid, {})
+        print(f"## {f.get('name', sid)} [{f.get('lang')}, {f.get('list')}]"
+              + (f" criteri: {f['criteria']}" if f.get("criteria") else "")
+              + (f" | hint: {f['hints']}" if f.get("hints") else ""))
+        for v in vv:
+            flag = " [gia' nel totale: decidi solo il filtrato]" if v.get("in_totale") else ""
+            print(f"{v['id']} | {v['pubDate'][5:22]}{' GRAB' if v.get('grab') else ''} | {v['title']} | {v['link']}{flag}")
+    regole = json.load(open(os.path.join(HERE, "fonti_regole.json"), encoding="utf-8"))
+    manuali = [f for f in fonti.values() if f.get("enabled", True) and (regole.get(f["sid"], {}).get("claude")
+               or (f["type"] in ("search", "html") and f["sid"] not in regole))]
+    if manuali:
+        print("\n## FONTI DA LEGGERE CON TINYFISH (la raccolta automatica non le gestisce)")
+        for f in manuali:
+            print(f"- {f['name']} [{f['type']}, {f['lang']}, {f['list']}, max {f['max']}] {f['url']}"
+                  + (f" criteri: {f['criteria']}" if f.get("criteria") else "") + (f" | hint: {f['hints']}" if f.get("hints") else ""))
+    print("\n## TITOLI it/en del filtrato nelle ultime 36 ore (regola blacklist)")
+    import xml.etree.ElementTree as ET
+    from email.utils import parsedate_to_datetime
+    from datetime import datetime, timedelta, timezone
+    lingua = {f["name"]: f["lang"] for f in fonti.values()}
+    lim = datetime.now(timezone.utc) - timedelta(hours=36)
+    for i in ET.parse(os.path.join(HERE, "feed_notizie_filtrate.xml")).findall(".//item"):
+        try:
+            if lingua.get(i.findtext("category")) in ("it", "en") and parsedate_to_datetime(i.findtext("pubDate")) > lim:
+                print("-", i.findtext("title"))
+        except Exception:
+            pass
+    json.dump(ids, open(MOSTRATA, "w"))
+
+
+def applica(path):
+    dec = json.load(open(path, encoding="utf-8"))
+    ids = set(json.load(open(MOSTRATA)))
+    tieni, fil = dec.get("tieni", {}), set(dec.get("filtrate", []))
+    tot, filt, visti = [], [], set()
+    for f, v in voci():
+        if v["id"] not in ids or v["id"] in visti:
+            continue
+        visti.add(v["id"])
+        voce = {"title": (tieni.get(v["id"]) or v["title"]).strip(), "link": v["link"], "pubDate": v["pubDate"], "source": v["source"]}
+        if v["id"] in tieni and not v.get("in_totale"):
+            tot.append(voce)
+        if v["id"] in fil and (v["id"] in tieni or v.get("in_totale")):
+            filt.append(voce)
+    for x in dec.get("extra", []):
+        voce = {k: x[k] for k in ("title", "link", "pubDate", "source")}
+        tot.append(voce)
+        if x.get("filtrate"):
+            filt.append(voce)
+    for f in glob.glob(os.path.join(CODA, "*.json")):
+        resto = [v for v in json.load(open(f, encoding="utf-8")) if v["id"] not in ids]
+        if resto:
+            json.dump(resto, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        else:
+            os.remove(f)
+    if tot or filt:
+        import aggiorna_feed
+        tmp = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8")
+        json.dump({"totale": tot, "filtrate": filt}, tmp, ensure_ascii=False)
+        tmp.close()
+        aggiorna_feed.main(tmp.name)
+    print(f"coda: {len(visti)} valutate, {len(tot)} nel totale, {len(filt)} nel filtrato")
+
+
+def filtra(urls):
+    """Stampa solo gli URL non ancora presenti nel feed totale."""
+    import xml.etree.ElementTree as ET
+    sys.path.insert(0, HERE)
+    from raccogli import norm
+    noti = {norm(i.findtext("link") or "") for i in ET.parse(os.path.join(HERE, "feed_notizie_totale.xml")).findall(".//item")}
+    for u in dict.fromkeys(urls):
+        if norm(u) not in noti:
+            print(u)
+
+
+def sync(cartella):
+    out = []
+    for f in glob.glob(os.path.join(cartella, "**", "*.json"), recursive=True):
+        x = json.load(open(f, encoding="utf-8"))
+        x = x.get("data", x)
+        if isinstance(x, dict) and "url" in x and "type" in x:
+            out.append({k: x.get(k, True if k == "enabled" else "") for k in CAMPI})
+    if not out:
+        sys.exit("nessuna fonte trovata: fonti.json non modificato")
+    out.sort(key=lambda x: x["sid"])
+    p = os.path.join(HERE, "fonti.json")
+    vecchio = open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+    nuovo = json.dumps(out, ensure_ascii=False, indent=1) + "\n"
+    if nuovo != vecchio:
+        open(p, "w", encoding="utf-8").write(nuovo)
+        print(f"fonti.json aggiornato ({len(out)} fonti)")
+    else:
+        print("fonti.json invariato")
+
+
+if __name__ == "__main__":
+    sys.path.insert(0, HERE)
+    cmd = sys.argv[1]
+    {"mostra": lambda: mostra(), "applica": lambda: applica(sys.argv[2]), "sync": lambda: sync(sys.argv[2]),
+     "filtra": lambda: filtra(sys.argv[2:])}[cmd]()
