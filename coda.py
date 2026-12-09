@@ -88,6 +88,20 @@ def mostra():
     json.dump(ids, open(MOSTRATA, "w"))
 
 
+def vecchio(u):
+    """True se l'URL ha una data /AAAA/MM/GG/ precedente a ieri (Europe/Rome): notizia gia' passata."""
+    import datetime, re
+    from zoneinfo import ZoneInfo
+    m = re.search(r"/(20\d\d)[/-](\d\d)[/-](\d\d)(?:[/-]|$)", u)
+    if not m:
+        return False
+    try:
+        d = datetime.date(*map(int, m.groups()))
+    except ValueError:
+        return False
+    return d < datetime.datetime.now(ZoneInfo("Europe/Rome")).date() - datetime.timedelta(days=1)
+
+
 def applica(path):
     dec = json.load(open(path, encoding="utf-8"))
     ids = set(json.load(open(MOSTRATA)))
@@ -103,6 +117,9 @@ def applica(path):
         if v["id"] in fil and (v["id"] in tieni or v.get("in_totale")):
             filt.append(voce)
     for x in dec.get("extra", []):
+        if vecchio(x["link"]):
+            print("scartata (data nell'URL precedente all'ultimo controllo):", x["link"])
+            continue
         voce = {k: x[k] for k in ("title", "link", "pubDate", "source")}
         tot.append(voce)
         if x.get("filtrate"):
@@ -129,7 +146,7 @@ def filtra(urls):
     from raccogli import norm
     noti = {norm(i.findtext("link") or "") for i in ET.parse(os.path.join(HERE, "feed_notizie_totale.xml")).findall(".//item")}
     for u in dict.fromkeys(urls):
-        if norm(u) not in noti:
+        if norm(u) not in noti and not vecchio(u):
             print(u)
 
 

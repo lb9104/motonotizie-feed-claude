@@ -296,7 +296,7 @@
   "list": "white",
   "max": 5,
   "criteria": "Articoli sport.sky.it/motogp/AAAA/MM/GG/slug. Solo motociclismo di velocità.",
-  "hints": "Le pagine di sezione danno errore ai fetch: usare TinyFish search con query 'sport.sky.it motogp ultime notizie', include_domains sport.sky.it, domain_type news, recency_minutes 180. Aggiungere i link correlati 'Moto GP: Altre Notizie' dalla pagina aperta. Senza orario: GRAB.",
+  "hints": "Le pagine di sezione danno errore ai fetch: usare TinyFish search con query 'sport.sky.it motogp ultime notizie', include_domains sport.sky.it, domain_type news, recency_minutes 180. Solo articoli pubblicati dopo l'ultimo controllo: scartare gli URL con data (AAAA/MM/GG) precedente a ieri e non aggiungere i link correlati 'Altre Notizie' (sono spesso vecchi). Senza orario: GRAB.",
   "enabled": true
  },
  {
