@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""Pubblica la #rassegnastampa sul canale Telegram.
+
+Legge il Google Doc 'Rassegna moto - notizie inedite' (export in testo semplice,
+il documento deve essere visibile a chiunque abbia il link), lo trasforma nel
+formato dei post del canale e lo invia con il bot.
+
+Variabili d'ambiente:
+  TELEGRAM_BOT_TOKEN  token del bot (secret del repo)
+  TELEGRAM_CHAT_ID    canale, default @moto_notizie
+  DOC_ID              ID del Google Doc
+  FORZA               "1" per pubblicare anche se oggi e' gia' stata pubblicata
+  PROVA               "1" per stampare il testo senza inviarlo
+"""
+import json, os, re, sys, urllib.parse, urllib.request
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REGISTRO = os.path.join(HERE, "telegram_ultima.json")
+CANALE = "https://t.me/moto_notizie"
+SUBSTACK = "https://motonotizie.substack.com"
+MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio",
+        "agosto", "settembre", "ottobre", "novembre", "dicembre"]
+LIMITE = 4000  # Telegram accetta al massimo 4096 caratteri per messaggio
+
+
+def scarica_doc(doc_id):
+    url = f"https://docs.google.com/document/d/{doc_id}/export?format=txt"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        testo = r.read().decode("utf-8-sig")
+    if "<html" in testo[:500].lower():
+        sys.exit("Il documento non e' pubblico: condividilo come 'Chiunque abbia il link - Visualizzatore'.")
+    return testo
+
+
+def componi(testo, oggi):
+    righe = [r.strip() for r in testo.replace("\r", "").split("\n")]
+    righe = [r for r in righe if not r.lower().startswith("ultimo feed valutato")]
+    # togli l'intestazione del documento: la ricostruiamo sempre con la data di oggi
+    corpo, saltando = [], True
+    for r in righe:
+        if saltando and (r == "" or r.lower() == "#rassegnastampa" or "t.me/moto_notizie" in r
+                         or "substack.com" in r or re.fullmatch(r"\d{1,2} \w+ \d{4}", r)):
+            continue
+        saltando = False
+        corpo.append(r)
+    # blocchi per sezione: un titolo senza link seguito da coppie titolo + link
+    blocchi, cur = [], []
+    for r in corpo:
+        if r == "":
+            if cur: blocchi.append(cur); cur = []
+        else:
+            cur.append(r)
+    if cur: blocchi.append(cur)
+    blocchi = [b for b in blocchi if any(x.startswith("http") for x in b)]
+    if not blocchi:
+        return None
+    data = f"{oggi.day} {MESI[oggi.month - 1]} {oggi.year}"
+    intest = "\n".join(["#rassegnastampa", data, CANALE, SUBSTACK])
+    return intest, ["\n".join(b) for b in blocchi]
+
+
+def messaggi(intest, blocchi):
+    out, cur = [], intest
+    for b in blocchi:
+        if len(cur) + 2 + len(b) > LIMITE:
+            out.append(cur); cur = b
+        else:
+            cur += "\n\n" + b
+    out.append(cur)
+    return out
+
+
+def invia(token, chat, testo):
+    dati = urllib.parse.urlencode({
+        "chat_id": chat, "text": testo,
+        "link_preview_options": json.dumps({"is_disabled": True}),
+    }).encode()
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    try:
+        with urllib.request.urlopen(url, data=dati, timeout=60) as r:
+            risp = json.load(r)
+    except urllib.error.HTTPError as e:
+        sys.exit(f"Telegram ha rifiutato il messaggio: {e.read().decode()}")
+    if not risp.get("ok"):
+        sys.exit(f"Telegram ha rifiutato il messaggio: {risp}")
+    return risp["result"]["message_id"]
+
+
+def main():
+    oggi = datetime.now(ZoneInfo("Europe/Rome")).date()
+    prova = os.environ.get("PROVA") == "1"
+    if os.path.exists(REGISTRO) and os.environ.get("FORZA") != "1" and not prova:
+        if json.load(open(REGISTRO)).get("data") == oggi.isoformat():
+            print("Rassegna di oggi gia' pubblicata: niente da fare (usa FORZA=1 per ripubblicare).")
+            return
+    risultato = componi(scarica_doc(os.environ["DOC_ID"]), oggi)
+    if not risultato:
+        print("Nessuna notizia nel documento: non pubblico nulla.")
+        return
+    testi = messaggi(*risultato)
+    if prova:
+        print("\n\n----- messaggio successivo -----\n\n".join(testi))
+        return
+    token = os.environ["TELEGRAM_BOT_TOKEN"]
+    chat = os.environ.get("TELEGRAM_CHAT_ID") or "@moto_notizie"
+    ids = [invia(token, chat, t) for t in testi]
+    json.dump({"data": oggi.isoformat(), "message_id": ids}, open(REGISTRO, "w"))
+    print(f"Pubblicata la rassegna del {oggi} ({len(ids)} messaggi).")
+
+
+if __name__ == "__main__":
+    main()

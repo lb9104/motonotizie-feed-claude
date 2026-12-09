@@ -1,0 +1,44 @@
+name: Pubblica rassegna su Telegram
+on:
+  workflow_dispatch:
+    inputs:
+      forza:
+        description: "Ripubblica anche se oggi è già stata pubblicata"
+        type: boolean
+        default: false
+      prova:
+        description: "Solo prova: mostra il testo senza inviarlo"
+        type: boolean
+        default: false
+  # Pubblicazione automatica: togli il # dalle due righe sotto (07:30 UTC = 08:30 in inverno, 09:30 in estate)
+  # schedule:
+  #   - cron: "30 7 * * *"
+concurrency: telegram-rassegna
+permissions:
+  contents: write
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Invia al canale
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: "@moto_notizie"
+          DOC_ID: "1O_52xQpMDPq1vPG0qq_Lo55_IsupbaglvJzKwb6IdLU"
+          FORZA: ${{ inputs.forza && '1' || '0' }}
+          PROVA: ${{ inputs.prova && '1' || '0' }}
+        run: python3 -I rassegna/telegram_pubblica.py
+      - name: Registra la pubblicazione
+        if: ${{ !inputs.prova }}
+        run: |
+          git config user.name "telegram-rassegna"
+          git config user.email "telegram-rassegna@users.noreply.github.com"
+          git add rassegna/telegram_ultima.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Rassegna pubblicata su Telegram"
+          for i in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull -q --rebase origin main
+          done
+          exit 1
