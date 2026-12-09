@@ -1,5 +1,0 @@
-{
- "file": "2000-01-01.md",
- "ok": false,
- "errore": "SubstackAPIException: APIError(code=403): Invalid JSON error message from Substack: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-fup2J6HdePRuRithT1bjA0&#39; &#3"
-}
