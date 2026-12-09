@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:18:48 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:18:51 +0100</lastBuildDate>
+    <item>
+      <title>The tribute to Marc Márquez is postponed until the 2027 Catalan Grand Prix</title>
+      <link>https://www.marca.com/motor/motogp/2026/12/09/homenaje-marc-marquez-aplaza-gran-premio-catalunya-2027.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/09/homenaje-marc-marquez-aplaza-gran-premio-catalunya-2027.html</guid>
+      <pubDate>Wed, 09 Dec 2026 23:16:02 +0100</pubDate>
+      <category>Marca</category>
+    </item>
     <item>
       <title>MotoGP, ESCLUSIVO - Sandro Donato Grosso svela i segreti di Sky: il mercato, come si lavora con Marquez e con Valentino Rossi [VIDEO]</title>
       <link>https://www.moto.it/MotoGP/motogp-esclusivo-sandro-donato-grosso-svela-i-segreti-di-sky-il-mercato-come-si-lavora-con-marquez-e-con-valentino-rossi-video.html</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261205/1004259402/julia-marquez-padre-marc-marquez-tenga-dudas-hecho-hombre-piloto-senor-caballero-mi-hijo-hecho-romperse-volver-ganar-creo-no-se-como-decirlo-no-volvera-suceder-creo-motogp-smd.html</guid>
       <pubDate>Sat, 05 Dec 2026 08:54:53 +0100</pubDate>
       <category>Mundo Deportivo</category>
-    </item>
-    <item>
-      <title>After years of crisis: Honda riders thrilled by the new RC214V</title>
-      <link>https://www.motorsport-total.com/motogp/news/nach-jahren-der-krise-honda-fahrer-von-neuer-rc214v-begeistert-26120501</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/nach-jahren-der-krise-honda-fahrer-von-neuer-rc214v-begeistert-26120501</guid>
-      <pubDate>Sat, 05 Dec 2026 08:41:04 +0100</pubDate>
-      <category>Motorsport-Total Motorrad</category>
     </item>
   </channel>
 </rss>
