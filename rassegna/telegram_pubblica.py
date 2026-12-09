@@ -124,6 +124,9 @@ def main():
     token = os.environ["TELEGRAM_BOT_TOKEN"]
     chat = os.environ.get("TELEGRAM_CHAT_ID") or "@moto_notizie"
     ids = [invia(token, chat, t) for t in testi]
+    os.makedirs(os.path.join(HERE, "telegram", "archivio"), exist_ok=True)
+    with open(os.path.join(HERE, "telegram", "archivio", f"{oggi.isoformat()}.txt"), "w", encoding="utf-8") as f:
+        f.write("\n\n".join(testi) + "\n")
     json.dump({"data": oggi.isoformat(), "message_id": ids}, open(REGISTRO, "w"))
     print(f"Pubblicata la rassegna del {oggi} ({len(ids)} messaggi).")
 
