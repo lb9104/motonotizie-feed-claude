@@ -62,6 +62,13 @@ def mostra():
         for f in manuali:
             print(f"- {f['name']} [{f['type']}, {f['lang']}, {f['list']}, max {f['max']}] {f['url']}"
                   + (f" criteri: {f['criteria']}" if f.get("criteria") else "") + (f" | hint: {f['hints']}" if f.get("hints") else ""))
+    p_stato = os.path.join(HERE, "stato_fonti.json")
+    stato = json.load(open(p_stato, encoding="utf-8")) if os.path.exists(p_stato) else {}
+    err = [f"- {fonti[k]['name'] if k in fonti else k}: {v.get('errori')} letture fallite di fila, ultima {v.get('ultimo_errore')}"
+           for k, v in stato.items() if v.get("errori")]
+    if err:
+        print("\n## FONTI IN ERRORE nella raccolta automatica (da segnalare; se 3 o piu' errori, leggila con TinyFish)")
+        print("\n".join(err))
     print("\n## TITOLI it/en del filtrato nelle ultime 36 ore (regola blacklist)")
     import xml.etree.ElementTree as ET
     from email.utils import parsedate_to_datetime
