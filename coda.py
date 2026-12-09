@@ -53,6 +53,10 @@ def mostra():
               + (f" | hint: {f['hints']}" if f.get("hints") else ""))
         for v in vv:
             flag = " [gia' nel totale: decidi solo il filtrato]" if v.get("in_totale") else ""
+            if v.get("originale"):
+                flag += f" [tradotto da: {v['originale']}]"
+            elif v.get("da_tradurre"):
+                flag += " [DA TRADURRE in inglese]"
             print(f"{v['id']} | {v['pubDate'][5:22]}{' GRAB' if v.get('grab') else ''} | {v['title']} | {v['link']}{flag}")
     regole = json.load(open(os.path.join(HERE, "fonti_regole.json"), encoding="utf-8"))
     manuali = [f for f in fonti.values() if f.get("enabled", True) and (regole.get(f["sid"], {}).get("claude")

@@ -65,5 +65,11 @@
  },
  "sportico": {
   "titolo_includi": "motogp|dorna|ducati|superbike|motorcycle|liberty media"
+ },
+ "racesport": {
+  "lingua": "nl"
+ },
+ "circuito-valencia": {
+  "lingua": "ca"
  }
 }

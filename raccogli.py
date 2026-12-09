@@ -126,6 +126,34 @@ def da_html(raw, base):
         yield t, u, d
 
 
+TRADOTTI = {"chiamate": 0, "errori": 0, "stop": False}
+
+
+def traduci(t, lingua):
+    """Titolo in inglese con MyMemory (gratuito). None se non riesce: allora traduce il task Claude.
+    Senza email il limite e' circa 5.000 caratteri al giorno; con il secret MYMEMORY_EMAIL ~50.000."""
+    if TRADOTTI["stop"] or lingua in ("it", "en"):
+        return None
+    sorgente = {"es": "es", "de": "de", "nl": "nl", "fr": "fr", "pt": "pt", "ca": "ca"}.get(lingua)
+    if not sorgente:
+        return None
+    par = {"q": t[:450], "langpair": f"{sorgente}|en"}
+    if os.environ.get("MYMEMORY_EMAIL"):
+        par["de"] = os.environ["MYMEMORY_EMAIL"]
+    try:
+        TRADOTTI["chiamate"] += 1
+        r = json.load(urllib.request.urlopen("https://api.mymemory.translated.net/get?" + urlencode(par), timeout=20))
+        tr = html.unescape(r["responseData"]["translatedText"] or "").strip()
+        if int(r.get("responseStatus", 200)) != 200 or not tr or "MYMEMORY WARNING" in tr.upper() or tr.upper() == t.upper():
+            raise ValueError(tr[:80] or "vuota")
+        return tr
+    except Exception as e:
+        TRADOTTI["errori"] += 1
+        if "429" in str(e) or "WARNING" in str(e).upper():
+            TRADOTTI["stop"] = True  # quota esaurita: il resto lo traduce il task Claude
+        return None
+
+
 LETTORI = {"rss": da_rss, "sitemap": da_sitemap, "html": da_html}
 
 
@@ -192,23 +220,31 @@ def main():
         st["ultimo_ok"] = f"{ADESSO:%d/%m %H:%M}"
         nuovi.sort(key=lambda x: x["d"] or ADESSO, reverse=True)
         diretta = f["list"] == "white" and f["lang"] in ("it", "en") and (not f.get("criteria") or r.get("auto"))
-        solo_filtrato = f["list"] == "black" and f["lang"] in ("it", "en") and not f.get("criteria")
+        straniera = f["lang"] not in ("it", "en")
+        lingua = r.get("lingua") or f["lang"]
         lim = f.get("max", 5) * (1 if diretta else 2)
         if r.get("ignora_soglia"):
             lim = 50
         for x in nuovi[:lim]:
             pd = format_datetime((x["d"] or ADESSO).astimezone(ROMA))
-            voce = {"title": x["title"], "link": x["link"], "pubDate": pd, "source": f["name"]}
+            tr = traduci(x["title"], lingua) if straniera and not PROVA else None
+            voce = {"title": tr or x["title"], "link": x["link"], "pubDate": pd, "source": f["name"]}
+            # blacklist senza criteri: il titolo e' gia' in it/en (o tradotto) -> subito nel totale, al task solo il filtrato
+            solo_filtrato = f["list"] == "black" and not f.get("criteria") and (not straniera or tr is not None)
             if diretta:
                 dirette.append(voce)
             else:
-                coda.append({**voce, "id": hashlib.sha1(norm(x["link"]).encode()).hexdigest()[:7], "sid": f["sid"],
-                             "lang": f["lang"], "list": f["list"], "grab": x["d"] is None, "in_totale": solo_filtrato})
+                coda.append({**voce, **({"originale": x["title"]} if tr else {}), "id": hashlib.sha1(norm(x["link"]).encode()).hexdigest()[:7], "sid": f["sid"],
+                             "lang": f["lang"], "list": f["list"], "grab": x["d"] is None, "in_totale": solo_filtrato,
+                             "da_tradurre": straniera and tr is None})
                 if solo_filtrato:
                     dirette.append({**voce, "_solo_totale": True})
         report.append(f"{f['name']}: letti {letti}, nuovi {len(nuovi[:lim])} ({'diretti' if diretta else 'in coda'})"
                       + (" [prima lettura]" if prima_volta else "")
                       + ("" if not PROVA else "\n    " + "\n    ".join(f"{t[:90]} | {l}" for t, l, _ in items[:3])))
+    if TRADOTTI["chiamate"]:
+        report.append(f"Traduzioni MyMemory: {TRADOTTI['chiamate'] - TRADOTTI['errori']} riuscite, {TRADOTTI['errori']} fallite"
+                      + (" (quota esaurita: il resto lo traduce il task)" if TRADOTTI["stop"] else ""))
     print("\n".join(report))
     if PROVA:
         print(f"\nTOTALE dirette {len(dirette)}, in coda {len(coda)}")

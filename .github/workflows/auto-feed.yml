@@ -14,6 +14,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Raccogli e pubblica
+        env:
+          MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
         run: |
           git config user.name "auto-feed"
           git config user.email "auto-feed@users.noreply.github.com"
