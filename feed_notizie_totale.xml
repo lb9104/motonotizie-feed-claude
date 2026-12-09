@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:51:52 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:50:16 +0100</lastBuildDate>
     <item>
       <title>MotoGP, classifica incidenti: Alex Marquez maglia nera 2026</title>
       <link>https://www.corsedimoto.com/motogp/motogp-classifica-incidenti-alex-marquez-maglia-nera-2026</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/moto2/alex-baumgaertel-kalex-zu-moto2-titel-emotional-absolut-aussergewoehnlich</guid>
       <pubDate>Wed, 09 Dec 2026 11:31:00 +0100</pubDate>
       <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Why MotoGP 'most definitely' wants an F1-like cost cap</title>
+      <link>https://www.the-race.com/motogp/why-motogp-most-definitely-wants-an-f1-like-cost-cap/</link>
+      <guid isPermaLink="true">https://www.the-race.com/motogp/why-motogp-most-definitely-wants-an-f1-like-cost-cap/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:30:57 +0100</pubDate>
+      <category>The Race</category>
     </item>
     <item>
       <title>Márquez's indirect opportunity for Manu González: «We are close to getting a seat»</title>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1111825/1/jorge-martin-undergoes-post-season-surgery-after-yamaha-motogp-debut</guid>
       <pubDate>Fri, 04 Dec 2026 10:25:06 +0100</pubDate>
       <category>Crash</category>
-    </item>
-    <item>
-      <title>Marc Márquez speaks out: "Lorenzo was very heavy going; one of the smartest, thanks to experience, was Rossi"</title>
-      <link>https://www.motosan.es/motogp/marc-marquez-se-moja-lorenzo-era-muy-pesado-uno-de-los-mas-listos-por-veterania-era-rossi/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/marc-marquez-se-moja-lorenzo-era-muy-pesado-uno-de-los-mas-listos-por-veterania-era-rossi/</guid>
-      <pubDate>Fri, 04 Dec 2026 10:15:37 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
