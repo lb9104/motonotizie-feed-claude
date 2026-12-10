@@ -1,24 +1,26 @@
-DATA: 2026-12-09
+DATA: 2026-12-10
 
 #rassegnastampa
-9 dicembre 2026
+10 dicembre 2026
 https://t.me/moto_notizie
 https://motonotizie.substack.com
 
 MotoGP
-🎉 Festa di Marc Marquez a Montmeló: capienza raddoppiata, posto per 10.000 motociclisti
-https://www.todocircuito.com/noticias/43730-la-fiesta-de-marc-marquez-en-montmelo-obligada-a-duplicarr-aforo:-habra-sitio-para-10.000-moteros.html
-🗣️ Agostini amaro su Rossi: «Inviti qualcuno a cena e ti prendi anche le parolacce»
-https://www.gpone.com/it/2026/12/08/motogp/agostini-amaro-su-rossi-inviti-qualcuno-a-cena-e-ti-prendi-anche-le-parolacce.html
+🚫 Rinviata la festa per Marquez a Montmeló: 50.000 richieste, si farà al GP di Catalogna 2027
+https://www.crash.net/motogp/news/1112303/1/barcelona-postpones-marc-marquez-celebration-prioritise-safety-all-fans
 
 WSBK
-🧪 Test WSBK a Valencia il 9-10 dicembre: presenti solo Ducati, Yamaha e BMW. Debuttano Binder, Morbidelli, Miller e Arenas
-https://www.corsedimoto.com/superbike/superbike-test-di-valencia-ducati-riparte-dal-flussometro-a-44-chili
+⏱️ Test Valencia, giorno 1: Lowes davanti a Miller, Morbidelli 6°
+https://sport.sky.it/motogp/2026/12/09/sbk-test-valencia-oggi-risultati-tempi
+🔢 Morbidelli torna al numero 12, quello del titolo Superstock 600 del 2013
+https://www.crash.net/wsbk/news/1112291/1/motogp-winner-franco-morbidelli-explains-race-number-change-worldsbk-debut
+👔 BMW perde il direttore tecnico Gonschor dopo 23 anni: passa a un'altra marca
+https://speedweek.com/en/a/worldsbk-wc/bmw-technical-director-gonschor-switches-brands
+🔥 Incendio Superbike Advocates: Bridewell parla di 800mila euro persi
+https://www.crash.net/wsbk/news/1112290/1/tommy-bridewell-details-eye-watering-cost-ducati-worldsbk-team-fire
+🛠️ Morbidelli debutta a Valencia con il nuovo forcellone allargato Ducati
+https://www.gpone.com/it/2026/12/09/wsbk/valencia-morbidelli-porta-al-debutto-il-nuovo-forcellone-allargato-ducati.html
 
-BSB
-✍️ Jorge Navarro nel BSB 2027 in Supersport con PTR XMT Racing e Triumph
-https://www.corsedimoto.com/in-pista/dal-mondiale-moto2ssp-al-british-superbike-jorge-navarro-pronto-a-stupire
-
-MotoAmerica
-✍️ Petrucci torna in MotoAmerica nel 2027 con il team campione Yamaha
-https://www.corsedimoto.com/in-pista/superbike-danilo-petrucci-torna-motoamerica-2027-assalto-titolo-yamaha
+FIM
+📝 MotoJunior World Championship: aperte le iscrizioni per il 2027
+https://fimmotojunior.com/news/2026/2027-applications-are-now-open
