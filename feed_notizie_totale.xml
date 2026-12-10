@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:50:56 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:55:06 +0100</lastBuildDate>
+    <item>
+      <title>Manu González: "Moving up to MotoGP doesn't look bad for us"</title>
+      <link>https://www.marca.com/motor/motogp/2026/12/10/manu-gonzalez-motogp-pinta-mal-nosotros.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/10/manu-gonzalez-motogp-pinta-mal-nosotros.html</guid>
+      <pubDate>Thu, 10 Dec 2026 06:25:38 +0100</pubDate>
+      <category>Marca</category>
+    </item>
     <item>
       <title>The tribute to Marc Márquez is postponed until the 2027 Catalan Grand Prix</title>
       <link>https://www.marca.com/motor/motogp/2026/12/09/homenaje-marc-marquez-aplaza-gran-premio-catalunya-2027.html</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-valencia-fan-erfahrungen</guid>
       <pubDate>Sat, 05 Dec 2026 11:00:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Ducati Desmosedici GP3, l'inizio di una grande storia | Ducati 100 Racing Story</title>
-      <link>https://www.motosprint.it/news/mondo-racing/2026/12/05-9357999/ducati_desmosedici_gp3_l_inizio_di_una_grande_storia_ducati_100_racing_story</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/mondo-racing/2026/12/05-9357999/ducati_desmosedici_gp3_l_inizio_di_una_grande_storia_ducati_100_racing_story</guid>
-      <pubDate>Sat, 05 Dec 2026 10:50:49 +0100</pubDate>
-      <category>Motosprint</category>
     </item>
   </channel>
 </rss>
