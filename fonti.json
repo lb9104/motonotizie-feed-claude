@@ -120,6 +120,18 @@
   "enabled": true
  },
  {
+  "sid": "gpone",
+  "name": "GpOne",
+  "type": "rss",
+  "url": "https://www.gpone.com/it/rss.xml",
+  "lang": "it",
+  "list": "white",
+  "max": 5,
+  "criteria": "",
+  "hints": "",
+  "enabled": true
+ },
+ {
   "sid": "marca",
   "name": "Marca",
   "type": "rss",
