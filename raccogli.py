@@ -28,6 +28,7 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 ROMA = ZoneInfo("Europe/Rome")
+FUORISTRADA = re.compile(r"(?i)\b(motocross|mxgp|mx2|supercross|enduro|endurocross|superenduro|hard ?enduro|trial|trials|x-?trial|dakar|rally-raid|rally raid|flat ?track|speedway|fmx|isde|mxon|off-?road|fuoristrada)\b")
 ATOM = "{http://www.w3.org/2005/Atom}"
 NEWS = "{http://www.google.com/schemas/sitemap-news/0.9}"
 SM = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
@@ -220,6 +221,8 @@ def main():
         st["ultimo_ok"] = f"{ADESSO:%d/%m %H:%M}"
         nuovi.sort(key=lambda x: x["d"] or ADESSO, reverse=True)
         diretta = f["list"] == "white" and f["lang"] in ("it", "en") and (not f.get("criteria") or r.get("auto"))
+        # regola dell'utente (10/12/2026): niente fuoristrada nel filtrato senza una valutazione -> in coda
+        fuori = [x for x in nuovi if FUORISTRADA.search(x["title"] + " " + x["link"])] if diretta else []
         straniera = f["lang"] not in ("it", "en")
         lingua = r.get("lingua") or f["lang"]
         lim = f.get("max", 5) * (1 if diretta else 2)
@@ -231,7 +234,7 @@ def main():
             voce = {"title": tr or x["title"], "link": x["link"], "pubDate": pd, "source": f["name"]}
             # blacklist senza criteri: il titolo e' gia' in it/en (o tradotto) -> subito nel totale, al task solo il filtrato
             solo_filtrato = f["list"] == "black" and not f.get("criteria") and (not straniera or tr is not None)
-            if diretta:
+            if diretta and x not in fuori:
                 dirette.append(voce)
             else:
                 coda.append({**voce, **({"originale": x["title"]} if tr else {}), "id": hashlib.sha1(norm(x["link"]).encode()).hexdigest()[:7], "sid": f["sid"],
