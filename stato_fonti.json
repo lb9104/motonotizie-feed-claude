@@ -8,7 +8,7 @@
 "youtube.com/watch?v=13T1b2ZvH-Q"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "as": {
 "visti": [
@@ -39,7 +39,7 @@
 "as.com/motor/motociclismo/el-consejo-que-marquez-necesitaba-escuchar-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "circuito-valencia": {
 "visti": [
@@ -55,7 +55,7 @@
 "circuitricardotormo.com/ca/santiago-urrutia-guanya-la-primera-carrera-del-tcr-despres-de-la-punxada-dazcona-2"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "corsedimoto": {
 "visti": [
@@ -73,10 +73,11 @@
 "corsedimoto.com/in-pista/valentino-rossi-accantona-marquez-100-km-dei-campioni-lista-partecipanti",
 "corsedimoto.com/superbike/superbike-test-valencia-tanti-giu-per-terra-baldassarri-li-lascia-indietro-i-tempi-finali",
 "corsedimoto.com/superbike/miller-dalla-motogp-alla-superbike-cosa-cambia-sulla-yamaha-r1",
-"corsedimoto.com/in-pista/fantic-saluta-la-moto2-dal-2027-spazio-a-tvs-reds-racing-ecco-spiegato-il-nuovo-team"
+"corsedimoto.com/in-pista/fantic-saluta-la-moto2-dal-2027-spazio-a-tvs-reds-racing-ecco-spiegato-il-nuovo-team",
+"corsedimoto.com/superbike/superbike-bmw-perde-direttore-tecnico-moto-2027-test-valencia"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "crash": {
 "visti": [
@@ -107,10 +108,14 @@
 "crash.net/motogp/news/1112317/1/valentino-rossi-reveals-star-studded-2026-100km-champions-entry-list",
 "crash.net/wsbk/news/1112327/1/worldsbk-valencia-test-full-day-2-results-ducati-leads-bmw",
 "crash.net/motogp/news/1111556/1/jorge-martin-will-never-think-aprilia-move-was-wrong-choice-after-2026-third",
-"crash.net/motogp/news/1112329/1/indian-manufacturer-enters-motogp-paddock-moto2-team-2027"
+"crash.net/motogp/news/1112329/1/indian-manufacturer-enters-motogp-paddock-moto2-team-2027",
+"crash.net/motogp/news/1111561/1/outgoing-ducati-motogp-winner-reflects-lovehate-relationship",
+"crash.net/wsbk/news/1112235/1/nicolo-bulega-considered-retiring-turning-career-around-worldsbk",
+"crash.net/motogp/news/1111863/1/why-one-rookies-previous-motogp-experience-was-almost-useless-valencia-test",
+"crash.net/motogp/news/1111797/1/gigi-dalligna-marc-marquez-reached-point-was-simply-unsustainable-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "diario-de-jerez": {
 "visti": [
@@ -136,7 +141,7 @@
 "diariodejerez.es/motos-jerez/peyo-competicion-firma-brillante-doblete-cronometrada-castellar_0_2008413322.html"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "dura-la-vita": {
 "visti": [
@@ -151,7 +156,7 @@
 "youtube.com/watch?v=iWUD2KJd1Ho"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "el-periodico": {
 "visti": [
@@ -206,7 +211,7 @@
 "elperiodico.com/es/deportes/20261206/raquel-jimenez-reina-ruedas-137227916"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "gazzetta": {
 "visti": [
@@ -242,10 +247,11 @@
 "gazzetta.it/Moto/moto-GP/10-12-2026/vasco-rossi-difende-valentino-e-attacca-marquez-e-agostini.shtml",
 "gazzetta.it/Formula-1/05-12-2026/valentino-e-kimi-due-fuoriclasse-che-rendono-umana-la-velocita.shtml",
 "gazzetta.it/Moto/moto-GP/10-12-2026/motogp-la-ducati-vuole-raul-fernandez-per-il-dopo-marquez.shtml",
-"gazzetta.it/Motori/06-12-2026/marquez-ritiro-motogp-intervista-fim-awards-volevo-continuare-dolore-per-vite-patto.shtml"
+"gazzetta.it/Motori/06-12-2026/marquez-ritiro-motogp-intervista-fim-awards-volevo-continuare-dolore-per-vite-patto.shtml",
+"gazzetta.it/Moto/moto-GP/10-12-2026/ducati-motogp-ha-scelto-sara-raul-fernandez-il-dopo-marquez-manca-solo-la-firma.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "marca": {
 "visti": [
@@ -307,7 +313,7 @@
 "marca.com/motor/motogp/2026/12/06/discurso-marc-marquez-puso-pie-motociclismo-bonito.html"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "moto-it-motogp": {
 "visti": [
@@ -324,7 +330,7 @@
 "moto.it/MotoGP/motogp-puig-sul-2016-si-poteva-far-meglio-ma-ci-siamo-concentrati-sulla-nuova-850.html"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "moto-it-superbike": {
 "visti": [
@@ -337,10 +343,13 @@
 "moto.it/superbike/sbk-albert-arenas-in-sbk-con-pata-go-eleven.html",
 "moto.it/superbike/sbk-mario-almondo-brembo-ecco-perche-il-sistema-carboceramico-non-aumentera-i-costi-per-i-team.html",
 "moto.it/superbike/sbk-sam-lowes-precede-miller-nella-prima-giornata-di-test-a-valencia.html",
-"moto.it/superbike/sbk-baldassarri-il-piu-veloce-nei-test-di-valencia.html"
+"moto.it/superbike/sbk-baldassarri-il-piu-veloce-nei-test-di-valencia.html",
+"moto.it/superbike/sbk-franco-morbidelli-so-di-avere-una-grande-possibilita.html",
+"moto.it/superbike/sbk-jack-miller-lambiente-della-sbk-e-fantastico.html",
+"moto.it/superbike/sbk-cresce-cina-popolarita-successi-zxmoto.html"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "motociclismo": {
 "visti": [
@@ -355,7 +364,7 @@
 "motociclismo.es/mundial-motogp/david-almansa-como-buen-guerrero_337582_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "motomatters": {
 "visti": [
@@ -369,10 +378,11 @@
 "motomatters.com/photo_page/2026/12/04/cormac_shoots_the_valencia_test_new.html",
 "motomatters.com/race_or_practice_result/2026/12/09/valencia_worldsbk_test_wednesday_times.html",
 "motomatters.com/race_or_practice_result/2026/12/10/valencia_worldsbk_test_thursday_times.html",
-"motomatters.com/news/2026/12/10/norton_owner_tvs_acquires_50_stake_in.html"
+"motomatters.com/news/2026/12/10/norton_owner_tvs_acquires_50_stake_in.html",
+"motomatters.com/news/2026/12/06/sunday_night_motogp_news_update_marc.html"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "motorsport-com": {
 "visti": [
@@ -420,10 +430,11 @@
 "it.motorsport.com/motogp/news/motogp-holgado-sorprende-nella-sua-prima-uscita-il-giorno-piu-bello-della-mia-vita/10880009",
 "it.motorsport.com/motogp/news/motogp-il-regalo-piu-bello-da-trovare-sotto-lalbero-i-biglietti-per-il-gp-ditalia-2027-al-mugello/10880689",
 "it.motorsport.com/motogp/news/100km-dei-campioni-ecco-i-46-partecipanti-in-azione-al-ranch-di-valentino-rossi/10882031",
-"it.motorsport.com/motogp/news/motogp-welcome-to-the-jungle-il-saluto-a-david-alonso-del-suo-leggendario-nuovo-capo-tecnico/10880635"
+"it.motorsport.com/motogp/news/motogp-welcome-to-the-jungle-il-saluto-a-david-alonso-del-suo-leggendario-nuovo-capo-tecnico/10880635",
+"it.motorsport.com/motogp/news/motogp-martin-bagnaia-non-immagina-il-livello-del-rivale-che-si-trovera-nel-box-aprilia/10881181"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "motorsport-magazine": {
 "visti": [
@@ -439,7 +450,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/marc-marquez-on-the-cusp-of-motogp-history"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "motorsport-total": {
 "visti": [
@@ -501,7 +512,7 @@
 "motorsport-total.com/motogp/news/razgatlioglu-arzt-gibt-update-warum-ein-comeback-2026-unmoeglich-war-26120601"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "motosan": {
 "visti": [
@@ -527,10 +538,13 @@
 "motosan.es/sbk/resultado-test-sbk-valencia-lecuona-brilla-en-casa-con-el-segundo-mejor-tiempo-de-un-test-liderado-por-baldassarri",
 "motosan.es/motogp/el-rancho-de-valentino-rossi-ya-tiene-parrilla-para-sus-100-kilometros-con-sorpresa-espanola-incluida",
 "motosan.es/motos/top-5-trail-para-viajar-en-2027-de-54-a-110-cv",
-"motosan.es/motogp/moreira-no-se-cuanto-va-a-durar-marquez-sin-la-moto-pero-ahora-le-toca-disfrutar"
+"motosan.es/motogp/moreira-no-se-cuanto-va-a-durar-marquez-sin-la-moto-pero-ahora-le-toca-disfrutar",
+"motosan.es/sbk/lecuona-tendra-que-pasar-por-quirofano-en-la-pretemporada-de-2027",
+"motosan.es/motogp/la-zarzuela-se-viste-de-gala-para-homenajear-a-marc-marquez-y-al-motociclismo-espanol",
+"motosan.es/motogp/gabarrini-pedro-acosta-me-recuerda-mucho-a-casey-stoner"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "motosprint": {
 "visti": [
@@ -572,10 +586,11 @@
 "motosprint.it/foto/mondo-racing/2026/12/10-9374635/inizia_la_100_km_dei_campioni_ecco_rossi_con_gli_altri_piloti",
 "motosprint.it/news/motomondiale/moto-gp/2026/12/10-9375170/ducati_-_fernandez_c_l_accordo_ora_la_palla_passa_a_trackhouse",
 "motosprint.it/news/sbk/superbike/2026/12/10-9375337/baldassari_chiude_l_anno_da_riferimento_e_lancia_la_sfida_voglio_avvicinarmi_agli_ufficiali",
-"motosprint.it/news/sbk/superbike/2026/12/10-9375166/lultima_pagina_del_2026_va_a_baldassarri_lui_il_pi_veloce_a_valencia"
+"motosprint.it/news/sbk/superbike/2026/12/10-9375166/lultima_pagina_del_2026_va_a_baldassarri_lui_il_pi_veloce_a_valencia",
+"motosprint.it/foto/motomondiale/moto-gp/2026/12/07-9365596/marc_marquez_e_gemma_protagonisti_dei_fim_awards_2026_a_malaga"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "mundo-deportivo": {
 "visti": [
@@ -681,15 +696,18 @@
 "mundodeportivo.com/motor/motogp/20261210/1004261518/rey-felipe-recibe-zarzuela-marc-marquez-efusivo-abrazo.html",
 "mundodeportivo.com/motor/motogp/20261210/1004261501/manu-gonzalez-posible-piloto-aprilia-trackhouse-motogp-esta-hablando-se-esta-avanzado-todavia-queda-trabajo-medio-mi-todavia-no-esta-confirmado-smd.html",
 "mundodeportivo.com/motor/motogp/20261206/1004259823/marc-marquez-humildad-mejor-manera-seguir-ganando-pedi-mi-cuerpo-me-diera-ultimo-esfuerzo-darle-descanso.html",
-"mundodeportivo.com/motor/motogp/20261206/1004259785/dani-pedrosa-todas-cicatrices-me-recordando-he-pasado-momentos-malisimos-tomo-sensaciones-emociones-me-acuerdo-cosas-bonitas-e-impresionantes-cuerpo-mente-habilidad-eliminando-malo-motogp-smd.html"
+"mundodeportivo.com/motor/motogp/20261206/1004259785/dani-pedrosa-todas-cicatrices-me-recordando-he-pasado-momentos-malisimos-tomo-sensaciones-emociones-me-acuerdo-cosas-bonitas-e-impresionantes-cuerpo-mente-habilidad-eliminando-malo-motogp-smd.html",
+"mundodeportivo.com/motor/motogp/20261207/1004260128/loris-capirossi-como-sera-motogp-partir-marc-marquez-mundo-sigue-girando-ningun-piloto-reemplazable-campeonato-no-busca-sustituto-suyo-gran-figura-aporte-tanto-hecho-smd.html"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "palco23": {
-"visti": [],
+"visti": [
+"palco23.mundodeportivo.com/competiciones/lenovo-tras-la-retirada-de-marquez-seguimos-colaborando-estrechamente-con-ducati"
+],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "racesport": {
 "visti": [
@@ -707,7 +725,7 @@
 "racesport.nl/baldassarri-sluit-worldsbk-test-valencia-als-snelste-af-oliveira-derde-op-vernieuwde-bmw"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "sky-sport-motogp": {
 "visti": [
@@ -740,10 +758,11 @@
 "sport.sky.it/motogp/2026/11/29/motogp-gp-valencia-2026-pagelle",
 "sport.sky.it/motogp/2026/12/09/sbk-test-valencia-oggi-risultati-tempi",
 "sport.sky.it/motogp/2026/12/10/100-km-campioni-2026-valentino-rossi-piloti-partecipanti",
-"sport.sky.it/motogp/2026/12/10/sbk-test-valencia-oggi-risultati-tempi"
+"sport.sky.it/motogp/2026/12/10/sbk-test-valencia-oggi-risultati-tempi",
+"sport.sky.it/motogp/2026/12/10/raul-fernandez-ducati-motogp-2027-news"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "speedweek": {
 "visti": [
@@ -774,15 +793,18 @@
 "speedweek.com/a/motogp/marc-marquez-wm-party-verschoben-sicherheitsgruende",
 "speedweek.com/a/superbike-wm/superbike-wm-test-valencia-morbidelli-bulega-ansage",
 "speedweek.com/a/superbike-wm/baldassarri-ducati-testbestzeit-selbstvertrauen",
-"speedweek.com/a/motogp/agostini-gratulierte-jorge-martin-zum-besten-motogp-ueberholmanoever-2026"
+"speedweek.com/a/motogp/agostini-gratulierte-jorge-martin-zum-besten-motogp-ueberholmanoever-2026",
+"speedweek.com/a/superbike-wm/bmw-miguel-oliveira-test-valencia-m1000rr",
+"speedweek.com/a/motogp/alberto-puig-honda-motogp-2026-850er-bike",
+"speedweek.com/a/motogp/motogp-saisonrueckblick-teil-2-marc-marquez-ist-zurueck-bezzecchi-zuckt-aus"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "the-race": {
 "visti": [
@@ -802,7 +824,7 @@
 "the-race.com/motogp/quartararos-yamaha-uncle-will-miss-him-more-than-you-may-think"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "todocircuito": {
 "visti": [
@@ -855,10 +877,11 @@
 "todocircuito.com/noticias/43717-jorge-viegas-seguira-al-frente-de-la-fim:-arrasa-en-las-elecciones-y-logra-su-tercer-mandato.html",
 "todocircuito.com/noticias/43714-motogp-saca-a-subasta-sus-tesoros:-marquez-bagnaia-y-acosta-venden-sus-objetos-mas-exclusivos.html",
 "todocircuito.com/noticias/43713-el-medico-de-marquez-explica-por-que-ha-tenido-que-retirarse:-se-ha-caido-1.000-veces-en-su-vida.html",
-"todocircuito.com/noticias/43712-bulega-se-piensa-aceptar-la-ducati-oficial:-prefiero-ser-quinto-con-vr46.html"
+"todocircuito.com/noticias/43712-bulega-se-piensa-aceptar-la-ducati-oficial:-prefiero-ser-quinto-con-vr46.html",
+"todocircuito.com/noticias/43747-marc-marquez-llega-en-moto-y-tarde-a-su-cita-con-el-rey:-le-voy-a-poner-una-multa.html"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 },
 "gpone": {
 "visti": [
@@ -928,9 +951,10 @@
 "gpone.com/it/2026/12/10/motogp/honda-riparte-dalle-moto-la-ricetta-del-nuovo-ceo-mahito-shikama-per-uscire-dalla-crisi.html",
 "gpone.com/it/2026/12/10/wsbk/tgpone-valencia-baldassarri-fa-festa-ma-lecuona-e-luomo-da-battere.html",
 "gpone.com/it/2026/12/10/motogp/giacomo-agostini-a-vasco-rossi-io-geloso-di-valentino-no-ho-vinto-piu-di-lui.html",
-"gpone.com/it/2026/12/10/motogp/gonzalez-sul-passaggio-in-motogp-ducati-scegliera-il-pilota-entro-la-prossima-settimana.html"
+"gpone.com/it/2026/12/10/motogp/gonzalez-sul-passaggio-in-motogp-ducati-scegliera-il-pilota-entro-la-prossima-settimana.html",
+"gpone.com/it/2026/12/10/motogp/la-100km-dei-campioni-la-lista-completa-dei-46-piloti-in-azione-al-ranch-di-valentino-rossi.html"
 ],
 "errori": 0,
-"ultimo_ok": "10/12 19:36"
+"ultimo_ok": "10/12 21:36"
 }
 }
