@@ -151,10 +151,23 @@ def filtra(urls):
 
 
 def sync(cartella):
-    out = []
-    for f in glob.glob(os.path.join(cartella, "**", "*.json"), recursive=True):
-        x = json.load(open(f, encoding="utf-8"))
-        x = x.get("data", x)
+    # accetta una cartella di file .json (uno per fonte) oppure il file di db_list (un oggetto JSON per riga)
+    out, docs = [], []
+    files = [cartella] if os.path.isfile(cartella) else glob.glob(os.path.join(cartella, "**", "*"), recursive=True)
+    for f in files:
+        if not os.path.isfile(f):
+            continue
+        testo = open(f, encoding="utf-8").read()
+        try:
+            docs.append(json.loads(testo))
+        except ValueError:
+            for riga in testo.splitlines():
+                try:
+                    docs.append(json.loads(riga))
+                except ValueError:
+                    pass
+    for x in docs:
+        x = x.get("data", x) if isinstance(x, dict) else x
         if isinstance(x, dict) and "url" in x and "type" in x:
             out.append({k: x.get(k, True if k == "enabled" else "") for k in CAMPI})
     if not out:
