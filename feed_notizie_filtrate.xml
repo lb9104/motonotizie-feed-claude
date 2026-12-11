@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:50:59 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:03:26 +0100</lastBuildDate>
+    <item>
+      <title>I V8 tornano in F1 dal 2030: saranno turbo da 2,1 litri e resteranno ibridi</title>
+      <link>https://www.gpone.com/it/2026/12/11/formula-1/f1-finalmente-si-torna-a-ruggire-dal-2030-ritornano-i-motori-v8.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/11/formula-1/f1-finalmente-si-torna-a-ruggire-dal-2030-ritornano-i-motori-v8.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:18:40 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
+    <item>
+      <title>Gonschor: “Lascio BMW avendo dato metà della mia vita: la nuova moto sarà più accessibile”</title>
+      <link>https://www.gpone.com/it/2026/12/11/wsbk/gonschor-lascio-bmw-avendo-dato-meta-della-mia-vita-la-nuova-moto-sara-piu-accessibile.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/11/wsbk/gonschor-lascio-bmw-avendo-dato-meta-della-mia-vita-la-nuova-moto-sara-piu-accessibile.html</guid>
+      <pubDate>Fri, 11 Dec 2026 08:06:49 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Test run for the MotoGP: FIM Intercontinental Games in Goiania in the rain</title>
       <link>https://www.speedweek.com/a/motogp/fim-intercontinental-games-goiania-motogp-probelauf-regen</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.gazzetta.it/Motori/07-12-2026/manuel-gonzalez-intervista-al-campione-moto2-futuro-in-motogp-trattative-stagione-2026.shtml</guid>
       <pubDate>Mon, 07 Dec 2026 18:10:21 +0100</pubDate>
       <category>Gazzetta</category>
-    </item>
-    <item>
-      <title>Chicho Lorenzo: “Marc Márquez had that thorn in his side that he couldn't retire without surpassing Valentino Rossi”</title>
-      <link>https://www.motosan.es/motogp/chicho-lorenzo-ve-clara-la-decision-de-marc-marquez-no-se-va-a-arrepentir-nunca/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/chicho-lorenzo-ve-clara-la-decision-de-marc-marquez-no-se-va-a-arrepentir-nunca/</guid>
-      <pubDate>Mon, 07 Dec 2026 18:00:55 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>This is what the 2027 MotoGP bikes will be like: more agile, with more overtaking and double the tyre degradation</title>
-      <link>https://www.todocircuito.com/noticias/43725-asi-seran-las-motogp-de-2027:-mas-agiles-con-mas-adelantamientos-y-una-degradacion-del-doble.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43725-asi-seran-las-motogp-de-2027:-mas-agiles-con-mas-adelantamientos-y-una-degradacion-del-doble.html</guid>
-      <pubDate>Mon, 07 Dec 2026 18:00:25 +0100</pubDate>
-      <category>Todocircuito</category>
     </item>
   </channel>
 </rss>
