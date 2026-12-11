@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:50:52 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:35:52 +0100</lastBuildDate>
+    <item>
+      <title>Aprilia all’assalto del BSB: al via con Scott Redding e Andrew Irwin nel 2027</title>
+      <link>https://www.gpone.com/it/2026/12/11/wsbk/aprilia-allassalto-del-bsb-al-via-con-scott-redding-e-andrew-irwin-nel-2027.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/11/wsbk/aprilia-allassalto-del-bsb-al-via-con-scott-redding-e-andrew-irwin-nel-2027.html</guid>
+      <pubDate>Fri, 11 Dec 2026 21:19:45 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Aprilia wants to win a championship it has never won and signs the best BSB team</title>
       <link>https://www.todocircuito.com/noticias/43758-aprilia-quiere-conquistar-un-campeonato-que-nunca-ha-ganado-y-ficha-al-mejor-equipo-del-bsb.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/superbike/superbike-2027-morbidelli-miller-test-valencia-ballo-debuttanti</guid>
       <pubDate>Wed, 09 Dec 2026 07:30:00 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Intercontinental Games: world champions, veterans and the next generation</title>
-      <link>https://www.speedweek.com/a/red-bull-rookies/fim-intercontinental-games-weltmeister-naechste-generation</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/red-bull-rookies/fim-intercontinental-games-weltmeister-naechste-generation</guid>
-      <pubDate>Wed, 09 Dec 2026 06:49:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
