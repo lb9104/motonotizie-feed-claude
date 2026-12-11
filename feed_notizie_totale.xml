@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:37:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:18:39 +0100</lastBuildDate>
+    <item>
+      <title>Un giorno da Re: Marc Marquez alla corte di Felipe di Spagna</title>
+      <link>https://www.gpone.com/it/2026/12/10/motogp/un-giorno-da-re-marc-marquez-alla-corte-di-felipe-di-spagna.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/10/motogp/un-giorno-da-re-marc-marquez-alla-corte-di-felipe-di-spagna.html</guid>
+      <pubDate>Thu, 10 Dec 2026 23:55:21 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>SBK- Franco Morbidelli: “So di avere una grande possibilità”.</title>
       <link>https://www.moto.it/superbike/sbk-franco-morbidelli-so-di-avere-una-grande-possibilita.html</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/bagnaia-bringt-frischen-wind-doch-aprilia-mahnt-zur-geduld-26120701</guid>
       <pubDate>Mon, 07 Dec 2026 13:38:15 +0100</pubDate>
       <category>Motorsport-Total Motorrad</category>
-    </item>
-    <item>
-      <title>850cc MotoGP era will bring “better fights”, “double” the pace drop</title>
-      <link>https://www.crash.net/motogp/news/1112244/1/850cc-motogp-era-will-bring-better-fights-double-pace-drop</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112244/1/850cc-motogp-era-will-bring-better-fights-double-pace-drop</guid>
-      <pubDate>Mon, 07 Dec 2026 13:25:43 +0100</pubDate>
-      <category>Crash</category>
     </item>
   </channel>
 </rss>

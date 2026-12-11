@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:37:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:18:39 +0100</lastBuildDate>
+    <item>
+      <title>Un giorno da Re: Marc Marquez alla corte di Felipe di Spagna</title>
+      <link>https://www.gpone.com/it/2026/12/10/motogp/un-giorno-da-re-marc-marquez-alla-corte-di-felipe-di-spagna.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/10/motogp/un-giorno-da-re-marc-marquez-alla-corte-di-felipe-di-spagna.html</guid>
+      <pubDate>Thu, 10 Dec 2026 23:55:21 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>La 100KM dei campioni: la lista completa dei 46 piloti in azione al ranch di Valentino Rossi</title>
       <link>https://www.gpone.com/it/2026/12/10/motogp/la-100km-dei-campioni-la-lista-completa-dei-46-piloti-in-azione-al-ranch-di-valentino-rossi.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/el-cara-a-cara-definitivo-entre-marquez-y-rossi-sus-datos-comparados-al-final-de-sus-carreras-deportivas/</guid>
       <pubDate>Mon, 07 Dec 2026 17:00:54 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Lucy Michel gets the go-ahead for World Championship season no. 3 with new team BRT MotoLife</title>
-      <link>https://www.speedweek.com/a/motorrad-frauen-wm/lucy-michel-wm-saison-3-neues-team-brt-motolife</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motorrad-frauen-wm/lucy-michel-wm-saison-3-neues-team-brt-motolife</guid>
-      <pubDate>Mon, 07 Dec 2026 16:31:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
