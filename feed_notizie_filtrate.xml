@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:56:28 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:21 +0100</lastBuildDate>
+    <item>
+      <title>Paddock Pass Podcast Episode 596: Have Ducati Found Their Marquez Replacement, And Carlos Ezpeleta Answers Your Questions</title>
+      <link>https://motomatters.com/podcast/2026/12/11/paddock_pass_podcast_episode_596_have.html</link>
+      <guid isPermaLink="true">https://motomatters.com/podcast/2026/12/11/paddock_pass_podcast_episode_596_have.html</guid>
+      <pubDate>Fri, 11 Dec 2026 17:18:38 +0100</pubDate>
+      <category>MotoMatters</category>
+    </item>
+    <item>
+      <title>MotoGP | Ducati celebra a porte chiuse i titoli dell'anno del centenario</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-ducati-celebra-a-porte-chiuse-i-titoli-dellanno-del-centenario/10882297/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-ducati-celebra-a-porte-chiuse-i-titoli-dellanno-del-centenario/10882297/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Fri, 11 Dec 2026 17:11:08 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
     <item>
       <title>Harley-Davidson: sabato 12 dicembre presso le concessionarie c'è il Festive Open House</title>
       <link>https://www.gpone.com/it/2026/12/11/moto-news/harley-davidson-sabato-12-dicembre-presso-le-concessionarie-ce-il-festive-open-house.html</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/superbike/superbike-sara-un-2027-di-rilancio-piloti-moto-e-regolamento-non-basteranno</guid>
       <pubDate>Tue, 08 Dec 2026 14:50:00 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>‘Maybe we are asking too much of the riders’ - Why MotoGP teams are getting worried</title>
-      <link>https://www.motorsportmagazine.com/articles/motorcycles/motogp/maybe-we-are-asking-too-much-of-the-riders-why-motogp-teams-are-getting-worried/</link>
-      <guid isPermaLink="true">https://www.motorsportmagazine.com/articles/motorcycles/motogp/maybe-we-are-asking-too-much-of-the-riders-why-motogp-teams-are-getting-worried/</guid>
-      <pubDate>Tue, 08 Dec 2026 14:50:00 +0100</pubDate>
-      <category>Motorsport Magazine MotoGP</category>
-    </item>
-    <item>
-      <title>WorldWCR 2027: Five new faces from Asia, Europe and the Caribbean</title>
-      <link>https://www.speedweek.com/a/motorrad-frauen-wm/worldwcr-2027-fuenf-neue-gesichter</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motorrad-frauen-wm/worldwcr-2027-fuenf-neue-gesichter</guid>
-      <pubDate>Tue, 08 Dec 2026 14:14:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
