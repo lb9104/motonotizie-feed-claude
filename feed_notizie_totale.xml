@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:18:39 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:49:39 +0100</lastBuildDate>
+    <item>
+      <title>The Jerez Circuit opens its doors to collaborate with the Three Kings 2027</title>
+      <link>https://www.diariodejerez.es/zambombas-jerez/circuito-jerez-abre-puertas-colaborar_0_2008704908.html</link>
+      <guid isPermaLink="true">https://www.diariodejerez.es/zambombas-jerez/circuito-jerez-abre-puertas-colaborar_0_2008704908.html</guid>
+      <pubDate>Fri, 11 Dec 2026 04:12:06 +0100</pubDate>
+      <category>Diario de Jerez</category>
+    </item>
     <item>
       <title>Un giorno da Re: Marc Marquez alla corte di Felipe di Spagna</title>
       <link>https://www.gpone.com/it/2026/12/10/motogp/un-giorno-da-re-marc-marquez-alla-corte-di-felipe-di-spagna.html</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43723-carlos-ezpeleta-lanza-un-aviso-a-los-equipos-de-motogp:-mas-dinero-pero-tambien-mas-obligaciones.html</guid>
       <pubDate>Mon, 07 Dec 2026 13:38:45 +0100</pubDate>
       <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>Bagnaia brings "fresh air", but Aprilia urges patience</title>
-      <link>https://www.motorsport-total.com/motogp/news/bagnaia-bringt-frischen-wind-doch-aprilia-mahnt-zur-geduld-26120701</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/bagnaia-bringt-frischen-wind-doch-aprilia-mahnt-zur-geduld-26120701</guid>
-      <pubDate>Mon, 07 Dec 2026 13:38:15 +0100</pubDate>
-      <category>Motorsport-Total Motorrad</category>
     </item>
   </channel>
 </rss>
