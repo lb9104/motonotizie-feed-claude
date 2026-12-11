@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:51:09 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:51:29 +0100</lastBuildDate>
     <item>
       <title>Norton Motorcycles: svelati dettagli tecnici, allestimenti e prezzi</title>
       <link>https://www.gpone.com/it/2026/12/11/moto-news/norton-motorcycles-svelati-dettagli-tecnici-allestimenti-e-prezzi.html</link>
@@ -42,6 +42,27 @@
       <category>Motorsport.com</category>
     </item>
     <item>
+      <title>The perfect end to the season: Fan party for Aprilia hero Marco Bezzecchi</title>
+      <link>https://www.speedweek.com/a/motogp/fan-party-marco-bezzecchi-aprilia-saisonausklang</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/fan-party-marco-bezzecchi-aprilia-saisonausklang</guid>
+      <pubDate>Fri, 11 Dec 2026 10:03:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Albert Arenas (Ducati) after his Superbike debut: "Everything happens faster!"</title>
+      <link>https://www.speedweek.com/a/superbike-wm/albert-arenas-ducati-superbike-debuet-alles-schneller</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/albert-arenas-ducati-superbike-debuet-alles-schneller</guid>
+      <pubDate>Fri, 11 Dec 2026 10:03:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Nicolò Bulega: "Valentino non ha mai smesso di scrivermi e ora torno da lui in MotoGP”</title>
+      <link>https://www.gazzetta.it/Motori/11-12-2026/nicolo-bulega-campione-superbike-ora-torno-in-motogp-dal-mio-idolo-valentino-rossi.shtml</link>
+      <guid isPermaLink="true">https://www.gazzetta.it/Motori/11-12-2026/nicolo-bulega-campione-superbike-ora-torno-in-motogp-dal-mio-idolo-valentino-rossi.shtml</guid>
+      <pubDate>Fri, 11 Dec 2026 09:37:58 +0100</pubDate>
+      <category>Gazzetta</category>
+    </item>
+    <item>
       <title>I V8 tornano in F1 dal 2030: saranno turbo da 2,1 litri e resteranno ibridi</title>
       <link>https://www.gpone.com/it/2026/12/11/formula-1/f1-finalmente-si-torna-a-ruggire-dal-2030-ritornano-i-motori-v8.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/11/formula-1/f1-finalmente-si-torna-a-ruggire-dal-2030-ritornano-i-motori-v8.html</guid>
@@ -49,11 +70,39 @@
       <category>GpOne</category>
     </item>
     <item>
+      <title>Jerez launches ticket sales for the 2027 Spanish GP, the first year without Márquez</title>
+      <link>https://www.diariodejerez.es/motos-jerez/jerez-activa-venta-entradas-gp-espana-2027-sin-marc-marquez_0_2008711201.html</link>
+      <guid isPermaLink="true">https://www.diariodejerez.es/motos-jerez/jerez-activa-venta-entradas-gp-espana-2027-sin-marc-marquez_0_2008711201.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:59 +0100</pubDate>
+      <category>Diario de Jerez</category>
+    </item>
+    <item>
+      <title>Marc Márquez warns MotoGP: "We need to look out for the riders"</title>
+      <link>https://www.motorsport-total.com/motogp/news/marc-marquez-warnt-die-motogp-muessen-auf-die-fahrer-achten-26121101</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/marc-marquez-warnt-die-motogp-muessen-auf-die-fahrer-achten-26121101</guid>
+      <pubDate>Fri, 11 Dec 2026 08:49:05 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
+    </item>
+    <item>
+      <title>Tensione Superbike, Iker Lecuona non ci sta "Alla Ducati hanno chiuso i rubinetti"</title>
+      <link>https://www.corsedimoto.com/superbike/tensione-supebrike-iker-lecuona-non-ci-sta-alla-ducati-hanno-chiuso-i-rubinetti</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/superbike/tensione-supebrike-iker-lecuona-non-ci-sta-alla-ducati-hanno-chiuso-i-rubinetti</guid>
+      <pubDate>Fri, 11 Dec 2026 08:34:00 +0100</pubDate>
+      <category>Corsedimoto</category>
+    </item>
+    <item>
       <title>Gonschor: “Lascio BMW avendo dato metà della mia vita: la nuova moto sarà più accessibile”</title>
       <link>https://www.gpone.com/it/2026/12/11/wsbk/gonschor-lascio-bmw-avendo-dato-meta-della-mia-vita-la-nuova-moto-sara-piu-accessibile.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/11/wsbk/gonschor-lascio-bmw-avendo-dato-meta-della-mia-vita-la-nuova-moto-sara-piu-accessibile.html</guid>
       <pubDate>Fri, 11 Dec 2026 08:06:49 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>“Winning the World Championship was a complete liberation”</title>
+      <link>https://as.com/motor/motociclismo/ganar-el-mundial-fue-una-liberacion-completa-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/ganar-el-mundial-fue-una-liberacion-completa-f202612-n/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:04:37 +0100</pubDate>
+      <category>AS</category>
     </item>
     <item>
       <title>Test run for the MotoGP: FIM Intercontinental Games in Goiania in the rain</title>
@@ -1356,55 +1405,6 @@
       <guid isPermaLink="true">https://www.racesport.nl/finishpraat-een-carriere-die-zoveel-meer-had-kunnen-zijn/</guid>
       <pubDate>Tue, 08 Dec 2026 07:47:28 +0100</pubDate>
       <category>Racesport</category>
-    </item>
-    <item>
-      <title>Last Superbike test of 2026: Debut for Binder, Miller and Morbidelli</title>
-      <link>https://www.speedweek.com/a/superbike-wm/letzter-superbike-test-2026-debuet-binder-miller-morbidelli</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/letzter-superbike-test-2026-debuet-binder-miller-morbidelli</guid>
-      <pubDate>Tue, 08 Dec 2026 07:16:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Jorge Martín issues a warning to Bagnaia about his new teammate: "More than you think"</title>
-      <link>https://www.todocircuito.com/noticias/43728-jorge-martin-lanza-una-advertencia-a-bagnaia-sobre-su-nuevo-companero:-mas-de-lo-que-piensa.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43728-jorge-martin-lanza-una-advertencia-a-bagnaia-sobre-su-nuevo-companero:-mas-de-lo-que-piensa.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:25:19 +0100</pubDate>
-      <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>A Ducati Panigale V4R and a truck burnt out on the way to Cheste: tragedy for a team</title>
-      <link>https://www.todocircuito.com/noticias/43727-una-ducati-panigale-v4r-y-un-camion-acaban-calcinados-camino-de-cheste:-tragedia-para-un-equipo.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43727-una-ducati-panigale-v4r-y-un-camion-acaban-calcinados-camino-de-cheste:-tragedia-para-un-equipo.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:22:44 +0100</pubDate>
-      <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>Yamaha reveals why its 2026 MotoGP bike was so slow: "We lost"</title>
-      <link>https://www.todocircuito.com/noticias/43726-yamaha-revela-por-que-su-motogp-de-2026-ha-sido-tan-lenta:-perdimos.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43726-yamaha-revela-por-que-su-motogp-de-2026-ha-sido-tan-lenta:-perdimos.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:17:04 +0100</pubDate>
-      <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>Major setback for Superbike team Advocates Racing: race trailer en route to Valencia test destroyed by fire</title>
-      <link>https://www.racesport.nl/grote-tegenslag-voor-superbike-advocates-racing-racetrailer-op-weg-naar-valencia-test-door-brand-verwoest/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/grote-tegenslag-voor-superbike-advocates-racing-racetrailer-op-weg-naar-valencia-test-door-brand-verwoest/</guid>
-      <pubDate>Mon, 07 Dec 2026 23:11:19 +0100</pubDate>
-      <category>Racesport</category>
-    </item>
-    <item>
-      <title>Inferno for Advocates Ducati: all equipment in the truck trailer burned</title>
-      <link>https://www.speedweek.com/a/superbike-wm/advocates-ducati-lkw-brand-valencia-test</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/advocates-ducati-lkw-brand-valencia-test</guid>
-      <pubDate>Mon, 07 Dec 2026 22:24:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Fonsi Nieto bids farewell to Márquez: "What this kid has made us experience is out of this world"</title>
-      <link>https://www.motosan.es/motogp/fonsi-nieto-despide-a-marquez-lo-que-nos-ha-hecho-vivir-este-chico-esta-en-otro-planeta/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/fonsi-nieto-despide-a-marquez-lo-que-nos-ha-hecho-vivir-este-chico-esta-en-otro-planeta/</guid>
-      <pubDate>Mon, 07 Dec 2026 21:00:48 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
