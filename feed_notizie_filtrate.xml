@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:15:29 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:51:18 +0100</lastBuildDate>
+    <item>
+      <title>How Trackhouse plans to develop the appeal of a MotoGP factory team for riders</title>
+      <link>https://www.speedweek.com/a/motogp/trackhouse-motogp-werksteam-reiz-fahrer</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/trackhouse-motogp-werksteam-reiz-fahrer</guid>
+      <pubDate>Sat, 12 Dec 2026 16:15:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Valentino Rossi sulle doppie qualifiche: “Più spettacolo, ma maggiori rischi per i piloti”</title>
       <link>https://www.gpone.com/it/2026/12/12/motogp/valentino-rossi-sulle-doppie-qualifiche-piu-spettacolo-ma-maggiori-rischi-per-i-piloti.html</link>
@@ -19,6 +26,13 @@
       <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-tech3-e-ancora-alla-ricerca-di-un-nuovo-title-sponsor-per-rimpiazzare-red-bull/10881740/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
       <pubDate>Sat, 12 Dec 2026 15:00:02 +0100</pubDate>
       <category>Motorsport.com</category>
+    </item>
+    <item>
+      <title>SBK, Honda e Yamaha archiviate: il vero Xavi Vierge lo vedremo sulla Ducati</title>
+      <link>https://www.corsedimoto.com/superbike/sbk-honda-e-yamaha-archiviate-il-vero-xavi-vierge-lo-vedremo-sulla-ducati</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/superbike/sbk-honda-e-yamaha-archiviate-il-vero-xavi-vierge-lo-vedremo-sulla-ducati</guid>
+      <pubDate>Sat, 12 Dec 2026 14:30:00 +0100</pubDate>
+      <category>Corsedimoto</category>
     </item>
     <item>
       <title>Valentino Rossi all'Americana con il suo Aerox 50</title>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/radio-in-motogp-rivoluzione-o-inutile-distrazione-il-dibattito-e-aperto</guid>
       <pubDate>Wed, 09 Dec 2026 18:15:00 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Lecuona at the Valencia tests: "I'm glad that Binder or Morbidelli are coming to the SBK; that makes me push myself harder"</title>
-      <link>https://www.motosan.es/sbk/lecuona-en-los-test-de-valencia-me-alegra-que-pilotos-como-binder-o-morbidelli-lleguen-a-sbk-me-obliga-a-exigirme-mas/</link>
-      <guid isPermaLink="true">https://www.motosan.es/sbk/lecuona-en-los-test-de-valencia-me-alegra-que-pilotos-como-binder-o-morbidelli-lleguen-a-sbk-me-obliga-a-exigirme-mas/</guid>
-      <pubDate>Wed, 09 Dec 2026 18:05:26 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>€5 million and Manu González: Ducati's juicy offer to lure Raúl Fernández</title>
-      <link>https://www.todocircuito.com/noticias/43738-5-millones-de-euros-y-manu-gonzalez:-la-suculenta-oferta-de-ducati-para-llevarse-a-raul-fernandez.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43738-5-millones-de-euros-y-manu-gonzalez:-la-suculenta-oferta-de-ducati-para-llevarse-a-raul-fernandez.html</guid>
-      <pubDate>Wed, 09 Dec 2026 17:41:22 +0100</pubDate>
-      <category>Todocircuito</category>
     </item>
   </channel>
 </rss>
