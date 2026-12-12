@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:51:24 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:45:35 +0100</lastBuildDate>
+    <item>
+      <title>“If Márquez hadn't made me lose, I would also have 10 titles.”</title>
+      <link>https://as.com/motor/motociclismo/si-marquez-no-me-hubiera-hecho-perder-yo-tambien-tendria-10-titulos-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/si-marquez-no-me-hubiera-hecho-perder-yo-tambien-tendria-10-titulos-f202612-n/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:26:31 +0100</pubDate>
+      <category>AS</category>
+    </item>
     <item>
       <title>MotoGP icon Rossi admits: "Stoner really finished me off!"</title>
       <link>https://www.speedweek.com/a/motogp/rossi-stoner-motogp-titel-2008-yamaha-wechsel</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/marini-quiere-empujar-a-ktm-a-la-cima-lo-ha-ganado-todo-pero-aun-le-falta-motogp/</guid>
       <pubDate>Wed, 09 Dec 2026 13:24:12 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Parla la mamma di Marc Marquez, Roser Alentà: "Con lui la vita è una lotteria, di sorpresa in sorpresa"</title>
-      <link>https://www.moto.it/MotoGP/parla-mamma-marc-marquez-roser-alenta-con-lui-vita-una-lotteria-sorpresa-in-sorpresa.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/parla-mamma-marc-marquez-roser-alenta-con-lui-vita-una-lotteria-sorpresa-in-sorpresa.html</guid>
-      <pubDate>Wed, 09 Dec 2026 13:21:00 +0100</pubDate>
-      <category>Moto.it motogp</category>
     </item>
   </channel>
 </rss>
