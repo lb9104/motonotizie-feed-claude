@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 12 Dec 2026 18:18:22 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:24:22 +0100</lastBuildDate>
+    <item>
+      <title>Steiner alla ricerca di uno sponsor per Tech3: "Dopo Red Bull staremo sulle nostre gambe"</title>
+      <link>https://www.gpone.com/it/2026/12/12/motogp/steiner-alla-ricerca-di-uno-sponsor-per-tech3-dopo-red-bull-staremo-sulle-nostre-gambe.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/12/motogp/steiner-alla-ricerca-di-uno-sponsor-per-tech3-dopo-red-bull-staremo-sulle-nostre-gambe.html</guid>
+      <pubDate>Sat, 12 Dec 2026 19:11:04 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>How Trackhouse plans to develop the appeal of a MotoGP factory team for riders</title>
       <link>https://www.speedweek.com/a/motogp/trackhouse-motogp-werksteam-reiz-fahrer</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/sterlacchini-zu-850er-motogp-bikes-ob-ich-zufrieden-bin-ist-irrelevant</guid>
       <pubDate>Wed, 09 Dec 2026 18:41:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Radio in MotoGP, rivoluzione o inutile distrazione? Il dibattito è aperto</title>
-      <link>https://www.corsedimoto.com/motogp/radio-in-motogp-rivoluzione-o-inutile-distrazione-il-dibattito-e-aperto</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/radio-in-motogp-rivoluzione-o-inutile-distrazione-il-dibattito-e-aperto</guid>
-      <pubDate>Wed, 09 Dec 2026 18:15:00 +0100</pubDate>
-      <category>Corsedimoto</category>
     </item>
   </channel>
 </rss>
