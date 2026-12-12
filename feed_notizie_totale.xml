@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:51:18 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:18:22 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP, arriva la rivoluzione degli orari: cosa cambia nel 2027. E per le concomitanze con la F1...</title>
+      <link>https://www.gazzetta.it/Moto/moto-GP/12-12-2026/motogp-modificati-gli-orari-dei-gran-premi-cosa-cambia-dalla-stagione-2027.shtml</link>
+      <guid isPermaLink="true">https://www.gazzetta.it/Moto/moto-GP/12-12-2026/motogp-modificati-gli-orari-dei-gran-premi-cosa-cambia-dalla-stagione-2027.shtml</guid>
+      <pubDate>Sat, 12 Dec 2026 17:38:30 +0100</pubDate>
+      <category>Gazzetta</category>
+    </item>
     <item>
       <title>100 km dei Campioni: Marini on pole, home rider Rossi starts from 7th place</title>
       <link>https://www.speedweek.com/a/motogp/100-km-dei-campioni-marini-pole-rossi-platz-7</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/09/valentino-rossi-hombre-sufre-veo-canibal-exaltaba-multitudes-loco.html</guid>
       <pubDate>Wed, 09 Dec 2026 19:12:54 +0100</pubDate>
       <category>Marca</category>
-    </item>
-    <item>
-      <title>Marc Truyols sneaks into the top five at EnduRoc with QJ MOTOR</title>
-      <link>https://www.motosan.es/motos/marc-truyols-se-cuela-entre-los-cinco-mejores-del-enduroc-con-qj-motor/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motos/marc-truyols-se-cuela-entre-los-cinco-mejores-del-enduroc-con-qj-motor/</guid>
-      <pubDate>Wed, 09 Dec 2026 19:00:55 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
