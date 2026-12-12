@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:51:06 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:34:17 +0100</lastBuildDate>
+    <item>
+      <title>Foti: "Morbidelli ci ha sorpreso: se ritrova sorriso e fiducia può fare grandi cose"</title>
+      <link>https://www.gpone.com/it/2026/12/12/wsbk/foti-morbidelli-ci-ha-sorpreso-se-ritrova-sorriso-e-fiducia-puo-fare-grandi-cose.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/12/wsbk/foti-morbidelli-ci-ha-sorpreso-se-ritrova-sorriso-e-fiducia-puo-fare-grandi-cose.html</guid>
+      <pubDate>Sat, 12 Dec 2026 10:30:44 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Noah Dettwiler: An emotional reunion with KTM Ajo ace Jose Antonio Rueda</title>
       <link>https://www.speedweek.com/a/moto2/noah-dettwiler-emotionales-wiedersehen-mit-ktm-ajo-ass-jose-antonio-rueda</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/moto2/la-oportunidad-indirecta-de-marquez-a-manu-gonzalez-estamos-cerca-de-conseguir-una-plaza/</guid>
       <pubDate>Wed, 09 Dec 2026 11:00:24 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>MotoGP winner Franco Morbidelli explains race number change for WorldSBK debut</title>
-      <link>https://www.crash.net/wsbk/news/1112291/1/motogp-winner-franco-morbidelli-explains-race-number-change-worldsbk-debut</link>
-      <guid isPermaLink="true">https://www.crash.net/wsbk/news/1112291/1/motogp-winner-franco-morbidelli-explains-race-number-change-worldsbk-debut</guid>
-      <pubDate>Wed, 09 Dec 2026 10:33:03 +0100</pubDate>
-      <category>Crash</category>
     </item>
   </channel>
 </rss>
