@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:51:06 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:15:29 +0100</lastBuildDate>
+    <item>
+      <title>Valentino Rossi sulle doppie qualifiche: “Più spettacolo, ma maggiori rischi per i piloti”</title>
+      <link>https://www.gpone.com/it/2026/12/12/motogp/valentino-rossi-sulle-doppie-qualifiche-piu-spettacolo-ma-maggiori-rischi-per-i-piloti.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/12/motogp/valentino-rossi-sulle-doppie-qualifiche-piu-spettacolo-ma-maggiori-rischi-per-i-piloti.html</guid>
+      <pubDate>Sat, 12 Dec 2026 15:53:20 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
+    <item>
+      <title>MotoGP | Tech3 è ancora alla ricerca di un nuovo title sponsor per rimpiazzare Red Bull</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-tech3-e-ancora-alla-ricerca-di-un-nuovo-title-sponsor-per-rimpiazzare-red-bull/10881740/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-tech3-e-ancora-alla-ricerca-di-un-nuovo-title-sponsor-per-rimpiazzare-red-bull/10881740/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Sat, 12 Dec 2026 15:00:02 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
     <item>
       <title>Valentino Rossi all'Americana con il suo Aerox 50</title>
       <link>https://www.motosprint.it/foto/motomondiale/moto-gp/2026/12/12-9377939/valentino_rossi_all_americana_con_il_suo_aerox_50</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43738-5-millones-de-euros-y-manu-gonzalez:-la-suculenta-oferta-de-ducati-para-llevarse-a-raul-fernandez.html</guid>
       <pubDate>Wed, 09 Dec 2026 17:41:22 +0100</pubDate>
       <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>Superbike Test Valencia, classifica giorno 1: Miller brilla subito, Morbidelli vicino a Lecuona</title>
-      <link>https://www.corsedimoto.com/superbike/superbike-test-valencia-classifica-tempi-giorno1-miller-morbidelli-lecuona</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/superbike/superbike-test-valencia-classifica-tempi-giorno1-miller-morbidelli-lecuona</guid>
-      <pubDate>Wed, 09 Dec 2026 17:08:00 +0100</pubDate>
-      <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Bulega e il dopo Marquez in Ducati: "Non so". E sul 2027: "Bezzecchi favorito, Acosta un fenomeno"</title>
-      <link>https://www.gazzetta.it/Moto/moto-GP/09-12-2026/motogp-bulega-intervista-io-dopo-marquez-non-so-nel-2027-bezzecchi-favorito.shtml</link>
-      <guid isPermaLink="true">https://www.gazzetta.it/Moto/moto-GP/09-12-2026/motogp-bulega-intervista-io-dopo-marquez-non-so-nel-2027-bezzecchi-favorito.shtml</guid>
-      <pubDate>Wed, 09 Dec 2026 16:35:29 +0100</pubDate>
-      <category>Gazzetta</category>
     </item>
   </channel>
 </rss>
