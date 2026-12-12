@@ -5,13 +5,34 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:51:42 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:17:21 +0100</lastBuildDate>
     <item>
       <title>All systems go at Goiânia for second FIM Intercontinental Games</title>
       <link>https://www.fim-moto.com/en/news/news-detail/article/all-systems-go-at-goiania-for-second-fim-intercontinental-games</link>
       <guid isPermaLink="true">https://www.fim-moto.com/en/news/news-detail/article/all-systems-go-at-goiania-for-second-fim-intercontinental-games</guid>
       <pubDate>Sat, 12 Dec 2026 11:51:42 +0100</pubDate>
       <category>FIM</category>
+    </item>
+    <item>
+      <title>Romagnoli: “Con Martin studiavamo come battere Bagnaia, ora lo aiuterò a vincere”</title>
+      <link>https://www.gpone.com/it/2026/12/12/motogp/romagnoli-con-martin-studiavamo-come-battere-bagnaia-ora-lo-aiutero-a-vincere.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/12/motogp/romagnoli-con-martin-studiavamo-come-battere-bagnaia-ora-lo-aiutero-a-vincere.html</guid>
+      <pubDate>Sat, 12 Dec 2026 11:50:06 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
+    <item>
+      <title>Meregalli spiega le difficoltà di Yamaha nel 2026: "Abbiamo perso tutti i dati"</title>
+      <link>https://www.gpone.com/it/2026/12/12/motogp/meregalli-spiega-le-difficolta-di-yamaha-nel-2026-abbiamo-perso-tutti-i-dati.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/12/motogp/meregalli-spiega-le-difficolta-di-yamaha-nel-2026-abbiamo-perso-tutti-i-dati.html</guid>
+      <pubDate>Sat, 12 Dec 2026 11:06:43 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
+    <item>
+      <title>MotoGP | Le Mans avvia i lavori per il nuovo asfalto del Circuito Bugatti</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-le-mans-avvia-i-lavori-per-il-nuovo-asfalto-del-circuito-bugatti/10879286/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-le-mans-avvia-i-lavori-per-il-nuovo-asfalto-del-circuito-bugatti/10879286/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Sat, 12 Dec 2026 11:00:05 +0100</pubDate>
+      <category>Motorsport.com</category>
     </item>
     <item>
       <title>Stefan Bradl: Riding the MotoGP Honda through Silverstone's winter night</title>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.racesport.nl/vijf-punten-verschil-benat-fernandez-kroont-zich-na-zinderende-ontknoping-tot-rookies-cup-kampioen/</guid>
       <pubDate>Wed, 09 Dec 2026 12:51:13 +0100</pubDate>
       <category>Racesport</category>
-    </item>
-    <item>
-      <title>MotoGP, Jorge Martin avverte Pecco Bagnaia: occhio a Bezzecchi, "È più forte di quanto si aspetti"</title>
-      <link>https://www.moto.it/MotoGP/motogp-jorge-martin-avverte-pecco-bagnaia-occhio-a-bezzecchi-e-piu-forte-di-quanto-si-aspetti.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/motogp-jorge-martin-avverte-pecco-bagnaia-occhio-a-bezzecchi-e-piu-forte-di-quanto-si-aspetti.html</guid>
-      <pubDate>Wed, 09 Dec 2026 12:42:31 +0100</pubDate>
-      <category>Moto.it motogp</category>
-    </item>
-    <item>
-      <title>First look: Jack Miller, Brad Binder, Franco Morbidelli make WorldSBK debuts in Valencia</title>
-      <link>https://www.crash.net/wsbk/news/1112295/1/first-look-jack-miller-brad-binder-franco-morbidelli-make-worldsbk-debuts</link>
-      <guid isPermaLink="true">https://www.crash.net/wsbk/news/1112295/1/first-look-jack-miller-brad-binder-franco-morbidelli-make-worldsbk-debuts</guid>
-      <pubDate>Wed, 09 Dec 2026 12:29:50 +0100</pubDate>
-      <category>Crash</category>
-    </item>
-    <item>
-      <title>FIM MotoJunior World Championship: 2027 applications are now open</title>
-      <link>https://fimmotojunior.com/news/2026/2027-applications-are-now-open</link>
-      <guid isPermaLink="true">https://fimmotojunior.com/news/2026/2027-applications-are-now-open</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
-      <category>MotoJunior</category>
     </item>
   </channel>
 </rss>
