@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 12 Dec 2026 22:17:55 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:51:18 +0100</lastBuildDate>
+    <item>
+      <title>Augusto Fernández and Filippo Farioli win the 2026 edition of the 100 km dei Campioni, podium for Barry Baltus</title>
+      <link>https://www.racesport.nl/augusto-fernandez-en-filippo-farioli-winnen-2026-editie-100-km-dei-campioni-podium-voor-barry-baltus/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/augusto-fernandez-en-filippo-farioli-winnen-2026-editie-100-km-dei-campioni-podium-voor-barry-baltus/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:06:11 +0100</pubDate>
+      <category>Racesport</category>
+    </item>
+    <item>
+      <title>Bezzecchi denies Aprilia was hiding in Valencia and points to Honda: "I was sure Quartararo would be very motivated"</title>
+      <link>https://www.motosan.es/motogp/bezzecchi-niega-que-aprilia-se-escondiera-en-valencia-y-senala-a-honda-estaba-seguro-de-que-quartararo-estaria-muy-motivado/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/bezzecchi-niega-que-aprilia-se-escondiera-en-valencia-y-senala-a-honda-estaba-seguro-de-que-quartararo-estaria-muy-motivado/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:00:00 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
+    <item>
+      <title>Le 5 volte in cui potevamo capire che Marc Marquez si sarebbe ritirato</title>
+      <link>https://www.moto.it/MotoGP/le-5-volte-in-cui-potevamo-capire-che-marc-marquez-si-sarebbe-ritirato.html</link>
+      <guid isPermaLink="true">https://www.moto.it/MotoGP/le-5-volte-in-cui-potevamo-capire-che-marc-marquez-si-sarebbe-ritirato.html</guid>
+      <pubDate>Sat, 12 Dec 2026 20:45:47 +0100</pubDate>
+      <category>Moto.it motogp</category>
+    </item>
     <item>
       <title>Augusto Fernandez vince la 100 Km dei Campioni, Valentino fuori dalla Top 10</title>
       <link>https://www.gpone.com/it/2026/12/12/motogp/augusto-fernandez-vince-la-100-km-dei-campioni-valentino-fuori-dalla-top-10.html</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/sbk/morbidelli-alucina-con-la-ducati-de-superbikes-es-una-bestia-no-esta-tan-lejos-de-una-motogp/</guid>
       <pubDate>Wed, 09 Dec 2026 21:00:17 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Valencia WorldSBK Test Wednesday Times: Lowes Fastest As Michelin Era Gets Underway</title>
-      <link>https://motomatters.com/race_or_practice_result/2026/12/09/valencia_worldsbk_test_wednesday_times.html</link>
-      <guid isPermaLink="true">https://motomatters.com/race_or_practice_result/2026/12/09/valencia_worldsbk_test_wednesday_times.html</guid>
-      <pubDate>Wed, 09 Dec 2026 20:27:44 +0100</pubDate>
-      <category>MotoMatters</category>
-    </item>
-    <item>
-      <title>Test Sbk: sfreccia Lowes. 2° Miller, 6° Morbidelli</title>
-      <link>https://sport.sky.it/motogp/2026/12/09/sbk-test-valencia-oggi-risultati-tempi</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/09/sbk-test-valencia-oggi-risultati-tempi</guid>
-      <pubDate>Wed, 09 Dec 2026 20:14:00 +0100</pubDate>
-      <category>Sky Sport MotoGP</category>
-    </item>
-    <item>
-      <title>Miguel Oliveira hesitant: are his problems with the new BMW solved?</title>
-      <link>https://www.speedweek.com/a/superbike-wm/miguel-oliveira-bmw-m1000rr-probleme-geloest</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/miguel-oliveira-bmw-m1000rr-probleme-geloest</guid>
-      <pubDate>Wed, 09 Dec 2026 20:14:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
