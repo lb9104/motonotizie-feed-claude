@@ -5,13 +5,27 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:19:33 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:51:22 +0100</lastBuildDate>
+    <item>
+      <title>Has Ducati's dominance been broken? Miguel Oliveira's assessment</title>
+      <link>https://www.speedweek.com/a/superbike-wm/ducati-dominanz-superbike-oliveira-einschaetzung</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/ducati-dominanz-superbike-oliveira-einschaetzung</guid>
+      <pubDate>Sun, 13 Dec 2026 18:19:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Dani Pedrosa e la paura di Marc Marquez: “Non tutto si può riparare”</title>
       <link>https://www.gpone.com/it/2026/12/13/motogp/dani-pedrosa-e-la-paura-di-marc-marquez-non-tutto-si-puo-riparare.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/13/motogp/dani-pedrosa-e-la-paura-di-marc-marquez-non-tutto-si-puo-riparare.html</guid>
       <pubDate>Sun, 13 Dec 2026 17:44:00 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>Johann Zarco, primo OK alla Honda 850: cosa cambia con Pirelli e senza dispositivi</title>
+      <link>https://www.corsedimoto.com/motogp/johann-zarco-primo-ok-alla-honda-850-cosa-cambia-con-pirelli-e-senza-dispositivi</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/johann-zarco-primo-ok-alla-honda-850-cosa-cambia-con-pirelli-e-senza-dispositivi</guid>
+      <pubDate>Sun, 13 Dec 2026 17:38:00 +0100</pubDate>
+      <category>Corsedimoto</category>
     </item>
     <item>
       <title>MotoGP | Di Giannantonio: "Il primo approccio con la KTM è stato positivo"</title>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/10/wsbk/miller-la-yamaha-e-come-un-puzzle-presto-dovremo-prendere-decisioni-delicate.html</guid>
       <pubDate>Thu, 10 Dec 2026 14:52:43 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>Ducati seems to have made its choice: Raúl Fernández to succeed Márquez, González to Trackhouse</title>
-      <link>https://www.racesport.nl/ducati-lijkt-keuze-te-hebben-gemaakt-raul-fernandez-opvolger-marquez-gonzalez-naar-trackhouse/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/ducati-lijkt-keuze-te-hebben-gemaakt-raul-fernandez-opvolger-marquez-gonzalez-naar-trackhouse/</guid>
-      <pubDate>Thu, 10 Dec 2026 14:37:43 +0100</pubDate>
-      <category>Racesport</category>
-    </item>
-    <item>
-      <title>Valentino Rossi reveals star-studded 2026 100km of Champions entry list</title>
-      <link>https://www.crash.net/motogp/news/1112317/1/valentino-rossi-reveals-star-studded-2026-100km-champions-entry-list</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112317/1/valentino-rossi-reveals-star-studded-2026-100km-champions-entry-list</guid>
-      <pubDate>Thu, 10 Dec 2026 14:16:36 +0100</pubDate>
-      <category>Crash</category>
     </item>
   </channel>
 </rss>
