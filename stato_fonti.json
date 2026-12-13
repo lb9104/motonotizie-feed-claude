@@ -8,7 +8,7 @@
 "youtube.com/watch?v=13T1b2ZvH-Q"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11",
+"ultimo_ok": "13/12 14:47",
 "ultimo_errore": "13/12 08:11 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
@@ -52,10 +52,11 @@
 "as.com/motor/motociclismo/si-marquez-no-me-hubiera-hecho-perder-yo-tambien-tendria-10-titulos-f202612-n",
 "as.com/motor/justicia-divina-con-manugasss-f202612-n",
 "as.com/motor/marquez-celebra-en-cervera-f202612-n",
-"as.com/motor/motociclismo/rossi-se-queda-sin-top-10-en-su-carrera-f202612-n"
+"as.com/motor/motociclismo/rossi-se-queda-sin-top-10-en-su-carrera-f202612-n",
+"as.com/motor/motociclismo/el-mas-dificil-todavia-para-martin-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "circuito-valencia": {
 "visti": [
@@ -71,7 +72,7 @@
 "circuitricardotormo.com/ca/santiago-urrutia-guanya-la-primera-carrera-del-tcr-despres-de-la-punxada-dazcona-2"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "corsedimoto": {
 "visti": [
@@ -113,7 +114,7 @@
 "corsedimoto.com/motogp/motogp-aprilia-non-nascosta-valencia-bezzecchi-svela-strategia-test"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "crash": {
 "visti": [
@@ -168,7 +169,7 @@
 "crash.net/motogp/news/1112369/1/marco-bezzecchi-expected-very-strong-fabio-quartararo-confirms-aprilias-tyre"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "diario-de-jerez": {
 "visti": [
@@ -197,7 +198,7 @@
 "diariodejerez.es/motos-jerez/circuito-cierra-temporada-eventos-2026-trofeo-aniversario-jornada-puertas-abiertas_0_2008718824.html"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "dura-la-vita": {
 "visti": [
@@ -212,7 +213,7 @@
 "youtube.com/watch?v=iWUD2KJd1Ho"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11",
+"ultimo_ok": "13/12 14:47",
 "ultimo_errore": "13/12 08:11 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
@@ -270,7 +271,7 @@
 "elperiodico.com/es/deportes/20261209/pernat-mentor-rossi-vale-encontrase-137298259"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "gazzetta": {
 "visti": [
@@ -317,7 +318,7 @@
 "gazzetta.it/Moto/moto-GP/12-12-2026/motogp-modificati-gli-orari-dei-gran-premi-cosa-cambia-dalla-stagione-2027.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "marca": {
 "visti": [
@@ -382,10 +383,11 @@
 "marca.com/motor/motogp/2026/12/11/revolucion-motogp-cambio-horarios-carreras-2027.html",
 "marca.com/motor/motogp/2026/12/08/agostini-responde-valentino-rossi-apoyo-pilotos.html",
 "marca.com/motor/motogp/2026/12/09/bulega-favorito-favorito-bezzecchi.html",
-"marca.com/motor/motogp/2026/12/13/rossi-marini-augusto-fernandez-gana-100-km-campeones.html"
+"marca.com/motor/motogp/2026/12/13/rossi-marini-augusto-fernandez-gana-100-km-campeones.html",
+"marca.com/motor/motogp/2026/12/13/marc-marquez-celebra-titulo-cervera-ducati-cabra.html"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "moto-it-motogp": {
 "visti": [
@@ -411,7 +413,7 @@
 "moto.it/MotoGP/perche-valentino-rossi-ha-perdonato-la-pericolosa-gomitata-di-max-biaggi-ma-non-riesce-a-superare-il-2015.html"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "moto-it-superbike": {
 "visti": [
@@ -432,7 +434,7 @@
 "moto.it/superbike/sbk-diramate-le-entry-list-dei-mondiali-delle-derivate.html"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "motociclismo": {
 "visti": [
@@ -452,7 +454,7 @@
 "motociclismo.es/mundial-motogp/pedro-acosta-presas-mas-grandes_337451_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "motomatters": {
 "visti": [
@@ -474,7 +476,7 @@
 "motomatters.com/predictioncontest/2024/motomutterers_2026_season_ending_wrapup"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "motorsport-com": {
 "visti": [
@@ -545,7 +547,7 @@
 "it.motorsport.com/motogp/news/motogp-la-regola-della-pressione-minima-resta-ma-le-pirelli-garantiscono-una-finestra-piu-ampia/10880226"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "motorsport-magazine": {
 "visti": [
@@ -562,7 +564,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/maybe-we-are-asking-too-much-of-the-riders-why-motogp-teams-are-getting-worried"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "motorsport-total": {
 "visti": [
@@ -631,10 +633,12 @@
 "motorsport-total.com/motogp/news/keine-pause-fuer-marc-marquez-diese-feiern-stehen-jetzt-noch-an-26120901",
 "motorsport-total.com/motogp/news/melandri-rossi-kein-kannibale-mehr-sondern-ein-mann-der-leidet-26121201",
 "motorsport-total.com/motogp/news/motogp-zuschauerzahlen-2026-rueckgang-in-oesterreich-ungarn-tschechien-26121202",
-"motorsport-total.com/motogp/news/guidotti-im-interview-ueber-trackhouse-erfolge-das-ist-erst-der-anfang-26121301"
+"motorsport-total.com/motogp/news/guidotti-im-interview-ueber-trackhouse-erfolge-das-ist-erst-der-anfang-26121301",
+"motorsport-total.com/motogp/news/warum-ducati-marc-marquez-ausgerechnet-eine-ziege-schenkt-26121303",
+"motorsport-total.com/motogp/news/motogp-analyse-wie-viel-den-850er-motorraedern-noch-zu-den-1000ern-fehlt-26121302"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "motosan": {
 "visti": [
@@ -692,10 +696,12 @@
 "motosan.es/motogp/remontada-historica-en-el-rancho-de-rossi-fernandez-y-farioli-baten-a-marini-y-di-giannantonio",
 "motosan.es/motogp/bezzecchi-niega-que-aprilia-se-escondiera-en-valencia-y-senala-a-honda-estaba-seguro-de-que-quartararo-estaria-muy-motivado",
 "motosan.es/sbk/jorge-navarro-deja-el-mundial-y-se-va-al-espectacular-british-sbk",
-"motosan.es/motogp/zarco-con-la-marcha-de-marc-marquez-de-la-categoria-queda-una-plaza-mas-en-el-podio"
+"motosan.es/motogp/zarco-con-la-marcha-de-marc-marquez-de-la-categoria-queda-una-plaza-mas-en-el-podio",
+"motosan.es/sbk/oliveira-espero-que-el-campeonato-este-mas-equilibrado-en-2027",
+"motosan.es/motogp/el-jefe-de-equipo-de-aprilia-a-martin-no-tienes-que-decirle-que-vaya-a-fondo-sino-todo-lo-contrario"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "motosprint": {
 "visti": [
@@ -755,7 +761,7 @@
 "motosprint.it/news/pista/campionati-esteri/2026/12/12-9378126/redding_e_aprilia_ri_uniscono_le_forze_scott_allassalto_del_bsb_con_la_rsv4"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "mundo-deportivo": {
 "visti": [
@@ -869,14 +875,14 @@
 "mundodeportivo.com/motor/motogp/20261209/1004260840/carlos-j-garcia-fisioterapeuta-personal-marc-marquez-clave-empezar-entender-podia-pasando-fecha-casa-encontraba-podia-entrenar-normalidad-cambio-subia-moto-repente-perdia-control-motogp-smd.html"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "palco23": {
 "visti": [
 "palco23.mundodeportivo.com/competiciones/lenovo-tras-la-retirada-de-marquez-seguimos-colaborando-estrechamente-con-ducati"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "racesport": {
 "visti": [
@@ -900,10 +906,11 @@
 "racesport.nl/demopro-ondersteunt-yamaha-cup-deelnemers-met-speciale-maatwerk-motorkledingactie",
 "racesport.nl/digitaal-entertainment-buiten-de-baan-hoe-motorsportfans-de-tijd-tussen-races-doorkomen",
 "racesport.nl/marc-marquez-op-de-motor-naar-koninklijk-paleis-voor-ontvangst-door-koning-felipe",
-"racesport.nl/augusto-fernandez-en-filippo-farioli-winnen-2026-editie-100-km-dei-campioni-podium-voor-barry-baltus"
+"racesport.nl/augusto-fernandez-en-filippo-farioli-winnen-2026-editie-100-km-dei-campioni-podium-voor-barry-baltus",
+"racesport.nl/2026-seizoen-in-cijfers-podiumplaatsen-en-overwinningen-breed-verdeeld"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11",
+"ultimo_ok": "13/12 14:47",
 "ultimo_errore": "13/12 11:40 ParseError: mismatched tag: line 93, column 2"
 },
 "sky-sport-motogp": {
@@ -944,10 +951,11 @@
 "sport.sky.it/motogp/2026/12/11/100-km-campioni-2026-valentino-rossi-qualifiche-risultati-oggi",
 "sport.sky.it/motogp/2026/12/11/valentino-rossi-intervista-100-km-campioni-2026-video",
 "sport.sky.it/motogp/2026/12/12/bezzecchi-aprilia-motogp-2027-intervista-video",
-"sport.sky.it/motogp/2026/12/12/100-km-campioni-2026-valentino-rossi-gara-risultato-oggi"
+"sport.sky.it/motogp/2026/12/12/100-km-campioni-2026-valentino-rossi-gara-risultato-oggi",
+"sport.sky.it/motogp/2026/12/13/marquez-ducati-festa-cervera-oggi"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "speedweek": {
 "visti": [
@@ -1014,15 +1022,16 @@
 "speedweek.com/a/superbike-wm/xavi-vierge-ducati-barni-racing-superbike-wm-2027",
 "speedweek.com/a/motogp/aprilia-staerkt-bagnaia-den-ruecken",
 "speedweek.com/a/motogp/motogp-2027-brembo-grosse-bremsscheiben",
-"speedweek.com/a/superbike-wm/franco-morbidelli-ducati-aruba-superbike-comeback"
+"speedweek.com/a/superbike-wm/franco-morbidelli-ducati-aruba-superbike-comeback",
+"speedweek.com/a/moto2/intact-gp-rockt-memmingen-moto2-weltmeisterfeier-mit-manuel-gonzalez"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "the-race": {
 "visti": [
@@ -1045,7 +1054,7 @@
 "the-race.com/motogp/why-motogp-most-definitely-wants-an-f1-like-cost-cap"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "todocircuito": {
 "visti": [
@@ -1126,10 +1135,14 @@
 "todocircuito.com/noticias/43763-valentino-rossi-elige-a-sus-favoritos-para-ganar-motogp-en-2027-y-hay-tres-espanoles.html",
 "todocircuito.com/noticias/43762-morbidelli-prueba-la-ducati-de-superbike-y-celebra-algo-que-sus-excompaneros-de-motogp-han-perdido.html",
 "todocircuito.com/noticias/43761-un-pegasus-le-grabo-volviendo-de-motogp-y-al-llegar-a-casa-denuncio-el-robo-de-su-matricula.html",
-"todocircuito.com/noticias/43765-augusto-fernandez-da-la-sorpresa-en-casa-de-valentino-rossi-tras-remontar-11-posiciones.html"
+"todocircuito.com/noticias/43765-augusto-fernandez-da-la-sorpresa-en-casa-de-valentino-rossi-tras-remontar-11-posiciones.html",
+"todocircuito.com/noticias/43769-joan-mir-vuelve-a-ser-padre.html",
+"todocircuito.com/noticias/43768-la-broma-del-goat-se-le-va-de-las-manos-a-marc-marquez:-sus-amigos-le-han-regalado-una-cabra.html",
+"todocircuito.com/noticias/43767-honda-ha-terminado-penultima-en-motogp-pero-alberto-puig-asegura-que-tenia-mejor-moto-que-en-2025.html",
+"todocircuito.com/noticias/43766-china-le-quita-a-yamaha-otro-de-sus-equipos-historicos-en-el-mundial-de-supersport.html"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 },
 "gpone": {
 "visti": [
@@ -1227,6 +1240,6 @@
 "gpone.com/it/2026/12/13/wsbk/lecuona-miller-la-realta-e-che-guida-una-yamaha-e-non-e-pronta-per-vincere.html"
 ],
 "errori": 0,
-"ultimo_ok": "13/12 13:11"
+"ultimo_ok": "13/12 14:47"
 }
 }
