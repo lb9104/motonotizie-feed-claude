@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:51:07 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:09:13 +0100</lastBuildDate>
+    <item>
+      <title>Claudio Domenicali su Marquez “qualche anno la moto aiuta il pilota, in altri il pilota aiuta la moto”</title>
+      <link>https://www.gpone.com/it/2026/12/13/motogp/claudio-domenicali-su-marquez-qualche-anno-la-moto-aiuta-il-pilota-in-altri-il-pilota-aiuta-la-moto.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/13/motogp/claudio-domenicali-su-marquez-qualche-anno-la-moto-aiuta-il-pilota-in-altri-il-pilota-aiuta-la-moto.html</guid>
+      <pubDate>Sun, 13 Dec 2026 10:06:10 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
+    <item>
+      <title>Augusto Fernández e Filippo Farioli vincono la 100 km dei Campioni al Ranch di Valentino Rossi, che è 11°</title>
+      <link>https://it.motorsport.com/motogp/news/augusto-fernandez-e-filippo-farioli-vincono-la-100km-dei-campioni-al-ranch-di-valentino-rossi-che-e/10882539/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/augusto-fernandez-e-filippo-farioli-vincono-la-100km-dei-campioni-al-ranch-di-valentino-rossi-che-e/10882539/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Sun, 13 Dec 2026 09:01:58 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
     <item>
       <title>FIM Latin America takes early lead at 2026 Goiás FIM Intercontinental Games</title>
       <link>https://www.fim-moto.com/en/news/news-detail/article/fim-latin-america-takes-early-lead-at-2026-goias-fim-intercontinental-games</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/bmw-technikchef-gonschor-wechselt-marke</guid>
       <pubDate>Wed, 09 Dec 2026 22:18:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Celebrated and cursed: The tragic MotoGP career of Maverick Viñales</title>
-      <link>https://www.speedweek.com/a/motogp/gefeiert-und-verflucht-die-tragische-motogp-karriere-des-maverick-vinales</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/gefeiert-und-verflucht-die-tragische-motogp-karriere-des-maverick-vinales</guid>
-      <pubDate>Wed, 09 Dec 2026 22:18:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Column | The journalist as a scapegoat when people don't like the news</title>
-      <link>https://www.racesport.nl/column-de-journalist-als-zondebok-wanneer-het-nieuws-niet-bevalt/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/column-de-journalist-als-zondebok-wanneer-het-nieuws-niet-bevalt/</guid>
-      <pubDate>Wed, 09 Dec 2026 22:04:07 +0100</pubDate>
-      <category>Racesport</category>
     </item>
   </channel>
 </rss>
