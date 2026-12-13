@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:51:18 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:51:07 +0100</lastBuildDate>
+    <item>
+      <title>FIM Latin America takes early lead at 2026 Goiás FIM Intercontinental Games</title>
+      <link>https://www.fim-moto.com/en/news/news-detail/article/fim-latin-america-takes-early-lead-at-2026-goias-fim-intercontinental-games</link>
+      <guid isPermaLink="true">https://www.fim-moto.com/en/news/news-detail/article/fim-latin-america-takes-early-lead-at-2026-goias-fim-intercontinental-games</guid>
+      <pubDate>Sun, 13 Dec 2026 08:51:07 +0100</pubDate>
+      <category>FIM</category>
+    </item>
+    <item>
+      <title>Xavi Vierge (Ducati) before his best season? "I'm very confident"</title>
+      <link>https://www.speedweek.com/a/superbike-wm/xavi-vierge-ducati-barni-racing-superbike-wm-2027</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/xavi-vierge-ducati-barni-racing-superbike-wm-2027</guid>
+      <pubDate>Sun, 13 Dec 2026 08:11:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Augusto Fernández and Filippo Farioli win the 2026 edition of the 100 km dei Campioni, podium for Barry Baltus</title>
       <link>https://www.racesport.nl/augusto-fernandez-en-filippo-farioli-winnen-2026-editie-100-km-dei-campioni-podium-voor-barry-baltus/</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.racesport.nl/column-de-journalist-als-zondebok-wanneer-het-nieuws-niet-bevalt/</guid>
       <pubDate>Wed, 09 Dec 2026 22:04:07 +0100</pubDate>
       <category>Racesport</category>
-    </item>
-    <item>
-      <title>MotoGP, ESCLUSIVO - Sandro Donato Grosso svela i segreti di Sky: il mercato, come si lavora con Marquez e con Valentino Rossi [VIDEO]</title>
-      <link>https://www.moto.it/MotoGP/motogp-esclusivo-sandro-donato-grosso-svela-i-segreti-di-sky-il-mercato-come-si-lavora-con-marquez-e-con-valentino-rossi-video.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/motogp-esclusivo-sandro-donato-grosso-svela-i-segreti-di-sky-il-mercato-come-si-lavora-con-marquez-e-con-valentino-rossi-video.html</guid>
-      <pubDate>Wed, 09 Dec 2026 21:50:00 +0100</pubDate>
-      <category>Moto.it motogp</category>
-    </item>
-    <item>
-      <title>Morbidelli is blown away by the Ducati Superbike: "It's a beast. It's not that far off from a MotoGP bike."</title>
-      <link>https://www.motosan.es/sbk/morbidelli-alucina-con-la-ducati-de-superbikes-es-una-bestia-no-esta-tan-lejos-de-una-motogp/</link>
-      <guid isPermaLink="true">https://www.motosan.es/sbk/morbidelli-alucina-con-la-ducati-de-superbikes-es-una-bestia-no-esta-tan-lejos-de-una-motogp/</guid>
-      <pubDate>Wed, 09 Dec 2026 21:00:17 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
