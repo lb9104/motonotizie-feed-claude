@@ -5,13 +5,34 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:51:18 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:52:08 +0100</lastBuildDate>
+    <item>
+      <title>Mir: “I reached a point of extreme fatigue where I couldn't even open my eyes.”</title>
+      <link>https://www.marca.com/motor/motogp/2026/12/14/mir-llegue-punto-fatiga-extrema-podia-abrir-ojos.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/14/mir-llegue-punto-fatiga-extrema-podia-abrir-ojos.html</guid>
+      <pubDate>Mon, 14 Dec 2026 06:10:25 +0100</pubDate>
+      <category>Marca</category>
+    </item>
     <item>
       <title>FIM Latin America race to home victory at FIM Intercontinental Games</title>
       <link>https://www.fim-moto.com/en/news/news-detail/article/fim-latin-america-race-to-home-victory-at-fim-intercontinental-games</link>
       <guid isPermaLink="true">https://www.fim-moto.com/en/news/news-detail/article/fim-latin-america-race-to-home-victory-at-fim-intercontinental-games</guid>
       <pubDate>Mon, 14 Dec 2026 05:51:18 +0100</pubDate>
       <category>FIM</category>
+    </item>
+    <item>
+      <title>Jerez-born Borja Luque, Andalusian Supermoto Champion, honored at the FAM Gala</title>
+      <link>https://www.diariodejerez.es/motos-jerez/jerezano-borja-luque-campeon-andaluz-supermotard-premiado-gala-fam_0_2008730683.html</link>
+      <guid isPermaLink="true">https://www.diariodejerez.es/motos-jerez/jerezano-borja-luque-campeon-andaluz-supermotard-premiado-gala-fam_0_2008730683.html</guid>
+      <pubDate>Sun, 13 Dec 2026 18:39:35 +0100</pubDate>
+      <category>Diario de Jerez</category>
+    </item>
+    <item>
+      <title>MotoGP | Anche Iker Lecuona dovrà andare sotto ai ferri del chirurgo dopo il suo impegnativo finale del 2026</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-anche-iker-lecuona-dovra-andare-sotto-ai-ferri-del-chirurgo-dopo-il-suo-impegnativo-finale-d/10882571/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-anche-iker-lecuona-dovra-andare-sotto-ai-ferri-del-chirurgo-dopo-il-suo-impegnativo-finale-d/10882571/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Sun, 13 Dec 2026 18:36:11 +0100</pubDate>
+      <category>Motorsport.com</category>
     </item>
     <item>
       <title>Has Ducati's dominance been broken? Miguel Oliveira's assessment</title>
@@ -2084,27 +2105,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/jack-miller-yamaha-superbike-test-valencia</guid>
       <pubDate>Thu, 10 Dec 2026 15:59:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Valentino Rossi would make peace with Marc Márquez under one condition</title>
-      <link>https://www.mundodeportivo.com/motor/motogp/20261210/1004261445/valentino-rossi-haria-paces-marc-marquez-sola-condicion.html</link>
-      <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261210/1004261445/valentino-rossi-haria-paces-marc-marquez-sola-condicion.html</guid>
-      <pubDate>Thu, 10 Dec 2026 15:48:14 +0100</pubDate>
-      <category>Mundo Deportivo</category>
-    </item>
-    <item>
-      <title>Quartararo's Yamaha 'uncle' will miss him more than you may think</title>
-      <link>https://www.the-race.com/motogp/quartararos-yamaha-uncle-will-miss-him-more-than-you-may-think/</link>
-      <guid isPermaLink="true">https://www.the-race.com/motogp/quartararos-yamaha-uncle-will-miss-him-more-than-you-may-think/</guid>
-      <pubDate>Thu, 10 Dec 2026 15:42:38 +0100</pubDate>
-      <category>The Race</category>
-    </item>
-    <item>
-      <title>Márquez leaves his mark on Honda</title>
-      <link>https://as.com/motor/motociclismo/marquez-deja-huella-en-honda-f202612-n/</link>
-      <guid isPermaLink="true">https://as.com/motor/motociclismo/marquez-deja-huella-en-honda-f202612-n/</guid>
-      <pubDate>Thu, 10 Dec 2026 15:36:38 +0100</pubDate>
-      <category>AS</category>
     </item>
   </channel>
 </rss>
