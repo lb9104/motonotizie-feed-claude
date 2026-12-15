@@ -104,7 +104,7 @@
   "list": "black",
   "max": 5,
   "criteria": "Solo campionati internazionali motociclistici di velocità e notizie collegate all'organizzazione e ai regolamenti",
-  "hints": "",
+  "hints": "La lista di /en/news/ si carica via JavaScript e resta vuota: leggere invece https://www.fim-moto.com/en/search (fetch_content, links true, ttl 0), che mostra le ultime notizie con titolo, data MM/GG/AAAA e link /en/news/news-detail/article/… (ignorare documenti e calendari).",
   "enabled": true
  },
  {

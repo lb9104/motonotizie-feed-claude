@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:55:05 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:52:04 +0100</lastBuildDate>
+    <item>
+      <title>Jorge Lorenzo sul 2015: "Valentino Rossi non mi segue più su Instagram, quel mondiale è mio, a Sepang era da bandiera nera" [VIDEO]</title>
+      <link>https://www.moto.it/MotoGP/jorge-lorenzo-sul-2015-valentino-rossi-non-mi-segue-piu-su-instagram-quel-mondiale-e-mio-a-sepang-era-da-bandiera-nera-video.html</link>
+      <guid isPermaLink="true">https://www.moto.it/MotoGP/jorge-lorenzo-sul-2015-valentino-rossi-non-mi-segue-piu-su-instagram-quel-mondiale-e-mio-a-sepang-era-da-bandiera-nera-video.html</guid>
+      <pubDate>Mon, 14 Dec 2026 22:33:06 +0100</pubDate>
+      <category>Moto.it motogp</category>
+    </item>
+    <item>
+      <title>“The rivalry between Rossi and Márquez hurt us personally, but it helped the MotoGP business.”</title>
+      <link>https://www.motosan.es/motogp/el-pique-entre-rossi-y-marquez-nos-hizo-dano-personalmente-pero-al-negocio-de-motogp-le-ayudo/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/el-pique-entre-rossi-y-marquez-nos-hizo-dano-personalmente-pero-al-negocio-de-motogp-le-ayudo/</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:51 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Jorge Martín: A better rider</title>
       <link>https://www.motociclismo.es/mundial-motogp/jorge-martin-piloto-mejor_337750_102.html</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/supersport-wm/philipp-oettl-valencia-test-supersport-ducati-2027</guid>
       <pubDate>Fri, 11 Dec 2026 11:50:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Norton Motorcycles: svelati dettagli tecnici, allestimenti e prezzi</title>
-      <link>https://www.gpone.com/it/2026/12/11/moto-news/norton-motorcycles-svelati-dettagli-tecnici-allestimenti-e-prezzi.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/11/moto-news/norton-motorcycles-svelati-dettagli-tecnici-allestimenti-e-prezzi.html</guid>
-      <pubDate>Fri, 11 Dec 2026 11:32:01 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>MotoGP, rivoluzione anche negli orari: nel 2027 il GP scatterà alle 15</title>
-      <link>https://www.gpone.com/it/2026/12/11/motogp/motogp-rivoluzione-anche-negli-orari-nel-2027-il-gp-scattera-alle-15.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/11/motogp/motogp-rivoluzione-anche-negli-orari-nel-2027-il-gp-scattera-alle-15.html</guid>
-      <pubDate>Fri, 11 Dec 2026 11:18:41 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
