@@ -7,9 +7,9 @@
 "youtube.com/watch?v=vveDa63QNrc",
 "youtube.com/watch?v=13T1b2ZvH-Q"
 ],
-"errori": 0,
+"errori": 1,
 "ultimo_ok": "14/12 22:54",
-"ultimo_errore": "14/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "15/12 05:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
 "visti": [
@@ -57,7 +57,7 @@
 "as.com/motor/motociclismo/el-padre-de-rossi-marquez-es-un-verdadero-campeon-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "circuito-valencia": {
 "visti": [
@@ -73,7 +73,7 @@
 "circuitricardotormo.com/ca/santiago-urrutia-guanya-la-primera-carrera-del-tcr-despres-de-la-punxada-dazcona-2"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "corsedimoto": {
 "visti": [
@@ -125,7 +125,7 @@
 "corsedimoto.com/motogp/domenicali-senza-veli-laddio-di-marquez-e-la-trattativa-con-fernandez"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "crash": {
 "visti": [
@@ -185,7 +185,7 @@
 "crash.net/motogp/news/1112375/1/valentino-rossis-father-calls-peace-amid-marquezagostini-fallout"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "diario-de-jerez": {
 "visti": [
@@ -216,7 +216,7 @@
 "diariodejerez.es/motos-jerez/piloto-jerezano-alvaro-cabeza-cierra-temporada-subcampeon-andalucia-supermotard_0_2008736097.html"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "dura-la-vita": {
 "visti": [
@@ -230,9 +230,9 @@
 "youtube.com/watch?v=OOlgbH_leM0",
 "youtube.com/watch?v=iWUD2KJd1Ho"
 ],
-"errori": 0,
+"errori": 1,
 "ultimo_ok": "14/12 22:54",
-"ultimo_errore": "14/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "15/12 05:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
 "visti": [
@@ -289,7 +289,7 @@
 "elperiodico.com/es/deportes/20261209/pernat-mentor-rossi-vale-encontrase-137298259"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "gazzetta": {
 "visti": [
@@ -336,7 +336,7 @@
 "gazzetta.it/Moto/moto-GP/12-12-2026/motogp-modificati-gli-orari-dei-gran-premi-cosa-cambia-dalla-stagione-2027.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "marca": {
 "visti": [
@@ -408,7 +408,7 @@
 "marca.com/motor/motogp/2026/12/14/padre-rossi-le-pide-valentino-aceptar-cena-marquez-marc-verdadero-campeon.html"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "moto-it-motogp": {
 "visti": [
@@ -442,7 +442,7 @@
 "moto.it/MotoGP/jorge-lorenzo-sul-2015-valentino-rossi-non-mi-segue-piu-su-instagram-quel-mondiale-e-mio-a-sepang-era-da-bandiera-nera-video.html"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "moto-it-superbike": {
 "visti": [
@@ -463,7 +463,7 @@
 "moto.it/superbike/sbk-diramate-le-entry-list-dei-mondiali-delle-derivate.html"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "motociclismo": {
 "visti": [
@@ -484,7 +484,7 @@
 "motociclismo.es/mundial-motogp/jorge-martin-piloto-mejor_337750_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "motomatters": {
 "visti": [
@@ -507,7 +507,7 @@
 "motomatters.com/podcast/2026/12/14/paddock_pass_podcast_episode_597_nicky.html"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "motorsport-com": {
 "visti": [
@@ -584,7 +584,7 @@
 "it.motorsport.com/motogp/news/lunedi-motogp-quartararo-leader-nei-test-non-sorprende-bezzecchi-me-laspettavo-carico-per-linizio-c/10882560"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "motorsport-magazine": {
 "visti": [
@@ -602,7 +602,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/ducati-snatches-fernandez-from-trackhouse-for-e10-million"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "motorsport-total": {
 "visti": [
@@ -680,7 +680,7 @@
 "motorsport-total.com/motorrad/news/100-km-dei-campioni-a-fernandez-triumphiert-rossi-nur-elfter-26121402"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "motosan": {
 "visti": [
@@ -757,7 +757,7 @@
 "motosan.es/motogp/el-pique-entre-rossi-y-marquez-nos-hizo-dano-personalmente-pero-al-negocio-de-motogp-le-ayudo"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "motosprint": {
 "visti": [
@@ -823,7 +823,7 @@
 "motosprint.it/news/motomondiale/moto-gp/2026/12/14-9381069/valentino_rossi_ed_il_curioso_rituale_per_addormentarsi"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "mundo-deportivo": {
 "visti": [
@@ -939,14 +939,14 @@
 "mundodeportivo.com/motor/motogp/20261214/1004262770/valentino-rossi-senala-favoritos-titulo-retirada-marc-marquez-manda-aviso-motogp-cambios-llegan-espectaculo-sprint-exito-esto-conlleva-mayor-riesgo-pilotos.html"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "palco23": {
 "visti": [
 "palco23.mundodeportivo.com/competiciones/lenovo-tras-la-retirada-de-marquez-seguimos-colaborando-estrechamente-con-ducati"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "racesport": {
 "visti": [
@@ -978,9 +978,9 @@
 "racesport.nl/motogp-introduceert-vanaf-2027-exclusieve-paddock-met-beperkte-toegang",
 "racesport.nl/scott-ogden-verruilt-moto3-voor-british-supersport-en-wordt-teamgenoot-van-navarro"
 ],
-"errori": 0,
+"errori": 1,
 "ultimo_ok": "14/12 22:54",
-"ultimo_errore": "14/12 20:46 HTTPError: HTTP Error 403: Forbidden"
+"ultimo_errore": "15/12 05:50 ParseError: mismatched tag: line 93, column 2"
 },
 "sky-sport-motogp": {
 "visti": [
@@ -1024,7 +1024,7 @@
 "sport.sky.it/motogp/2026/12/13/marquez-ducati-festa-cervera-oggi"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "speedweek": {
 "visti": [
@@ -1108,12 +1108,12 @@
 "speedweek.com/a/sportbike-wm/supersport-goiania-maier-icg-titel"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "the-race": {
 "visti": [
@@ -1136,7 +1136,7 @@
 "the-race.com/motogp/why-motogp-most-definitely-wants-an-f1-like-cost-cap"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "todocircuito": {
 "visti": [
@@ -1234,7 +1234,7 @@
 "todocircuito.com/noticias/43771-dani-pedrosa-avisa-de-quienes-pueden-salir-ganando-con-la-llegada-de-pirelli-a-motogp.html"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 },
 "gpone": {
 "visti": [
@@ -1343,6 +1343,6 @@
 "gpone.com/it/2026/12/14/formula-1/rivoluzione-in-ferrari-vasseur-si-dimette-lad-vigna-team-principal-ad-interim.html"
 ],
 "errori": 0,
-"ultimo_ok": "14/12 22:54"
+"ultimo_ok": "15/12 05:50"
 }
 }
