@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:52:05 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:51:09 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP | Izan Guevara si opera per sindrome compartimentale</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-guevara-si-opera-per-sindrome-compartimentale/10882956/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-guevara-si-opera-per-sindrome-compartimentale/10882956/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Tue, 15 Dec 2026 15:22:54 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
     <item>
       <title>The MotoGP teams thought they had enough brakes for 2027. Now they've changed their minds.</title>
       <link>https://www.todocircuito.com/noticias/43785-los-equipos-de-motogp-creian-que-les-sobraban-frenos-para-2027.-ahora-han-cambiado-de-opinion.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/superbike/sbk-conquista-franco-morbidelli-gia-scattato-amore-ducati</guid>
       <pubDate>Fri, 11 Dec 2026 18:00:00 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Torres sorprende al debutto con la Ducati V2 a Valencia: a 2 decimi da Oettl</title>
-      <link>https://www.gpone.com/it/2026/12/11/wsbk/torres-sorprende-al-debutto-con-la-ducati-v2-a-valencia-a-2-decimi-da-oettl.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/11/wsbk/torres-sorprende-al-debutto-con-la-ducati-v2-a-valencia-a-2-decimi-da-oettl.html</guid>
-      <pubDate>Fri, 11 Dec 2026 17:49:45 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
