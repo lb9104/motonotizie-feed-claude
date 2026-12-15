@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:50:59 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:51:39 +0100</lastBuildDate>
+    <item>
+      <title>Alonso on his flat track partner Valentino Rossi: "Who would have thought!"</title>
+      <link>https://www.speedweek.com/a/motogp/david-alonso-flat-track-valentino-rossi</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/david-alonso-flat-track-valentino-rossi</guid>
+      <pubDate>Tue, 15 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Finish talk: From challenger to leader</title>
+      <link>https://www.racesport.nl/finishpraat-van-uitdager-naar-kopman/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/finishpraat-van-uitdager-naar-kopman/</guid>
+      <pubDate>Tue, 15 Dec 2026 08:08:19 +0100</pubDate>
+      <category>Racesport</category>
+    </item>
+    <item>
+      <title>MotoGP shake-up in 2027: Separate paddock for Moto2 and Moto3 approved</title>
+      <link>https://www.motorsport-total.com/motogp/news/motogp-umbruch-2027-eigenes-paddock-fuer-moto2-und-moto3-beschlossen-26121501</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-umbruch-2027-eigenes-paddock-fuer-moto2-und-moto3-beschlossen-26121501</guid>
+      <pubDate>Tue, 15 Dec 2026 07:48:04 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
+    </item>
     <item>
       <title>Lorenzo lashes out: "Rossi didn't deserve the 2015 World Championship. That's enough. I'm tired of it already."</title>
       <link>https://www.mundodeportivo.com/motor/motogp/20261215/1004263234/jorge-lorenzo-harta-valentino-rossi-no-merecia-mundial-2015-basta-numeros-son-datos-poco-cansado.html</link>
@@ -26,6 +47,13 @@
       <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/15/rossi-senala-favoritos-titulo-nueva-motogp.html</guid>
       <pubDate>Tue, 15 Dec 2026 06:14:35 +0100</pubDate>
       <category>Marca</category>
+    </item>
+    <item>
+      <title>Like a MotoGP bike or a dud? Lecuona and Morbidelli disagree</title>
+      <link>https://www.speedweek.com/a/superbike-wm/lecuona-morbidelli-uneinig-sbk-test-valencia</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/lecuona-morbidelli-uneinig-sbk-test-valencia</guid>
+      <pubDate>Tue, 15 Dec 2026 06:03:00 +0100</pubDate>
+      <category>Speedweek</category>
     </item>
     <item>
       <title>Márquez: "I'd rather remember the Rossi I saw on the track than the one who's showing up these days"</title>
@@ -1974,6 +2002,13 @@
       <category>GpOne</category>
     </item>
     <item>
+      <title>Scandiano replaces Carpineti as host town of 2027 FIM EnduroGP of Italy</title>
+      <link>https://www.fim-moto.com/en/news/news-detail/article/scandiano-replaces-carpineti-as-host-town-of-2027-fim-endurogp-of-italy</link>
+      <guid isPermaLink="true">https://www.fim-moto.com/en/news/news-detail/article/scandiano-replaces-carpineti-as-host-town-of-2027-fim-endurogp-of-italy</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+      <category>FIM</category>
+    </item>
+    <item>
       <title>MotoGP overhauls sprint and grand prix start times for 2027</title>
       <link>https://www.the-race.com/motogp/motogp-overhauls-sprint-and-grand-prix-start-times-for-2027/</link>
       <guid isPermaLink="true">https://www.the-race.com/motogp/motogp-overhauls-sprint-and-grand-prix-start-times-for-2027/</guid>
@@ -2069,41 +2104,6 @@
       <link>https://it.motorsport.com/motogp/news/la-motogp-conferma-il-cambio-di-orario-delle-gare-della-prossima-stagione/10882146/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
       <guid isPermaLink="true">https://it.motorsport.com/motogp/news/la-motogp-conferma-il-cambio-di-orario-delle-gare-della-prossima-stagione/10882146/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
       <pubDate>Fri, 11 Dec 2026 11:04:19 +0100</pubDate>
-      <category>Motorsport.com</category>
-    </item>
-    <item>
-      <title>Spain's 65 World Championship titles in motorcycling, led by Nieto and Márquez. We take a look at the riders, the bikes, the categories... and even the doubles and triples!</title>
-      <link>https://www.motosan.es/motogp/los-65-titulos-mundiales-del-motociclismo-espanol-encabezados-por-nieto-y-marquez-repasamos-pilotos-motos-categorias-y-hasta-dobletes-y-tripletes/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/los-65-titulos-mundiales-del-motociclismo-espanol-encabezados-por-nieto-y-marquez-repasamos-pilotos-motos-categorias-y-hasta-dobletes-y-tripletes/</guid>
-      <pubDate>Fri, 11 Dec 2026 11:00:26 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Iran: patente moto per le donne. Arriva lo storico "sì"</title>
-      <link>https://www.gpone.com/it/2026/12/11/moto-news/iran-patente-moto-per-le-donne-arriva-lo-storico-si.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/11/moto-news/iran-patente-moto-per-le-donne-arriva-lo-storico-si.html</guid>
-      <pubDate>Fri, 11 Dec 2026 10:48:01 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Valentino, Marquez, Agostini. Ora anche papà Graziano li invita tutti a cena: "Magari un giorno..."</title>
-      <link>https://www.gazzetta.it/Moto/moto-GP/11-12-2026/valentino-rossi-l-invito-di-papa-graziano-a-cena-con-marquez-e-agostini.shtml</link>
-      <guid isPermaLink="true">https://www.gazzetta.it/Moto/moto-GP/11-12-2026/valentino-rossi-l-invito-di-papa-graziano-a-cena-con-marquez-e-agostini.shtml</guid>
-      <pubDate>Fri, 11 Dec 2026 10:40:52 +0100</pubDate>
-      <category>Gazzetta</category>
-    </item>
-    <item>
-      <title>Jack Miller says 2027 WorldSBK debut predictions “too soon” to make</title>
-      <link>https://www.crash.net/wsbk/news/1112334/1/jack-miller-says-2027-worldsbk-debut-predictions-too-soon-make</link>
-      <guid isPermaLink="true">https://www.crash.net/wsbk/news/1112334/1/jack-miller-says-2027-worldsbk-debut-predictions-too-soon-make</guid>
-      <pubDate>Fri, 11 Dec 2026 10:38:12 +0100</pubDate>
-      <category>Crash</category>
-    </item>
-    <item>
-      <title>MotoGP | Marc Marquez fa visita al re Felipe VI di Spagna a La Zarzuela con una Ducati</title>
-      <link>https://it.motorsport.com/motogp/news/motogp-marc-marquez-fa-visita-al-re-felipe-vi-di-spagna-a-la-zarzuela-con-una-ducati/10882151/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-marc-marquez-fa-visita-al-re-felipe-vi-di-spagna-a-la-zarzuela-con-una-ducati/10882151/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Fri, 11 Dec 2026 10:31:01 +0100</pubDate>
       <category>Motorsport.com</category>
     </item>
   </channel>

@@ -288,6 +288,18 @@
   "enabled": true
  },
  {
+  "sid": "prove-libere-podcast",
+  "name": "Prove Libere Podcast",
+  "type": "rss",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiwubajPHkOQ9hH57etl7cA",
+  "lang": "it",
+  "list": "white",
+  "max": 5,
+  "criteria": "Solo campionati motociclistici di velocità",
+  "hints": "",
+  "enabled": true
+ },
+ {
   "sid": "racesport",
   "name": "Racesport",
   "type": "rss",
