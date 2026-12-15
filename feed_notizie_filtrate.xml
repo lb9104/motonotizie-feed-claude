@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:52:04 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:50:59 +0100</lastBuildDate>
+    <item>
+      <title>What Ducati gains by raiding Aprilia for its Marquez replacement</title>
+      <link>https://www.the-race.com/motogp/what-ducati-gains-by-raiding-aprilia-for-its-marquez-replacement/</link>
+      <guid isPermaLink="true">https://www.the-race.com/motogp/what-ducati-gains-by-raiding-aprilia-for-its-marquez-replacement/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:23:36 +0100</pubDate>
+      <category>The Race</category>
+    </item>
     <item>
       <title>Jorge Lorenzo sul 2015: "Valentino Rossi non mi segue più su Instagram, quel mondiale è mio, a Sepang era da bandiera nera" [VIDEO]</title>
       <link>https://www.moto.it/MotoGP/jorge-lorenzo-sul-2015-valentino-rossi-non-mi-segue-piu-su-instagram-quel-mondiale-e-mio-a-sepang-era-da-bandiera-nera-video.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.the-race.com/motogp/motogp-overhauls-sprint-and-grand-prix-start-times-for-2027/</guid>
       <pubDate>Fri, 11 Dec 2026 11:55:58 +0100</pubDate>
       <category>The Race</category>
-    </item>
-    <item>
-      <title>Philipp Öttl after the Valencia test with the new SSP Ducati: "There's a lot to do"</title>
-      <link>https://www.speedweek.com/a/supersport-wm/philipp-oettl-valencia-test-supersport-ducati-2027</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/supersport-wm/philipp-oettl-valencia-test-supersport-ducati-2027</guid>
-      <pubDate>Fri, 11 Dec 2026 11:50:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>

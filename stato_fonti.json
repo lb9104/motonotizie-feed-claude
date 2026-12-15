@@ -7,9 +7,9 @@
 "youtube.com/watch?v=vveDa63QNrc",
 "youtube.com/watch?v=13T1b2ZvH-Q"
 ],
-"errori": 3,
+"errori": 4,
 "ultimo_ok": "14/12 22:54",
-"ultimo_errore": "15/12 06:03 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "15/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
 "visti": [
@@ -57,7 +57,7 @@
 "as.com/motor/motociclismo/el-padre-de-rossi-marquez-es-un-verdadero-campeon-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "circuito-valencia": {
 "visti": [
@@ -73,7 +73,7 @@
 "circuitricardotormo.com/ca/santiago-urrutia-guanya-la-primera-carrera-del-tcr-despres-de-la-punxada-dazcona-2"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "corsedimoto": {
 "visti": [
@@ -125,7 +125,7 @@
 "corsedimoto.com/motogp/domenicali-senza-veli-laddio-di-marquez-e-la-trattativa-con-fernandez"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "crash": {
 "visti": [
@@ -185,7 +185,7 @@
 "crash.net/motogp/news/1112375/1/valentino-rossis-father-calls-peace-amid-marquezagostini-fallout"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "diario-de-jerez": {
 "visti": [
@@ -216,7 +216,7 @@
 "diariodejerez.es/motos-jerez/piloto-jerezano-alvaro-cabeza-cierra-temporada-subcampeon-andalucia-supermotard_0_2008736097.html"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "dura-la-vita": {
 "visti": [
@@ -230,9 +230,9 @@
 "youtube.com/watch?v=OOlgbH_leM0",
 "youtube.com/watch?v=iWUD2KJd1Ho"
 ],
-"errori": 3,
+"errori": 4,
 "ultimo_ok": "14/12 22:54",
-"ultimo_errore": "15/12 06:03 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "15/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
 "visti": [
@@ -286,10 +286,12 @@
 "elperiodico.com/es/deportes/20261210/melandri-examigo-rossi-valentino-sufriendo-137327701",
 "elperiodico.com/es/deportes/20261206/raquel-jimenez-reina-ruedas-137227916",
 "elperiodico.com/es/deportes/20261208/rossi-desprecia-mitico-agostini-encumbrar-137273138",
-"elperiodico.com/es/deportes/20261209/pernat-mentor-rossi-vale-encontrase-137298259"
+"elperiodico.com/es/deportes/20261209/pernat-mentor-rossi-vale-encontrase-137298259",
+"elperiodico.com/es/deportes/20261215/marquez-prefiero-recordar-rossi-vi-137478222",
+"elperiodico.com/es/deportes/20261215/marquez-accidente-jerez-hizo-valorar-137474585"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "gazzetta": {
 "visti": [
@@ -336,7 +338,7 @@
 "gazzetta.it/Moto/moto-GP/12-12-2026/motogp-modificati-gli-orari-dei-gran-premi-cosa-cambia-dalla-stagione-2027.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "marca": {
 "visti": [
@@ -405,10 +407,11 @@
 "marca.com/motor/motogp/2026/12/13/marc-marquez-celebra-titulo-cervera-ducati-cabra.html",
 "marca.com/motor/motogp/2026/12/14/mir-llegue-punto-fatiga-extrema-podia-abrir-ojos.html",
 "marca.com/motor/motogp/2026/12/14/duralavita-especial-2026-video.html",
-"marca.com/motor/motogp/2026/12/14/padre-rossi-le-pide-valentino-aceptar-cena-marquez-marc-verdadero-campeon.html"
+"marca.com/motor/motogp/2026/12/14/padre-rossi-le-pide-valentino-aceptar-cena-marquez-marc-verdadero-campeon.html",
+"marca.com/motor/motogp/2026/12/15/rossi-senala-favoritos-titulo-nueva-motogp.html"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "moto-it-motogp": {
 "visti": [
@@ -442,7 +445,7 @@
 "moto.it/MotoGP/jorge-lorenzo-sul-2015-valentino-rossi-non-mi-segue-piu-su-instagram-quel-mondiale-e-mio-a-sepang-era-da-bandiera-nera-video.html"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "moto-it-superbike": {
 "visti": [
@@ -463,7 +466,7 @@
 "moto.it/superbike/sbk-diramate-le-entry-list-dei-mondiali-delle-derivate.html"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "motociclismo": {
 "visti": [
@@ -484,7 +487,7 @@
 "motociclismo.es/mundial-motogp/jorge-martin-piloto-mejor_337750_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "motomatters": {
 "visti": [
@@ -507,7 +510,7 @@
 "motomatters.com/podcast/2026/12/14/paddock_pass_podcast_episode_597_nicky.html"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "motorsport-com": {
 "visti": [
@@ -584,7 +587,7 @@
 "it.motorsport.com/motogp/news/lunedi-motogp-quartararo-leader-nei-test-non-sorprende-bezzecchi-me-laspettavo-carico-per-linizio-c/10882560"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "motorsport-magazine": {
 "visti": [
@@ -602,7 +605,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/ducati-snatches-fernandez-from-trackhouse-for-e10-million"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "motorsport-total": {
 "visti": [
@@ -677,10 +680,11 @@
 "motorsport-total.com/motogp/news/rivola-sicher-fehler-sind-fuer-bezzecchi-bereits-zu-einer-lehre-geworden-26121401",
 "motorsport-total.com/motogp/news/ich-war-2015-besser-und-habe-den-titel-verdient-lorenzo-kontert-rossi-26121404",
 "motorsport-total.com/motogp/news/motogp-coup-raul-fernandez-wird-marquez-nachfolger-bei-ducati-26121403",
-"motorsport-total.com/motorrad/news/100-km-dei-campioni-a-fernandez-triumphiert-rossi-nur-elfter-26121402"
+"motorsport-total.com/motorrad/news/100-km-dei-campioni-a-fernandez-triumphiert-rossi-nur-elfter-26121402",
+"motorsport-total.com/motogp/news/motogp-umbruch-2027-eigenes-paddock-fuer-moto2-und-moto3-beschlossen-26121501"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "motosan": {
 "visti": [
@@ -757,7 +761,7 @@
 "motosan.es/motogp/el-pique-entre-rossi-y-marquez-nos-hizo-dano-personalmente-pero-al-negocio-de-motogp-le-ayudo"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "motosprint": {
 "visti": [
@@ -823,7 +827,7 @@
 "motosprint.it/news/motomondiale/moto-gp/2026/12/14-9381069/valentino_rossi_ed_il_curioso_rituale_per_addormentarsi"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "mundo-deportivo": {
 "visti": [
@@ -936,17 +940,18 @@
 "mundodeportivo.com/motor/motogp/20261211/1004261903/graziano-rossi-padre-valentino-rossi-rivalidad-marc-marquez-marcado-pagina-importante-historia-motociclismo-marquez-autentico-campeon-talento-extraordinario-meritos-nadie-poner-duda-motogp-smd.html",
 "mundodeportivo.com/motor/motogp/20261209/1004260840/carlos-j-garcia-fisioterapeuta-personal-marc-marquez-clave-empezar-entender-podia-pasando-fecha-casa-encontraba-podia-entrenar-normalidad-cambio-subia-moto-repente-perdia-control-motogp-smd.html",
 "mundodeportivo.com/motor/motogp/20261213/1004262594/ducati-celebra-petit-comite-invitada-especial-decima-corona-marc-marquez-cervera.html",
-"mundodeportivo.com/motor/motogp/20261214/1004262770/valentino-rossi-senala-favoritos-titulo-retirada-marc-marquez-manda-aviso-motogp-cambios-llegan-espectaculo-sprint-exito-esto-conlleva-mayor-riesgo-pilotos.html"
+"mundodeportivo.com/motor/motogp/20261214/1004262770/valentino-rossi-senala-favoritos-titulo-retirada-marc-marquez-manda-aviso-motogp-cambios-llegan-espectaculo-sprint-exito-esto-conlleva-mayor-riesgo-pilotos.html",
+"mundodeportivo.com/motor/motogp/20261215/1004263234/jorge-lorenzo-harta-valentino-rossi-no-merecia-mundial-2015-basta-numeros-son-datos-poco-cansado.html"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "palco23": {
 "visti": [
 "palco23.mundodeportivo.com/competiciones/lenovo-tras-la-retirada-de-marquez-seguimos-colaborando-estrechamente-con-ducati"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "racesport": {
 "visti": [
@@ -976,10 +981,11 @@
 "racesport.nl/zevenjarige-aiden-karsijns-laat-zich-gelden-tussen-spaanse-minimoto-talenten",
 "racesport.nl/van-motogp-fan-naar-zelf-motorrijden-in-de-regio-amersfoort",
 "racesport.nl/motogp-introduceert-vanaf-2027-exclusieve-paddock-met-beperkte-toegang",
-"racesport.nl/scott-ogden-verruilt-moto3-voor-british-supersport-en-wordt-teamgenoot-van-navarro"
+"racesport.nl/scott-ogden-verruilt-moto3-voor-british-supersport-en-wordt-teamgenoot-van-navarro",
+"racesport.nl/finishpraat-van-uitdager-naar-kopman"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03",
+"ultimo_ok": "15/12 08:50",
 "ultimo_errore": "15/12 05:50 ParseError: mismatched tag: line 93, column 2"
 },
 "sky-sport-motogp": {
@@ -1024,7 +1030,7 @@
 "sport.sky.it/motogp/2026/12/13/marquez-ducati-festa-cervera-oggi"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "speedweek": {
 "visti": [
@@ -1106,15 +1112,16 @@
 "speedweek.com/a/red-bull-rookies/ssp300-goiania-hermawan-gewinnt-windschattenkrimi",
 "speedweek.com/a/superbike-wm/iker-lecuona-op-termin-nach-valencia-test-superbike",
 "speedweek.com/a/sportbike-wm/supersport-goiania-maier-icg-titel",
-"speedweek.com/a/superbike-wm/lecuona-morbidelli-uneinig-sbk-test-valencia"
+"speedweek.com/a/superbike-wm/lecuona-morbidelli-uneinig-sbk-test-valencia",
+"speedweek.com/a/motogp/david-alonso-flat-track-valentino-rossi"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "the-race": {
 "visti": [
@@ -1134,10 +1141,11 @@
 "the-race.com/motogp/quartararos-yamaha-uncle-will-miss-him-more-than-you-may-think",
 "the-race.com/motogp/motogp-overhauls-sprint-and-grand-prix-start-times-for-2027",
 "the-race.com/promoted/what-motogp-brake-masters-have-already-learned-about-2027-bikes",
-"the-race.com/motogp/why-motogp-most-definitely-wants-an-f1-like-cost-cap"
+"the-race.com/motogp/why-motogp-most-definitely-wants-an-f1-like-cost-cap",
+"the-race.com/motogp/what-ducati-gains-by-raiding-aprilia-for-its-marquez-replacement"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "todocircuito": {
 "visti": [
@@ -1235,7 +1243,7 @@
 "todocircuito.com/noticias/43771-dani-pedrosa-avisa-de-quienes-pueden-salir-ganando-con-la-llegada-de-pirelli-a-motogp.html"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 },
 "gpone": {
 "visti": [
@@ -1344,6 +1352,6 @@
 "gpone.com/it/2026/12/14/formula-1/rivoluzione-in-ferrari-vasseur-si-dimette-lad-vigna-team-principal-ad-interim.html"
 ],
 "errori": 0,
-"ultimo_ok": "15/12 06:03"
+"ultimo_ok": "15/12 08:50"
 }
 }
