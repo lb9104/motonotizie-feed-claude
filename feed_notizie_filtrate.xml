@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:51:35 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:51:10 +0100</lastBuildDate>
+    <item>
+      <title>Michelin Power Shift EVO e City Grip 2: lo scooter ha le scarpe giuste</title>
+      <link>https://www.gpone.com/it/2026/12/16/moto-scooter/michelin-power-shift-evo-e-city-grip-2-lo-scooter-ha-le-scarpe-giuste.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/16/moto-scooter/michelin-power-shift-evo-e-city-grip-2-lo-scooter-ha-le-scarpe-giuste.html</guid>
+      <pubDate>Wed, 16 Dec 2026 07:14:01 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Marc Márquez: "2027 will be a year of calm; after that, sooner or later, I'll be back"</title>
       <link>https://www.motosan.es/motogp/marc-marquez-2027-ano-de-tranquilidad-despues-tarde-o-temprano-volvere/</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/ducati-lotterie-franco-morbidelli-superbike-wm-2027</guid>
       <pubDate>Sat, 12 Dec 2026 12:17:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>All systems go at Goiânia for second FIM Intercontinental Games</title>
-      <link>https://www.fim-moto.com/en/news/news-detail/article/all-systems-go-at-goiania-for-second-fim-intercontinental-games</link>
-      <guid isPermaLink="true">https://www.fim-moto.com/en/news/news-detail/article/all-systems-go-at-goiania-for-second-fim-intercontinental-games</guid>
-      <pubDate>Sat, 12 Dec 2026 11:51:42 +0100</pubDate>
-      <category>FIM</category>
     </item>
   </channel>
 </rss>
