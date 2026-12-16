@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:52:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:51:35 +0100</lastBuildDate>
+    <item>
+      <title>Marc Márquez: "2027 will be a year of calm; after that, sooner or later, I'll be back"</title>
+      <link>https://www.motosan.es/motogp/marc-marquez-2027-ano-de-tranquilidad-despues-tarde-o-temprano-volvere/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/marc-marquez-2027-ano-de-tranquilidad-despues-tarde-o-temprano-volvere/</guid>
+      <pubDate>Tue, 15 Dec 2026 21:15:29 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Domenicali: "Raul Fernandez? Siamo molto vicini" verso il 2027</title>
       <link>https://sport.sky.it/motogp/2026/12/15/domenicali-ducati-fernandez-dichiarazione</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/il-motoestate-chiude-dopo-40-anni-dal-2027-si-apre-una-nuova-era</guid>
       <pubDate>Fri, 11 Dec 2026 21:00:00 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>The Circuit closes the 2026 event season this weekend with the Anniversary Trophy–Open House Day</title>
-      <link>https://www.diariodejerez.es/motos-jerez/circuito-cierra-temporada-eventos-2026-trofeo-aniversario-jornada-puertas-abiertas_0_2008718824.html</link>
-      <guid isPermaLink="true">https://www.diariodejerez.es/motos-jerez/circuito-cierra-temporada-eventos-2026-trofeo-aniversario-jornada-puertas-abiertas_0_2008718824.html</guid>
-      <pubDate>Fri, 11 Dec 2026 20:17:15 +0100</pubDate>
-      <category>Diario de Jerez</category>
     </item>
   </channel>
 </rss>
