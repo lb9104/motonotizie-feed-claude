@@ -7,8 +7,8 @@
 "youtube.com/watch?v=vveDa63QNrc",
 "youtube.com/watch?v=13T1b2ZvH-Q"
 ],
-"errori": 2,
-"ultimo_ok": "16/12 05:50",
+"errori": 0,
+"ultimo_ok": "16/12 11:50",
 "ultimo_errore": "16/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
@@ -62,7 +62,7 @@
 "as.com/motor/motociclismo/ducati-se-guarda-la-ultima-sorpresa-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "circuito-valencia": {
 "visti": [
@@ -78,7 +78,7 @@
 "circuitricardotormo.com/ca/santiago-urrutia-guanya-la-primera-carrera-del-tcr-despres-de-la-punxada-dazcona-2"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51",
+"ultimo_ok": "16/12 11:50",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -135,10 +135,11 @@
 "corsedimoto.com/motogp/motogp-e-affari-la-guerra-rossi-vs-marquez-ha-fatto-bene-al-business",
 "corsedimoto.com/motogp/honda-potenzia-road-to-motogp-accordo-msi-racing",
 "corsedimoto.com/motogp/lorenzo-allattacco-su-valentino-rossi-adesso-sono-stufo",
-"corsedimoto.com/motogp/marc-marquez-fa-festa-lo-odiano-perche-e-un-fuoriclasse-felice"
+"corsedimoto.com/motogp/marc-marquez-fa-festa-lo-odiano-perche-e-un-fuoriclasse-felice",
+"corsedimoto.com/motogp/jorge-martin-e-il-retroscena-ducati-preferisco-non-parlarne"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "crash": {
 "visti": [
@@ -200,10 +201,12 @@
 "crash.net/motogp/news/1112391/1/joan-mir-reveals-hes-been-managing-vision-issues-throughout-motogp-career",
 "crash.net/bsb/news/1112396/1/new-ducati-bsb-team-confirms-second-rider-after-eugene-laverty-signing",
 "crash.net/motogp/news/1112394/1/yamaha-motogp-rookie-undergoes-two-one-arm-surgery",
-"crash.net/motogp/news/1112405/1/marc-marquez-responds-valentino-rossis-latest-attack"
+"crash.net/motogp/news/1112405/1/marc-marquez-responds-valentino-rossis-latest-attack",
+"crash.net/motogp/news/1112294/1/brad-binder-blames-ktm-development-recent-motogp-struggles",
+"crash.net/motogp/news/1112258/1/pecco-bagnaia-given-marco-bezzecchi-warning-ahead-2027-aprilia-switch"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "diario-de-jerez": {
 "visti": [
@@ -234,7 +237,7 @@
 "diariodejerez.es/motos-jerez/piloto-jerezano-alvaro-cabeza-cierra-temporada-subcampeon-andalucia-supermotard_0_2008736097.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "dura-la-vita": {
 "visti": [
@@ -251,8 +254,8 @@
 "youtube.com/watch?v=0S4zXIea84E",
 "youtube.com/watch?v=Y7W0VlkXm6A"
 ],
-"errori": 2,
-"ultimo_ok": "16/12 05:50",
+"errori": 0,
+"ultimo_ok": "16/12 11:50",
 "ultimo_errore": "16/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
@@ -312,7 +315,7 @@
 "elperiodico.com/es/deportes/20261215/marquez-accidente-jerez-hizo-valorar-137474585"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "gazzetta": {
 "visti": [
@@ -363,7 +366,7 @@
 "video.gazzetta.it/marquez-tra-un-po-riguardero-tutta-la-mia-carriera-ma-no-non-faro-l-umarell/f6e6a641-b3f3-4db8-8781-4e22ee72exlk"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "marca": {
 "visti": [
@@ -437,10 +440,11 @@
 "marca.com/motor/motogp/2026/12/15/raul-fernandez-marc-marquez-ducati-manu-gonzalez-sube.html",
 "marca.com/motor/motogp/2026/12/15/marc-marquez-prefiero-recordar-valentino-rossi-vi-pista-apareciendo-dias.html",
 "marca.com/motor/motogp/2026/12/15/quiles-marc-alex-marquez-comparto-forma-entender-vida-felicidad.html",
-"marca.com/motor/motogp/2026/12/15/marc-marquez-otros-retiraron-desaparecieron-ano-volvieron.html"
+"marca.com/motor/motogp/2026/12/15/marc-marquez-otros-retiraron-desaparecieron-ano-volvieron.html",
+"marca.com/motor/motogp/2026/12/16/ducati-relacion-optima-marc-marquez-confirma-sustituto.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "moto-it-motogp": {
 "visti": [
@@ -475,10 +479,11 @@
 "moto.it/news/motogp-2027-raul-con-acosta-attenti-a-quei-due.html",
 "moto.it/MotoGP/joan-mir-ero-cosi-esausto-da-non-riuscire-nemmeno-ad-aprire-gli-occhi.html",
 "moto.it/MotoGP/motogp-manu-gonzales-a-trackhouse.html",
-"moto.it/MotoGP/marc-marquez-su-valentino-rossi-preferisco-ricordare-come-era-in-pista-rispetto-a-quello-di-oggi.html"
+"moto.it/MotoGP/marc-marquez-su-valentino-rossi-preferisco-ricordare-come-era-in-pista-rispetto-a-quello-di-oggi.html",
+"moto.it/MotoGP/motogp2027-brembo-lo-aveva-previsto-le-850-con-i-dischi-delle-1000.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "moto-it-superbike": {
 "visti": [
@@ -499,7 +504,7 @@
 "moto.it/superbike/sbk-diramate-le-entry-list-dei-mondiali-delle-derivate.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "motociclismo": {
 "visti": [
@@ -523,7 +528,7 @@
 "motociclismo.es/mundial-motogp/marc-marquez-sobre-ultimas-acusaciones-valentino-rossi-voy-decir-muy-claro_337839_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "motomatters": {
 "visti": [
@@ -547,7 +552,7 @@
 "motomatters.com/analysis/2026/12/15/why_raul_fernandez_ducati_s_choice_to.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "motorsport-com": {
 "visti": [
@@ -626,10 +631,13 @@
 "it.motorsport.com/f1/news/la-rivoluzione-dei-due-mondi-cosa-puo-generare-in-f1-e-motogp-leventuale-ritorno-di-rivola-in-ferra/10882916",
 "it.motorsport.com/motogp/news/motogp-guevara-si-opera-per-sindrome-compartimentale/10882956",
 "it.motorsport.com/motogp/news/motogp-domenicali-meglio-limpresa-di-marquez-o-quella-di-bulega-dico-marc-perche-parte-da-un-titolo/10883021",
-"it.motorsport.com/motogp/news/motogp-marquez-il-2015-ne-parla-chi-vuole-farlo-io-voglio-festeggiare-il-mondiale-con-ducati/10883029"
+"it.motorsport.com/motogp/news/motogp-marquez-il-2015-ne-parla-chi-vuole-farlo-io-voglio-festeggiare-il-mondiale-con-ducati/10883029",
+"it.motorsport.com/motogp/news/motogp-aprilia-racing-presentera-a-noale-la-850cc-2027-il-10-febbraio/10883158",
+"it.motorsport.com/motogp/news/motogp-bologna-illumina-cinque-porte-storiche-per-celebrare-il-centenario-ed-i-trionfi-ducati-/10883133",
+"it.motorsport.com/motogp/news/motogp-dalligna-stagione-con-numeri-incredibili-ma-quello-che-mi-piace-ricordare-di-piu-e-il-102/10883083"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "motorsport-magazine": {
 "visti": [
@@ -648,7 +656,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/weve-got-to-create-some-heroes-why-triumph-races-and-why-it-wont-go-to-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "motorsport-total": {
 "visti": [
@@ -730,7 +738,7 @@
 "motorsport-total.com/motogp/news/guenther-steiner-nach-motogp-jahr-eins-90-prozent-der-zeit-nur-ein-bike-26121601"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "motosan": {
 "visti": [
@@ -816,10 +824,12 @@
 "motosan.es/motogp/ruben-xaus-marc-marquez-es-el-mejor-piloto-de-la-historia-pero-nunca-sera-tan-iconico-como-rossi",
 "motosan.es/motogp/fonsi-nieto-marquez-se-merece-hacer-lo-que-quiera-cuando-quiera-se-lo-ha-ganado-el-solo",
 "motosan.es/motos/una-trail-de-113-cv-con-chaleco-airbag-de-regalo-por-menos-de-10-000-euros-la-oferta-navidena-de-cfmoto",
-"motosan.es/motogp/marc-marquez-2027-ano-de-tranquilidad-despues-tarde-o-temprano-volvere"
+"motosan.es/motogp/marc-marquez-2027-ano-de-tranquilidad-despues-tarde-o-temprano-volvere",
+"motosan.es/motogp/marc-marquez-del-2015-se-habla-si-uno-quiere-yo-estoy-para-hablar-de-mi-decimo-titulo",
+"motosan.es/motogp/top-10-de-pilotos-espanoles-con-mas-victorias-en-motogp-todos-lejos-de-las-80-de-marc-marquez"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "motosprint": {
 "visti": [
@@ -888,7 +898,7 @@
 "motosprint.it/news/motomondiale/moto-gp/2026/12/15-9386133/marco_materazzi_categorico_sulla_vicenda_del_2015_tutti_sappiamo_cosa_ha_fatto_la_banda_spagnola"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1005,17 +1015,18 @@
 "mundodeportivo.com/motor/motogp/20261215/1004263234/jorge-lorenzo-harta-valentino-rossi-no-merecia-mundial-2015-basta-numeros-son-datos-poco-cansado.html",
 "mundodeportivo.com/motor/motogp/20261215/1004263462/circuit-barcelona-catalunya-publica-calendario-deportivo-2027-primero-f1-1991.html",
 "mundodeportivo.com/motor/motogp/20261215/1004263518/marc-marquez-despide-ducati-bolonia-confiesa-2027-debe-ano-tranquilidad.html",
-"mundodeportivo.com/motor/motogp/20261216/1004263501/parrilla-motogp-2027-pendiente-anuncio-oficial-ducati.html"
+"mundodeportivo.com/motor/motogp/20261216/1004263501/parrilla-motogp-2027-pendiente-anuncio-oficial-ducati.html",
+"mundodeportivo.com/motor/motogp/20261216/1004263708/claudio-domenicali-ceo-ducati-confirma-secreto-voces-raul-fernandez-hay-negociacion-marcha-cerca-acuerdo.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "palco23": {
 "visti": [
 "palco23.mundodeportivo.com/competiciones/lenovo-tras-la-retirada-de-marquez-seguimos-colaborando-estrechamente-con-ducati"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "racesport": {
 "visti": [
@@ -1053,9 +1064,9 @@
 "racesport.nl/twan-smits-en-mattia-rato-onthullen-nieuwe-motoxracing-yamaha-voor-2027",
 "racesport.nl/hoe-data-en-telemetrie-de-racestrategie-in-de-motorsport-sneller-en-slimmer-maken"
 ],
-"errori": 0,
+"errori": 1,
 "ultimo_ok": "16/12 08:51",
-"ultimo_errore": "15/12 05:50 ParseError: mismatched tag: line 93, column 2"
+"ultimo_errore": "16/12 11:50 HTTPError: HTTP Error 403: Forbidden"
 },
 "sky-sport-motogp": {
 "visti": [
@@ -1104,7 +1115,7 @@
 "sport.sky.it/motogp/2026/12/15/academy-honda-hrc-msi-giovani-piloti"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "speedweek": {
 "visti": [
@@ -1198,15 +1209,17 @@
 "speedweek.com/a/motogp/aleix-espargaro-850er-honda-test-sepang",
 "speedweek.com/a/motogp/trackhouse-vor-fernandez-abgang-so-wird-aus-der-motogp-not-eine-tugend",
 "speedweek.com/a/motogp/ducati-feiert-weltmeister-marquez-bulega-bologna",
-"speedweek.com/a/supersport-wm/ryusei-yamanaka-wechsel-supersport-wm-2027"
+"speedweek.com/a/supersport-wm/ryusei-yamanaka-wechsel-supersport-wm-2027",
+"speedweek.com/a/superbike-wm/sbk-2027-motoxracing-teamvorstellung-yamaha-r1",
+"speedweek.com/a/motogp/ducati-ceo-domenicali-raul-fernandez-wir-sind-nah-dran"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "the-race": {
 "visti": [
@@ -1230,7 +1243,7 @@
 "the-race.com/motogp/what-ducati-gains-by-raiding-aprilia-for-its-marquez-replacement"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "todocircuito": {
 "visti": [
@@ -1334,10 +1347,13 @@
 "todocircuito.com/noticias/43782-ferrari-podria-llevarse-al-hombre-que-ha-convertido-a-aprilia-en-casi-campeona-de-motogp.html",
 "todocircuito.com/noticias/43786-triumph-renueva-su-tiger-900-con-109-cv-dos-radares-y-una-sorpresa-para-los-que-tienen-el-a2.html",
 "todocircuito.com/noticias/43788-ducati-se-despide-de-marc-marquez-con-93-panigale-doradas-capaces-de-alcanzar-los-239-cv.html",
-"todocircuito.com/noticias/43787-a-307-kmh-en-una-kawasaki-z900rs-y-su-piloto-se-baja-de-la-moto-pidiendo-mas-potencia.html"
+"todocircuito.com/noticias/43787-a-307-kmh-en-una-kawasaki-z900rs-y-su-piloto-se-baja-de-la-moto-pidiendo-mas-potencia.html",
+"todocircuito.com/noticias/43791-honda-elige-a-un-equipo-de-alcorcon-para-encontrar-a-sus-proximas-estrellas-de-motogp.html",
+"todocircuito.com/noticias/43790-ducati-rompe-su-silencio-sobre-el-fichaje-de-raul-fernandez:-estamos-muy-cerca.html",
+"todocircuito.com/noticias/43789-marc-marquez-explica-por-que-no-quiere-ser-probador-de-ducati-tras-dejar-motogp.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "gpone": {
 "visti": [
@@ -1455,10 +1471,14 @@
 "gpone.com/it/2026/12/15/motogp/marquez-ignora-rossi-parli-chi-vuole-del-2015-io-sono-qui-per-festeggiare.html",
 "gpone.com/it/2026/12/15/motogp/bulega-chiedere-solo-un-consiglio-a-marquez-e-poco-vorrei-stare-un-mese-con-lui.html",
 "gpone.com/it/2026/12/15/motogp/domenicali-il-ritiro-di-marquez-complicato-e-inatteso-ma-il-rapporto-e-solido.html",
-"gpone.com/it/2026/12/16/moto-scooter/michelin-power-shift-evo-e-city-grip-2-lo-scooter-ha-le-scarpe-giuste.html"
+"gpone.com/it/2026/12/16/moto-scooter/michelin-power-shift-evo-e-city-grip-2-lo-scooter-ha-le-scarpe-giuste.html",
+"gpone.com/it/2026/12/16/motogp/bezzecchi-e-bagnaia-svelano-laprilia-850-a-noale-ecco-la-data-della-presentazione.html",
+"gpone.com/it/2026/12/16/motogp/dalligna-i-numeri-di-ducati-sono-incredibili-il-102-quello-che-mi-piace-di-piu.html",
+"gpone.com/it/2026/12/16/wsbk/mondiale-superbike-2027-ecco-il-calendario-con-le-date-delle-presentazioni.html",
+"gpone.com/it/2026/12/16/motogp/domenicali-su-raul-fernandez-in-ducati-siamo-molto-vicini.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:51"
+"ultimo_ok": "16/12 11:50"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -1479,8 +1499,8 @@
 "youtube.com/shorts/ZlLPoCRUEYc",
 "youtube.com/shorts/TmZG_KzAuqY"
 ],
-"errori": 2,
-"ultimo_ok": "16/12 05:50",
+"errori": 0,
+"ultimo_ok": "16/12 11:50",
 "ultimo_errore": "16/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 }
 }
