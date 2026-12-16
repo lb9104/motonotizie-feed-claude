@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:52:31 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:27:02 +0100</lastBuildDate>
+    <item>
+      <title>Quiles: "Coi fratelli Marquez condivido il modo di vivere la vita all'insegna della felicità"</title>
+      <link>https://www.gpone.com/it/2026/12/16/moto3/quiles-coi-fratelli-marquez-condivido-il-modo-di-vivere-la-vita-allinsegna-della-felicita.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/16/moto3/quiles-coi-fratelli-marquez-condivido-il-modo-di-vivere-la-vita-allinsegna-della-felicita.html</guid>
+      <pubDate>Wed, 16 Dec 2026 13:12:01 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
+    <item>
+      <title>MotoGP | Ecco come la MSMA insegue il modello della F1 sotto la guida di Massimo Rivola</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-ecco-come-la-msma-insegue-il-modello-della-f1-sotto-la-guida-di-massimo-rivola/10882954/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-ecco-come-la-msma-insegue-il-modello-della-f1-sotto-la-guida-di-massimo-rivola/10882954/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Wed, 16 Dec 2026 11:49:46 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
     <item>
       <title>MotoGP2027. Brembo lo aveva previsto: le 850 con i dischi delle 1000</title>
       <link>https://www.moto.it/MotoGP/motogp2027-brembo-lo-aveva-previsto-le-850-con-i-dischi-delle-1000.html</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/12/motogp/steiner-alla-ricerca-di-uno-sponsor-per-tech3-dopo-red-bull-staremo-sulle-nostre-gambe.html</guid>
       <pubDate>Sat, 12 Dec 2026 19:11:04 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>Moto2, tra delusioni e speranze: il bilancio degli italiani e le novità 2027</title>
-      <link>https://www.corsedimoto.com/in-pista/moto2-vietti-arbolino-lunetta-bilancio-mondiale-2026</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/moto2-vietti-arbolino-lunetta-bilancio-mondiale-2026</guid>
-      <pubDate>Sat, 12 Dec 2026 19:00:00 +0100</pubDate>
-      <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Bez: "Mi aspettavo Quartararo forte su Honda"</title>
-      <link>https://sport.sky.it/motogp/2026/12/12/bezzecchi-aprilia-motogp-2027-intervista-video</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/12/bezzecchi-aprilia-motogp-2027-intervista-video</guid>
-      <pubDate>Sat, 12 Dec 2026 18:17:00 +0100</pubDate>
-      <category>Sky Sport MotoGP</category>
     </item>
   </channel>
 </rss>
