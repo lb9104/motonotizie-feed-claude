@@ -5,13 +5,20 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:51:59 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:51:17 +0100</lastBuildDate>
     <item>
       <title>Pirelli warns MotoGP teams about low tire pressures: "Why take the risk?"</title>
       <link>https://www.todocircuito.com/noticias/43797-pirelli-avisa-a-los-equipos-de-motogp-sobre-las-presiones-bajas:-para-que-arriesgarse.html</link>
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43797-pirelli-avisa-a-los-equipos-de-motogp-sobre-las-presiones-bajas:-para-que-arriesgarse.html</guid>
       <pubDate>Wed, 16 Dec 2026 18:18:50 +0100</pubDate>
       <category>Todocircuito</category>
+    </item>
+    <item>
+      <title>Bulega: "Io avvantaggiato in MotoGP? Mi viene un po' da ridere"</title>
+      <link>https://www.gpone.com/it/2026/12/16/motogp/bulega-io-avvantaggiato-in-motogp-mi-viene-un-po-da-ridere.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/16/motogp/bulega-io-avvantaggiato-in-motogp-mi-viene-un-po-da-ridere.html</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:02 +0100</pubDate>
+      <category>GpOne</category>
     </item>
     <item>
       <title>Marc Marquez: "I fought the hardest against Dovizioso on the Ducati"</title>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/zarco-con-la-marcha-de-marc-marquez-de-la-categoria-queda-una-plaza-mas-en-el-podio/</guid>
       <pubDate>Sun, 13 Dec 2026 11:00:31 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>MotoGP | Rossi: "Bezzecchi e Bagnaia partiranno per vincere il Mondiale, poi c'è anche Acosta"</title>
-      <link>https://it.motorsport.com/motogp/news/motogp-rossi-bezzecchi-e-bagnaia-partiranno-per-vincere-il-mondiale-poi-ce-anche-acosta/10882548/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-rossi-bezzecchi-e-bagnaia-partiranno-per-vincere-il-mondiale-poi-ce-anche-acosta/10882548/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Sun, 13 Dec 2026 10:45:36 +0100</pubDate>
-      <category>Motorsport.com</category>
     </item>
   </channel>
 </rss>

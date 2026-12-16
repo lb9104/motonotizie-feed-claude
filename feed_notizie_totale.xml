@@ -5,13 +5,34 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:51:59 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:51:17 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP. Johann Zarco: “Sono soprattutto un motociclista e ne vado fiero”</title>
+      <link>https://www.moto.it/MotoGP/motogp-johann-zarco-sono-soprattutto-un-motociclista-e-ne-vado-fiero.html</link>
+      <guid isPermaLink="true">https://www.moto.it/MotoGP/motogp-johann-zarco-sono-soprattutto-un-motociclista-e-ne-vado-fiero.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:59:00 +0100</pubDate>
+      <category>Moto.it motogp</category>
+    </item>
+    <item>
+      <title>Rossi has his eye on Acosta</title>
+      <link>https://as.com/motor/motociclismo/rossi-pone-el-ojo-en-acosta-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/rossi-pone-el-ojo-en-acosta-f202612-n/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:45:11 +0100</pubDate>
+      <category>AS</category>
+    </item>
     <item>
       <title>Pirelli warns MotoGP teams about low tire pressures: "Why take the risk?"</title>
       <link>https://www.todocircuito.com/noticias/43797-pirelli-avisa-a-los-equipos-de-motogp-sobre-las-presiones-bajas:-para-que-arriesgarse.html</link>
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43797-pirelli-avisa-a-los-equipos-de-motogp-sobre-las-presiones-bajas:-para-que-arriesgarse.html</guid>
       <pubDate>Wed, 16 Dec 2026 18:18:50 +0100</pubDate>
       <category>Todocircuito</category>
+    </item>
+    <item>
+      <title>Bulega: "Io avvantaggiato in MotoGP? Mi viene un po' da ridere"</title>
+      <link>https://www.gpone.com/it/2026/12/16/motogp/bulega-io-avvantaggiato-in-motogp-mi-viene-un-po-da-ridere.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/16/motogp/bulega-io-avvantaggiato-in-motogp-mi-viene-un-po-da-ridere.html</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:02 +0100</pubDate>
+      <category>GpOne</category>
     </item>
     <item>
       <title>Ducati Panigale V4 R Marc Márquez 2026 World Champion Replica, the ultimate limited edition</title>
@@ -2084,27 +2105,6 @@
       <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/13/rossi-marini-augusto-fernandez-gana-100-km-campeones.html</guid>
       <pubDate>Sun, 13 Dec 2026 08:18:00 +0100</pubDate>
       <category>Marca</category>
-    </item>
-    <item>
-      <title>2027 MotoGP title race: These are Valentino Rossi's top favorites</title>
-      <link>https://www.speedweek.com/a/motogp/motogp-titelkampf-2027-rossi-favoriten</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-titelkampf-2027-rossi-favoriten</guid>
-      <pubDate>Sun, 13 Dec 2026 08:11:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Xavi Vierge (Ducati) before his best season? "I'm very confident"</title>
-      <link>https://www.speedweek.com/a/superbike-wm/xavi-vierge-ducati-barni-racing-superbike-wm-2027</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/xavi-vierge-ducati-barni-racing-superbike-wm-2027</guid>
-      <pubDate>Sun, 13 Dec 2026 08:11:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Augusto Fernández and Filippo Farioli win the 2026 edition of the 100 km dei Campioni, podium for Barry Baltus</title>
-      <link>https://www.racesport.nl/augusto-fernandez-en-filippo-farioli-winnen-2026-editie-100-km-dei-campioni-podium-voor-barry-baltus/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/augusto-fernandez-en-filippo-farioli-winnen-2026-editie-100-km-dei-campioni-podium-voor-barry-baltus/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:06:11 +0100</pubDate>
-      <category>Racesport</category>
     </item>
   </channel>
 </rss>
