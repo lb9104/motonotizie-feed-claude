@@ -1,24 +1,32 @@
-DATA: 2026-12-15
+DATA: 2026-12-16
 
 #rassegnastampa
-15 dicembre 2026
+16 dicembre 2026
 https://t.me/moto_notizie
 https://motonotizie.substack.com
 
 MotoGP
-✍️ Ducati, accordo fatto con Raul Fernandez per 2 anni: annuncio a giorni. 5 milioni a Trackhouse e 2 a stagione di ingaggio
-https://it.motorsport.com/motogp/news/motogp-raul-fernandez-sara-il-sostituto-di-marc-marquez-in-ducati/10882770/
-🚧 Ufficiale: dal 2027 paddock separato tra MotoGP e Moto2/Moto3
-https://www.gpone.com/it/2026/12/14/motogp/ora-e-ufficiale-dal-2027-paddock-separati-tra-motogp-e-moto2moto3.html
-👀 Rivola tra i candidati per sostituire Vasseur alla guida della Ferrari
-https://www.gpone.com/it/2026/12/14/motogp/suonano-le-sirene-ferrari-per-rivola-aprilia-trema.html
-🤒 Mir rivela: "Così affaticato da non riuscire ad aprire gli occhi"
-https://www.corsedimoto.com/motogp/joan-mir-confessa-i-problemi-di-salute-non-potevo-aprire-gli-occhi
+🗣️ Domenicali: "Con Raul Fernandez siamo molto vicini" per il 2027
+https://sport.sky.it/motogp/2026/12/15/domenicali-ducati-fernandez-dichiarazione
+🏥 Doppio intervento per Guevara all'avambraccio destro per sindrome compartimentale, al 100% per Sepang
+https://www.gpone.com/it/2026/12/15/motogp/due-operazione-allavambraccio-desto-per-guevara-ai-test-di-sepang-sara-al-100.html
+🧪 Honda chiude il 2026 a Sepang: due giorni di test con Aleix Espargaró
+https://www.gpone.com/it/2026/12/15/motogp/motogp-honda-al-lavoro-a-sepang-per-due-giorni-di-test.html
+📅 Barcellona svela il calendario 2027: MotoGP dall'11 al 13 giugno
+https://circuitcat.com/en/news/circuit/the-circuit-de-barcelona-catalunya-unveils-its-2027-race-calendar
+🎉 Campioni in festa: Ducati celebra Márquez e Bulega a Bologna e svela due Panigale V4 R replica
+https://www.bolognatoday.it/sport/ducati-festa-bologna-marquez-bulega-panigale-2026.html
+💼Arroyo: "La guerra Rossi-Marquez ha fatto bene al business"
+https://www.corsedimoto.com/motogp/motogp-e-affari-la-guerra-rossi-vs-marquez-ha-fatto-bene-al-business
+
+Moto3
+🤝 Honda HRC e MSi Racing, nasce l'alleanza per i giovani talenti
+https://www.gpone.com/it/2026/12/15/moto2/honda-hrc-e-msi-racing-si-alleano-per-far-crescere-i-giovani-talenti.html
+
+WSBK
+🎨 Motoxracing svela la Yamaha R1 2027 di Rato e Smits
+https://www.gpone.com/it/2026/12/15/wsbk/e-gia-2027-motoxracing-svela-la-yamaha-r1-di-rato-e-smits.html
 
 BSB
-✍️ Ogden lascia la Moto3: nel 2027 correrà nel British Supersport
-https://www.corsedimoto.com/in-pista/addio-moto3-cambio-totale-ogden-rilancio-supersport-british-superbike-bsb
-
-CIV
-🇨🇳 ZX Moto arriva nel CIV Supersport nel 2027 con SGM Tecnic
-https://speedweek.com/en/a/worldssp/zx-moto-expansion-first-national-team
+✍️ FleetSafe Ducati: Scott Swann al fianco di Eugene Laverty nel 2027
+https://www.crash.net/bsb/news/1112396/1/new-ducati-bsb-team-confirms-second-rider-after-eugene-laverty-signing
