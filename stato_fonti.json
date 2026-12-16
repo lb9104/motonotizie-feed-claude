@@ -7,9 +7,9 @@
 "youtube.com/watch?v=vveDa63QNrc",
 "youtube.com/watch?v=13T1b2ZvH-Q"
 ],
-"errori": 1,
+"errori": 2,
 "ultimo_ok": "16/12 05:50",
-"ultimo_errore": "16/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "16/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
 "visti": [
@@ -62,7 +62,7 @@
 "as.com/motor/motociclismo/ducati-se-guarda-la-ultima-sorpresa-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "circuito-valencia": {
 "visti": [
@@ -78,7 +78,7 @@
 "circuitricardotormo.com/ca/santiago-urrutia-guanya-la-primera-carrera-del-tcr-despres-de-la-punxada-dazcona-2"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50",
+"ultimo_ok": "16/12 08:51",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -138,7 +138,7 @@
 "corsedimoto.com/motogp/marc-marquez-fa-festa-lo-odiano-perche-e-un-fuoriclasse-felice"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "crash": {
 "visti": [
@@ -203,7 +203,7 @@
 "crash.net/motogp/news/1112405/1/marc-marquez-responds-valentino-rossis-latest-attack"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "diario-de-jerez": {
 "visti": [
@@ -234,7 +234,7 @@
 "diariodejerez.es/motos-jerez/piloto-jerezano-alvaro-cabeza-cierra-temporada-subcampeon-andalucia-supermotard_0_2008736097.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "dura-la-vita": {
 "visti": [
@@ -251,9 +251,9 @@
 "youtube.com/watch?v=0S4zXIea84E",
 "youtube.com/watch?v=Y7W0VlkXm6A"
 ],
-"errori": 1,
+"errori": 2,
 "ultimo_ok": "16/12 05:50",
-"ultimo_errore": "16/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "16/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
 "visti": [
@@ -312,7 +312,7 @@
 "elperiodico.com/es/deportes/20261215/marquez-accidente-jerez-hizo-valorar-137474585"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "gazzetta": {
 "visti": [
@@ -363,7 +363,7 @@
 "video.gazzetta.it/marquez-tra-un-po-riguardero-tutta-la-mia-carriera-ma-no-non-faro-l-umarell/f6e6a641-b3f3-4db8-8781-4e22ee72exlk"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "marca": {
 "visti": [
@@ -440,7 +440,7 @@
 "marca.com/motor/motogp/2026/12/15/marc-marquez-otros-retiraron-desaparecieron-ano-volvieron.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "moto-it-motogp": {
 "visti": [
@@ -478,7 +478,7 @@
 "moto.it/MotoGP/marc-marquez-su-valentino-rossi-preferisco-ricordare-come-era-in-pista-rispetto-a-quello-di-oggi.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "moto-it-superbike": {
 "visti": [
@@ -499,7 +499,7 @@
 "moto.it/superbike/sbk-diramate-le-entry-list-dei-mondiali-delle-derivate.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "motociclismo": {
 "visti": [
@@ -523,7 +523,7 @@
 "motociclismo.es/mundial-motogp/marc-marquez-sobre-ultimas-acusaciones-valentino-rossi-voy-decir-muy-claro_337839_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "motomatters": {
 "visti": [
@@ -547,7 +547,7 @@
 "motomatters.com/analysis/2026/12/15/why_raul_fernandez_ducati_s_choice_to.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "motorsport-com": {
 "visti": [
@@ -629,7 +629,7 @@
 "it.motorsport.com/motogp/news/motogp-marquez-il-2015-ne-parla-chi-vuole-farlo-io-voglio-festeggiare-il-mondiale-con-ducati/10883029"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "motorsport-magazine": {
 "visti": [
@@ -648,7 +648,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/weve-got-to-create-some-heroes-why-triumph-races-and-why-it-wont-go-to-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "motorsport-total": {
 "visti": [
@@ -730,7 +730,7 @@
 "motorsport-total.com/motogp/news/guenther-steiner-nach-motogp-jahr-eins-90-prozent-der-zeit-nur-ein-bike-26121601"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "motosan": {
 "visti": [
@@ -819,7 +819,7 @@
 "motosan.es/motogp/marc-marquez-2027-ano-de-tranquilidad-despues-tarde-o-temprano-volvere"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "motosprint": {
 "visti": [
@@ -888,7 +888,7 @@
 "motosprint.it/news/motomondiale/moto-gp/2026/12/15-9386133/marco_materazzi_categorico_sulla_vicenda_del_2015_tutti_sappiamo_cosa_ha_fatto_la_banda_spagnola"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1008,14 +1008,14 @@
 "mundodeportivo.com/motor/motogp/20261216/1004263501/parrilla-motogp-2027-pendiente-anuncio-oficial-ducati.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "palco23": {
 "visti": [
 "palco23.mundodeportivo.com/competiciones/lenovo-tras-la-retirada-de-marquez-seguimos-colaborando-estrechamente-con-ducati"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "racesport": {
 "visti": [
@@ -1054,7 +1054,7 @@
 "racesport.nl/hoe-data-en-telemetrie-de-racestrategie-in-de-motorsport-sneller-en-slimmer-maken"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50",
+"ultimo_ok": "16/12 08:51",
 "ultimo_errore": "15/12 05:50 ParseError: mismatched tag: line 93, column 2"
 },
 "sky-sport-motogp": {
@@ -1104,7 +1104,7 @@
 "sport.sky.it/motogp/2026/12/15/academy-honda-hrc-msi-giovani-piloti"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "speedweek": {
 "visti": [
@@ -1201,12 +1201,12 @@
 "speedweek.com/a/supersport-wm/ryusei-yamanaka-wechsel-supersport-wm-2027"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "the-race": {
 "visti": [
@@ -1230,7 +1230,7 @@
 "the-race.com/motogp/what-ducati-gains-by-raiding-aprilia-for-its-marquez-replacement"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "todocircuito": {
 "visti": [
@@ -1337,7 +1337,7 @@
 "todocircuito.com/noticias/43787-a-307-kmh-en-una-kawasaki-z900rs-y-su-piloto-se-baja-de-la-moto-pidiendo-mas-potencia.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "gpone": {
 "visti": [
@@ -1458,7 +1458,7 @@
 "gpone.com/it/2026/12/16/moto-scooter/michelin-power-shift-evo-e-city-grip-2-lo-scooter-ha-le-scarpe-giuste.html"
 ],
 "errori": 0,
-"ultimo_ok": "16/12 08:50"
+"ultimo_ok": "16/12 08:51"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -1479,8 +1479,8 @@
 "youtube.com/shorts/ZlLPoCRUEYc",
 "youtube.com/shorts/TmZG_KzAuqY"
 ],
-"errori": 1,
+"errori": 2,
 "ultimo_ok": "16/12 05:50",
-"ultimo_errore": "16/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "16/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 }
 }
