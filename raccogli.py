@@ -29,7 +29,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 ROMA = ZoneInfo("Europe/Rome")
 FUORISTRADA = re.compile(r"(?i)\b(motocross|mxgp|mx2|supercross|enduro|endurocross|superenduro|hard ?enduro|trial|trials|x-?trial|dakar|rally-raid|rally raid|flat ?track|speedway|fmx|isde|mxon|off-?road|fuoristrada)\b")
-# filtro senza token per le fonti blacklist senza criteri: fuori solo se parla di auto e non nomina mai le moto
+# filtro senza token per le fonti blacklist senza criteri, su titolo, sommario e categorie/tag:
+# fuori solo se parla di auto e non nomina mai le moto
 AUTO = re.compile(r"(?i)\b(f[oó]rmula[ -]?(1|2|3|4|e|uno|one)|formel[ -]?(1|e)|F1|WEC|DTM|WRC|nascar|indycar|hypercar|monoplaza|monoposto|cuatro ruedas|quattro ruote|automovilismo|automobilismo)\b")
 MOTO = re.compile(r"(?i)\b(motos?|moto ?gp|moto[23e]|motocicl\w*|motorrad\w*|motorbikes?|motorcycl\w*|motociclist\w*|centauros?|superbikes?|wsbk|sbk|supersport|sportbike|ducati|aprilia|ktm|m[aá]rquez|bagnaia|bezzecchi|acosta|quartararo|razgatlioglu|bulega|rossi)\b")
 ATOM = "{http://www.w3.org/2005/Atom}"
@@ -74,14 +75,21 @@ def scarica(url):
         return r.read()
 
 
+def etichette(nomi):
+    """Categorie/tag di un articolo come testo ("Motori/Motociclismo/MotoGP_news" -> parole separate)."""
+    return re.sub(r"[/_]+", " ", " ".join(testo(n) for n in nomi if n))
+
+
 def da_rss(raw, base):
     root = ET.fromstring(raw)
     for it in root.iter("item"):
         yield testo(it.findtext("title")), html.unescape(it.findtext("link") or "").strip(), quando(
-            it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date")), testo(it.findtext("description"))
+            it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date")), (
+            testo(it.findtext("description")) + " " + etichette(c.text for c in it.findall("category")))
     for e in root.iter(ATOM + "entry"):
         l = next((x.get("href") for x in e.findall(ATOM + "link") if x.get("rel", "alternate") == "alternate"), "")
-        yield testo(e.findtext(ATOM + "title")), l, quando(e.findtext(ATOM + "published") or e.findtext(ATOM + "updated")), testo(e.findtext(ATOM + "summary"))
+        yield testo(e.findtext(ATOM + "title")), l, quando(e.findtext(ATOM + "published") or e.findtext(ATOM + "updated")), (
+            testo(e.findtext(ATOM + "summary")) + " " + etichette(c.get("term") for c in e.findall(ATOM + "category")))
 
 
 def da_sitemap(raw, base):
