@@ -66,6 +66,8 @@ def mostra():
               + (f" | hint: {f['hints']}" if f.get("hints") else ""))
         for v in vv:
             flag = " [gia' nel totale: decidi solo il filtrato]" if v.get("in_totale") else ""
+            if v.get("cat_ok") and not v.get("in_totale"):
+                flag += " [categoria corse moto: va tenuta]"
             if v.get("originale"):
                 flag += f" [tradotto da: {v['originale']}]"
             elif v.get("da_tradurre"):

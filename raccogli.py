@@ -33,6 +33,8 @@ FUORISTRADA = re.compile(r"(?i)\b(motocross|mxgp|mx2|supercross|enduro|endurocro
 # fuori solo se parla di auto e non nomina mai le moto
 AUTO = re.compile(r"(?i)\b(f[oó]rmula[ -]?(1|2|3|4|e|uno|one)|formel[ -]?(1|e)|F1|WEC|DTM|WRC|nascar|indycar|hypercar|monoplaza|monoposto|cuatro ruedas|quattro ruote|automovilismo|automobilismo)\b")
 MOTO = re.compile(r"(?i)\b(motos?|moto ?gp|moto[23e]|motocicl\w*|motorrad\w*|motorbikes?|motorcycl\w*|motociclist\w*|centauros?|superbikes?|wsbk|sbk|supersport|sportbike|ducati|aprilia|ktm|m[aá]rquez|bagnaia|bezzecchi|acosta|quartararo|razgatlioglu|bulega|rossi)\b")
+# regola dell'utente (17/12/2026): categorie e tag comandano; se collocano la notizia nelle corse di moto non va filtrata
+RACING = re.compile(r"(?i)\b(moto ?gp|moto[23e]|superbikes?|wsbk|sbk|supersport|sportbike|worldwcr|bsb)\b")
 ATOM = "{http://www.w3.org/2005/Atom}"
 NEWS = "{http://www.google.com/schemas/sitemap-news/0.9}"
 SM = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
@@ -83,13 +85,13 @@ def etichette(nomi):
 def da_rss(raw, base):
     root = ET.fromstring(raw)
     for it in root.iter("item"):
+        cat = etichette(c.text for c in it.findall("category"))
         yield testo(it.findtext("title")), html.unescape(it.findtext("link") or "").strip(), quando(
-            it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date")), (
-            testo(it.findtext("description")) + " " + etichette(c.text for c in it.findall("category")))
+            it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date")), testo(it.findtext("description")), cat
     for e in root.iter(ATOM + "entry"):
         l = next((x.get("href") for x in e.findall(ATOM + "link") if x.get("rel", "alternate") == "alternate"), "")
-        yield testo(e.findtext(ATOM + "title")), l, quando(e.findtext(ATOM + "published") or e.findtext(ATOM + "updated")), (
-            testo(e.findtext(ATOM + "summary")) + " " + etichette(c.get("term") for c in e.findall(ATOM + "category")))
+        cat = etichette(c.get("term") for c in e.findall(ATOM + "category"))
+        yield testo(e.findtext(ATOM + "title")), l, quando(e.findtext(ATOM + "published") or e.findtext(ATOM + "updated")), testo(e.findtext(ATOM + "summary")), cat
 
 
 def da_sitemap(raw, base):
@@ -218,14 +220,16 @@ def main():
         visti, aggiunti = set(st["visti"]), []
         prima_volta = not st["visti"]
         nuovi, letti = [], 0
-        for tit, link, d, sommario in items:
+        for tit, link, d, sommario, *resto in items:
             if not link or not link.startswith("http"):
                 continue
             if r.get("solo_dominio", True) and norm(link).split("/")[0].split(".")[-2:] != norm(url).split("/")[0].split(".")[-2:]:
                 continue
             if (inc and not inc.search(link)) or (esc and esc.search(link)):
                 continue
-            if len(tit) < r.get("titolo_min", 15) or (tinc and not tinc.search(tit + " " + link)):
+            cat = resto[0] if resto else ""
+            cat_ok = bool(RACING.search(cat)) and not FUORISTRADA.search(cat)
+            if len(tit) < r.get("titolo_min", 15) or (tinc and not cat_ok and not tinc.search(tit + " " + link)):
                 continue
             letti += 1
             k = norm(link)
@@ -239,11 +243,11 @@ def main():
             eta = timedelta(days=2 if prima_volta else 4)
             if d is not None and not r.get("mai_saltare") and d < ADESSO - eta:
                 continue
-            tutto = f"{tit} {sommario}"
-            if f["list"] == "black" and not f.get("criteria") and AUTO.search(tutto) and not MOTO.search(tutto):
+            tutto = f"{tit} {sommario} {cat}"
+            if f["list"] == "black" and not f.get("criteria") and not cat_ok and AUTO.search(tutto) and not MOTO.search(tutto):
                 scarti.append({"fonte": f["name"], "titolo": tit, "link": link.strip(), "motivo": "filtro auto dello script"})
                 continue
-            nuovi.append({"title": tit, "link": link.strip(), "d": None if solo_data else d})
+            nuovi.append({"title": tit, "link": link.strip(), "d": None if solo_data else d, "cat_ok": cat_ok})
         # pagina letta ma nessun link riconosciuto: la struttura e' cambiata (con titolo_includi lo zero e' normale)
         if not letti and inc and not tinc:
             st["errori"] = st.get("errori", 0) + 1
@@ -256,7 +260,7 @@ def main():
         nuovi.sort(key=lambda x: x["d"] or ADESSO, reverse=True)
         diretta = f["list"] == "white" and f["lang"] in ("it", "en") and (not f.get("criteria") or r.get("auto"))
         # regola dell'utente (10/12/2026): niente fuoristrada nel filtrato senza una valutazione -> in coda
-        fuori = [x for x in nuovi if FUORISTRADA.search(x["title"] + " " + x["link"])] if diretta else []
+        fuori = [x for x in nuovi if not x["cat_ok"] and FUORISTRADA.search(x["title"] + " " + x["link"])] if diretta else []
         straniera = f["lang"] not in ("it", "en")
         lingua = r.get("lingua") or f["lang"]
         for x in nuovi:  # regola dell'utente (17/12/2026): nessun massimo per fonte
@@ -264,13 +268,14 @@ def main():
             tr = traduci(x["title"], lingua) if straniera and not PROVA else None
             voce = {"title": tr or x["title"], "link": x["link"], "pubDate": pd, "source": f["name"]}
             # blacklist senza criteri: il titolo e' gia' in it/en (o tradotto) -> subito nel totale, al task solo il filtrato
-            solo_filtrato = f["list"] == "black" and not f.get("criteria") and (not straniera or tr is not None)
-            if diretta and x not in fuori:
+            # con la categoria giusta i criteri della fonte sono gia' soddisfatti
+            solo_filtrato = f["list"] == "black" and (not f.get("criteria") or x["cat_ok"]) and (not straniera or tr is not None)
+            if (diretta or (x["cat_ok"] and f["list"] == "white" and not straniera)) and x not in fuori:
                 dirette.append(voce)
             else:
                 coda.append({**voce, **({"originale": x["title"]} if tr else {}), "id": hashlib.sha1(norm(x["link"]).encode()).hexdigest()[:7], "sid": f["sid"],
                              "lang": f["lang"], "list": f["list"], "grab": x["d"] is None, "in_totale": solo_filtrato,
-                             "da_tradurre": straniera and tr is None})
+                             "da_tradurre": straniera and tr is None, "cat_ok": x["cat_ok"]})
                 if solo_filtrato:
                     dirette.append({**voce, "_solo_totale": True})
         report.append(f"{f['name']}: letti {letti}, nuovi {len(nuovi)} ({'diretti' if diretta else 'in coda'})"
