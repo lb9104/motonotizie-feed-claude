@@ -27,18 +27,6 @@ def load(path, title, desc):
     ET.SubElement(c, "lastBuildDate")
     return r
 
-def is_valid_title(title, link):
-    """Check if title is valid (not too short, not matching first word of URL, not just link)."""
-    if not title or len(title) < 10:
-        return False
-    if title == link:  # title is same as link
-        return False
-    # Check if title is just the first word of the URL slug
-    link_slug = link.split("/")[-1].split("-")[0] if link else ""
-    if link_slug and title.lower() == link_slug.lower():
-        return False
-    return True
-
 def main(src):
     new = json.load(open(src, encoding="utf-8"))
     now = format_datetime(datetime.now(ZoneInfo("Europe/Rome")))
@@ -46,7 +34,7 @@ def main(src):
         path = os.path.join(HERE, fn)
         root = load(path, title, desc); ch = root.find("channel")
         items = ch.findall("item"); seen = {i.findtext("guid") or i.findtext("link") for i in items}
-        added = []
+        added, nuovi = [], set()
         for n in new.get(key, []):
             if n["link"] in seen: continue
             seen.add(n["link"])
@@ -56,12 +44,14 @@ def main(src):
             g = ET.SubElement(it, "guid", isPermaLink="true"); g.text = n["link"]
             ET.SubElement(it, "pubDate").text = n["pubDate"]
             if n.get("source"): ET.SubElement(it, "category").text = n["source"]
-            items.append(it); added.append(n)
+            items.append(it); added.append(n); nuovi.add(id(it))
         # sort stabile: piu' recenti prima, a parita' di data l'ordine di inserimento della lista
         order = {id(i): k for k, i in enumerate(items)}
         items.sort(key=lambda i: (-parsedate_to_datetime(i.findtext("pubDate")).timestamp(), order[id(i)]))
         for i in ch.findall("item"): ch.remove(i)
-        for i in items[:mx]: ch.append(i)
+        # le notizie appena aggiunte restano almeno un giro, anche se piu' vecchie dell'ultima tenuta
+        for k, i in enumerate(items):
+            if k < mx or id(i) in nuovi: ch.append(i)
         ch.find("lastBuildDate").text = now
         ET.indent(root)
         ET.ElementTree(root).write(path, encoding="utf-8", xml_declaration=True)

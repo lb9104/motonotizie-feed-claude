@@ -182,11 +182,6 @@ def main():
     stato = json.load(open(p_stato, encoding="utf-8")) if os.path.exists(p_stato) else {}
     feed = ET.parse(os.path.join(HERE, "feed_notizie_totale.xml")).findall(".//item")
     noti = {norm(i.findtext("link") or "") for i in feed}
-    ultima = {}
-    for i in feed:
-        c, d = i.findtext("category"), quando(i.findtext("pubDate"))
-        if d and (c not in ultima or d > ultima[c]):
-            ultima[c] = d
     dirette, coda, report = [], [], []
     for f in fonti:
         r = regole.get(f["sid"], {})
@@ -197,7 +192,7 @@ def main():
         st = stato.setdefault(f["sid"], {"visti": [], "errori": 0})
         try:
             items = list(lettore(scarica(url), url))
-            if not items and lettore in (da_fim, da_motojunior):
+            if not items:
                 raise ValueError("nessuna notizia riconosciuta: la pagina ha cambiato struttura?")
         except Exception as e:
             st["errori"] = st.get("errori", 0) + 1
@@ -211,7 +206,6 @@ def main():
         esc = re.compile(r["escludi"]) if r.get("escludi") else None
         visti, aggiunti = set(st["visti"]), []
         prima_volta = not st["visti"]
-        soglia = ultima.get(f["name"], ADESSO - timedelta(hours=48))
         nuovi, letti = [], 0
         for tit, link, d in items:
             if not link or not link.startswith("http"):
@@ -230,11 +224,17 @@ def main():
             if prima_volta and d is None:
                 continue  # prima lettura di una pagina senza date: segna i link come visti e basta
             solo_data = lettore in SOLO_DATA
-            if d is not None and not r.get("ignora_soglia") and (d.date() < soglia.date() if solo_data else d <= soglia):
-                continue
-            if d is not None and d < ADESSO - timedelta(days=4):
+            # al massimo 4 giorni (2 alla prima lettura di una fonte); MotoMatters non va mai saltata
+            eta = timedelta(days=2 if prima_volta else 4)
+            if d is not None and not r.get("mai_saltare") and d < ADESSO - eta:
                 continue
             nuovi.append({"title": tit, "link": link.strip(), "d": None if solo_data else d})
+        # pagina letta ma nessun link riconosciuto: la struttura e' cambiata (con titolo_includi lo zero e' normale)
+        if not letti and inc and not tinc:
+            st["errori"] = st.get("errori", 0) + 1
+            st["ultimo_errore"] = f"{ADESSO:%d/%m %H:%M} nessuna notizia riconosciuta: la pagina ha cambiato struttura?"
+            report.append(f"ERRORE {f['name']}: {st['ultimo_errore']}")
+            continue
         st["visti"] = (st["visti"] + aggiunti)[-600:]
         st["errori"] = 0
         st["ultimo_ok"] = f"{ADESSO:%d/%m %H:%M}"
@@ -273,7 +273,7 @@ def main():
     json.dump(stato, open(p_stato, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     if coda:
         os.makedirs(os.path.join(HERE, "coda"), exist_ok=True)
-        json.dump(coda, open(os.path.join(HERE, "coda", f"{ADESSO:%Y%m%d-%H%M}.json"), "w", encoding="utf-8"),
+        json.dump(coda, open(os.path.join(HERE, "coda", f"{datetime.now(ROMA):%Y%m%d-%H%M%S}.json"), "w", encoding="utf-8"),
                   ensure_ascii=False, indent=0)
     tot = [{k: v for k, v in x.items() if k != "_solo_totale"} for x in dirette]
     fil = [{k: v for k, v in x.items() if k != "_solo_totale"} for x in dirette if not x.get("_solo_totale")]

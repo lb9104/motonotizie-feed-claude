@@ -36,12 +36,25 @@ def voci():
             yield f, v
 
 
+# oltre questa misura l'output del comando viene troncato: il resto aspetta il passaggio successivo
+MAX_CODA, MAX_TITOLI = 15000, 8000
+
+
 def mostra():
     fonti = {f["sid"]: f for f in json.load(open(os.path.join(HERE, "fonti.json"), encoding="utf-8"))}
     gruppi, ids = {}, []
+    usati, restano = 0, set()
     for _, v in voci():
         if v["id"] in ids:
             continue
+        f = fonti.get(v["sid"], {})
+        peso = len(v["title"]) + len(v["link"]) + len(v.get("originale", "")) + 80
+        if v["sid"] not in gruppi:
+            peso += len(f.get("criteria", "")) + len(f.get("hints", "")) + 80
+        if restano or (ids and usati + peso > MAX_CODA):
+            restano.add(v["id"])
+            continue
+        usati += peso
         ids.append(v["id"])
         gruppi.setdefault(v["sid"], []).append(v)
     if not ids:
@@ -58,6 +71,8 @@ def mostra():
             elif v.get("da_tradurre"):
                 flag += " [DA TRADURRE in inglese]"
             print(f"{v['id']} | {v['pubDate'][5:22]}{' GRAB' if v.get('grab') else ''} | {v['title']} | {v['link']}{flag}")
+    if restano:
+        print(f"\nRESTANO IN CODA altre {len(restano)} notizie: dopo applica e push rilancia mostra.")
     regole = json.load(open(os.path.join(HERE, "fonti_regole.json"), encoding="utf-8"))
     manuali = [f for f in fonti.values() if f.get("enabled", True) and (regole.get(f["sid"], {}).get("claude")
                or (f["type"] in ("search", "html") and f["sid"] not in regole))]
@@ -79,9 +94,13 @@ def mostra():
     from datetime import datetime, timedelta, timezone
     lingua = {f["name"]: f["lang"] for f in fonti.values()}
     lim = datetime.now(timezone.utc) - timedelta(hours=36)
+    scritti = 0
     for i in ET.parse(os.path.join(HERE, "feed_notizie_filtrate.xml")).findall(".//item"):
         try:
             if lingua.get(i.findtext("category")) in ("it", "en") and parsedate_to_datetime(i.findtext("pubDate")) > lim:
+                scritti += len(i.findtext("title")) + 3
+                if scritti > MAX_TITOLI:
+                    break
                 print("-", i.findtext("title"))
         except Exception:
             pass
@@ -89,7 +108,7 @@ def mostra():
 
 
 def vecchio(u):
-    """True se l'URL ha una data /AAAA/MM/GG/ precedente a ieri (Europe/Rome): notizia gia' passata."""
+    """True se l'URL ha una data /AAAA/MM/GG/ di oltre 4 giorni fa (Europe/Rome): stessa eta' massima di raccogli.py."""
     import datetime, re
     from zoneinfo import ZoneInfo
     m = re.search(r"/(20\d\d)[/-](\d\d)[/-](\d\d)(?:[/-]|$)", u)
@@ -99,7 +118,7 @@ def vecchio(u):
         d = datetime.date(*map(int, m.groups()))
     except ValueError:
         return False
-    return d < datetime.datetime.now(ZoneInfo("Europe/Rome")).date() - datetime.timedelta(days=1)
+    return d < datetime.datetime.now(ZoneInfo("Europe/Rome")).date() - datetime.timedelta(days=4)
 
 
 def applica(path):
@@ -117,8 +136,8 @@ def applica(path):
         if v["id"] in fil and (v["id"] in tieni or v.get("in_totale")):
             filt.append(voce)
     for x in dec.get("extra", []):
-        if vecchio(x["link"]):
-            print("scartata (data nell'URL precedente all'ultimo controllo):", x["link"])
+        if x["source"] != "MotoMatters" and vecchio(x["link"]):
+            print("scartata (data nell'URL di oltre 4 giorni fa):", x["link"])
             continue
         voce = {k: x[k] for k in ("title", "link", "pubDate", "source")}
         tot.append(voce)

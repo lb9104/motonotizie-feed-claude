@@ -10,7 +10,7 @@
  },
  "motomatters": {
   "auto": true,
-  "ignora_soglia": true
+  "mai_saltare": true
  },
  "motorsport-com": {
   "auto": true
