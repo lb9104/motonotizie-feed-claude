@@ -183,12 +183,12 @@
   "sid": "motojunior",
   "name": "MotoJunior",
   "type": "sitemap",
-  "url": "https://fimmotojunior.com/news",
+  "url": "https://fimmotojunior.com/api/news?page=1&per_page=10",
   "lang": "en",
   "list": "white",
-  "max": 1,
+  "max": 5,
   "criteria": "",
-  "hints": "",
+  "hints": "Letta dallo script (raccogli.py, lettore \"motojunior\") dall'API JSON del sito: in \"data\" ci sono title, slug e created_at (UTC, usato come data). Link articolo: https://fimmotojunior.com/news/AAAA/slug, con AAAA preso da created_at. La pagina /news si disegna in JavaScript. Il tipo di fonte qui non conta: decide il lettore dello script.",
   "enabled": true
  },
  {
