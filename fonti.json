@@ -27,12 +27,12 @@
   "sid": "circuito-valencia",
   "name": "Circuito Valencia",
   "type": "rss",
-  "url": "https://www.circuitricardotormo.com/ca/feed/",
+  "url": "https://www.circuitricardotormo.com/feed/",
   "lang": "es",
   "list": "black",
   "max": 5,
   "criteria": "Solo campionati internazionali motociclistici di velocità",
-  "hints": "",
+  "hints": "Letta dallo script (raccogli.py): feed principale in spagnolo. Non usare /ca/feed/, fermo da luglio 2026.",
   "enabled": true
  },
  {
@@ -44,7 +44,7 @@
   "list": "black",
   "max": 5,
   "criteria": "Solo sezioni URL motogp/, superbike/, in-pista/. Escludi motocross, supercross, enduro, trial, formula-1, auto, barsport, novita e altri campionati non di velocità.",
-  "hints": "Elenco di soli URL dal più recente: fermarsi al primo già noto. Titoli dalla sitemap https://www.corsedimoto.com/sitemap/news.xml (una sola fetch, mai insieme ad altre pagine di corsedimoto); se il titolo non c'è scarta l'URL. Non dà notizie originali: aprire l'articolo (links true), cercare la fonte originale citata o linkata, e se l'URL è esatto aggiungere anche l'articolo originale (titolo tradotto in inglese se non it/en). Aggiungere comunque l'item corsedimoto. Senza orario: GRAB.",
+  "hints": "Letta dallo script (raccogli.py): sitemap google-news.xml, sezioni motogp/, superbike/, in-pista/. Per le notizie in coda: non dà notizie originali; aprire l'articolo (links true), cercare la fonte originale citata o linkata e, se l'URL è esatto, aggiungere anche l'articolo originale (titolo tradotto in inglese se non it/en). Aggiungere comunque l'item corsedimoto. Mai due pagine di corsedimoto nella stessa chiamata.",
   "enabled": true
  },
  {
@@ -98,13 +98,13 @@
  {
   "sid": "fim",
   "name": "FIM",
-  "type": "sitemap",
-  "url": "https://www.fim-moto.com/en/news/",
+  "type": "html",
+  "url": "https://www.fim-moto.com/en/search",
   "lang": "en",
   "list": "black",
   "max": 5,
   "criteria": "Solo campionati internazionali motociclistici di velocità e notizie collegate all'organizzazione e ai regolamenti",
-  "hints": "La lista di /en/news/ si carica via JavaScript e resta vuota: leggere invece https://www.fim-moto.com/en/search (fetch_content, links true, ttl 0), che mostra le ultime notizie con titolo, data MM/GG/AAAA e link /en/news/news-detail/article/… (ignorare documenti e calendari).",
+  "hints": "Letta dallo script (raccogli.py): le schede di /en/search hanno titolo, giorno (senza ora) e link /en/news/news-detail/article/…; documenti e calendari sono ignorati. Solo se la fonte è in errore da 3 o più giri e va letta con TinyFish: fetch_content con links true.",
   "enabled": true
  },
  {
@@ -170,13 +170,13 @@
  {
   "sid": "motociclismo",
   "name": "Motociclismo",
-  "type": "sitemap",
+  "type": "html",
   "url": "https://www.motociclismo.es/mundial-motogp",
   "lang": "es",
   "list": "black",
   "max": 5,
   "criteria": "",
-  "hints": "",
+  "hints": "Letta dallo script (raccogli.py): pagina di elenco, senza orario (GRAB).",
   "enabled": true
  },
  {
@@ -200,7 +200,7 @@
   "list": "white",
   "max": 20,
   "criteria": "Solo articoli su campionati di velocità.",
-  "hints": "RSS con orario esatto in UTC (converti a Europe/Rome). Nuova solo se l'URL non è nel feed e l'orario è successivo alla notizia più recente già presente.",
+  "hints": "Letta dallo script (raccogli.py): RSS con orari UTC. Le notizie entrano da sole e non vanno mai saltate, anche se più vecchie di quelle già nel feed.",
   "enabled": true
  },
  {
@@ -224,7 +224,7 @@
   "list": "white",
   "max": 5,
   "criteria": "Solo MotoGP e motociclismo. Scarta F1 e altro.",
-  "hints": "fetch_content con links true. Elenco dal più recente: fermarsi al primo URL già noto. Senza orario: GRAB.",
+  "hints": "Letta dallo script (raccogli.py): pagina di elenco, senza orario (GRAB). Solo se la fonte è in errore da 3 o più giri e va letta con TinyFish: fetch_content con links true.",
   "enabled": true
  },
  {
@@ -260,7 +260,7 @@
   "list": "black",
   "max": 5,
   "criteria": "Solo velocità: tutti i campionati internazionali motociclistici di velocità (MotoGP, Moto2, Moto3, MotoE, Superbike/WSBK, Supersport, mondiale femminile, endurance moto e altri), GP ed eventi di gara, CIV. Ignora auto, F1, motocross, video brevi e altro.",
-  "hints": "fetch_content con links true. Elenco dalla homepage; scartare gli URL con data /AAAA/MM/GG/ precedente al giorno dell'ultima notizia già nel feed. Senza orario: usa il GRAB.",
+  "hints": "Letta dallo script (raccogli.py): link /news/ e /foto/ della homepage, senza orario (GRAB). Solo se la fonte è in errore da 3 o più giri e va letta con TinyFish: fetch_content con links true, scartando gli URL più vecchi dell'ultima notizia nel feed.",
   "enabled": true
  },
  {
@@ -314,13 +314,13 @@
  {
   "sid": "sky-sport-motogp",
   "name": "Sky Sport MotoGP",
-  "type": "search",
+  "type": "html",
   "url": "https://sport.sky.it/motogp",
   "lang": "it",
   "list": "white",
   "max": 5,
   "criteria": "Articoli sport.sky.it/motogp/AAAA/MM/GG/slug. Solo motociclismo di velocità.",
-  "hints": "Le pagine di sezione danno errore ai fetch: usare TinyFish search con query 'sport.sky.it motogp ultime notizie', include_domains sport.sky.it, domain_type news, recency_minutes 180. Solo articoli pubblicati dopo l'ultimo controllo: scartare gli URL con data (AAAA/MM/GG) precedente a ieri e non aggiungere i link correlati 'Altre Notizie' (sono spesso vecchi). Senza orario: GRAB.",
+  "hints": "Letta dallo script (raccogli.py): pagina sport.sky.it/motogp, articoli con data /AAAA/MM/GG/ nell'URL. Solo se la fonte è in errore da 3 o più giri e va letta con TinyFish: usare TinyFish search con query 'sport.sky.it motogp ultime notizie', include_domains sport.sky.it, domain_type news; scartare gli articoli più vecchi di ieri. Senza orario: GRAB.",
   "enabled": true
  },
  {
@@ -332,7 +332,7 @@
   "list": "black",
   "max": 10,
   "criteria": "Solo campionati internazionali motociclistici di velocità (tra cui MotoGP, Moto2, Moto3, Superbike-WM, Supersport-WM, MotoE, mondiale femminile) e relativi GP/eventi. Escludi Formel 1, DTM, Sportwagen, WEC, Produkte, motocross e il resto.",
-  "hints": "Il testo della homepage non contiene i link: solo se ci sono titoli nuovi rifare UNA fetch_content della homepage con links true. Orari dalla lista (GG.MM.AAAA HH:MM, Europe/Rome). URL originale esatto, anche con refusi.",
+  "hints": "Letta dallo script (raccogli.py): link /a/… della homepage, titoli e URL già pronti (URL originale esatto, anche con refusi). Solo se la fonte è in errore da 3 o più giri e va letta con TinyFish: fetch_content con links true; orari GG.MM.AAAA HH:MM, Europe/Rome.",
   "enabled": true
  },
  {

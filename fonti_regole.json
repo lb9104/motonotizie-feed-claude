@@ -71,9 +71,6 @@
  "racesport": {
   "lingua": "nl"
  },
- "circuito-valencia": {
-  "lingua": "ca"
- },
  "gpone": {
   "escludi": "/(moto-news|auto-news)/"
  }
