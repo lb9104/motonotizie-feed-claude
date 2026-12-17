@@ -23,14 +23,16 @@
   "includi": "corsedimoto\\.com/(motogp|superbike|in-pista)/"
  },
  "fim": {
-  "claude": true
+  "parser": "fim",
+  "url": "https://www.fim-moto.com/en/search"
  },
  "motociclismo": {
   "parser": "html",
   "includi": "motociclismo\\.es/(mundial-motogp|motogp|competicion|moto2|moto3|superbike)/.+"
  },
  "motojunior": {
-  "claude": true
+  "parser": "motojunior",
+  "url": "https://fimmotojunior.com/api/news?page=1&per_page=10"
  },
  "motorsport-magazine": {
   "parser": "html",

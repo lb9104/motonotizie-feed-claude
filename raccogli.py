@@ -127,6 +127,22 @@ def da_html(raw, base):
         yield t, u, d
 
 
+def da_fim(raw, base):
+    """Schede di https://www.fim-moto.com/en/search: <time datetime> seguito dal link con title."""
+    h = raw.decode("utf-8", "replace")
+    for m in re.finditer(r'<time datetime="(\d{4}-\d\d-\d\d)"(?:(?!<time ).)*?<a ([^>]*news-detail/article[^>]*)>', h, re.S):
+        a = dict(re.findall(r'(\w+)="([^"]*)"', m[2]))
+        d = datetime.fromisoformat(m[1]).replace(hour=23, minute=59, tzinfo=ROMA)
+        yield testo(a.get("title")), urljoin(base, a.get("href", "")), d
+
+
+def da_motojunior(raw, base):
+    """API JSON usata da https://fimmotojunior.com/news (la pagina si disegna in JavaScript)."""
+    for n in json.loads(raw)["data"]:
+        d = quando(n.get("created_at"))
+        yield testo(n.get("title")), f"https://fimmotojunior.com/news/{d.year}/{n['slug']}", d
+
+
 TRADOTTI = {"chiamate": 0, "errori": 0, "stop": False}
 
 
@@ -155,7 +171,8 @@ def traduci(t, lingua):
         return None
 
 
-LETTORI = {"rss": da_rss, "sitemap": da_sitemap, "html": da_html}
+LETTORI = {"rss": da_rss, "sitemap": da_sitemap, "html": da_html, "fim": da_fim, "motojunior": da_motojunior}
+SOLO_DATA = (da_html, da_fim)  # danno il giorno ma non l'ora
 
 
 def main():
@@ -180,6 +197,8 @@ def main():
         st = stato.setdefault(f["sid"], {"visti": [], "errori": 0})
         try:
             items = list(lettore(scarica(url), url))
+            if not items and lettore in (da_fim, da_motojunior):
+                raise ValueError("nessuna notizia riconosciuta: la pagina ha cambiato struttura?")
         except Exception as e:
             st["errori"] = st.get("errori", 0) + 1
             st["ultimo_errore"] = f"{ADESSO:%d/%m %H:%M} {type(e).__name__}: {str(e)[:120]}"
@@ -210,7 +229,7 @@ def main():
             visti.add(k); aggiunti.append(k)
             if prima_volta and d is None:
                 continue  # prima lettura di una pagina senza date: segna i link come visti e basta
-            solo_data = lettore is da_html
+            solo_data = lettore in SOLO_DATA
             if d is not None and not r.get("ignora_soglia") and (d.date() < soglia.date() if solo_data else d <= soglia):
                 continue
             if d is not None and d < ADESSO - timedelta(days=4):
