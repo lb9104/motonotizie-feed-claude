@@ -125,7 +125,7 @@ def applica(path):
     dec = json.load(open(path, encoding="utf-8"))
     ids = set(json.load(open(MOSTRATA)))
     tieni, fil = dec.get("tieni", {}), set(dec.get("filtrate", []))
-    tot, filt, visti = [], [], set()
+    tot, filt, visti, scarti = [], [], set(), []
     for f, v in voci():
         if v["id"] not in ids or v["id"] in visti:
             continue
@@ -135,6 +135,10 @@ def applica(path):
             tot.append(voce)
         if v["id"] in fil and (v["id"] in tieni or v.get("in_totale")):
             filt.append(voce)
+        motivo = ("scartata dal task" if v["id"] not in tieni and not v.get("in_totale")
+                  else "fuori dal filtrato" if v["id"] not in fil else "")
+        if motivo:
+            scarti.append({"fonte": v["source"], "titolo": voce["title"], "link": v["link"], "motivo": motivo})
     for x in dec.get("extra", []):
         if x["source"] != "MotoMatters" and vecchio(x["link"]):
             print("scartata (data nell'URL di oltre 4 giorni fa):", x["link"])
@@ -149,8 +153,10 @@ def applica(path):
             json.dump(resto, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         else:
             os.remove(f)
+    import aggiorna_feed
+    if scarti:
+        aggiorna_feed.registra_scarti(scarti)
     if tot or filt:
-        import aggiorna_feed
         tmp = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8")
         json.dump({"totale": tot, "filtrate": filt}, tmp, ensure_ascii=False)
         tmp.close()

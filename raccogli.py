@@ -29,6 +29,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 ROMA = ZoneInfo("Europe/Rome")
 FUORISTRADA = re.compile(r"(?i)\b(motocross|mxgp|mx2|supercross|enduro|endurocross|superenduro|hard ?enduro|trial|trials|x-?trial|dakar|rally-raid|rally raid|flat ?track|speedway|fmx|isde|mxon|off-?road|fuoristrada)\b")
+# filtro senza token per le fonti blacklist senza criteri: fuori solo se parla di auto e non nomina mai le moto
+AUTO = re.compile(r"(?i)\b(f[oó]rmula[ -]?(1|2|3|4|e|uno|one)|formel[ -]?(1|e)|F1|WEC|DTM|WRC|nascar|indycar|hypercar|monoplaza|monoposto|cuatro ruedas|quattro ruote|automovilismo|automobilismo)\b")
+MOTO = re.compile(r"(?i)\b(motos?|moto ?gp|moto[23e]|motocicl\w*|motorrad\w*|motorbikes?|motorcycl\w*|motociclist\w*|centauros?|superbikes?|wsbk|sbk|supersport|sportbike|ducati|aprilia|ktm|m[aá]rquez|bagnaia|bezzecchi|acosta|quartararo|razgatlioglu|bulega|rossi)\b")
 ATOM = "{http://www.w3.org/2005/Atom}"
 NEWS = "{http://www.google.com/schemas/sitemap-news/0.9}"
 SM = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
@@ -75,10 +78,10 @@ def da_rss(raw, base):
     root = ET.fromstring(raw)
     for it in root.iter("item"):
         yield testo(it.findtext("title")), html.unescape(it.findtext("link") or "").strip(), quando(
-            it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date"))
+            it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date")), testo(it.findtext("description"))
     for e in root.iter(ATOM + "entry"):
         l = next((x.get("href") for x in e.findall(ATOM + "link") if x.get("rel", "alternate") == "alternate"), "")
-        yield testo(e.findtext(ATOM + "title")), l, quando(e.findtext(ATOM + "published") or e.findtext(ATOM + "updated"))
+        yield testo(e.findtext(ATOM + "title")), l, quando(e.findtext(ATOM + "published") or e.findtext(ATOM + "updated")), testo(e.findtext(ATOM + "summary"))
 
 
 def da_sitemap(raw, base):
@@ -88,7 +91,7 @@ def da_sitemap(raw, base):
         n = u.find(NEWS + "news")
         tit = testo(n.findtext(NEWS + "title")) if n is not None else ""
         d = quando((n.findtext(NEWS + "publication_date") if n is not None else None) or u.findtext(SM + "lastmod"))
-        yield tit, loc, d
+        yield tit, loc, d, ""
 
 
 class Ancore(HTMLParser):
@@ -124,7 +127,7 @@ def da_html(raw, base):
         m = re.search(r"/(20\d\d)[/-](\d\d)[/-](\d\d)(?:[/-]|$)", u)
         # la data nell'URL serve solo a scartare le notizie vecchie: l'orario resta quello della raccolta
         d = datetime(int(m[1]), int(m[2]), int(m[3]), 23, 59, tzinfo=ROMA) if m else None
-        yield t, u, d
+        yield t, u, d, ""
 
 
 def da_fim(raw, base):
@@ -133,14 +136,14 @@ def da_fim(raw, base):
     for m in re.finditer(r'<time datetime="(\d{4}-\d\d-\d\d)"(?:(?!<time ).)*?<a ([^>]*news-detail/article[^>]*)>', h, re.S):
         a = dict(re.findall(r'(\w+)="([^"]*)"', m[2]))
         d = datetime.fromisoformat(m[1]).replace(hour=23, minute=59, tzinfo=ROMA)
-        yield testo(a.get("title")), urljoin(base, a.get("href", "")), d
+        yield testo(a.get("title")), urljoin(base, a.get("href", "")), d, ""
 
 
 def da_motojunior(raw, base):
     """API JSON usata da https://fimmotojunior.com/news (la pagina si disegna in JavaScript)."""
     for n in json.loads(raw)["data"]:
         d = quando(n.get("created_at"))
-        yield testo(n.get("title")), f"https://fimmotojunior.com/news/{d.year}/{n['slug']}", d
+        yield testo(n.get("title")), f"https://fimmotojunior.com/news/{d.year}/{n['slug']}", d, ""
 
 
 TRADOTTI = {"chiamate": 0, "errori": 0, "stop": False}
@@ -182,7 +185,7 @@ def main():
     stato = json.load(open(p_stato, encoding="utf-8")) if os.path.exists(p_stato) else {}
     feed = ET.parse(os.path.join(HERE, "feed_notizie_totale.xml")).findall(".//item")
     noti = {norm(i.findtext("link") or "") for i in feed}
-    dirette, coda, report = [], [], []
+    dirette, coda, report, scarti = [], [], [], []
     for f in fonti:
         r = regole.get(f["sid"], {})
         if not f.get("enabled", True) or r.get("salta") or r.get("claude") or (f.get("type") in ("search", "html") and not r):
@@ -200,14 +203,14 @@ def main():
             report.append(f"ERRORE {f['name']}: {st['ultimo_errore']}")
             continue
         if f["sid"] in os.environ.get("DUMP", "").split(","):
-            report.append(f"DUMP {f['name']} ({len(items)}):\n    " + "\n    ".join(f"{t[:70]} | {l}" for t, l, _ in items[:80]))
+            report.append(f"DUMP {f['name']} ({len(items)}):\n    " + "\n    ".join(f"{t[:70]} | {l}" for t, l, *_ in items[:80]))
         tinc = re.compile(r["titolo_includi"], re.I) if r.get("titolo_includi") else None
         inc = re.compile(r["includi"]) if r.get("includi") else None
         esc = re.compile(r["escludi"]) if r.get("escludi") else None
         visti, aggiunti = set(st["visti"]), []
         prima_volta = not st["visti"]
         nuovi, letti = [], 0
-        for tit, link, d in items:
+        for tit, link, d, sommario in items:
             if not link or not link.startswith("http"):
                 continue
             if r.get("solo_dominio", True) and norm(link).split("/")[0].split(".")[-2:] != norm(url).split("/")[0].split(".")[-2:]:
@@ -227,6 +230,10 @@ def main():
             # al massimo 4 giorni (2 alla prima lettura di una fonte); MotoMatters non va mai saltata
             eta = timedelta(days=2 if prima_volta else 4)
             if d is not None and not r.get("mai_saltare") and d < ADESSO - eta:
+                continue
+            tutto = f"{tit} {sommario}"
+            if f["list"] == "black" and not f.get("criteria") and AUTO.search(tutto) and not MOTO.search(tutto):
+                scarti.append({"fonte": f["name"], "titolo": tit, "link": link.strip(), "motivo": "filtro auto dello script"})
                 continue
             nuovi.append({"title": tit, "link": link.strip(), "d": None if solo_data else d})
         # pagina letta ma nessun link riconosciuto: la struttura e' cambiata (con titolo_includi lo zero e' normale)
@@ -260,16 +267,21 @@ def main():
                     dirette.append({**voce, "_solo_totale": True})
         report.append(f"{f['name']}: letti {letti}, nuovi {len(nuovi)} ({'diretti' if diretta else 'in coda'})"
                       + (" [prima lettura]" if prima_volta else "")
-                      + ("" if not PROVA else "\n    " + "\n    ".join(f"{t[:90]} | {l}" for t, l, _ in items[:3])))
+                      + ("" if not PROVA else "\n    " + "\n    ".join(f"{t[:90]} | {l}" for t, l, *_ in items[:3])))
     if TRADOTTI["chiamate"]:
         report.append(f"Traduzioni MyMemory: {TRADOTTI['chiamate'] - TRADOTTI['errori']} riuscite, {TRADOTTI['errori']} fallite"
                       + (" (quota esaurita: il resto lo traduce il task)" if TRADOTTI["stop"] else ""))
     print("\n".join(report))
     if PROVA:
+        for x in scarti:
+            print(f"  filtrata {x['fonte']}: {x['titolo'][:90]}")
         print(f"\nTOTALE dirette {len(dirette)}, in coda {len(coda)}")
         for x in coda[:40]:
             print(f"  coda {x['source']}: {x['title'][:90]}")
         return
+    if scarti:
+        import aggiorna_feed
+        aggiorna_feed.registra_scarti(scarti)
     json.dump(stato, open(p_stato, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     if coda:
         os.makedirs(os.path.join(HERE, "coda"), exist_ok=True)

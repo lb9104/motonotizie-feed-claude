@@ -104,10 +104,14 @@ def invia(token, chat, testo):
 def main():
     oggi = datetime.now(ZoneInfo("Europe/Rome")).date()
     prova = os.environ.get("PROVA") == "1"
+    ids = []  # messaggi di oggi gia' inviati da un tentativo precedente
     if os.path.exists(REGISTRO) and os.environ.get("FORZA") != "1" and not prova:
-        if json.load(open(REGISTRO)).get("data") == oggi.isoformat():
-            print("Rassegna di oggi gia' pubblicata: niente da fare (usa FORZA=1 per ripubblicare).")
-            return
+        reg = json.load(open(REGISTRO))
+        if reg.get("data") == oggi.isoformat():
+            ids = reg.get("message_id", [])
+            if len(ids) >= reg.get("totale", len(ids)):
+                print("Rassegna di oggi gia' pubblicata: niente da fare (usa FORZA=1 per ripubblicare).")
+                return
     if os.environ.get("SORGENTE") == "file":
         testi = da_file(oggi)
         if not testi:
@@ -123,11 +127,13 @@ def main():
         return
     token = os.environ["TELEGRAM_BOT_TOKEN"]
     chat = os.environ.get("TELEGRAM_CHAT_ID") or "@moto_notizie"
-    ids = [invia(token, chat, t) for t in testi]
+    for t in testi[len(ids):]:
+        ids.append(invia(token, chat, t))
+        # subito su disco: se un invio successivo fallisce, il nuovo tentativo riparte da quello
+        json.dump({"data": oggi.isoformat(), "message_id": ids, "totale": len(testi)}, open(REGISTRO, "w"))
     os.makedirs(os.path.join(HERE, "telegram", "archivio"), exist_ok=True)
     with open(os.path.join(HERE, "telegram", "archivio", f"{oggi.isoformat()}.txt"), "w", encoding="utf-8") as f:
         f.write("\n\n".join(testi) + "\n")
-    json.dump({"data": oggi.isoformat(), "message_id": ids}, open(REGISTRO, "w"))
     print(f"Pubblicata la rassegna del {oggi} ({len(ids)} messaggi).")
 
 

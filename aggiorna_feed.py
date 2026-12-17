@@ -7,7 +7,7 @@ import json, os, sys
 import xml.etree.ElementTree as ET
 from xml.dom import minidom
 from email.utils import parsedate_to_datetime, format_datetime
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -27,17 +27,30 @@ def load(path, title, desc):
     ET.SubElement(c, "lastBuildDate")
     return r
 
+def registra_scarti(voci):
+    """Tiene in scarti.json per 7 giorni le notizie escluse, per poter controllare le decisioni."""
+    p = os.path.join(HERE, "scarti.json")
+    adesso = datetime.now(ZoneInfo("Europe/Rome"))
+    vecchi = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else []
+    lim = (adesso - timedelta(days=7)).strftime("%Y-%m-%d %H:%M")
+    noti = {(x["link"], x["motivo"]) for x in vecchi}
+    nuovi = [{"quando": adesso.strftime("%Y-%m-%d %H:%M"), **v} for v in voci if (v["link"], v["motivo"]) not in noti]
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump([x for x in vecchi if x["quando"] >= lim] + nuovi, f, ensure_ascii=False, indent=0)
+
 def main(src):
+    sys.path.insert(0, HERE)
+    from raccogli import norm
     new = json.load(open(src, encoding="utf-8"))
     now = format_datetime(datetime.now(ZoneInfo("Europe/Rome")))
     for key, (fn, title, desc, mx) in FEEDS.items():
         path = os.path.join(HERE, fn)
         root = load(path, title, desc); ch = root.find("channel")
-        items = ch.findall("item"); seen = {i.findtext("guid") or i.findtext("link") for i in items}
+        items = ch.findall("item"); seen = {norm(i.findtext("guid") or i.findtext("link")) for i in items}
         added, nuovi = [], set()
         for n in new.get(key, []):
-            if n["link"] in seen: continue
-            seen.add(n["link"])
+            if norm(n["link"]) in seen: continue
+            seen.add(norm(n["link"]))
             it = ET.Element("item")
             ET.SubElement(it, "title").text = n["title"]
             ET.SubElement(it, "link").text = n["link"]

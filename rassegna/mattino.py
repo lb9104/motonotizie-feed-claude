@@ -4,9 +4,9 @@
   python3 -I rassegna/mattino.py candidati --dopo "ISO o RFC822" [--n 5]
       Stampa in forma compatta:
       - i titoli delle ultime N rassegne pubblicate (archivio in rassegna/telegram/archivio/),
-      - gli item di feed_notizie_totale.xml pubblicati dopo --dopo, senza i link gia' pubblicati,
+      - gli item di feed_notizie_totale.xml non presenti nel feed all'ultima valutazione (--dopo), senza i link gia' pubblicati,
         senza doppioni e senza interviste/video/podcast/dirette, con la lingua del sito,
-      - ULTIMO: il pubDate piu' recente valutato (da salvare come nuovo ultimo_feed).
+      - ULTIMO: il momento del feed valutato (da salvare come nuovo ultimo_feed).
 
   python3 -I rassegna/mattino.py doc (--bozza rassegna/telegram/da_pubblicare.txt | --approvate FILE.json)
                                    --data AAAA-MM-GG (--doc READ_DOC.json | --fine N --rev REV)
@@ -14,7 +14,7 @@
       delle notizie con la rassegna approvata (dal testo del post, o da [{"sezione","titolo","link"}]).
       --fine = endIndex dell'ultimo elemento del body di read_doc, --rev = revisionId.
 """
-import argparse, glob, json, os, re, sys
+import argparse, glob, json, os, re, subprocess, sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -77,6 +77,26 @@ def archivio(n=None):
     return files[-n:] if n else files
 
 
+def git(*args):
+    return subprocess.run(["git", "-C", ROOT, *args], capture_output=True, text=True, check=True).stdout.strip()
+
+
+def link_gia_valutati(quando):
+    """Link presenti nel feed com'era all'ultima valutazione (dalla storia di git). None se non si puo' sapere."""
+    cerca = ("log", "-1", "--format=%H", f"--before={quando.isoformat()}", "--", "feed_notizie_totale.xml")
+    try:
+        c = git(*cerca)
+        if not c and git("rev-parse", "--is-shallow-repository") == "true":
+            git("fetch", "-q", f"--shallow-since={(quando - timedelta(days=2)).isoformat()}", "origin", "main")
+            c = git(*cerca)
+        if not c:
+            return None
+        xml = ET.fromstring(git("show", f"{c}:feed_notizie_totale.xml").encode())
+    except (subprocess.CalledProcessError, OSError, ET.ParseError):
+        return None
+    return {norm(i.findtext("link") or "") for i in xml.findall(".//item")}
+
+
 def cmd_candidati(a):
     dopo = data_ora(a.dopo) if a.dopo else datetime.now(ROMA) - timedelta(hours=24)
     pubblicati = set()
@@ -87,15 +107,20 @@ def cmd_candidati(a):
         righe = [r.strip() for r in open(f, encoding="utf-8").read().split("\n")]
         tit = [r for r in righe[4:] if r and not r.startswith("http") and r not in ORDINE and len(r) > 25]
         print(f"[{os.path.basename(f)[:-4]}] " + " | ".join(tit))
-    visti, out, esclusi, ultimo = set(), [], 0, None
+    # una notizia puo' entrare nel feed in ritardo, con data precedente all'ultima valutazione:
+    # conta se allora c'era gia', non la sua data. Limite inferiore: ieri alle 00:00 (regola dell'utente)
+    valutati = link_gia_valutati(dopo)
+    ieri = (datetime.now(ROMA) - timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+    inizio = dopo if valutati is None else min(dopo, ieri)
+    valutati = valutati or set()
+    visti, out, esclusi = set(), [], 0
     for it in ET.parse(FEED).getroot().find("channel").findall("item"):
         link, tit = (it.findtext("link") or "").strip(), (it.findtext("title") or "").strip()
         d = data_ora(it.findtext("pubDate") or "")
-        if d <= dopo:
+        if d <= inizio:
             continue
-        ultimo = max(ultimo, d) if ultimo else d
         k = norm(link)
-        if k in visti or k in pubblicati:
+        if k in visti or k in pubblicati or k in valutati:
             continue
         visti.add(k)
         if ESCLUDI.search(tit) or ESCLUDI.search(urlsplit(link).path.replace("-", " ")):
@@ -103,11 +128,16 @@ def cmd_candidati(a):
             continue
         out.append((d, it.findtext("category") or "", lingua(link), tit, link))
     out.sort()
-    print(f"\nCANDIDATI dopo {dopo.astimezone(ROMA):%d/%m %H:%M} ({len(out)}; {esclusi} esclusi come interviste/video/dirette):")
+    print(f"\nCANDIDATI non ancora valutati, pubblicati dopo {inizio.astimezone(ROMA):%d/%m %H:%M} ({len(out)}; {esclusi} esclusi come interviste/video/dirette):")
     print("n|ora|fonte|lingua sito|titolo|link")
     for i, (d, fonte, lg, tit, link) in enumerate(out, 1):
         print(f"{i}|{d.astimezone(ROMA):%d/%m %H:%M}|{fonte}|{lg}|{tit}|{link}")
-    print(f"\nULTIMO: {(ultimo or dopo).astimezone(ROMA).isoformat()}")
+    # momento del feed appena valutato, da salvare come ultimo_feed
+    try:
+        ultimo = data_ora(git("log", "-1", "--format=%cI", "--", "feed_notizie_totale.xml"))
+    except (subprocess.CalledProcessError, ValueError, TypeError, OSError):
+        ultimo = datetime.now(ROMA)
+    print(f"\nULTIMO: {ultimo.astimezone(ROMA).isoformat()}")
 
 
 def u16(s):
