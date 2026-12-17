@@ -8,7 +8,7 @@
 "youtube.com/watch?v=13T1b2ZvH-Q"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50",
+"ultimo_ok": "17/12 22:25",
 "ultimo_errore": "17/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
@@ -71,10 +71,11 @@
 "as.com/opinion/la-pasada-y-victoria-a-marquez-le-avalan-f202612-n",
 "as.com/motor/motociclismo/via-libre-al-fichaje-de-fernandez-por-ducati-f202612-n",
 "as.com/motor/motociclismo/yamaha-se-viene-arriba-f202612-n",
-"as.com/opinion/quien-osa-ganar-a-marquez-f202612-n"
+"as.com/opinion/quien-osa-ganar-a-marquez-f202612-n",
+"as.com/motor/motociclismo/fernandez-se-despide-de-aprilia-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "circuito-valencia": {
 "visti": [
@@ -100,7 +101,7 @@
 "circuitricardotormo.com/pole-para-marco-bezzecchi-con-nuevo-record-absoluto-del-circuit-ricardo-tormo"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50",
+"ultimo_ok": "17/12 22:25",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -169,7 +170,7 @@
 "corsedimoto.com/superbike/panigale-v4-r-marquez-come-scarico-e-olio-ducati-corse-la-portano-a-239-cv"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "crash": {
 "visti": [
@@ -244,7 +245,7 @@
 "crash.net/motogp/news/1112322/1/guenther-steiner-reveals-biggest-underestimation-his-first-motogp-season"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "diario-de-jerez": {
 "visti": [
@@ -275,7 +276,7 @@
 "diariodejerez.es/motos-jerez/piloto-jerezano-alvaro-cabeza-cierra-temporada-subcampeon-andalucia-supermotard_0_2008736097.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "dura-la-vita": {
 "visti": [
@@ -291,10 +292,11 @@
 "youtube.com/watch?v=4BD_f-fzdHw",
 "youtube.com/watch?v=0S4zXIea84E",
 "youtube.com/watch?v=Y7W0VlkXm6A",
-"youtube.com/watch?v=wCjvpsiPdQc"
+"youtube.com/watch?v=wCjvpsiPdQc",
+"youtube.com/watch?v=8x7qBeWAye8"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50",
+"ultimo_ok": "17/12 22:25",
 "ultimo_errore": "17/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
@@ -354,7 +356,7 @@
 "elperiodico.com/es/deportes/20261215/marquez-accidente-jerez-hizo-valorar-137474585"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "gazzetta": {
 "visti": [
@@ -407,7 +409,7 @@
 "gazzetta.it/Moto/moto-GP/17-12-2026/fernandez-ducati-marquez.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "marca": {
 "visti": [
@@ -489,7 +491,7 @@
 "marca.com/motor/motogp/2026/12/17/oficial-raul-fernandez-ducati-marc-marquez.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "moto-it-motogp": {
 "visti": [
@@ -538,7 +540,7 @@
 "moto.it/MotoGP/statistiche-motogp-le-in-motogp-nel-2026.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "moto-it-superbike": {
 "visti": [
@@ -559,7 +561,7 @@
 "moto.it/superbike/sbk-diramate-le-entry-list-dei-mondiali-delle-derivate.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "motociclismo": {
 "visti": [
@@ -587,7 +589,7 @@
 "motociclismo.es/mundial-motogp/vidas-cruzadas-pedro-acosta-raul-fernandez_338005_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "motomatters": {
 "visti": [
@@ -614,7 +616,7 @@
 "motomatters.com/podcast/2026/12/17/paddock_pass_podcast_episode_598.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "motorsport-com": {
 "visti": [
@@ -705,7 +707,7 @@
 "it.motorsport.com/motogp/news/motogp-gresini-presentera-al-casino-di-venezia-le-ducati-di-mir-e-holgado-il-17-gennaio/10883497"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "motorsport-magazine": {
 "visti": [
@@ -724,7 +726,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/weve-got-to-create-some-heroes-why-triumph-races-and-why-it-wont-go-to-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "motorsport-total": {
 "visti": [
@@ -810,7 +812,7 @@
 "motorsport-total.com/motogp/news/ducati-bestaetigt-raul-fernandez-uebernimmt-den-platz-von-marc-marquez-26121702"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "motosan": {
 "visti": [
@@ -919,10 +921,12 @@
 "motosan.es/motos/ni-el-mejor-guion-habria-imaginado-un-centenario-asi-para-ducati",
 "motosan.es/motogp/bagnaia-se-confiesa-con-marc-marquez-sabes-la-admiracion-que-tengo-por-valentino-rossi-pero-has-sido-una-gran-inspiracion",
 "motosan.es/motogp/top-10-ganadores-mas-jovenes-de-la-historia-en-el-mundial-sorprende-la-ausencia-de-marc-marquez",
-"motosan.es/motos/como-convertir-la-revision-de-la-cadena-en-un-servicio-de-posventa-rentable-para-el-taller"
+"motosan.es/motos/como-convertir-la-revision-de-la-cadena-en-un-servicio-de-posventa-rentable-para-el-taller",
+"motosan.es/motos/lleva-16-anos-descatalogado-pero-kymco-todavia-tiene-recambios-originales-para-este-scooter",
+"motosan.es/motogp/bulega-todo-esto-que-se-dice-sobre-que-tengo-ventaja-me-hace-un-poco-de-gracia"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "motosprint": {
 "visti": [
@@ -997,7 +1001,7 @@
 "motosprint.it/news/motomondiale/moto-gp/2026/12/17-9392236/ora_ufficiale_ral_fernndez_sar_il_sostituto_di_marc_mrquez_in_ducati"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1124,14 +1128,14 @@
 "mundodeportivo.com/motor/motogp/20261217/1004264364/alex-marquez-saca-lado-navideno-sorprende-quiere-brindar-fiestas.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "palco23": {
 "visti": [
 "palco23.mundodeportivo.com/competiciones/lenovo-tras-la-retirada-de-marquez-seguimos-colaborando-estrechamente-con-ducati"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50",
+"ultimo_ok": "17/12 22:25",
 "ultimo_errore": "17/12 12:30 TimeoutError: The read operation timed out"
 },
 "racesport": {
@@ -1180,7 +1184,7 @@
 "racesport.nl/dreigt-aprilia-architect-achter-motogp-succes-kwijt-te-raken-aan-ferrari"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50",
+"ultimo_ok": "17/12 22:25",
 "ultimo_errore": "17/12 11:05 ParseError: mismatched tag: line 93, column 2"
 },
 "sky-sport-motogp": {
@@ -1234,7 +1238,7 @@
 "sport.sky.it/motogp/2026/12/17/motogp-griglia-piloti-mondiale-2027"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "speedweek": {
 "visti": [
@@ -1348,12 +1352,12 @@
 "speedweek.com/a/motogp/-motogp-pilot-joan-mir-schockierende-aussagen-werfen-viele-fragen-auf"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "the-race": {
 "visti": [
@@ -1379,7 +1383,7 @@
 "the-race.com/motogp/fernandez-replaces-marquez-in-ducati-motogp-line-up"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "todocircuito": {
 "visti": [
@@ -1507,7 +1511,7 @@
 "todocircuito.com/noticias/43801-la-unica-moto-de-lamborghini-busca-dueno:-tiene-motor-kawasaki-y-parece-un-countach.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "gpone": {
 "visti": [
@@ -1648,7 +1652,7 @@
 "gpone.com/it/2026/12/17/motogp/tardozzi-risponde-a-rivola-ducati-18-italiani-aprilia-4-chi-e-la-nazionale.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -1672,7 +1676,7 @@
 "youtube.com/shorts/D0490wUCnTM"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50",
+"ultimo_ok": "17/12 22:25",
 "ultimo_errore": "17/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "fim": {
@@ -1682,7 +1686,7 @@
 "fim-moto.com/en/news/news-detail/article/successful-2026-goias-fim-intercontinental-games-celebrates-fim-family-values"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50",
+"ultimo_ok": "17/12 22:25",
 "ultimo_errore": "17/12 11:05 URLError: <urlopen error [Errno 101] Network is unreachable>"
 },
 "motojunior": {
@@ -1698,6 +1702,6 @@
 "fimmotojunior.com/news/2026/match-point-beckons-motojunior-sprints-into-aragon"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 20:50"
+"ultimo_ok": "17/12 22:25"
 }
 }

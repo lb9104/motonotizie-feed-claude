@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:51:42 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:26:18 +0100</lastBuildDate>
+    <item>
+      <title>Fernández says goodbye to Aprilia</title>
+      <link>https://as.com/motor/motociclismo/fernandez-se-despide-de-aprilia-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/fernandez-se-despide-de-aprilia-f202612-n/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:26:29 +0100</pubDate>
+      <category>AS</category>
+    </item>
+    <item>
+      <title>Bulega: "All this talk about me having an advantage makes me chuckle a bit."</title>
+      <link>https://www.motosan.es/motogp/bulega-todo-esto-que-se-dice-sobre-que-tengo-ventaja-me-hace-un-poco-de-gracia/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/bulega-todo-esto-que-se-dice-sobre-que-tengo-ventaja-me-hace-un-poco-de-gracia/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:18 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>The Intertwined Lives of Pedro Acosta and Raúl Fernández</title>
       <link>https://www.motociclismo.es/mundial-motogp/vidas-cruzadas-pedro-acosta-raul-fernandez_338005_102.html</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43779-tres-dias-de-tandas-en-monteblanco-para-estrenar-2027-con-tu-moto-y-el-cronometro-en-marcha.html</guid>
       <pubDate>Mon, 14 Dec 2026 19:39:51 +0100</pubDate>
       <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>Non solo Fernandez, Aprilia rischia un altro "scippo": Rivola nel mirino Ferrari</title>
-      <link>https://www.corsedimoto.com/motogp/non-solo-fernandez-aprilia-rischia-scippo-rivola-mirino-ferrari-f1</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/non-solo-fernandez-aprilia-rischia-scippo-rivola-mirino-ferrari-f1</guid>
-      <pubDate>Mon, 14 Dec 2026 19:20:00 +0100</pubDate>
-      <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Raúl Fernández, Márquez's REPLACEMENT at Ducati | MotoGP rider market</title>
-      <link>https://www.youtube.com/watch?v=ejR1Ao_AHe0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=ejR1Ao_AHe0</guid>
-      <pubDate>Mon, 14 Dec 2026 19:00:10 +0100</pubDate>
-      <category>Dura La Vita</category>
     </item>
   </channel>
 </rss>
