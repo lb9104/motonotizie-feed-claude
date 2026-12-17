@@ -27,7 +27,7 @@ import glob, json, os, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 CODA = os.path.join(HERE, "coda")
 MOSTRATA = "/tmp/coda_mostrata.json"
-CAMPI = ["sid", "name", "type", "url", "lang", "list", "max", "criteria", "hints", "enabled"]
+CAMPI = ["sid", "name", "type", "url", "lang", "list", "criteria", "hints", "enabled"]
 
 
 def voci():
@@ -64,7 +64,7 @@ def mostra():
     if manuali:
         print("\n## FONTI DA LEGGERE CON TINYFISH (la raccolta automatica non le gestisce)")
         for f in manuali:
-            print(f"- {f['name']} [{f['type']}, {f['lang']}, {f['list']}, max {f['max']}] {f['url']}"
+            print(f"- {f['name']} [{f['type']}, {f['lang']}, {f['list']}] {f['url']}"
                   + (f" criteri: {f['criteria']}" if f.get("criteria") else "") + (f" | hint: {f['hints']}" if f.get("hints") else ""))
     p_stato = os.path.join(HERE, "stato_fonti.json")
     stato = json.load(open(p_stato, encoding="utf-8")) if os.path.exists(p_stato) else {}

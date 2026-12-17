@@ -6,7 +6,6 @@
   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqYpByDkk4zrkuN16JIPVYg",
   "lang": "it",
   "list": "white",
-  "max": 5,
   "criteria": "Scarta gli shorts",
   "hints": "",
   "enabled": true
@@ -18,7 +17,6 @@
   "url": "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/motor/subsection/motociclismo/",
   "lang": "es",
   "list": "black",
-  "max": 5,
   "criteria": "",
   "hints": "",
   "enabled": true
@@ -30,7 +28,6 @@
   "url": "https://www.circuitricardotormo.com/feed/",
   "lang": "es",
   "list": "black",
-  "max": 5,
   "criteria": "Solo campionati internazionali motociclistici di velocità",
   "hints": "Letta dallo script (raccogli.py): feed principale in spagnolo. Non usare /ca/feed/, fermo da luglio 2026.",
   "enabled": true
@@ -42,7 +39,6 @@
   "url": "https://www.corsedimoto.com/sitemap/google-news.xml",
   "lang": "it",
   "list": "black",
-  "max": 5,
   "criteria": "Solo sezioni URL motogp/, superbike/, in-pista/. Escludi motocross, supercross, enduro, trial, formula-1, auto, barsport, novita e altri campionati non di velocità.",
   "hints": "Letta dallo script (raccogli.py): sitemap google-news.xml, sezioni motogp/, superbike/, in-pista/. Per le notizie in coda: non dà notizie originali; aprire l'articolo (links true), cercare la fonte originale citata o linkata e, se l'URL è esatto, aggiungere anche l'articolo originale (titolo tradotto in inglese se non it/en). Aggiungere comunque l'item corsedimoto. Mai due pagine di corsedimoto nella stessa chiamata.",
   "enabled": true
@@ -54,7 +50,6 @@
   "url": "https://www.crash.net/rss",
   "lang": "en",
   "list": "black",
-  "max": 5,
   "criteria": "Solo campionati motociclistici di velocità internazionali",
   "hints": "",
   "enabled": true
@@ -66,7 +61,6 @@
   "url": "https://www.diariodejerez.es/rss/motos-jerez",
   "lang": "es",
   "list": "black",
-  "max": 5,
   "criteria": "",
   "hints": "",
   "enabled": true
@@ -78,7 +72,6 @@
   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKGibp2TZfLTvdH4v5N2A8Q",
   "lang": "es",
   "list": "white",
-  "max": 5,
   "criteria": "Escludi gli shorts",
   "hints": "",
   "enabled": true
@@ -90,7 +83,6 @@
   "url": "https://www.elperiodico.com/es/rss/motogp/rss.xml",
   "lang": "es",
   "list": "black",
-  "max": 5,
   "criteria": "",
   "hints": "",
   "enabled": true
@@ -102,7 +94,6 @@
   "url": "https://www.fim-moto.com/en/search",
   "lang": "en",
   "list": "black",
-  "max": 5,
   "criteria": "Solo campionati internazionali motociclistici di velocità e notizie collegate all'organizzazione e ai regolamenti",
   "hints": "Letta dallo script (raccogli.py): le schede di /en/search hanno titolo, giorno (senza ora) e link /en/news/news-detail/article/…; documenti e calendari sono ignorati. Solo se la fonte è in errore da 3 o più giri e va letta con TinyFish: fetch_content con links true.",
   "enabled": true
@@ -114,7 +105,6 @@
   "url": "https://www.gazzetta.it/dynamic-feed/rss/section/Moto/moto-GP.xml",
   "lang": "it",
   "list": "black",
-  "max": 5,
   "criteria": "",
   "hints": "",
   "enabled": true
@@ -126,7 +116,6 @@
   "url": "https://www.gpone.com/it/rss.xml",
   "lang": "it",
   "list": "white",
-  "max": 5,
   "criteria": "",
   "hints": "",
   "enabled": true
@@ -138,7 +127,6 @@
   "url": "https://www.marca.com/rss/motor/motogp.xml",
   "lang": "es",
   "list": "black",
-  "max": 5,
   "criteria": "",
   "hints": "",
   "enabled": true
@@ -150,7 +138,6 @@
   "url": "https://www.moto.it/rss/news-motogp.xml",
   "lang": "it",
   "list": "black",
-  "max": 5,
   "criteria": "",
   "hints": "",
   "enabled": true
@@ -162,7 +149,6 @@
   "url": "https://www.moto.it/rss/news-superbike.xml",
   "lang": "it",
   "list": "black",
-  "max": 5,
   "criteria": "",
   "hints": "",
   "enabled": true
@@ -174,7 +160,6 @@
   "url": "https://www.motociclismo.es/mundial-motogp",
   "lang": "es",
   "list": "black",
-  "max": 5,
   "criteria": "",
   "hints": "Letta dallo script (raccogli.py): pagina di elenco, senza orario (GRAB).",
   "enabled": true
@@ -186,7 +171,6 @@
   "url": "https://fimmotojunior.com/api/news?page=1&per_page=10",
   "lang": "en",
   "list": "white",
-  "max": 5,
   "criteria": "",
   "hints": "Letta dallo script (raccogli.py, lettore \"motojunior\") dall'API JSON del sito: in \"data\" ci sono title, slug e created_at (UTC, usato come data). Link articolo: https://fimmotojunior.com/news/AAAA/slug, con AAAA preso da created_at. La pagina /news si disegna in JavaScript. Il tipo di fonte qui non conta: decide il lettore dello script.",
   "enabled": true
@@ -198,7 +182,6 @@
   "url": "https://motomatters.com/rss.xml",
   "lang": "en",
   "list": "white",
-  "max": 20,
   "criteria": "Solo articoli su campionati di velocità.",
   "hints": "Letta dallo script (raccogli.py): RSS con orari UTC. Le notizie entrano da sole e non vanno mai saltate, anche se più vecchie di quelle già nel feed.",
   "enabled": true
@@ -210,7 +193,6 @@
   "url": "https://it.motorsport.com/rss/motogp/news/",
   "lang": "it",
   "list": "white",
-  "max": 5,
   "criteria": "",
   "hints": "",
   "enabled": true
@@ -222,7 +204,6 @@
   "url": "https://www.motorsportmagazine.com/articles/motorcycles/motogp/",
   "lang": "en",
   "list": "white",
-  "max": 5,
   "criteria": "Solo MotoGP e motociclismo. Scarta F1 e altro.",
   "hints": "Letta dallo script (raccogli.py): pagina di elenco, senza orario (GRAB). Solo se la fonte è in errore da 3 o più giri e va letta con TinyFish: fetch_content con links true.",
   "enabled": true
@@ -234,7 +215,6 @@
   "url": "https://www.motorsport-total.com/rss/rss_motorrad.xml",
   "lang": "de",
   "list": "black",
-  "max": 10,
   "criteria": "Nessun filtro tematico. Ignora i link che puntano alla sola homepage.",
   "hints": "RSS con orari già in Europe/Rome (+0100). Nel testo la data segue il link dell'item.",
   "enabled": true
@@ -246,7 +226,6 @@
   "url": "https://www.motosan.es/feed/",
   "lang": "es",
   "list": "black",
-  "max": 10,
   "criteria": "Solo corse di moto (campionati, gare, piloti, team, test, mercato piloti, ritiri). Escludi novità di prodotto e gamme, caschi, abbigliamento, accessori, componenti, prove, guide all'acquisto, reportage su fabbriche.",
   "hints": "RSS con orari UTC. Ignorare i link ?p=ID.",
   "enabled": true
@@ -258,7 +237,6 @@
   "url": "https://www.motosprint.it/",
   "lang": "it",
   "list": "black",
-  "max": 5,
   "criteria": "Solo velocità: tutti i campionati internazionali motociclistici di velocità (MotoGP, Moto2, Moto3, MotoE, Superbike/WSBK, Supersport, mondiale femminile, endurance moto e altri), GP ed eventi di gara, CIV. Ignora auto, F1, motocross, video brevi e altro.",
   "hints": "Letta dallo script (raccogli.py): link /news/ e /foto/ della homepage, senza orario (GRAB). Solo se la fonte è in errore da 3 o più giri e va letta con TinyFish: fetch_content con links true, scartando gli URL più vecchi dell'ultima notizia nel feed.",
   "enabled": true
@@ -270,7 +248,6 @@
   "url": "https://www.mundodeportivo.com/feed/rss/motor/motogp",
   "lang": "es",
   "list": "black",
-  "max": 5,
   "criteria": "",
   "hints": "",
   "enabled": true
@@ -282,7 +259,6 @@
   "url": "https://palco23.mundodeportivo.com/rss.xml",
   "lang": "es",
   "list": "white",
-  "max": 5,
   "criteria": "Solo notizie inerenti a campionati motociclistici di velocità, incluso il lato economico e commerciale di piloti e squadre (contratti, sponsor, agenzie, affari).",
   "hints": "",
   "enabled": true
@@ -294,7 +270,6 @@
   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiwubajPHkOQ9hH57etl7cA",
   "lang": "it",
   "list": "white",
-  "max": 5,
   "criteria": "Solo campionati motociclistici di velocità",
   "hints": "",
   "enabled": true
@@ -306,7 +281,6 @@
   "url": "https://www.racesport.nl/feed/",
   "lang": "other",
   "list": "black",
-  "max": 5,
   "criteria": "Solo campionati motociclistici di velocità internazionali",
   "hints": "",
   "enabled": true
@@ -318,7 +292,6 @@
   "url": "https://sport.sky.it/motogp",
   "lang": "it",
   "list": "white",
-  "max": 5,
   "criteria": "Articoli sport.sky.it/motogp/AAAA/MM/GG/slug. Solo motociclismo di velocità.",
   "hints": "Letta dallo script (raccogli.py): pagina sport.sky.it/motogp, articoli con data /AAAA/MM/GG/ nell'URL. Solo se la fonte è in errore da 3 o più giri e va letta con TinyFish: usare TinyFish search con query 'sport.sky.it motogp ultime notizie', include_domains sport.sky.it, domain_type news; scartare gli articoli più vecchi di ieri. Senza orario: GRAB.",
   "enabled": true
@@ -330,7 +303,6 @@
   "url": "https://www.speedweek.com/",
   "lang": "de",
   "list": "black",
-  "max": 10,
   "criteria": "Solo campionati internazionali motociclistici di velocità (tra cui MotoGP, Moto2, Moto3, Superbike-WM, Supersport-WM, MotoE, mondiale femminile) e relativi GP/eventi. Escludi Formel 1, DTM, Sportwagen, WEC, Produkte, motocross e il resto.",
   "hints": "Letta dallo script (raccogli.py): link /a/… della homepage, titoli e URL già pronti (URL originale esatto, anche con refusi). Solo se la fonte è in errore da 3 o più giri e va letta con TinyFish: fetch_content con links true; orari GG.MM.AAAA HH:MM, Europe/Rome.",
   "enabled": true
@@ -342,7 +314,6 @@
   "url": "https://www.sportico.com/c/business/sports/feed/",
   "lang": "en",
   "list": "white",
-  "max": 5,
   "criteria": "Solo notizie inerenti a campionati motociclistici di velocità",
   "hints": "",
   "enabled": true
@@ -354,7 +325,6 @@
   "url": "https://www.the-race.com/category/motogp/RSS",
   "lang": "en",
   "list": "white",
-  "max": 5,
   "criteria": "",
   "hints": "",
   "enabled": true
@@ -366,7 +336,6 @@
   "url": "https://www.todocircuito.com/rss.php",
   "lang": "es",
   "list": "black",
-  "max": 10,
   "criteria": "Escludi solo ciò che è chiaramente estraneo alle corse di moto in pista (prodotti e moto stradali, auto, F1, altri sport). Nel dubbio includi.",
   "hints": "RSS con orari UTC. URL originale esatto (può contenere due punti). Se il feed non è leggibile, ripiega su https://www.todocircuito.com/noticias (senza ora: GRAB).",
   "enabled": true

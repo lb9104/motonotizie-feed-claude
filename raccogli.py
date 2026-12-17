@@ -244,10 +244,7 @@ def main():
         fuori = [x for x in nuovi if FUORISTRADA.search(x["title"] + " " + x["link"])] if diretta else []
         straniera = f["lang"] not in ("it", "en")
         lingua = r.get("lingua") or f["lang"]
-        lim = f.get("max", 5) * (1 if diretta else 2)
-        if r.get("ignora_soglia"):
-            lim = 50
-        for x in nuovi[:lim]:
+        for x in nuovi:  # regola dell'utente (17/12/2026): nessun massimo per fonte
             pd = format_datetime((x["d"] or ADESSO).astimezone(ROMA))
             tr = traduci(x["title"], lingua) if straniera and not PROVA else None
             voce = {"title": tr or x["title"], "link": x["link"], "pubDate": pd, "source": f["name"]}
@@ -261,7 +258,7 @@ def main():
                              "da_tradurre": straniera and tr is None})
                 if solo_filtrato:
                     dirette.append({**voce, "_solo_totale": True})
-        report.append(f"{f['name']}: letti {letti}, nuovi {len(nuovi[:lim])} ({'diretti' if diretta else 'in coda'})"
+        report.append(f"{f['name']}: letti {letti}, nuovi {len(nuovi)} ({'diretti' if diretta else 'in coda'})"
                       + (" [prima lettura]" if prima_volta else "")
                       + ("" if not PROVA else "\n    " + "\n    ".join(f"{t[:90]} | {l}" for t, l, _ in items[:3])))
     if TRADOTTI["chiamate"]:
