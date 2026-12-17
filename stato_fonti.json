@@ -7,9 +7,9 @@
 "youtube.com/watch?v=vveDa63QNrc",
 "youtube.com/watch?v=13T1b2ZvH-Q"
 ],
-"errori": 3,
+"errori": 4,
 "ultimo_ok": "17/12 03:23",
-"ultimo_errore": "17/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "17/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
 "visti": [
@@ -67,7 +67,7 @@
 "as.com/motor/motociclismo/ducati-tiene-al-sustituto-de-marquez-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "circuito-valencia": {
 "visti": [
@@ -83,7 +83,7 @@
 "circuitricardotormo.com/ca/santiago-urrutia-guanya-la-primera-carrera-del-tcr-despres-de-la-punxada-dazcona-2"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50",
+"ultimo_ok": "17/12 08:51",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -147,7 +147,7 @@
 "corsedimoto.com/superbike/superbike-stefano-manzi-rilancia-segnali-yamaha-accendono-speranza-2027"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "crash": {
 "visti": [
@@ -216,7 +216,7 @@
 "crash.net/motogp/news/1112298/1/850cc-motogp-rules-branded-going-bit-backwards"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "diario-de-jerez": {
 "visti": [
@@ -247,7 +247,7 @@
 "diariodejerez.es/motos-jerez/piloto-jerezano-alvaro-cabeza-cierra-temporada-subcampeon-andalucia-supermotard_0_2008736097.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "dura-la-vita": {
 "visti": [
@@ -265,9 +265,9 @@
 "youtube.com/watch?v=Y7W0VlkXm6A",
 "youtube.com/watch?v=wCjvpsiPdQc"
 ],
-"errori": 3,
+"errori": 4,
 "ultimo_ok": "17/12 03:23",
-"ultimo_errore": "17/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "17/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
 "visti": [
@@ -326,7 +326,7 @@
 "elperiodico.com/es/deportes/20261215/marquez-accidente-jerez-hizo-valorar-137474585"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "gazzetta": {
 "visti": [
@@ -378,7 +378,7 @@
 "gazzetta.it/Motori/16-12-2026/valentino-rossi-auto-ecco-la-nuova-bmw-m5-touring-da-727-cv.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "marca": {
 "visti": [
@@ -458,7 +458,7 @@
 "marca.com/motor/motogp/2026/12/16/materazzi-defiende-rossi-valentino-victima-banda-espanola-2015.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "moto-it-motogp": {
 "visti": [
@@ -500,7 +500,7 @@
 "moto.it/MotoGP/marc-marquez-ducati-domenicali-nessuna-penale-motogp-campioni-in-festa-2026.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "moto-it-superbike": {
 "visti": [
@@ -521,7 +521,7 @@
 "moto.it/superbike/sbk-diramate-le-entry-list-dei-mondiali-delle-derivate.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "motociclismo": {
 "visti": [
@@ -546,7 +546,7 @@
 "motociclismo.es/mundial-motogp/ducati-panigale-v4r-marc-marquez-world-champion-replica-limitada-definitiva_337914_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "motomatters": {
 "visti": [
@@ -570,7 +570,7 @@
 "motomatters.com/analysis/2026/12/15/why_raul_fernandez_ducati_s_choice_to.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "motorsport-com": {
 "visti": [
@@ -657,7 +657,7 @@
 "it.motorsport.com/motogp/news/ducati-svela-le-panigale-v4-r-world-champion-replica-dedicate-ai-mondiali-di-marquez-e-bulega/10883084"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "motorsport-magazine": {
 "visti": [
@@ -676,7 +676,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/weve-got-to-create-some-heroes-why-triumph-races-and-why-it-wont-go-to-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "motorsport-total": {
 "visti": [
@@ -760,7 +760,7 @@
 "motorsport-total.com/motogp/news/wenn-der-koerper-nicht-mehr-haelt-pedrosa-fuehlt-mit-marc-marquez-mit-26121701"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "motosan": {
 "visti": [
@@ -860,7 +860,7 @@
 "motosan.es/motogp/dalligna-desvela-como-vivio-ducati-la-remontada-de-marquez-sabiamos-que-no-podiamos-fallar"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "motosprint": {
 "visti": [
@@ -929,7 +929,7 @@
 "motosprint.it/news/motomondiale/moto-gp/2026/12/15-9386133/marco_materazzi_categorico_sulla_vicenda_del_2015_tutti_sappiamo_cosa_ha_fatto_la_banda_spagnola"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1052,14 +1052,14 @@
 "mundodeportivo.com/motor/motogp/20261217/1004262918/alex-criville.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "palco23": {
 "visti": [
 "palco23.mundodeportivo.com/competiciones/lenovo-tras-la-retirada-de-marquez-seguimos-colaborando-estrechamente-con-ducati"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "racesport": {
 "visti": [
@@ -1103,7 +1103,7 @@
 "racesport.nl/column-raul-fernandez-en-het-miljoenenbal-in-de-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50",
+"ultimo_ok": "17/12 08:51",
 "ultimo_errore": "17/12 03:23 ParseError: mismatched tag: line 93, column 2"
 },
 "sky-sport-motogp": {
@@ -1153,7 +1153,7 @@
 "sport.sky.it/motogp/2026/12/15/academy-honda-hrc-msi-giovani-piloti"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "speedweek": {
 "visti": [
@@ -1258,12 +1258,12 @@
 "speedweek.com/a/motogp/ducati-domenicali-zu-marquez-ruecktritt"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "the-race": {
 "visti": [
@@ -1287,7 +1287,7 @@
 "the-race.com/motogp/what-ducati-gains-by-raiding-aprilia-for-its-marquez-replacement"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "todocircuito": {
 "visti": [
@@ -1407,7 +1407,7 @@
 "todocircuito.com/noticias/43799-marquez-elige-a-dovizi-como-su-rival-mas-duro-y-sobre-rossi-ni-hablar:-que-hable-quien-quiera.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "gpone": {
 "visti": [
@@ -1537,7 +1537,7 @@
 "gpone.com/it/2026/12/16/motogp/bulega-io-avvantaggiato-in-motogp-mi-viene-un-po-da-ridere.html"
 ],
 "errori": 0,
-"ultimo_ok": "17/12 08:50"
+"ultimo_ok": "17/12 08:51"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -1559,8 +1559,8 @@
 "youtube.com/shorts/TmZG_KzAuqY",
 "youtube.com/watch?v=yvxk52sDkHI"
 ],
-"errori": 3,
+"errori": 4,
 "ultimo_ok": "17/12 03:23",
-"ultimo_errore": "17/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "17/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 }
 }
