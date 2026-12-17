@@ -176,15 +176,15 @@ def voci_da_bozza(f):
     for b in blocchi:
         if b[0].lower() == "#rassegnastampa":
             continue
-        sez, tit = "Altro", None
-        for i, r in enumerate(b):
-            if r.startswith("http"):
-                if tit:
-                    voci.append({"sezione": sez, "titolo": tit, "link": r}); tit = None
-            elif i + 1 < len(b) and not b[i + 1].startswith("http"):
-                sez = r  # riga seguita da un titolo: e' il nome della sezione
-            else:
-                tit = r
+        # prima riga = nome della sezione se la seguente non e' un link; poi titoli, ognuno col suo link se c'e'
+        sez, resto = "Altro", b
+        if len(b) > 1 and not b[0].startswith("http") and not b[1].startswith("http"):
+            sez, resto = b[0], b[1:]
+        for r in resto:
+            if not r.startswith("http"):
+                voci.append({"sezione": sez, "titolo": r, "link": ""})
+            elif voci and not voci[-1]["link"]:
+                voci[-1]["link"] = r
     return voci
 
 
@@ -207,7 +207,8 @@ def cmd_doc(a):
         par.append((s, "h2"))
         for v in gruppi[s]:
             par.append((v["titolo"].strip(), None))
-            par.append((v["link"].strip(), "link"))
+            if v.get("link", "").strip():
+                par.append((v["link"].strip(), "link"))
         if i < len(sez) - 1:
             par.append(("", None))
     testo = "\n".join(p for p, _ in par)
