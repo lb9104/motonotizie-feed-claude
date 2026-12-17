@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:23:33 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:52:23 +0100</lastBuildDate>
+    <item>
+      <title>Marc Marquez-Ducati, Domenicali: "Nessuna penale"</title>
+      <link>https://www.moto.it/MotoGP/marc-marquez-ducati-domenicali-nessuna-penale-motogp-campioni-in-festa-2026.html</link>
+      <guid isPermaLink="true">https://www.moto.it/MotoGP/marc-marquez-ducati-domenicali-nessuna-penale-motogp-campioni-in-festa-2026.html</guid>
+      <pubDate>Thu, 17 Dec 2026 01:15:09 +0100</pubDate>
+      <category>Moto.it motogp</category>
+    </item>
+    <item>
+      <title>Dall'Igna reveals how Ducati experienced Márquez's comeback: "We knew we couldn't fail"</title>
+      <link>https://www.motosan.es/motogp/dalligna-desvela-como-vivio-ducati-la-remontada-de-marquez-sabiamos-que-no-podiamos-fallar/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/dalligna-desvela-como-vivio-ducati-la-remontada-de-marquez-sabiamos-que-no-podiamos-fallar/</guid>
+      <pubDate>Wed, 16 Dec 2026 21:00:59 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Jorge Lorenzo: "Marc and Quartararo are two exceptional talents!"</title>
       <link>https://www.speedweek.com/a/motogp/jorge-lorenzo-marc-und-quartararo-sind-zwei-aussergewoehnliche-talente</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-analyse-wie-viel-den-850er-motorraedern-noch-zu-den-1000ern-fehlt-26121302</guid>
       <pubDate>Sun, 13 Dec 2026 13:21:04 +0100</pubDate>
       <category>Motorsport-Total Motorrad</category>
-    </item>
-    <item>
-      <title>Marc Márquez celebrates his title in Cervera with Ducati... and a goat</title>
-      <link>https://www.marca.com/motor/motogp/2026/12/13/marc-marquez-celebra-titulo-cervera-ducati-cabra.html</link>
-      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/13/marc-marquez-celebra-titulo-cervera-ducati-cabra.html</guid>
-      <pubDate>Sun, 13 Dec 2026 13:11:58 +0100</pubDate>
-      <category>Marca</category>
-    </item>
-    <item>
-      <title>Like a time traveler: Franco Morbidelli (31) is back in the Superbike paddock</title>
-      <link>https://www.speedweek.com/a/superbike-wm/franco-morbidelli-ducati-aruba-superbike-comeback</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/franco-morbidelli-ducati-aruba-superbike-comeback</guid>
-      <pubDate>Sun, 13 Dec 2026 13:11:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>

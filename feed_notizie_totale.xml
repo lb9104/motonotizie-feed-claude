@@ -5,13 +5,20 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:23:33 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:52:23 +0100</lastBuildDate>
     <item>
       <title>Marc Marquez-Ducati, Domenicali: "Nessuna penale"</title>
       <link>https://www.moto.it/MotoGP/marc-marquez-ducati-domenicali-nessuna-penale-motogp-campioni-in-festa-2026.html</link>
       <guid isPermaLink="true">https://www.moto.it/MotoGP/marc-marquez-ducati-domenicali-nessuna-penale-motogp-campioni-in-festa-2026.html</guid>
       <pubDate>Thu, 17 Dec 2026 01:15:09 +0100</pubDate>
       <category>Moto.it motogp</category>
+    </item>
+    <item>
+      <title>Dall'Igna reveals how Ducati experienced Márquez's comeback: "We knew we couldn't fail"</title>
+      <link>https://www.motosan.es/motogp/dalligna-desvela-como-vivio-ducati-la-remontada-de-marquez-sabiamos-que-no-podiamos-fallar/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/dalligna-desvela-como-vivio-ducati-la-remontada-de-marquez-sabiamos-que-no-podiamos-fallar/</guid>
+      <pubDate>Wed, 16 Dec 2026 21:00:59 +0100</pubDate>
+      <category>Motosan Corse</category>
     </item>
     <item>
       <title>Jorge Lorenzo: "Marc and Quartararo are two exceptional talents!"</title>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1112370/1/new-motogp-rules-bring-yamaha-closer-rival-manufacturers</guid>
       <pubDate>Sun, 13 Dec 2026 10:00:00 +0100</pubDate>
       <category>Crash</category>
-    </item>
-    <item>
-      <title>Guidotti all'arrembaggio con Trackhouse. Ma Ducati gli gioca un colpo basso</title>
-      <link>https://www.corsedimoto.com/motogp/guidotti-allarrembaggio-con-trackhouse-ma-ducati-gli-gioca-un-colpo-basso</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/guidotti-allarrembaggio-con-trackhouse-ma-ducati-gli-gioca-un-colpo-basso</guid>
-      <pubDate>Sun, 13 Dec 2026 09:45:00 +0100</pubDate>
-      <category>Corsedimoto</category>
     </item>
   </channel>
 </rss>
