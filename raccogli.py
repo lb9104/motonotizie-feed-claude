@@ -130,9 +130,10 @@ def da_html(raw, base):
 def da_fim(raw, base):
     """Schede di https://www.fim-moto.com/en/search: <time datetime> seguito dal link con title."""
     h = raw.decode("utf-8", "replace")
-    for m in re.finditer(r'<time datetime="(\d{4}-\d\d-\d\d)"(?:(?!<time ).)*?href="(/en/news/news-detail/article/[^"]+)"\s+title="([^"]*)"', h, re.S):
+    for m in re.finditer(r'<time datetime="(\d{4}-\d\d-\d\d)"(?:(?!<time ).)*?<a ([^>]*news-detail/article[^>]*)>', h, re.S):
+        a = dict(re.findall(r'(\w+)="([^"]*)"', m[2]))
         d = datetime.fromisoformat(m[1]).replace(hour=23, minute=59, tzinfo=ROMA)
-        yield testo(m[3]), urljoin(base, m[2]), d
+        yield testo(a.get("title")), urljoin(base, a.get("href", "")), d
 
 
 def da_motojunior(raw, base):
