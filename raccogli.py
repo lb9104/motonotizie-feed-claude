@@ -137,19 +137,10 @@ def da_fim(raw, base):
 
 
 def da_motojunior(raw, base):
-    """Griglia di https://fimmotojunior.com/news (data e titolo) piu' la notizia in copertina (senza data)."""
-    h = raw.decode("utf-8", "replace")
-    visti = set()
-    for m in re.finditer(r'href="(/news/20\d\d/[^"]+)"(?:(?!href=).)*?class="datenews">([^<]+)<(?:(?!href=).)*?<h3[^>]*>(.*?)</h3>', h, re.S):
-        try:
-            d = datetime.strptime(m[2].strip(), "%d %B %Y").replace(hour=23, minute=59, tzinfo=ROMA)
-        except ValueError:
-            d = None
-        visti.add(m[1])
-        yield testo(m[3]), urljoin(base, m[1]), d
-    for m in re.finditer(r'<h1[^>]*>([^<]+)</h1>\s*<a[^>]*href="(/news/20\d\d/[^"]+)"', h):
-        if m[2] not in visti:
-            yield testo(m[1]), urljoin(base, m[2]), None
+    """API JSON usata da https://fimmotojunior.com/news (la pagina si disegna in JavaScript)."""
+    for n in json.loads(raw)["data"]:
+        d = quando(n.get("created_at"))
+        yield testo(n.get("title")), f"https://fimmotojunior.com/news/{d.year}/{n['slug']}", d
 
 
 TRADOTTI = {"chiamate": 0, "errori": 0, "stop": False}
@@ -181,7 +172,7 @@ def traduci(t, lingua):
 
 
 LETTORI = {"rss": da_rss, "sitemap": da_sitemap, "html": da_html, "fim": da_fim, "motojunior": da_motojunior}
-SOLO_DATA = (da_html, da_fim, da_motojunior)  # danno il giorno ma non l'ora
+SOLO_DATA = (da_html, da_fim)  # danno il giorno ma non l'ora
 
 
 def main():

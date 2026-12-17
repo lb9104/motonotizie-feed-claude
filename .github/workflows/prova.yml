@@ -10,12 +10,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          python3 - <<'P'
-          import json, raccogli as r
-          u = "https://www.fim-moto.com/en/search"
-          print("TEST FIM")
-          for t, l, d in r.da_fim(r.scarica(u), u): print("  ", d.date(), "|", t, "|", l)
-          x = json.loads(r.scarica("https://fimmotojunior.com/api/news?page=1&per_page=8"))["data"]
-          print("CAMPI", len(x), list(x[0]))
-          for y in x[:8]: print("  ", {k: str(v)[:40] for k, v in y.items() if any(s in k.lower() for s in ("date", "_at", "year", "time", "publi", "fecha", "slug"))})
-          P
+          echo TEST
+          DUMP=fim,motojunior python3 -I raccogli.py --prova | grep -A14 -E "^(DUMP )?(FIM|MotoJunior)|^ERRORE|^DUMP|^TOTALE"
