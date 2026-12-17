@@ -127,6 +127,30 @@ def da_html(raw, base):
         yield t, u, d
 
 
+def da_fim(raw, base):
+    """Schede di https://www.fim-moto.com/en/search: <time datetime> seguito dal link con title."""
+    h = raw.decode("utf-8", "replace")
+    for m in re.finditer(r'<time datetime="(\d{4}-\d\d-\d\d)"(?:(?!<time ).)*?href="(/en/news/news-detail/article/[^"]+)"\s+title="([^"]*)"', h, re.S):
+        d = datetime.fromisoformat(m[1]).replace(hour=23, minute=59, tzinfo=ROMA)
+        yield testo(m[3]), urljoin(base, m[2]), d
+
+
+def da_motojunior(raw, base):
+    """Griglia di https://fimmotojunior.com/news (data e titolo) piu' la notizia in copertina (senza data)."""
+    h = raw.decode("utf-8", "replace")
+    visti = set()
+    for m in re.finditer(r'href="(/news/20\d\d/[^"]+)"(?:(?!href=).)*?class="datenews">([^<]+)<(?:(?!href=).)*?<h3[^>]*>(.*?)</h3>', h, re.S):
+        try:
+            d = datetime.strptime(m[2].strip(), "%d %B %Y").replace(hour=23, minute=59, tzinfo=ROMA)
+        except ValueError:
+            d = None
+        visti.add(m[1])
+        yield testo(m[3]), urljoin(base, m[1]), d
+    for m in re.finditer(r'<h1[^>]*>([^<]+)</h1>\s*<a[^>]*href="(/news/20\d\d/[^"]+)"', h):
+        if m[2] not in visti:
+            yield testo(m[1]), urljoin(base, m[2]), None
+
+
 TRADOTTI = {"chiamate": 0, "errori": 0, "stop": False}
 
 
@@ -155,7 +179,8 @@ def traduci(t, lingua):
         return None
 
 
-LETTORI = {"rss": da_rss, "sitemap": da_sitemap, "html": da_html}
+LETTORI = {"rss": da_rss, "sitemap": da_sitemap, "html": da_html, "fim": da_fim, "motojunior": da_motojunior}
+SOLO_DATA = (da_html, da_fim, da_motojunior)  # danno il giorno ma non l'ora
 
 
 def main():
@@ -180,6 +205,8 @@ def main():
         st = stato.setdefault(f["sid"], {"visti": [], "errori": 0})
         try:
             items = list(lettore(scarica(url), url))
+            if not items and lettore in (da_fim, da_motojunior):
+                raise ValueError("nessuna notizia riconosciuta: la pagina ha cambiato struttura?")
         except Exception as e:
             st["errori"] = st.get("errori", 0) + 1
             st["ultimo_errore"] = f"{ADESSO:%d/%m %H:%M} {type(e).__name__}: {str(e)[:120]}"
@@ -210,7 +237,7 @@ def main():
             visti.add(k); aggiunti.append(k)
             if prima_volta and d is None:
                 continue  # prima lettura di una pagina senza date: segna i link come visti e basta
-            solo_data = lettore is da_html
+            solo_data = lettore in SOLO_DATA
             if d is not None and not r.get("ignora_soglia") and (d.date() < soglia.date() if solo_data else d <= soglia):
                 continue
             if d is not None and d < ADESSO - timedelta(days=4):

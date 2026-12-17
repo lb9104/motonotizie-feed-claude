@@ -1,0 +1,24 @@
+name: prova-lettori
+on:
+  push:
+    branches: [prova-lettori-fim]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'P'
+          import raccogli as r
+          for n, u, f in (("FIM", "https://www.fim-moto.com/en/search", r.da_fim), ("MotoJunior", "https://fimmotojunior.com/news", r.da_motojunior)):
+              try:
+                  raw = r.scarica(u)
+                  it = list(f(raw, u))
+                  print(n, "byte", len(raw), "notizie", len(it))
+                  for t, l, d in it[:8]:
+                      print("  ", d and d.date(), "|", t, "|", l)
+              except Exception as e:
+                  print(n, "ERRORE", type(e).__name__, e)
+          P
