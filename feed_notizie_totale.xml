@@ -5,13 +5,20 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:51:56 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:17:21 +0100</lastBuildDate>
     <item>
       <title>It takes Honda up to ten years to train the riders who decide how their bikes perform.</title>
       <link>https://www.todocircuito.com/noticias/43808-honda-tarda-hasta-diez-anos-en-formar-a-los-pilotos-que-deciden-como-van-sus-motos.html</link>
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43808-honda-tarda-hasta-diez-anos-en-formar-a-los-pilotos-que-deciden-como-van-sus-motos.html</guid>
       <pubDate>Thu, 17 Dec 2026 18:12:36 +0100</pubDate>
       <category>Todocircuito</category>
+    </item>
+    <item>
+      <title>Bagnaia opens up to Marc Márquez: "You know the admiration I have for Valentino Rossi, but you have been a great inspiration."</title>
+      <link>https://www.motosan.es/motogp/bagnaia-se-confiesa-con-marc-marquez-sabes-la-admiracion-que-tengo-por-valentino-rossi-pero-has-sido-una-gran-inspiracion/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/bagnaia-se-confiesa-con-marc-marquez-sabes-la-admiracion-que-tengo-por-valentino-rossi-pero-has-sido-una-gran-inspiracion/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:59 +0100</pubDate>
+      <category>Motosan Corse</category>
     </item>
     <item>
       <title>Raúl Fernández signs for Ducati and will fill Marc Márquez's spot until MotoGP 2028</title>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-raul-fernandez-sara-il-sostituto-di-marc-marquez-in-ducati/10882770/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
       <pubDate>Mon, 14 Dec 2026 16:01:05 +0100</pubDate>
       <category>Motorsport.com</category>
-    </item>
-    <item>
-      <title>Rossi-Marquez, parla Andrea Scanzi: "Bello che Valentino mostri ancora la sua ferita" [VIDEO]</title>
-      <link>https://www.moto.it/MotoGP/rossi-marquez-parla-andrea-scanzi-bello-che-valentino-mostri-ancora-la-sua-ferita-video.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/rossi-marquez-parla-andrea-scanzi-bello-che-valentino-mostri-ancora-la-sua-ferita-video.html</guid>
-      <pubDate>Mon, 14 Dec 2026 15:29:35 +0100</pubDate>
-      <category>Moto.it motogp</category>
     </item>
   </channel>
 </rss>
