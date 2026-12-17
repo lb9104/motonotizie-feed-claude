@@ -15,15 +15,7 @@ jobs:
           u = "https://www.fim-moto.com/en/search"
           print("TEST FIM")
           for t, l, d in r.da_fim(r.scarica(u), u): print("  ", d.date(), "|", t, "|", l)
-          for q in ("", "?year=2026&page=1&per_page=8", "/promoted"):
-              try:
-                  j = json.loads(r.scarica("https://fimmotojunior.com/api/news" + q))
-                  print("API", q, list(j)[:8])
-                  v = j.get("data", j.get("new"))
-                  if isinstance(v, dict) and "data" in v: v = v["data"]
-                  if isinstance(v, dict) and "slug" not in v: v = next(iter(v.values()))
-                  for x in (v if isinstance(v, list) else [v])[:6]:
-                      print("  ", {k: str(z)[:70] for k, z in x.items() if k not in ("body", "content", "text")})
-              except Exception as e:
-                  print("API", q, "ERRORE", type(e).__name__, e)
+          x = json.loads(r.scarica("https://fimmotojunior.com/api/news?page=1&per_page=8"))["data"]
+          print("CAMPI", len(x), list(x[0]))
+          for y in x[:8]: print("  ", {k: str(v)[:40] for k, v in y.items() if any(s in k.lower() for s in ("date", "_at", "year", "time", "publi", "fecha", "slug"))})
           P
