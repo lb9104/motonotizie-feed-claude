@@ -1,32 +1,22 @@
-DATA: 2026-12-17
+DATA: 2026-12-18
 
 #rassegnastampa
-17 dicembre 2026
+18 dicembre 2026
 https://t.me/moto_notizie
 https://motonotizie.substack.com
 
 MotoGP
-📅 Aprilia presenta la 850 2027 di Bezzecchi e Bagnaia il 10 febbraio
-https://it.motorsport.com/motogp/news/motogp-aprilia-racing-presentera-a-noale-la-850cc-2027-il-10-febbraio/10883158/
-🏥 Intervento alla spalla per Gino Borsoi in vista del 2027
-https://www.gpone.com/it/2026/12/16/motogp/gino-borsoi-come-toprak-razgatlioglu-intervento-alla-spalla-in-vista-del-2027.html
-🤝 Marc Marquez-Ducati, Domenicali: "Nessuna penale"
-https://www.moto.it/MotoGP/marc-marquez-ducati-domenicali-nessuna-penale-motogp-campioni-in-festa-2026.html
-🔧 Honda a Sepang per un altro test verso il 2027
-https://www.corsedimoto.com/superbike/honda-stanca-perdere-motogp-sbk-sepang-altro-test-2027
-🛑 Brembo l'aveva previsto: le 850 useranno i dischi delle 1000
-https://www.moto.it/MotoGP/motogp2027-brembo-lo-aveva-previsto-le-850-con-i-dischi-delle-1000.html
+✍️ Ufficiale: Raúl Fernández in Ducati con Acosta fino al 2028; Trackhouse lo libera
+https://www.gpone.com/it/2026/12/17/motogp/ufficiale-raul-fernandez-in-ducati-al-fianco-di-acosta-al-posto-di-marc-marquez.html
+📅 Gresini presenta le Ducati di Mir e Holgado il 17 gennaio al Casinò di Venezia
+https://it.motorsport.com/motogp/news/motogp-gresini-presentera-al-casino-di-venezia-le-ducati-di-mir-e-holgado-il-17-gennaio/10883497/
+🏆 Ai Ogura vince una gara in Giappone sulla Yamaha R125
+https://www.corsedimoto.com/motogp/ai-ogura-rompe-ghiaccio-yamaha-vince-giappone-r125-rassicura-tifosi
 
-WSBK
-📅 Calendario 2027: ecco anche le date delle presentazioni
-https://www.gpone.com/it/2026/12/16/wsbk/mondiale-superbike-2027-ecco-il-calendario-con-le-date-delle-presentazioni.html
-🔥 Il patron di Advocates Racing promette la partecipazione del team da subito a Phillip Island
-https://www.speedweek.com/a/superbike-wm/advocates-racing-ducati-phoenix-aus-der-asche-superbike-wm-2027
-
-WorldSSP
-🇯🇵 Ryusei Yamanaka passa dalla Moto3 alla Supersport con la Triumph del team Compos
-https://www.speedweek.com/a/supersport-wm/ryusei-yamanaka-wechsel-supersport-wm-2027
+Endurance
+🚫 Elf Marc VDS / KM99 non sarà team permanente nell'EWC 2027
+https://www.racesport.nl/elf-marc-vds-racing-team-km99-in-2027-niet-als-permanent-team-in-fim-ewc/
 
 Bagger World Cup
-💰 Harley-Davidson mette in palio premi a sei cifre
-https://www.crash.net/motogp/news/1112412/1/harley-davidson-reveals-huge-six-figure-reward-scheme-bagger-world-cup
+🛞 Dunlop gomma unica fino al 2028; oltre 580.000 dollari di premi nel biennio
+https://www.gpone.com/it/2026/12/17/news/harley-davidson-bagger-world-cup-dunlop-resta-fino-al-2028-oltre-580-000-dollari-in-premi-nel.html
