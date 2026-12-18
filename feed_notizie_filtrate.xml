@@ -5,7 +5,35 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:51:10 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:51:34 +0100</lastBuildDate>
+    <item>
+      <title>Spain and its role in the history of Ducati</title>
+      <link>https://as.com/motor/espana-y-su-papel-en-la-historia-de-ducati-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/espana-y-su-papel-en-la-historia-de-ducati-f202612-n/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:19:37 +0100</pubDate>
+      <category>AS</category>
+    </item>
+    <item>
+      <title>Fynn Kratochwil in Goiania: best European, laps led and silver</title>
+      <link>https://www.speedweek.com/a/moto3/fynn-kratochwil-in-goiania-bester-europaeer-fuehrungskilometer-und-silber</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/moto3/fynn-kratochwil-in-goiania-bester-europaeer-fuehrungskilometer-und-silber</guid>
+      <pubDate>Fri, 18 Dec 2026 07:31:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Marquez praises Bagnaia on his farewell: "He was a real gentleman"</title>
+      <link>https://www.motorsport-total.com/motogp/news/marquez-lobt-bagnaia-zum-abschied-er-war-ein-echter-gentleman-26121801</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/marquez-lobt-bagnaia-zum-abschied-er-war-ein-echter-gentleman-26121801</guid>
+      <pubDate>Fri, 18 Dec 2026 07:26:05 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
+    </item>
+    <item>
+      <title>Pedrosa speaks out on future proposals: team boss, commentator, partner to Márquez or Lorenzo...</title>
+      <link>https://www.marca.com/motor/motogp/2026/12/18/pedrosa-moja-sobre-propuestas-futuro-jefe-equipo-comentarista-socio-marquez-lorenzo.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/18/pedrosa-moja-sobre-propuestas-futuro-jefe-equipo-comentarista-socio-marquez-lorenzo.html</guid>
+      <pubDate>Fri, 18 Dec 2026 06:41:10 +0100</pubDate>
+      <category>Marca</category>
+    </item>
     <item>
       <title>The Intertwined Lives of Pedro Acosta and Raúl Fernández</title>
       <link>https://www.motociclismo.es/mundial-motogp/vidas-cruzadas-pedro-acosta-raul-fernandez_338005_102.html</link>
@@ -1377,34 +1405,6 @@
       <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/14-9381069/valentino_rossi_ed_il_curioso_rituale_per_addormentarsi</guid>
       <pubDate>Mon, 14 Dec 2026 20:46:00 +0100</pubDate>
       <category>Motosprint</category>
-    </item>
-    <item>
-      <title>Aki Ajo's concern: No one is ready for the 2027 MotoGP season</title>
-      <link>https://www.speedweek.com/a/motogp/aki-ajo-motogp-saison-2027-nicht-bereit</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/aki-ajo-motogp-saison-2027-nicht-bereit</guid>
-      <pubDate>Mon, 14 Dec 2026 20:46:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Yamaha's Chief Technical Officer doesn't mince words: His forecast for 2027</title>
-      <link>https://www.speedweek.com/a/superbike-wm/yamaha-technikchef-prognose-2027-superbike-wm</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/yamaha-technikchef-prognose-2027-superbike-wm</guid>
-      <pubDate>Mon, 14 Dec 2026 20:46:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Aprilia Chassis Patent: Rigid When Braking, Flexible When Cornering</title>
-      <link>https://www.speedweek.com/a/motogp/aprilia-chassis-patent-steif-flexibel</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/aprilia-chassis-patent-steif-flexibel</guid>
-      <pubDate>Mon, 14 Dec 2026 20:46:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Pedrosa analyzes Marquez: What quality sets Marc apart</title>
-      <link>https://www.speedweek.com/a/motogp/pedrosa-analysiert-marquez-besondere-eigenschaft</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/pedrosa-analysiert-marquez-besondere-eigenschaft</guid>
-      <pubDate>Mon, 14 Dec 2026 20:46:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
