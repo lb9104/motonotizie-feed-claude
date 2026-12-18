@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:51:32 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:51:33 +0100</lastBuildDate>
+    <item>
+      <title>Un anno di motori: da Antonelli a Marquez, tutti gli speciali di Sky Sport durante le Feste</title>
+      <link>https://it.motorsport.com/f1/news/un-anno-di-motori-da-antonelli-a-marquez-tutti-gli-speciali-di-sky-sport-durante-le-feste/10883502/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/f1/news/un-anno-di-motori-da-antonelli-a-marquez-tutti-gli-speciali-di-sky-sport-durante-le-feste/10883502/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Fri, 18 Dec 2026 15:26:01 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
+    <item>
+      <title>Pecco Bagnaia reflects on “reluctant” end to Ducati MotoGP stint</title>
+      <link>https://www.crash.net/motogp/news/1112350/1/pecco-bagnaia-reflects-reluctant-end-ducati-motogp-stint</link>
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112350/1/pecco-bagnaia-reflects-reluctant-end-ducati-motogp-stint</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 +0100</pubDate>
+      <category>Crash</category>
+    </item>
     <item>
       <title>Moto2 strategy: MSi and Honda Racing Corporation are working together</title>
       <link>https://www.speedweek.com/a/moto2/moto2-strategie-msi-und-die-honda-racing-corporation-arbeiten-zusammen</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/fernandez-in-ducati-accordo-con-trackhouse-ecco-le-cifre-della-trattativa</guid>
       <pubDate>Tue, 15 Dec 2026 11:12:00 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Jorge Lorenzo hits out at Valentino Rossi’s 2015 claims: “It’s sad”</title>
-      <link>https://www.crash.net/motogp/news/1112393/1/jorge-lorenzo-hits-out-valentino-rossis-2015-claims-its-sad</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112393/1/jorge-lorenzo-hits-out-valentino-rossis-2015-claims-its-sad</guid>
-      <pubDate>Tue, 15 Dec 2026 11:01:30 +0100</pubDate>
-      <category>Crash</category>
-    </item>
-    <item>
-      <title>Lorenzo responds to Rossi: "I firmly believe that I was the best and I deserve it"</title>
-      <link>https://www.motosan.es/motogp/lorenzo-responde-a-rossi-creo-firmemente-que-fui-el-mejor-y-me-lo-merezco/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/lorenzo-responde-a-rossi-creo-firmemente-que-fui-el-mejor-y-me-lo-merezco/</guid>
-      <pubDate>Tue, 15 Dec 2026 11:00:23 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
