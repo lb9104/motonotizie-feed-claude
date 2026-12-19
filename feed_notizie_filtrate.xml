@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:10:25 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:51:23 +0100</lastBuildDate>
+    <item>
+      <title>Momoven Racing affida a Massimo Capanna la direzione tecnica della Moto3 per il 2027</title>
+      <link>https://www.gpone.com/it/2026/12/19/moto3/momoven-racing-affida-a-massimo-capanna-la-direzione-tecnica-della-moto3-per-il-2027.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/19/moto3/momoven-racing-affida-a-massimo-capanna-la-direzione-tecnica-della-moto3-per-il-2027.html</guid>
+      <pubDate>Sat, 19 Dec 2026 14:45:30 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Every 2026 MotoGP rider ranked from worst to best</title>
       <link>https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/15/academy-honda-hrc-msi-giovani-piloti</guid>
       <pubDate>Tue, 15 Dec 2026 20:50:00 +0100</pubDate>
       <category>Sky Sport MotoGP</category>
-    </item>
-    <item>
-      <title>Trackhouse before Fernandez's departure: How MotoGP's necessity becomes a virtue</title>
-      <link>https://www.speedweek.com/a/motogp/trackhouse-vor-fernandez-abgang-so-wird-aus-der-motogp-not-eine-tugend</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/trackhouse-vor-fernandez-abgang-so-wird-aus-der-motogp-not-eine-tugend</guid>
-      <pubDate>Tue, 15 Dec 2026 20:50:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
