@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:51:31 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:36:11 +0100</lastBuildDate>
+    <item>
+      <title>Martín trusts Yamaha</title>
+      <link>https://as.com/motor/motociclismo/martin-confia-en-yamaha-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/martin-confia-en-yamaha-f202612-n/</guid>
+      <pubDate>Sat, 19 Dec 2026 21:06:56 +0100</pubDate>
+      <category>AS</category>
+    </item>
+    <item>
+      <title>Mamola: "You can already see it in Rossi's 100 km, but Márquez isn't invited to that"</title>
+      <link>https://www.motosan.es/motogp/mamola-ya-se-ve-en-los-100-km-de-rossi-pero-a-marquez-no-le-invitan-a-eso/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/mamola-ya-se-ve-en-los-100-km-de-rossi-pero-a-marquez-no-le-invitan-a-eso/</guid>
+      <pubDate>Sat, 19 Dec 2026 21:00:43 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Pecco Bagnaia: "I consider my haters to be my biggest fans"</title>
       <link>https://www.speedweek.com/a/motogp/pecco-bagnaia-hasser-groesste-fans-aprilia-2027</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/ruben-xaus-marc-marquez-es-el-mejor-piloto-de-la-historia-pero-nunca-sera-tan-iconico-como-rossi/</guid>
       <pubDate>Tue, 15 Dec 2026 20:20:56 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Did Aprilia LOSE the World Championship with the best bike? Márquez, Ducati and team orders.</title>
-      <link>https://www.youtube.com/watch?v=4BD_f-fzdHw</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=4BD_f-fzdHw</guid>
-      <pubDate>Tue, 15 Dec 2026 20:00:35 +0100</pubDate>
-      <category>Dura La Vita</category>
-    </item>
-    <item>
-      <title>Marquez ignora Rossi: “Parli chi vuole del 2015, io sono qui per festeggiare”</title>
-      <link>https://www.gpone.com/it/2026/12/15/motogp/marquez-ignora-rossi-parli-chi-vuole-del-2015-io-sono-qui-per-festeggiare.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/15/motogp/marquez-ignora-rossi-parli-chi-vuole-del-2015-io-sono-qui-per-festeggiare.html</guid>
-      <pubDate>Tue, 15 Dec 2026 19:49:36 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
