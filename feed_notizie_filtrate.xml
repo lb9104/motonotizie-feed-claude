@@ -5,13 +5,34 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:51:09 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:51:29 +0100</lastBuildDate>
     <item>
       <title>Jorge Martin: “La MotoGP farà a meno di Marquez come ha fatto a meno di Rossi”</title>
       <link>https://www.gpone.com/it/2026/12/19/motogp/jorge-martin-la-motogp-fara-a-meno-di-marquez-come-ha-fatto-a-meno-di-rossi.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/19/motogp/jorge-martin-la-motogp-fara-a-meno-di-marquez-come-ha-fatto-a-meno-di-rossi.html</guid>
       <pubDate>Sat, 19 Dec 2026 08:49:08 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>Márquez isn't sure</title>
+      <link>https://as.com/motor/motociclismo/marquez-no-lo-tiene-claro-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/marquez-no-lo-tiene-claro-f202612-n/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:23:19 +0100</pubDate>
+      <category>AS</category>
+    </item>
+    <item>
+      <title>Steiner and Agius: Australia trip also includes a visit to the president</title>
+      <link>https://www.speedweek.com/a/motogp/steiner-und-agius-australien-ausflug-in-auch-mit-besuch-beim-praesidenten</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/steiner-und-agius-australien-ausflug-in-auch-mit-besuch-beim-praesidenten</guid>
+      <pubDate>Sat, 19 Dec 2026 07:52:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Jorge Martín: “I don't know how long it will take, but in my new project I will achieve it”</title>
+      <link>https://www.marca.com/motor/motogp/2026/12/19/jorge-martin-tardar-mi-nuevo-proyecto-lograr.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/19/jorge-martin-tardar-mi-nuevo-proyecto-lograr.html</guid>
+      <pubDate>Sat, 19 Dec 2026 07:05:52 +0100</pubDate>
+      <category>Marca</category>
     </item>
     <item>
       <title>SBK. Motoxracing 2027. Nuova livrea per i confermati Rato e Smits</title>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-marquez-il-2015-ne-parla-chi-vuole-farlo-io-voglio-festeggiare-il-mondiale-con-ducati/10883029/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
       <pubDate>Tue, 15 Dec 2026 18:02:10 +0100</pubDate>
       <category>Motorsport.com</category>
-    </item>
-    <item>
-      <title>MotoGP 2027: Honda makes the LEAP and Quartararo is excited | Valencia 850cc Test Analysis</title>
-      <link>https://www.youtube.com/watch?v=Y7W0VlkXm6A</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Y7W0VlkXm6A</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:28 +0100</pubDate>
-      <category>Dura La Vita</category>
-    </item>
-    <item>
-      <title>Izan Guevara: Roses and thorns</title>
-      <link>https://www.motociclismo.es/mundial-motogp/izan-guevara-rosas-espinas_337854_102.html</link>
-      <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/izan-guevara-rosas-espinas_337854_102.html</guid>
-      <pubDate>Tue, 15 Dec 2026 17:50:00 +0100</pubDate>
-      <category>Motociclismo</category>
-    </item>
-    <item>
-      <title>Pedrosa incorona Marquez: "È il più completo, ha saputo imparare da tutti i suoi rivali"</title>
-      <link>https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/15-9383641/motogp_pedrosa_incorona_marquez_il_pi_completo_ha_saputo_imparare_da_tutti_i_suoi_rivali</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/15-9383641/motogp_pedrosa_incorona_marquez_il_pi_completo_ha_saputo_imparare_da_tutti_i_suoi_rivali</guid>
-      <pubDate>Tue, 15 Dec 2026 17:50:00 +0100</pubDate>
-      <category>Motosprint</category>
     </item>
   </channel>
 </rss>

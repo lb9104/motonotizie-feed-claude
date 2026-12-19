@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:51:09 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:51:29 +0100</lastBuildDate>
     <item>
       <title>Jorge Martin: “La MotoGP farà a meno di Marquez come ha fatto a meno di Rossi”</title>
       <link>https://www.gpone.com/it/2026/12/19/motogp/jorge-martin-la-motogp-fara-a-meno-di-marquez-come-ha-fatto-a-meno-di-rossi.html</link>
@@ -19,6 +19,20 @@
       <guid isPermaLink="true">https://as.com/motor/motociclismo/marquez-no-lo-tiene-claro-f202612-n/</guid>
       <pubDate>Sat, 19 Dec 2026 08:23:19 +0100</pubDate>
       <category>AS</category>
+    </item>
+    <item>
+      <title>Steiner and Agius: Australia trip also includes a visit to the president</title>
+      <link>https://www.speedweek.com/a/motogp/steiner-und-agius-australien-ausflug-in-auch-mit-besuch-beim-praesidenten</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/steiner-und-agius-australien-ausflug-in-auch-mit-besuch-beim-praesidenten</guid>
+      <pubDate>Sat, 19 Dec 2026 07:52:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Jorge Martín: “I don't know how long it will take, but in my new project I will achieve it”</title>
+      <link>https://www.marca.com/motor/motogp/2026/12/19/jorge-martin-tardar-mi-nuevo-proyecto-lograr.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/19/jorge-martin-tardar-mi-nuevo-proyecto-lograr.html</guid>
+      <pubDate>Sat, 19 Dec 2026 07:05:52 +0100</pubDate>
+      <category>Marca</category>
     </item>
     <item>
       <title>SBK. Motoxracing 2027. Nuova livrea per i confermati Rato e Smits</title>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43783-motogp-ya-no-quiere-compartir-paddock-con-moto2-y-moto3-y-lo-hara-realidad-en-2027.html</guid>
       <pubDate>Tue, 15 Dec 2026 14:22:16 +0100</pubDate>
       <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>Aldeguer points to the 2027 challenge: “We have a good chance of being there from the start.”</title>
-      <link>https://www.motosan.es/motogp/aldeguer-apunta-al-desafio-de-2027-tenemos-una-buena-oportunidad-de-estar-ahi-desde-el-comienzo/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/aldeguer-apunta-al-desafio-de-2027-tenemos-una-buena-oportunidad-de-estar-ahi-desde-el-comienzo/</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:29 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Guevara goes into surgery</title>
-      <link>https://as.com/motor/guevara-pasa-por-quirofano-f202612-n/</link>
-      <guid isPermaLink="true">https://as.com/motor/guevara-pasa-por-quirofano-f202612-n/</guid>
-      <pubDate>Tue, 15 Dec 2026 13:45:38 +0100</pubDate>
-      <category>AS</category>
     </item>
   </channel>
 </rss>
