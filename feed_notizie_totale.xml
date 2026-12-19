@@ -5,13 +5,27 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:51:18 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:51:46 +0100</lastBuildDate>
     <item>
       <title>Marc Márquez's 10 titles</title>
       <link>https://www.motociclismo.es/mundial-motogp/10-titulos-marc-marquez_338069_102.html</link>
       <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/10-titulos-marc-marquez_338069_102.html</guid>
       <pubDate>Sat, 19 Dec 2026 11:50:00 +0100</pubDate>
       <category>Motociclismo</category>
+    </item>
+    <item>
+      <title>Albert Arenas: First a crisis, now Supersport World Champion and Superbike rider</title>
+      <link>https://www.speedweek.com/a/superbike-wm/albert-arenas-supersport-weltmeister-superbike-pilot</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/albert-arenas-supersport-weltmeister-superbike-pilot</guid>
+      <pubDate>Sat, 19 Dec 2026 11:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Jorge Martin and Aleix Espargaro: Their own Japanese restaurant in Madrid</title>
+      <link>https://www.speedweek.com/a/motogp/jorge-martin-aleix-espargaro-japanisches-restaurant-madrid</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/jorge-martin-aleix-espargaro-japanisches-restaurant-madrid</guid>
+      <pubDate>Sat, 19 Dec 2026 11:50:00 +0100</pubDate>
+      <category>Speedweek</category>
     </item>
     <item>
       <title>Bernardelle intervista Barbier: perché la pressione minima resta e altre curiosità [VIDEO]</title>
@@ -54,6 +68,13 @@
       <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/19/bagnaia-rinde-pleitesia-marquez-admiro-rossi-marc-sido-gran-inspiracion-mi.html</guid>
       <pubDate>Sat, 19 Dec 2026 09:49:24 +0100</pubDate>
       <category>Marca</category>
+    </item>
+    <item>
+      <title>Il Natale speciale di Alex Marquez: tradizioni, ricordi e nuova avventura KTM</title>
+      <link>https://www.corsedimoto.com/motogp/il-natale-speciale-di-alex-marquez-tradizioni-ricordi-e-nuova-avventura-ktm</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/il-natale-speciale-di-alex-marquez-tradizioni-ricordi-e-nuova-avventura-ktm</guid>
+      <pubDate>Sat, 19 Dec 2026 09:45:00 +0100</pubDate>
+      <category>Corsedimoto</category>
     </item>
     <item>
       <title>Rossi racconta un Marquez minaccioso con Bezzecchi. A Mandalika ne abbiamo visto un altro</title>
@@ -2084,27 +2105,6 @@
       <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/15/quiles-marc-alex-marquez-comparto-forma-entender-vida-felicidad.html</guid>
       <pubDate>Tue, 15 Dec 2026 16:03:47 +0100</pubDate>
       <category>Marca</category>
-    </item>
-    <item>
-      <title>TOP 5 Honda riders with the most MotoGP wins: Márquez surpassed Doohan before leaving</title>
-      <link>https://www.motosan.es/motogp/top-5-pilotos-de-honda-con-mas-victorias-en-motogp-marquez-supero-a-doohan-antes-de-irse/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/top-5-pilotos-de-honda-con-mas-victorias-en-motogp-marquez-supero-a-doohan-antes-de-irse/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:00:31 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>MotoGP. Manu Gonzales a Trackhouse!</title>
-      <link>https://www.moto.it/MotoGP/motogp-manu-gonzales-a-trackhouse.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/motogp-manu-gonzales-a-trackhouse.html</guid>
-      <pubDate>Tue, 15 Dec 2026 15:54:27 +0100</pubDate>
-      <category>Moto.it motogp</category>
-    </item>
-    <item>
-      <title>MotoGP | Izan Guevara si opera per sindrome compartimentale</title>
-      <link>https://it.motorsport.com/motogp/news/motogp-guevara-si-opera-per-sindrome-compartimentale/10882956/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-guevara-si-opera-per-sindrome-compartimentale/10882956/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Tue, 15 Dec 2026 15:22:54 +0100</pubDate>
-      <category>Motorsport.com</category>
     </item>
   </channel>
 </rss>
