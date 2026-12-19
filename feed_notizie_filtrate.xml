@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:51:46 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:10:25 +0100</lastBuildDate>
+    <item>
+      <title>Every 2026 MotoGP rider ranked from worst to best</title>
+      <link>https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/</link>
+      <guid isPermaLink="true">https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:32:33 +0100</pubDate>
+      <category>The Race</category>
+    </item>
     <item>
       <title>Marc Márquez's 10 titles</title>
       <link>https://www.motociclismo.es/mundial-motogp/10-titulos-marc-marquez_338069_102.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/trackhouse-vor-fernandez-abgang-so-wird-aus-der-motogp-not-eine-tugend</guid>
       <pubDate>Tue, 15 Dec 2026 20:50:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Rubén Xaus: "Marc Márquez is the best rider in history, but he'll never be as iconic as Rossi"</title>
-      <link>https://www.motosan.es/motogp/ruben-xaus-marc-marquez-es-el-mejor-piloto-de-la-historia-pero-nunca-sera-tan-iconico-como-rossi/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/ruben-xaus-marc-marquez-es-el-mejor-piloto-de-la-historia-pero-nunca-sera-tan-iconico-como-rossi/</guid>
-      <pubDate>Tue, 15 Dec 2026 20:20:56 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
