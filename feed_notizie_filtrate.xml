@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:51:23 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:51:44 +0100</lastBuildDate>
     <item>
       <title>Momoven Racing affida a Massimo Capanna la direzione tecnica della Moto3 per il 2027</title>
       <link>https://www.gpone.com/it/2026/12/19/moto3/momoven-racing-affida-a-massimo-capanna-la-direzione-tecnica-della-moto3-per-il-2027.html</link>
@@ -14,11 +14,39 @@
       <category>GpOne</category>
     </item>
     <item>
+      <title>Alex Marquez emotional about Gresini: "Like a second life"</title>
+      <link>https://www.motorsport-total.com/motogp/news/alex-marquez-emotional-ueber-gresini-wie-ein-zweites-leben-26121902</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/alex-marquez-emotional-ueber-gresini-wie-ein-zweites-leben-26121902</guid>
+      <pubDate>Sat, 19 Dec 2026 14:39:04 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
+    </item>
+    <item>
+      <title>Marco Bezzecchi: Guest at Kimi Antonelli's World Championship celebration in Imola</title>
+      <link>https://www.speedweek.com/a/motogp/marco-bezzecchi-wm-feier-kimi-antonelli-imola</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marco-bezzecchi-wm-feier-kimi-antonelli-imola</guid>
+      <pubDate>Sat, 19 Dec 2026 14:10:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Quartararo's former technical manager points out Yamaha's weak point for 2027: "It lacks top speed"</title>
+      <link>https://www.motosan.es/motogp/el-exjefe-tecnico-de-quartararo-senala-el-punto-debil-de-yamaha-para-2027-falta-velocidad-punta/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/el-exjefe-tecnico-de-quartararo-senala-el-punto-debil-de-yamaha-para-2027-falta-velocidad-punta/</guid>
+      <pubDate>Sat, 19 Dec 2026 13:00:03 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
+    <item>
       <title>Every 2026 MotoGP rider ranked from worst to best</title>
       <link>https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/</link>
       <guid isPermaLink="true">https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/</guid>
       <pubDate>Sat, 19 Dec 2026 12:32:33 +0100</pubDate>
       <category>The Race</category>
+    </item>
+    <item>
+      <title>Marc Marquez reveals moment responsibility of MotoGP fame hit him</title>
+      <link>https://www.crash.net/motogp/news/1112281/1/marc-marquez-reveals-moment-responsibility-motogp-fame-hit-him</link>
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112281/1/marc-marquez-reveals-moment-responsibility-motogp-fame-hit-him</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Crash</category>
     </item>
     <item>
       <title>Marc Márquez's 10 titles</title>
@@ -1377,34 +1405,6 @@
       <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261216/1004263501/parrilla-motogp-2027-pendiente-anuncio-oficial-ducati.html</guid>
       <pubDate>Wed, 16 Dec 2026 07:00:00 +0100</pubDate>
       <category>Mundo Deportivo</category>
-    </item>
-    <item>
-      <title>Marc Márquez: "2027 will be a year of calm; after that, sooner or later, I'll be back"</title>
-      <link>https://www.motosan.es/motogp/marc-marquez-2027-ano-de-tranquilidad-despues-tarde-o-temprano-volvere/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/marc-marquez-2027-ano-de-tranquilidad-despues-tarde-o-temprano-volvere/</guid>
-      <pubDate>Tue, 15 Dec 2026 21:15:29 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Domenicali: "Raul Fernandez? Siamo molto vicini" verso il 2027</title>
-      <link>https://sport.sky.it/motogp/2026/12/15/domenicali-ducati-fernandez-dichiarazione</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/15/domenicali-ducati-fernandez-dichiarazione</guid>
-      <pubDate>Tue, 15 Dec 2026 20:50:00 +0100</pubDate>
-      <category>Sky Sport MotoGP</category>
-    </item>
-    <item>
-      <title>Svelate le Panigale V4 dedicate a Marquez e Bulega</title>
-      <link>https://sport.sky.it/motogp/2026/12/15/ducati-panigale-v4-marquez-bulega</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/15/ducati-panigale-v4-marquez-bulega</guid>
-      <pubDate>Tue, 15 Dec 2026 20:50:00 +0100</pubDate>
-      <category>Sky Sport MotoGP</category>
-    </item>
-    <item>
-      <title>Nasce l'Academy Honda HRC MSI per giovani piloti MotoGP</title>
-      <link>https://sport.sky.it/motogp/2026/12/15/academy-honda-hrc-msi-giovani-piloti</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/15/academy-honda-hrc-msi-giovani-piloti</guid>
-      <pubDate>Tue, 15 Dec 2026 20:50:00 +0100</pubDate>
-      <category>Sky Sport MotoGP</category>
     </item>
   </channel>
 </rss>
