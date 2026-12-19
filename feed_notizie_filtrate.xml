@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:18:06 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:51:34 +0100</lastBuildDate>
+    <item>
+      <title>SBK. Motoxracing 2027. Nuova livrea per i confermati Rato e Smits</title>
+      <link>https://www.moto.it/superbike/sbk-motoxracing-2027-nuova-livrea-per-i-confermati-rato-e-smits.html</link>
+      <guid isPermaLink="true">https://www.moto.it/superbike/sbk-motoxracing-2027-nuova-livrea-per-i-confermati-rato-e-smits.html</guid>
+      <pubDate>Fri, 18 Dec 2026 22:56:27 +0100</pubDate>
+      <category>Moto.it superbike</category>
+    </item>
+    <item>
+      <title>A sore loser's tantrum</title>
+      <link>https://as.com/opinion/la-pataleta-de-un-mal-perdedor-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/opinion/la-pataleta-de-un-mal-perdedor-f202612-n/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:09:33 +0100</pubDate>
+      <category>AS</category>
+    </item>
+    <item>
+      <title>Valentino Rossi reveals Marc Márquez's threat to Bezzecchi before signing with Ducati: "I'm going to kick your a..."</title>
+      <link>https://www.motosan.es/motogp/valentino-rossi-desvela-la-amenaza-de-marc-marquez-a-bezzecchi-antes-de-fichar-por-ducati-te-voy-a-patear-el-c/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/valentino-rossi-desvela-la-amenaza-de-marc-marquez-a-bezzecchi-antes-de-fichar-por-ducati-te-voy-a-patear-el-c/</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:18 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>The succession to Marquez has been settled – but Spain has lost its smile</title>
       <link>https://www.speedweek.com/a/motogp/die-marquez-nachfolge-ist-geregelt-doch-spanien-ist-das-lachen-vergangen</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/15-9386133/marco_materazzi_categorico_sulla_vicenda_del_2015_tutti_sappiamo_cosa_ha_fatto_la_banda_spagnola</guid>
       <pubDate>Tue, 15 Dec 2026 17:50:00 +0100</pubDate>
       <category>Motosprint</category>
-    </item>
-    <item>
-      <title>Stefano Manzi (27) on new Yamaha parts: "That's why we're testing them"</title>
-      <link>https://www.speedweek.com/a/superbike-wm/stefano-manzi-yamaha-neue-teile-testen-superbike</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/stefano-manzi-yamaha-neue-teile-testen-superbike</guid>
-      <pubDate>Tue, 15 Dec 2026 17:50:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Intact GP team boss Stefan Keckeisen: "My new favourite number is 0.5"</title>
-      <link>https://www.speedweek.com/a/moto2/intact-gp-teamboss-stefan-keckeisen-meine-neue-lieblingszahl-ist-die-0-5</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/moto2/intact-gp-teamboss-stefan-keckeisen-meine-neue-lieblingszahl-ist-die-0-5</guid>
-      <pubDate>Tue, 15 Dec 2026 17:50:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Materazzi difende l'amico Vale: "Tutti sanno cos'ha fatto la banda spagnola nel 2015, in MotoGP comandano loro..."</title>
-      <link>https://www.gazzetta.it/Moto/moto-GP/15-12-2026/lite-valentino-rossi-marc-marquez-materazzi.shtml</link>
-      <guid isPermaLink="true">https://www.gazzetta.it/Moto/moto-GP/15-12-2026/lite-valentino-rossi-marc-marquez-materazzi.shtml</guid>
-      <pubDate>Tue, 15 Dec 2026 16:50:30 +0100</pubDate>
-      <category>Gazzetta</category>
     </item>
   </channel>
 </rss>
