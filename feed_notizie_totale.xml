@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:51:22 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:51:49 +0100</lastBuildDate>
+    <item>
+      <title>Superbike World Championship with Michelin: Why former MotoGP riders have an advantage</title>
+      <link>https://www.speedweek.com/a/superbike-wm/superbike-wm-michelin-motogp-piloten-vorteil</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/superbike-wm-michelin-motogp-piloten-vorteil</guid>
+      <pubDate>Sun, 20 Dec 2026 14:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Carlos Ezpeleta: Why the races will start later in 2027</title>
+      <link>https://www.motorsport-total.com/motogp/news/carlos-ezpeleta-warum-2027-die-rennen-spaeter-starten-werden-26122003</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/carlos-ezpeleta-warum-2027-die-rennen-spaeter-starten-werden-26122003</guid>
+      <pubDate>Sun, 20 Dec 2026 14:41:05 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
+    </item>
     <item>
       <title>Francesco Bagnaia on Márquez's dominance, the criticism and his new challenge</title>
       <link>https://www.racesport.nl/francesco-bagnaia-over-de-dominantie-van-marquez-de-kritiek-en-zijn-nieuwe-uitdaging/</link>
@@ -19,6 +33,13 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/pernat-los-pilotos-siempre-llevan-a-la-muerte-como-pasajera/</guid>
       <pubDate>Sun, 20 Dec 2026 14:00:47 +0100</pubDate>
       <category>Motosan Corse</category>
+    </item>
+    <item>
+      <title>Astrid Madrigal, serious crash in Brazil: why the silence over her condition?</title>
+      <link>https://www.corsedimoto.com/in-pista/astrid-madrigal-grave-incidente-intercontinental-games-brasile-perche-silenzio</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/astrid-madrigal-grave-incidente-intercontinental-games-brasile-perche-silenzio</guid>
+      <pubDate>Sun, 20 Dec 2026 13:30:00 +0100</pubDate>
+      <category>Corsedimoto</category>
     </item>
     <item>
       <title>Rivola leaves MSMA: Goodbye to Aprilia to go to Ferrari?</title>
@@ -2084,27 +2105,6 @@
       <guid isPermaLink="true">https://www.racesport.nl/marc-marquez-reageert-op-valentino-rossi-wie-over-2015-wil-praten-gaat-zijn-gang-maar/</guid>
       <pubDate>Wed, 16 Dec 2026 10:55:31 +0100</pubDate>
       <category>Racesport</category>
-    </item>
-    <item>
-      <title>MotoGP | Bologna illumina cinque porte storiche per celebrare il centenario ed i trionfi Ducati</title>
-      <link>https://it.motorsport.com/motogp/news/motogp-bologna-illumina-cinque-porte-storiche-per-celebrare-il-centenario-ed-i-trionfi-ducati-/10883133/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-bologna-illumina-cinque-porte-storiche-per-celebrare-il-centenario-ed-i-trionfi-ducati-/10883133/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Wed, 16 Dec 2026 10:31:05 +0100</pubDate>
-      <category>Motorsport.com</category>
-    </item>
-    <item>
-      <title>Dall’Igna: “I numeri di Ducati sono incredibili: il 102 quello che mi piace di più”</title>
-      <link>https://www.gpone.com/it/2026/12/16/motogp/dalligna-i-numeri-di-ducati-sono-incredibili-il-102-quello-che-mi-piace-di-piu.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/16/motogp/dalligna-i-numeri-di-ducati-sono-incredibili-il-102-quello-che-mi-piace-di-piu.html</guid>
-      <pubDate>Wed, 16 Dec 2026 10:28:04 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Ducati CEO confirms the open secret: "We are close to an agreement with Raúl"</title>
-      <link>https://www.mundodeportivo.com/motor/motogp/20261216/1004263708/claudio-domenicali-ceo-ducati-confirma-secreto-voces-raul-fernandez-hay-negociacion-marcha-cerca-acuerdo.html</link>
-      <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261216/1004263708/claudio-domenicali-ceo-ducati-confirma-secreto-voces-raul-fernandez-hay-negociacion-marcha-cerca-acuerdo.html</guid>
-      <pubDate>Wed, 16 Dec 2026 10:23:41 +0100</pubDate>
-      <category>Mundo Deportivo</category>
     </item>
   </channel>
 </rss>
