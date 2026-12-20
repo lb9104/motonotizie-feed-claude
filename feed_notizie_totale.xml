@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:51:34 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:51:58 +0100</lastBuildDate>
+    <item>
+      <title>Gigi Dall'Igna: "We knew we couldn't afford to make any mistakes"</title>
+      <link>https://www.speedweek.com/a/motogp/gigi-dalligna-ducati-corse-motogp-2026-marquez-wm-titel</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/gigi-dalligna-ducati-corse-motogp-2026-marquez-wm-titel</guid>
+      <pubDate>Sun, 20 Dec 2026 11:51:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Toprak, che staccata in Porsche! Record personale all’Istanbul Park</title>
       <link>https://www.gpone.com/it/2026/12/20/motogp/toprak-che-staccata-in-porsche-record-personale-allistanbul-park.html</link>
@@ -63,6 +70,13 @@
       <category>Crash</category>
     </item>
     <item>
+      <title>Valentino Rossi names his favorites for the 2027 MotoGP title</title>
+      <link>https://www.motorsport-total.com/motogp/news/valentino-rossi-nennt-seine-favoriten-fuer-den-motogp-titel-2027-26122002</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/valentino-rossi-nennt-seine-favoriten-fuer-den-motogp-titel-2027-26122002</guid>
+      <pubDate>Sun, 20 Dec 2026 09:40:30 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
+    </item>
+    <item>
       <title>Women’s European Championship: il 2027 scatta a Misano, gran finale a Vallelunga</title>
       <link>https://www.gpone.com/it/2026/12/20/wsbk/womens-european-championship-il-2027-scatta-a-misano-gran-finale-a-vallelunga.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/20/wsbk/womens-european-championship-il-2027-scatta-a-misano-gran-finale-a-vallelunga.html</guid>
@@ -82,6 +96,13 @@
       <guid isPermaLink="true">https://www.crash.net/motogp/feature/1112264/1/ranking-best-bikes-motogps-vast-1000cc-era</guid>
       <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
       <category>Crash</category>
+    </item>
+    <item>
+      <title>Il nuovo business di Jorge Martin e Aleix Espargaró: inaugurazione a Madrid</title>
+      <link>https://www.corsedimoto.com/motogp/il-nuovo-business-di-jorge-martin-e-aleix-espargaro-inaugurazione-a-madrid</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/il-nuovo-business-di-jorge-martin-e-aleix-espargaro-inaugurazione-a-madrid</guid>
+      <pubDate>Sun, 20 Dec 2026 08:58:00 +0100</pubDate>
+      <category>Corsedimoto</category>
     </item>
     <item>
       <title>Addio a Maurizio Mazzoni, l’enciclopedia vivente del motociclismo italiano</title>
@@ -2084,27 +2105,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/jorge-martin-e-il-retroscena-ducati-preferisco-non-parlarne</guid>
       <pubDate>Wed, 16 Dec 2026 09:40:00 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Ducati celebrates its centenary with an unprecedentedly successful racing season</title>
-      <link>https://www.racesport.nl/ducati-viert-honderdjarig-bestaan-met-ongekend-succesvol-raceseizoen/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/ducati-viert-honderdjarig-bestaan-met-ongekend-succesvol-raceseizoen/</guid>
-      <pubDate>Wed, 16 Dec 2026 09:30:38 +0100</pubDate>
-      <category>Racesport</category>
-    </item>
-    <item>
-      <title>Pecco Bagnaia given Marco Bezzecchi warning ahead of 2027 Aprilia switch</title>
-      <link>https://www.crash.net/motogp/news/1112258/1/pecco-bagnaia-given-marco-bezzecchi-warning-ahead-2027-aprilia-switch</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112258/1/pecco-bagnaia-given-marco-bezzecchi-warning-ahead-2027-aprilia-switch</guid>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
-      <category>Crash</category>
-    </item>
-    <item>
-      <title>Bologna: Ducati celebrates its world champions Marc Marquez and Nicolo Bulega</title>
-      <link>https://www.speedweek.com/a/motogp/ducati-feiert-weltmeister-marquez-bulega-bologna</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/ducati-feiert-weltmeister-marquez-bulega-bologna</guid>
-      <pubDate>Wed, 16 Dec 2026 08:50:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
