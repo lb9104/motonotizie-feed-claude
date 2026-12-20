@@ -5,13 +5,20 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:51:33 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:51:57 +0100</lastBuildDate>
     <item>
       <title>Addio a Maurizio Mazzoni, l’enciclopedia vivente del motociclismo italiano</title>
       <link>https://www.gpone.com/it/2026/12/20/wsbk/addio-a-maurizio-mazzoni-lenciclopedia-vivente-del-motociclismo-italiano.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/20/wsbk/addio-a-maurizio-mazzoni-lenciclopedia-vivente-del-motociclismo-italiano.html</guid>
       <pubDate>Sun, 20 Dec 2026 08:34:36 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>Ducati engineer Rigamonti explains how Marquez put his opponents under pressure</title>
+      <link>https://www.motorsport-total.com/motogp/news/ducati-ingenieur-rigamonti-erklaert-so-setzte-marquez-seine-gegner-unter-druck-26122001</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/ducati-ingenieur-rigamonti-erklaert-so-setzte-marquez-seine-gegner-unter-druck-26122001</guid>
+      <pubDate>Sun, 20 Dec 2026 07:03:04 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
     </item>
     <item>
       <title>Marquez al Camp Nou col trofeo MotoGP: ingresso in Ducati</title>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1112412/1/harley-davidson-reveals-huge-six-figure-reward-scheme-bagger-world-cup</guid>
       <pubDate>Wed, 16 Dec 2026 12:46:13 +0100</pubDate>
       <category>Crash</category>
-    </item>
-    <item>
-      <title>From EuroMoto contender to WorldSBK rider: Twan Smits' season</title>
-      <link>https://www.racesport.nl/van-euromoto-smaakmaker-tot-worldsbk-coureur-het-seizoen-van-twan-smits/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/van-euromoto-smaakmaker-tot-worldsbk-coureur-het-seizoen-van-twan-smits/</guid>
-      <pubDate>Wed, 16 Dec 2026 12:26:09 +0100</pubDate>
-      <category>Racesport</category>
     </item>
   </channel>
 </rss>

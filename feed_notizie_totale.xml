@@ -5,13 +5,20 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:51:33 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:51:57 +0100</lastBuildDate>
     <item>
       <title>Addio a Maurizio Mazzoni, l’enciclopedia vivente del motociclismo italiano</title>
       <link>https://www.gpone.com/it/2026/12/20/wsbk/addio-a-maurizio-mazzoni-lenciclopedia-vivente-del-motociclismo-italiano.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/20/wsbk/addio-a-maurizio-mazzoni-lenciclopedia-vivente-del-motociclismo-italiano.html</guid>
       <pubDate>Sun, 20 Dec 2026 08:34:36 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>Ducati engineer Rigamonti explains how Marquez put his opponents under pressure</title>
+      <link>https://www.motorsport-total.com/motogp/news/ducati-ingenieur-rigamonti-erklaert-so-setzte-marquez-seine-gegner-unter-druck-26122001</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/ducati-ingenieur-rigamonti-erklaert-so-setzte-marquez-seine-gegner-unter-druck-26122001</guid>
+      <pubDate>Sun, 20 Dec 2026 07:03:04 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
     </item>
     <item>
       <title>Marquez al Camp Nou col trofeo MotoGP: ingresso in Ducati</title>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/15/academy-honda-hrc-msi-giovani-piloti</guid>
       <pubDate>Tue, 15 Dec 2026 20:50:00 +0100</pubDate>
       <category>Sky Sport MotoGP</category>
-    </item>
-    <item>
-      <title>Aleix Espargaro: Final test of the year with the Honda 850 at Sepang</title>
-      <link>https://www.speedweek.com/a/motogp/aleix-espargaro-850er-honda-test-sepang</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/aleix-espargaro-850er-honda-test-sepang</guid>
-      <pubDate>Tue, 15 Dec 2026 20:50:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
