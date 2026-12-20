@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:51:49 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:55:10 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP | Tardozzi sicuro: "Ducati potrà far crescere il talento di Raúl Fernández e Trackhouse l'ha capito"</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-tardozzi-sicuro-ducati-potra-far-crescere-il-talento-di-raul-fernandez-e-trackhouse-lha-capi/10884074/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-tardozzi-sicuro-ducati-potra-far-crescere-il-talento-di-raul-fernandez-e-trackhouse-lha-capi/10884074/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:03 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
     <item>
       <title>Superbike World Championship with Michelin: Why former MotoGP riders have an advantage</title>
       <link>https://www.speedweek.com/a/superbike-wm/superbike-wm-michelin-motogp-piloten-vorteil</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.youtube.com/watch?v=wCjvpsiPdQc</guid>
       <pubDate>Wed, 16 Dec 2026 20:00:18 +0100</pubDate>
       <category>Dura La Vita</category>
-    </item>
-    <item>
-      <title>MotoGP. Johann Zarco: “Sono soprattutto un motociclista e ne vado fiero”</title>
-      <link>https://www.moto.it/MotoGP/motogp-johann-zarco-sono-soprattutto-un-motociclista-e-ne-vado-fiero.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/motogp-johann-zarco-sono-soprattutto-un-motociclista-e-ne-vado-fiero.html</guid>
-      <pubDate>Wed, 16 Dec 2026 19:59:00 +0100</pubDate>
-      <category>Moto.it motogp</category>
     </item>
   </channel>
 </rss>
