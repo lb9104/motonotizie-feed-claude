@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:36:11 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:51:35 +0100</lastBuildDate>
+    <item>
+      <title>Marquez al Camp Nou col trofeo MotoGP: ingresso in Ducati</title>
+      <link>https://sport.sky.it/motogp/2026/12/19/marc-marquez-ducati-barcellona-real-sociedad-camp-nou</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/19/marc-marquez-ducati-barcellona-real-sociedad-camp-nou</guid>
+      <pubDate>Sun, 20 Dec 2026 00:36:00 +0100</pubDate>
+      <category>Sky Sport MotoGP</category>
+    </item>
+    <item>
+      <title>Martín trusts Yamaha</title>
+      <link>https://as.com/motor/motociclismo/martin-confia-en-yamaha-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/martin-confia-en-yamaha-f202612-n/</guid>
+      <pubDate>Sat, 19 Dec 2026 21:06:56 +0100</pubDate>
+      <category>AS</category>
+    </item>
+    <item>
+      <title>Mamola: "You can already see it in Rossi's 100 km, but Márquez isn't invited to that"</title>
+      <link>https://www.motosan.es/motogp/mamola-ya-se-ve-en-los-100-km-de-rossi-pero-a-marquez-no-le-invitan-a-eso/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/mamola-ya-se-ve-en-los-100-km-de-rossi-pero-a-marquez-no-le-invitan-a-eso/</guid>
+      <pubDate>Sat, 19 Dec 2026 21:00:43 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Pecco Bagnaia: "I consider my haters to be my biggest fans"</title>
       <link>https://www.speedweek.com/a/motogp/pecco-bagnaia-hasser-groesste-fans-aprilia-2027</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/aprilia-prepara-la-sfida-tricolore-2027-quando-vedremo-le-rs-gp-di-bezzecchi-e-bagnaia</guid>
       <pubDate>Wed, 16 Dec 2026 12:08:00 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Roser Alentà, mother of Marc Márquez: "Grandson a rider? They're going to experience my suffering firsthand."</title>
-      <link>https://www.mundodeportivo.com/motor/motogp/20261216/1004263763/roser-alenta-madre-marc-marquez-nieto-quiere-piloto-sea-vivir-propias-carnes-mi-sufrimiento-me-parece-ideal-motogp-smd.html</link>
-      <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261216/1004263763/roser-alenta-madre-marc-marquez-nieto-quiere-piloto-sea-vivir-propias-carnes-mi-sufrimiento-me-parece-ideal-motogp-smd.html</guid>
-      <pubDate>Wed, 16 Dec 2026 12:05:59 +0100</pubDate>
-      <category>Mundo Deportivo</category>
-    </item>
-    <item>
-      <title>MotoGP | Ecco come la MSMA insegue il modello della F1 sotto la guida di Massimo Rivola</title>
-      <link>https://it.motorsport.com/motogp/news/motogp-ecco-come-la-msma-insegue-il-modello-della-f1-sotto-la-guida-di-massimo-rivola/10882954/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-ecco-come-la-msma-insegue-il-modello-della-f1-sotto-la-guida-di-massimo-rivola/10882954/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Wed, 16 Dec 2026 11:49:46 +0100</pubDate>
-      <category>Motorsport.com</category>
-    </item>
-    <item>
-      <title>MotoGP2027. Brembo lo aveva previsto: le 850 con i dischi delle 1000</title>
-      <link>https://www.moto.it/MotoGP/motogp2027-brembo-lo-aveva-previsto-le-850-con-i-dischi-delle-1000.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/motogp2027-brembo-lo-aveva-previsto-le-850-con-i-dischi-delle-1000.html</guid>
-      <pubDate>Wed, 16 Dec 2026 11:34:43 +0100</pubDate>
-      <category>Moto.it motogp</category>
     </item>
   </channel>
 </rss>

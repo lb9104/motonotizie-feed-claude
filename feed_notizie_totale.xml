@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:36:11 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:51:35 +0100</lastBuildDate>
+    <item>
+      <title>Marquez al Camp Nou col trofeo MotoGP: ingresso in Ducati</title>
+      <link>https://sport.sky.it/motogp/2026/12/19/marc-marquez-ducati-barcellona-real-sociedad-camp-nou</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/19/marc-marquez-ducati-barcellona-real-sociedad-camp-nou</guid>
+      <pubDate>Sun, 20 Dec 2026 00:36:00 +0100</pubDate>
+      <category>Sky Sport MotoGP</category>
+    </item>
     <item>
       <title>Martín trusts Yamaha</title>
       <link>https://as.com/motor/motociclismo/martin-confia-en-yamaha-f202612-n/</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/trackhouse-vor-fernandez-abgang-so-wird-aus-der-motogp-not-eine-tugend</guid>
       <pubDate>Tue, 15 Dec 2026 20:50:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Rubén Xaus: "Marc Márquez is the best rider in history, but he'll never be as iconic as Rossi"</title>
-      <link>https://www.motosan.es/motogp/ruben-xaus-marc-marquez-es-el-mejor-piloto-de-la-historia-pero-nunca-sera-tan-iconico-como-rossi/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/ruben-xaus-marc-marquez-es-el-mejor-piloto-de-la-historia-pero-nunca-sera-tan-iconico-como-rossi/</guid>
-      <pubDate>Tue, 15 Dec 2026 20:20:56 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
