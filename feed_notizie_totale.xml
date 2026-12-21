@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:52:06 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:51:14 +0100</lastBuildDate>
+    <item>
+      <title>“I am aware of the great opportunity I have”</title>
+      <link>https://as.com/motor/motociclismo/soy-consciente-de-la-gran-oportunidad-que-tengo-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/soy-consciente-de-la-gran-oportunidad-que-tengo-f202612-n/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:12:31 +0100</pubDate>
+      <category>AS</category>
+    </item>
     <item>
       <title>Liberty is looking for the same kind of business in MotoGP that it built with Formula 1</title>
       <link>https://palco23.mundodeportivo.com/competiciones/liberty-busca-en-motogp-el-negocio-que-construyo-con-la-formula-1</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/domenicali-elige-entre-el-titulo-de-motogp-y-worldsbk-la-hazana-de-marquez-es-mas-importante/</guid>
       <pubDate>Wed, 16 Dec 2026 13:00:36 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Harley-Davidson reveals huge six-figure reward scheme for Bagger World Cup</title>
-      <link>https://www.crash.net/motogp/news/1112412/1/harley-davidson-reveals-huge-six-figure-reward-scheme-bagger-world-cup</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112412/1/harley-davidson-reveals-huge-six-figure-reward-scheme-bagger-world-cup</guid>
-      <pubDate>Wed, 16 Dec 2026 12:46:13 +0100</pubDate>
-      <category>Crash</category>
     </item>
   </channel>
 </rss>
