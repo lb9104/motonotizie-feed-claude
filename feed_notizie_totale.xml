@@ -5,13 +5,20 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:51:31 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:52:30 +0100</lastBuildDate>
     <item>
       <title>Gabriele Giannini continua con Improve, Edoardo Savioli lo affiancherà nel CIV SBK 2027</title>
       <link>https://www.gpone.com/it/2026/12/21/civ/gabriele-giannini-continua-con-improve-edoardo-savioli-lo-affianchera-nel-civ-sbk-2027.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/21/civ/gabriele-giannini-continua-con-improve-edoardo-savioli-lo-affianchera-nel-civ-sbk-2027.html</guid>
       <pubDate>Mon, 21 Dec 2026 14:41:49 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>Pedro Acosta and Raúl Fernández: how their careers converge again at Ducati six years later</title>
+      <link>https://www.racesport.nl/pedro-acosta-en-raul-fernandez-hoe-hun-carrieres-zes-jaar-later-opnieuw-samenkomen-bij-ducati/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/pedro-acosta-en-raul-fernandez-hoe-hun-carrieres-zes-jaar-later-opnieuw-samenkomen-bij-ducati/</guid>
+      <pubDate>Mon, 21 Dec 2026 14:09:24 +0100</pubDate>
+      <category>Racesport</category>
     </item>
     <item>
       <title>Il manager di Raul Fernandez: "Aprilia lo ha sottovalutato, Dall'Igna lo segue dal 2021!"</title>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261217/1004262918/alex-criville.html</guid>
       <pubDate>Thu, 17 Dec 2026 07:00:00 +0100</pubDate>
       <category>Mundo Deportivo</category>
-    </item>
-    <item>
-      <title>Marc Marquez-Ducati, Domenicali: "Nessuna penale"</title>
-      <link>https://www.moto.it/MotoGP/marc-marquez-ducati-domenicali-nessuna-penale-motogp-campioni-in-festa-2026.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/marc-marquez-ducati-domenicali-nessuna-penale-motogp-campioni-in-festa-2026.html</guid>
-      <pubDate>Thu, 17 Dec 2026 01:15:09 +0100</pubDate>
-      <category>Moto.it motogp</category>
     </item>
   </channel>
 </rss>
