@@ -5,13 +5,27 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:52:01 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:52:09 +0100</lastBuildDate>
+    <item>
+      <title>Marco Bezzecchi: Sterling silver</title>
+      <link>https://www.motociclismo.es/mundial-motogp/marco-bezzecchi-plata-ley_338180_102.html</link>
+      <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/marco-bezzecchi-plata-ley_338180_102.html</guid>
+      <pubDate>Mon, 21 Dec 2026 18:51:00 +0100</pubDate>
+      <category>Motociclismo</category>
+    </item>
     <item>
       <title>Diogo Moreira and Toni Bou win a race that needed a helicopter to dry the track</title>
       <link>https://www.todocircuito.com/noticias/43834-diogo-moreira-y-toni-bou-ganan-una-carrera-que-necesito-un-helicoptero-para-secar-la-pista.html</link>
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43834-diogo-moreira-y-toni-bou-ganan-una-carrera-que-necesito-un-helicoptero-para-secar-la-pista.html</guid>
       <pubDate>Mon, 21 Dec 2026 18:39:42 +0100</pubDate>
       <category>Todocircuito</category>
+    </item>
+    <item>
+      <title>Márquez reveals Rossi's lesson: "I learned how to win without being the fastest, and that may have given me the title this year."</title>
+      <link>https://www.motosan.es/motogp/marquez-revela-la-leccion-de-rossi-aprendi-a-ganar-sin-ser-el-mas-rapido-y-puede-que-eso-me-haya-dado-el-titulo-este-ano/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/marquez-revela-la-leccion-de-rossi-aprendi-a-ganar-sin-ser-el-mas-rapido-y-puede-que-eso-me-haya-dado-el-titulo-este-ano/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:00:00 +0100</pubDate>
+      <category>Motosan Corse</category>
     </item>
     <item>
       <title>MotoGP, la sfida di Liberty Media è sugli sponsor: il divario con la Formula 1 è enorme</title>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.racesport.nl/elf-marc-vds-racing-team-km99-in-2027-niet-als-permanent-team-in-fim-ewc/</guid>
       <pubDate>Thu, 17 Dec 2026 11:19:32 +0100</pubDate>
       <category>Racesport</category>
-    </item>
-    <item>
-      <title>Álex Márquez's Christmas: "I'd invite Moreira"</title>
-      <link>https://www.marca.com/motor/motogp/2026/12/17/navidades-alex-marquez-invitaria-moreira.html</link>
-      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/17/navidades-alex-marquez-invitaria-moreira.html</guid>
-      <pubDate>Thu, 17 Dec 2026 11:01:25 +0100</pubDate>
-      <category>Marca</category>
-    </item>
-    <item>
-      <title>Crivillé: "We have Acosta and Fernández, but Márquez's charisma can't be compared to anything"</title>
-      <link>https://www.motosan.es/motogp/criville-tenemos-a-acosta-y-fernandez-pero-el-carisma-que-tiene-marquez-no-se-compra-con-nada/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/criville-tenemos-a-acosta-y-fernandez-pero-el-carisma-que-tiene-marquez-no-se-compra-con-nada/</guid>
-      <pubDate>Thu, 17 Dec 2026 11:00:22 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
