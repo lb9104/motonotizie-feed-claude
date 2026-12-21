@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:36:53 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:52:06 +0100</lastBuildDate>
+    <item>
+      <title>Liberty is looking for the same kind of business in MotoGP that it built with Formula 1</title>
+      <link>https://palco23.mundodeportivo.com/competiciones/liberty-busca-en-motogp-el-negocio-que-construyo-con-la-formula-1</link>
+      <guid isPermaLink="true">https://palco23.mundodeportivo.com/competiciones/liberty-busca-en-motogp-el-negocio-que-construyo-con-la-formula-1</guid>
+      <pubDate>Mon, 21 Dec 2026 05:00:01 +0100</pubDate>
+      <category>Palco23</category>
+    </item>
     <item>
       <title>What Exactly Can We Expect From The 850cc MotoGP Machines? Lessons From The Valencia Test</title>
       <link>https://motomatters.com/analysis/2026/12/20/what_exactly_can_we_expect_from_the.html</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1112412/1/harley-davidson-reveals-huge-six-figure-reward-scheme-bagger-world-cup</guid>
       <pubDate>Wed, 16 Dec 2026 12:46:13 +0100</pubDate>
       <category>Crash</category>
-    </item>
-    <item>
-      <title>Honda picks a team from Alcorcón to find its next MotoGP stars</title>
-      <link>https://www.todocircuito.com/noticias/43791-honda-elige-a-un-equipo-de-alcorcon-para-encontrar-a-sus-proximas-estrellas-de-motogp.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43791-honda-elige-a-un-equipo-de-alcorcon-para-encontrar-a-sus-proximas-estrellas-de-motogp.html</guid>
-      <pubDate>Wed, 16 Dec 2026 12:41:54 +0100</pubDate>
-      <category>Todocircuito</category>
     </item>
   </channel>
 </rss>

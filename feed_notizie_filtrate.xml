@@ -5,13 +5,34 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:36:53 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:52:06 +0100</lastBuildDate>
+    <item>
+      <title>Liberty is looking for the same kind of business in MotoGP that it built with Formula 1</title>
+      <link>https://palco23.mundodeportivo.com/competiciones/liberty-busca-en-motogp-el-negocio-que-construyo-con-la-formula-1</link>
+      <guid isPermaLink="true">https://palco23.mundodeportivo.com/competiciones/liberty-busca-en-motogp-el-negocio-que-construyo-con-la-formula-1</guid>
+      <pubDate>Mon, 21 Dec 2026 05:00:01 +0100</pubDate>
+      <category>Palco23</category>
+    </item>
     <item>
       <title>What Exactly Can We Expect From The 850cc MotoGP Machines? Lessons From The Valencia Test</title>
       <link>https://motomatters.com/analysis/2026/12/20/what_exactly_can_we_expect_from_the.html</link>
       <guid isPermaLink="true">https://motomatters.com/analysis/2026/12/20/what_exactly_can_we_expect_from_the.html</guid>
       <pubDate>Sun, 20 Dec 2026 23:36:42 +0100</pubDate>
       <category>MotoMatters</category>
+    </item>
+    <item>
+      <title>Last chance: only a few Racesport.nl Grand Prix calendars for 2027 are still available</title>
+      <link>https://www.racesport.nl/laatste-kans-nog-slechts-aantal-racesport-nl-grand-prix-kalenders-2027-beschikbaar/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/laatste-kans-nog-slechts-aantal-racesport-nl-grand-prix-kalenders-2027-beschikbaar/</guid>
+      <pubDate>Sun, 20 Dec 2026 21:14:32 +0100</pubDate>
+      <category>Racesport</category>
+    </item>
+    <item>
+      <title>TOP 5 MotoGP riders with the most fastest laps in a season: Agostini, Rossi, Márquez…</title>
+      <link>https://www.motosan.es/motogp/top-5-pilotos-de-motogp-con-mas-vueltas-rapidas-en-una-temporada-agostini-rossi-marquez/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/top-5-pilotos-de-motogp-con-mas-vueltas-rapidas-en-una-temporada-agostini-rossi-marquez/</guid>
+      <pubDate>Sun, 20 Dec 2026 21:00:39 +0100</pubDate>
+      <category>Motosan Corse</category>
     </item>
     <item>
       <title>Bezzecchi 2026: record, 17 crashes, surgery, outburst – runner-up!</title>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/17/motogp/rivola-e-il-giorno-in-cui-laprilia-divento-rocky-per-sfidare-la-ducati.html</guid>
       <pubDate>Thu, 17 Dec 2026 10:41:37 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>Álex Márquez: “Quel Natale in cui finalmente non ereditai una moto di Marc”</title>
-      <link>https://www.gpone.com/it/2026/12/17/motogp/alex-marquez-quel-natale-in-cui-finalmente-non-ereditai-una-moto-di-marc.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/17/motogp/alex-marquez-quel-natale-in-cui-finalmente-non-ereditai-una-moto-di-marc.html</guid>
-      <pubDate>Thu, 17 Dec 2026 10:20:12 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>La promessa di Marquez: "Stop nel 2027, ma prima o poi ritornerò"</title>
-      <link>https://www.corsedimoto.com/motogp/la-promessa-di-marquez-stop-nel-2027-ma-prima-o-poi-ritornero</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/la-promessa-di-marquez-stop-nel-2027-ma-prima-o-poi-ritornero</guid>
-      <pubDate>Thu, 17 Dec 2026 10:19:00 +0100</pubDate>
-      <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Agostini: "It doesn't seem unfair to me to say that Márquez is better than Mike Hailwood"</title>
-      <link>https://www.motosan.es/motogp/agostini-no-me-parece-injusto-decir-que-marquez-es-mejor-que-mike-hailwood/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/agostini-no-me-parece-injusto-decir-que-marquez-es-mejor-que-mike-hailwood/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:10:08 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
