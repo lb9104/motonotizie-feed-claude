@@ -1,28 +1,18 @@
-DATA: 2026-12-20
+DATA: 2026-12-21
 
 #rassegnastampa
-20 dicembre 2026
+21 dicembre 2026
 https://t.me/moto_notizie
 https://motonotizie.substack.com
 
 MotoGP
-🏟️ Marquez arriva al Camp Nou in Ducati Panigale V2 e mostra il trofeo iridato prima di Barça-Real Sociedad
-https://sport.sky.it/motogp/2026/12/19/marc-marquez-ducati-barcellona-real-sociedad-camp-nou
-🍣 Martín ed Espargaró aprono Kumo a Madrid con il manager Valera: ristorante giapponese con società Play41 Group
-https://speedweek.com/en/a/motogp/jorge-martin-aleix-espargaro-japanese-restaurant-madrid
-🎉 Bezzecchi tra gli ospiti alla festa di Imola per il titolo F1 di Antonelli, in 20mila
-https://corriere.it/sport/formula-1/26_dicembre_19/kimi-antonelli-festa-imola-f8d9721e-9842-437a-9a6d-a41960461xlk.shtml
-🏁 Agostini torna al Sachsenring, teatro dei suoi più grandi trionfi
-https://www.speedweek.com/a/motogp/sachsenring-agostini-comeback
-🇦🇺 Steiner e Agius in Australia: nel viaggio anche la visita al premier Malinauskas
-https://www.speedweek.com/a/motogp/steiner-und-agius-australien-ausflug-in-auch-mit-besuch-beim-praesidenten
+⏰ Ezpeleta spiega perché nel 2027 le gare partiranno più tardi
+https://www.motorsport-total.com/motogp/news/carlos-ezpeleta-warum-2027-die-rennen-spaeter-starten-werden-26122003
 
-Moto2
-👀 Intact GP, per il dopo González si fanno i nomi di Salač e Veijer; in corsa anche Lunetta, libero dopo Boscoscuro
-https://www.racesport.nl/onrust-op-moto2-transfermarkt-lunetta-moet-wijken-ook-naam-collin-veijer-valt/
+WSBK
+🗓️ In discussione l'allungamento delle FP1 e la riduzione dei giorni di test
+https://www.gpone.com/it/2026/12/20/wsbk/la-superbike-si-rinnova-sul-tavolo-un-nuovo-format-per-il-venerdi.html
 
-Moto3
-💼 Paolo Simoncelli vende la Sic58 agli australiani di AMT e resta ambassador; nome, colori e piloti invariati
-https://sport.sky.it/motogp/2026/12/19/sic58-squadra-corse-simoncelli-cessione-australiani
-🔧 Momoven Racing: Massimo Capanna, capo tecnico di Martín nel 2018, è il nuovo direttore tecnico
-https://sportrik.com/it/massimo-capanna-assume-la-direzione-tecnica-di-momoven-racing-in-moto3
+WorldWCR
+🙏 Astrid Madrigal, grave incidente in Brasile: silenzio sulle condizioni
+https://www.corsedimoto.com/in-pista/astrid-madrigal-grave-incidente-intercontinental-games-brasile-perche-silenzio
