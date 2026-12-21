@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:51:52 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:50:58 +0100</lastBuildDate>
+    <item>
+      <title>Aki Ajo warns of a MotoGP revolution in 2027: “It’s a huge challenge, and nobody is ready for it”</title>
+      <link>https://www.racesport.nl/aki-ajo-waarschuwt-voor-motogp-revolutie-in-2027-het-is-een-enorme-uitdaging-en-niemand-is-er-klaar-voor/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/aki-ajo-waarschuwt-voor-motogp-revolutie-in-2027-het-is-een-enorme-uitdaging-en-niemand-is-er-klaar-voor/</guid>
+      <pubDate>Mon, 21 Dec 2026 21:42:11 +0100</pubDate>
+      <category>Racesport</category>
+    </item>
+    <item>
+      <title>TOP 5 MotoGP riders with the most podiums in a season: Marc Márquez's historic 2019 before his injuries</title>
+      <link>https://www.motosan.es/motogp/top-5-pilotos-de-motogp-con-mas-podios-en-una-temporada-la-historica-2019-de-marc-marquez-antes-de-sus-lesiones/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/top-5-pilotos-de-motogp-con-mas-podios-en-una-temporada-la-historica-2019-de-marc-marquez-antes-de-sus-lesiones/</guid>
+      <pubDate>Mon, 21 Dec 2026 21:00:41 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Tardozzi: "We won't know the true potential of each bike until we get to Buriram"</title>
       <link>https://www.speedweek.com/a/motogp/tardozzi-potenzial-bikes-buriram-motogp-2027</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/el-piloto-de-motogp-que-alex-marquez-invitaria-en-navidad-es-importante-que-aqui-tenga-una-segunda-familia/</guid>
       <pubDate>Thu, 17 Dec 2026 13:00:54 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>MotoGP chief’s “no fear” response to questions on Marc Marquez’s retirement impact</title>
-      <link>https://www.crash.net/motogp/news/1112299/1/motogp-chiefs-no-fear-response-questions-marc-marquezs-retirement-impact</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112299/1/motogp-chiefs-no-fear-response-questions-marc-marquezs-retirement-impact</guid>
-      <pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate>
-      <category>Crash</category>
-    </item>
-    <item>
-      <title>“Bagnaia is no longer just a rider”</title>
-      <link>https://as.com/motor/bagnaia-dejo-de-ser-solo-un-piloto-f202612-n/</link>
-      <guid isPermaLink="true">https://as.com/motor/bagnaia-dejo-de-ser-solo-un-piloto-f202612-n/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:43:55 +0100</pubDate>
-      <category>AS</category>
     </item>
   </channel>
 </rss>
