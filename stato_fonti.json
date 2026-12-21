@@ -8,7 +8,7 @@
 "youtube.com/watch?v=13T1b2ZvH-Q"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52",
+"ultimo_ok": "21/12 17:50",
 "ultimo_errore": "21/12 08:57 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
@@ -87,7 +87,7 @@
 "as.com/motor/el-sueno-de-rossi-simoncelli-me-dice-que-habria-ganado-a-marquez-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "circuito-valencia": {
 "visti": [
@@ -113,7 +113,7 @@
 "circuitricardotormo.com/pole-para-marco-bezzecchi-con-nuevo-record-absoluto-del-circuit-ricardo-tormo"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52",
+"ultimo_ok": "21/12 17:50",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -198,10 +198,12 @@
 "corsedimoto.com/in-pista/astrid-madrigal-grave-incidente-intercontinental-games-brasile-perche-silenzio",
 "corsedimoto.com/superbike/michelin-e-la-nostalgia-della-motogp-fra-qualche-anno-torneremo",
 "corsedimoto.com/motogp/alex-marquez-di-giannantonio-nuovo-insieme-ktm-cambia-tutto",
-"corsedimoto.com/motogp/dani-holgado-rookie-ispira-marquez-team-gresini-sa-come-lanciarlo"
+"corsedimoto.com/motogp/dani-holgado-rookie-ispira-marquez-team-gresini-sa-come-lanciarlo",
+"corsedimoto.com/in-pista/sic58-moto3-quasi-addio-rilancio-simoncelli-racconta",
+"corsedimoto.com/motogp/tester-honda-aleix-espargaro-ammette-grande-errore"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "crash": {
 "visti": [
@@ -288,7 +290,7 @@
 "crash.net/moto3/news/1112447/1/moto3-team-built-honour-marco-simoncelli-bought-australian-newcomers"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "diario-de-jerez": {
 "visti": [
@@ -316,10 +318,11 @@
 "diariodejerez.es/motos-jerez/jerez-activa-venta-entradas-gp-espana-2027-sin-marc-marquez_0_2008711201.html",
 "diariodejerez.es/motos-jerez/circuito-cierra-temporada-eventos-2026-trofeo-aniversario-jornada-puertas-abiertas_0_2008718824.html",
 "diariodejerez.es/motos-jerez/jerezano-borja-luque-campeon-andaluz-supermotard-premiado-gala-fam_0_2008730683.html",
-"diariodejerez.es/motos-jerez/piloto-jerezano-alvaro-cabeza-cierra-temporada-subcampeon-andalucia-supermotard_0_2008736097.html"
+"diariodejerez.es/motos-jerez/piloto-jerezano-alvaro-cabeza-cierra-temporada-subcampeon-andalucia-supermotard_0_2008736097.html",
+"diariodejerez.es/jerez/junta-inyecta-millones-cirjesa-asegurar-motogp-jerez_0_2008792060.html"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "dura-la-vita": {
 "visti": [
@@ -341,7 +344,7 @@
 "youtube.com/watch?v=tIaFKvwytYk"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52",
+"ultimo_ok": "21/12 17:50",
 "ultimo_errore": "21/12 08:57 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
@@ -401,7 +404,7 @@
 "elperiodico.com/es/deportes/20261215/marquez-accidente-jerez-hizo-valorar-137474585"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "gazzetta": {
 "visti": [
@@ -455,7 +458,7 @@
 "gazzetta.it/Moto/moto-GP/18-12-2026/motogp-lorenzo-sul-mondiale-2015-la-cena-con-rossi-e-il-piu-forte-di-sempre.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "marca": {
 "visti": [
@@ -540,10 +543,11 @@
 "marca.com/motor/motogp/2026/12/19/jorge-martin-tardar-mi-nuevo-proyecto-lograr.html",
 "marca.com/motor/motogp/2026/12/19/bagnaia-rinde-pleitesia-marquez-admiro-rossi-marc-sido-gran-inspiracion-mi.html",
 "marca.com/motor/motogp/2026/12/20/rossi-tambien-desvela-polemica-marquez-bezzecchi-te-dare-paliza-ducati.html",
-"marca.com/motor/motogp/2026/12/21/marc-marquez-entender-vida.html"
+"marca.com/motor/motogp/2026/12/21/marc-marquez-entender-vida.html",
+"marca.com/motor/motogp/2026/12/21/simoncelli-vende-equipo-punto-dejar-carreras-siempre.html"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "moto-it-motogp": {
 "visti": [
@@ -600,10 +604,11 @@
 "moto.it/MotoGP/moto2-luca-lunetta-potrebbe-trovarsi-senza-una-sella-per-il-2027.html",
 "moto.it/MotoGP/manager-raul-fernandez-aprilia-lo-ha-sottovalutato-dall-igna-lo-segue-dal-2021.html",
 "moto.it/MotoGP/i-conti-di-marquez-tornano-in-casa-sua-cera-spazio-per-un-solo-altro-trofeo-il-decimo.html",
-"moto.it/MotoGP/cosa-vertical-azienda-cui-marc-marquez-progetta-futuro.html"
+"moto.it/MotoGP/cosa-vertical-azienda-cui-marc-marquez-progetta-futuro.html",
+"moto.it/news/in-quanto-gira-toprak-razgatlioglu-a-istanbul-con-la-porsche-gt3-rs-video.html"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "moto-it-superbike": {
 "visti": [
@@ -625,7 +630,7 @@
 "moto.it/superbike/sbk-motoxracing-2027-nuova-livrea-per-i-confermati-rato-e-smits.html"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "motociclismo": {
 "visti": [
@@ -656,7 +661,7 @@
 "motociclismo.es/mundial-motogp/despedidas-motogp-2026-jack-miller-franco-morbidelli-brad-binder_338157_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "motomatters": {
 "visti": [
@@ -684,7 +689,7 @@
 "motomatters.com/analysis/2026/12/20/what_exactly_can_we_expect_from_the.html"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "motorsport-com": {
 "visti": [
@@ -786,7 +791,7 @@
 "it.motorsport.com/motogp/news/motogp-perche-aprilia-rischia-di-pentirsi-di-non-aver-puntato-su-raul-fernandez/10884152"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "motorsport-magazine": {
 "visti": [
@@ -805,7 +810,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/weve-got-to-create-some-heroes-why-triumph-races-and-why-it-wont-go-to-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "motorsport-total": {
 "visti": [
@@ -900,7 +905,7 @@
 "motorsport-total.com/motogp/news/fernandez-zu-ducati-warum-aprilia-diesen-verlust-bereuen-koennte-26122102"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "motosan": {
 "visti": [
@@ -1053,10 +1058,13 @@
 "motosan.es/motos/ya-puedes-reservar-una-de-las-500-superbikes-italianas-mas-exclusivas-del-mundo",
 "motosan.es/motogp/diogo-moreira-apunta-al-top-5-en-2027-con-honda-la-presion-me-motiva",
 "motosan.es/motogp/alex-marquez-tienes-dos-opciones-frustrarte-con-lo-que-hace-marc-o-fijarte-en-como-lo-hace",
-"motosan.es/motos/154-kg-24-cv-y-un-precio-por-debajo-de-los-3-000-euros-la-nueva-tentacion-trail"
+"motosan.es/motos/154-kg-24-cv-y-un-precio-por-debajo-de-los-3-000-euros-la-nueva-tentacion-trail",
+"motosan.es/sbk/bautista-sigue-deshojando-la-margarita-si-me-quedara-en-casa-ahora-estaria-desperdiciando-este-gran-momento",
+"motosan.es/motogp/el-ceo-de-ducati-con-valentino-rossi-tuvimos-mala-suerte-stoner-tenia-una-intuicion-en-la-conduccion-impresionante",
+"motosan.es/motos/parece-sacada-de-una-cilindrada-superior-y-es-una-de-las-nuevas-apuestas-para-el-carnet-a1"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "motosprint": {
 "visti": [
@@ -1142,10 +1150,11 @@
 "motosprint.it/news/pista/endurance/2026/12/21-9396063/moreno_codeluppi_siamo_stati_sul_pezzo_tutta_la_stagione_esclusiva",
 "motosprint.it/foto/mondo-racing/2026/12/21-9399309/velocita_e_trial_uniti_nel_flat_track_moreira_e_bou_dominano_al_tt_xmas_2026",
 "motosprint.it/news/motomondiale/moto-gp/2026/12/21-9399014/motogp_2027_valentino_rossi_fa_i_pronostici_bagnaia_bezzecchi_e_",
-"motosprint.it/foto/motomondiale/moto-gp/2026/12/21-9398795/valentino_rossi_si_gode_la_famiglia_sulla_neve_vacanza_a_madonna_di_campiglio"
+"motosprint.it/foto/motomondiale/moto-gp/2026/12/21-9398795/valentino_rossi_si_gode_la_famiglia_sulla_neve_vacanza_a_madonna_di_campiglio",
+"motosprint.it/news/motomondiale/moto-gp/2026/12/21-9398827/motogp_la_sfida_di_liberty_media_sugli_sponsor_il_divario_con_la_formula_1_enorme"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1276,7 +1285,7 @@
 "mundodeportivo.com/motor/motogp/20261220/1004265315/claudio-domenicali-ceo-ducati-haber-firmado-contrato-valentino-rossi-fracturo-femur-mugello-habia-lesionado-hombro-entrenaba-no-llego-plenitud-condiciones-fisicas-tuvimos-poco-mala-suerte-motogp-smd.html"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "palco23": {
 "visti": [
@@ -1284,7 +1293,7 @@
 "palco23.mundodeportivo.com/competiciones/liberty-busca-en-motogp-el-negocio-que-construyo-con-la-formula-1"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52",
+"ultimo_ok": "21/12 17:50",
 "ultimo_errore": "17/12 12:30 TimeoutError: The read operation timed out"
 },
 "racesport": {
@@ -1346,7 +1355,7 @@
 "racesport.nl/pedro-acosta-en-raul-fernandez-hoe-hun-carrieres-zes-jaar-later-opnieuw-samenkomen-bij-ducati"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52",
+"ultimo_ok": "21/12 17:50",
 "ultimo_errore": "21/12 14:51 HTTPError: HTTP Error 403: Forbidden"
 },
 "sky-sport-motogp": {
@@ -1405,7 +1414,7 @@
 "sport.sky.it/motogp/2026/12/21/100-km-campioni-valentino-rossi-dove-vedere-tv-streaming"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "speedweek": {
 "visti": [
@@ -1543,16 +1552,19 @@
 "speedweek.com/a/moto3/fynn-kratochwil-2027-mit-cf-moto-aspar-auf-dem-weg-in-die-moto3-wm",
 "speedweek.com/a/motogp/quartararo-sein-yamaha-onkel-wird-ihn-mehr-vermissen-als-man-denkt",
 "speedweek.com/a/motogp/marc-marquez-triumphfahrt-camp-nou-barcelona",
-"speedweek.com/a/superbike-wm/alvaro-bautista-zukunft-superbike-karriere"
+"speedweek.com/a/superbike-wm/alvaro-bautista-zukunft-superbike-karriere",
+"speedweek.com/a/motogp/diogo-moreira-toni-bou-flat-track-sieg",
+"speedweek.com/a/superbike-wm/somkiat-chantra-ueberraschende-karriere-motogp-superbike",
+"speedweek.com/a/motogp/gresini-ducati-teamvorstellung-mir-holgado-venedig"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52",
+"ultimo_ok": "21/12 17:50",
 "ultimo_errore": "21/12 08:54 HTTPError: HTTP Error 403: Forbidden"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "the-race": {
 "visti": [
@@ -1579,7 +1591,7 @@
 "the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "todocircuito": {
 "visti": [
@@ -1728,10 +1740,13 @@
 "todocircuito.com/noticias/43831-brad-binder-senala-a-ktm-tras-dejar-motogp:-la-moto-tomo-una-direccion-que-no-me-gustaba.html",
 "todocircuito.com/noticias/43830-tvs-convierte-su-pequena-trail-de-300-cc-en-una-moto-de-rally-de-140-kilos-y-42-cv.html",
 "todocircuito.com/noticias/43829-johann-zarco:-ser-companero-de-marc-marquez-puede-destrozarte-la-carrera.html",
-"todocircuito.com/noticias/43828-el-independentismo-catalan-se-ceba-injustamente-con-marc-marquez.html"
+"todocircuito.com/noticias/43828-el-independentismo-catalan-se-ceba-injustamente-con-marc-marquez.html",
+"todocircuito.com/noticias/43834-diogo-moreira-y-toni-bou-ganan-una-carrera-que-necesito-un-helicoptero-para-secar-la-pista.html",
+"todocircuito.com/noticias/43833-paolo-simoncelli-vende-sic58-a-unos-australianos-y-liberty-pone-una-condicion-muy-especial.html",
+"todocircuito.com/noticias/43832-ducati-tiene-una-superleggera-todavia-mas-exclusiva-y-solo-fabricara-100-unidades.html"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "gpone": {
 "visti": [
@@ -1907,7 +1922,7 @@
 "gpone.com/it/2026/12/21/moto3/simoncelli-cede-la-sic58-e-ringrazia-liberty-dovra-continuare-a-respirarsi-aria-di-sic.html"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -1933,7 +1948,7 @@
 "youtube.com/shorts/HTL1jKe4D4Q"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52",
+"ultimo_ok": "21/12 17:50",
 "ultimo_errore": "21/12 08:57 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "fim": {
@@ -1945,7 +1960,7 @@
 "fim-moto.com/en/news/news-detail/article/fim-announces-2027-bajas-world-cup-calendar"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52",
+"ultimo_ok": "21/12 17:50",
 "ultimo_errore": "17/12 11:05 URLError: <urlopen error [Errno 101] Network is unreachable>"
 },
 "motojunior": {
@@ -1962,6 +1977,6 @@
 "fimmotojunior.com/news/2026/2027-applications-are-now-open"
 ],
 "errori": 0,
-"ultimo_ok": "21/12 14:52"
+"ultimo_ok": "21/12 17:50"
 }
 }
