@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:51:12 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:51:52 +0100</lastBuildDate>
+    <item>
+      <title>Tardozzi: "We won't know the true potential of each bike until we get to Buriram"</title>
+      <link>https://www.speedweek.com/a/motogp/tardozzi-potenzial-bikes-buriram-motogp-2027</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/tardozzi-potenzial-bikes-buriram-motogp-2027</guid>
+      <pubDate>Mon, 21 Dec 2026 20:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>MotoGP 2027, perché le 850 tornano a chiedere i dischi da 355 mm</title>
+      <link>https://www.corsedimoto.com/motogp/motogp-2027-perche-le-850-tornano-a-chiedere-i-dischi-da-355-mm</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/motogp-2027-perche-le-850-tornano-a-chiedere-i-dischi-da-355-mm</guid>
+      <pubDate>Mon, 21 Dec 2026 20:10:00 +0100</pubDate>
+      <category>Corsedimoto</category>
+    </item>
     <item>
       <title>Petrucci, on the Rossi-Márquez controversy: "Only the two of them really know the details"</title>
       <link>https://www.motosan.es/motogp/petrucci-ante-la-polemica-rossi-marquez-solo-ellos-dos-conocen-de-verdad-los-detalles/</link>
@@ -19,6 +33,13 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/21/wsbk/bimota-kb998-rimini-elite-nero-solo-10-esemplari-per-ledizione-limitata-2027.html</guid>
       <pubDate>Mon, 21 Dec 2026 19:47:55 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>RR Racing Team raddoppia con Simone Saltarelli nel CIV Superbike</title>
+      <link>https://www.corsedimoto.com/in-pista/rr-racing-team-raddoppia-con-simone-saltarelli-nel-civ-superbike</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/rr-racing-team-raddoppia-con-simone-saltarelli-nel-civ-superbike</guid>
+      <pubDate>Mon, 21 Dec 2026 19:30:00 +0100</pubDate>
+      <category>Corsedimoto</category>
     </item>
     <item>
       <title>When 206 hp isn't the most impressive thing about a superbike</title>
@@ -2084,27 +2105,6 @@
       <guid isPermaLink="true">https://as.com/motor/bagnaia-dejo-de-ser-solo-un-piloto-f202612-n/</guid>
       <pubDate>Thu, 17 Dec 2026 12:43:55 +0100</pubDate>
       <category>AS</category>
-    </item>
-    <item>
-      <title>Interview with Brian Uriarte: "It's clear that I'll be one of the favorites"</title>
-      <link>https://www.motociclismo.es/mundial-motogp/entrevista-brian-uriarte-esta-claro-sere-favoritos_336821_102.html</link>
-      <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/entrevista-brian-uriarte-esta-claro-sere-favoritos_336821_102.html</guid>
-      <pubDate>Thu, 17 Dec 2026 12:08:00 +0100</pubDate>
-      <category>Motociclismo</category>
-    </item>
-    <item>
-      <title>Michelin is ready for the Superbike season opener: All tests successfully completed</title>
-      <link>https://www.speedweek.com/a/superbike-wm/michelin-bereit-superbike-wm-2027-tests-positiv</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/michelin-bereit-superbike-wm-2027-tests-positiv</guid>
-      <pubDate>Thu, 17 Dec 2026 12:08:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>FIM-Africa Team Manager: "There are no more free places!"</title>
-      <link>https://www.speedweek.com/a/moto3/fim-africa-teamchef-jesse-boshoff-kein-geschenkter-platz</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/moto3/fim-africa-teamchef-jesse-boshoff-kein-geschenkter-platz</guid>
-      <pubDate>Thu, 17 Dec 2026 12:08:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
