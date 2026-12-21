@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:40:24 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:36:53 +0100</lastBuildDate>
+    <item>
+      <title>What Exactly Can We Expect From The 850cc MotoGP Machines? Lessons From The Valencia Test</title>
+      <link>https://motomatters.com/analysis/2026/12/20/what_exactly_can_we_expect_from_the.html</link>
+      <guid isPermaLink="true">https://motomatters.com/analysis/2026/12/20/what_exactly_can_we_expect_from_the.html</guid>
+      <pubDate>Sun, 20 Dec 2026 23:36:42 +0100</pubDate>
+      <category>MotoMatters</category>
+    </item>
     <item>
       <title>Bezzecchi 2026: record, 17 crashes, surgery, outburst – runner-up!</title>
       <link>https://www.speedweek.com/a/motogp/bezzecchi-2026-rekord-17-stuerze-operation-ausraster-vize-weltmeister</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/agostini-no-me-parece-injusto-decir-que-marquez-es-mejor-que-mike-hailwood/</guid>
       <pubDate>Thu, 17 Dec 2026 10:10:08 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>MotoGP | Bulega: "Chiedere un consiglio a Márquez? Gliene chiederei 200, anche a che ora va a dormire"</title>
-      <link>https://it.motorsport.com/motogp/news/motogp-bulega-chiedere-un-consiglio-a-marquez-gliene-chiederei-200-anche-a-che-ora-va-a-dormire/10883277/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-bulega-chiedere-un-consiglio-a-marquez-gliene-chiederei-200-anche-a-che-ora-va-a-dormire/10883277/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:03 +0100</pubDate>
-      <category>Motorsport.com</category>
     </item>
   </channel>
 </rss>

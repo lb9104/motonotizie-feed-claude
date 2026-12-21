@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:40:24 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:36:53 +0100</lastBuildDate>
+    <item>
+      <title>What Exactly Can We Expect From The 850cc MotoGP Machines? Lessons From The Valencia Test</title>
+      <link>https://motomatters.com/analysis/2026/12/20/what_exactly_can_we_expect_from_the.html</link>
+      <guid isPermaLink="true">https://motomatters.com/analysis/2026/12/20/what_exactly_can_we_expect_from_the.html</guid>
+      <pubDate>Sun, 20 Dec 2026 23:36:42 +0100</pubDate>
+      <category>MotoMatters</category>
+    </item>
     <item>
       <title>Last chance: only a few Racesport.nl Grand Prix calendars for 2027 are still available</title>
       <link>https://www.racesport.nl/laatste-kans-nog-slechts-aantal-racesport-nl-grand-prix-kalenders-2027-beschikbaar/</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43791-honda-elige-a-un-equipo-de-alcorcon-para-encontrar-a-sus-proximas-estrellas-de-motogp.html</guid>
       <pubDate>Wed, 16 Dec 2026 12:41:54 +0100</pubDate>
       <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>From EuroMoto contender to WorldSBK rider: Twan Smits' season</title>
-      <link>https://www.racesport.nl/van-euromoto-smaakmaker-tot-worldsbk-coureur-het-seizoen-van-twan-smits/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/van-euromoto-smaakmaker-tot-worldsbk-coureur-het-seizoen-van-twan-smits/</guid>
-      <pubDate>Wed, 16 Dec 2026 12:26:09 +0100</pubDate>
-      <category>Racesport</category>
     </item>
   </channel>
 </rss>
