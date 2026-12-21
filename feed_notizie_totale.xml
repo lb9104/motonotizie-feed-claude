@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:51:14 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:57:26 +0100</lastBuildDate>
+    <item>
+      <title>100 km, Marquez e non solo: gli speciali di Natale</title>
+      <link>https://sport.sky.it/motogp/2026/12/21/100-km-campioni-valentino-rossi-dove-vedere-tv-streaming</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/21/100-km-campioni-valentino-rossi-dove-vedere-tv-streaming</guid>
+      <pubDate>Mon, 21 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Sky Sport MotoGP</category>
+    </item>
+    <item>
+      <title>Fynn Kratochwil: On the way to the Moto3 World Championship with CF-Moto-Aspar in 2027</title>
+      <link>https://www.speedweek.com/a/moto3/fynn-kratochwil-2027-mit-cf-moto-aspar-auf-dem-weg-in-die-moto3-wm</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/moto3/fynn-kratochwil-2027-mit-cf-moto-aspar-auf-dem-weg-in-die-moto3-wm</guid>
+      <pubDate>Mon, 21 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>“I am aware of the great opportunity I have”</title>
       <link>https://as.com/motor/motociclismo/soy-consciente-de-la-gran-oportunidad-que-tengo-f202612-n/</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.racesport.nl/van-sikkelerus-werkt-hard-aan-herstel-en-kijkt-uit-naar-nieuw-avontuur-met-jdm-racing/</guid>
       <pubDate>Wed, 16 Dec 2026 13:12:51 +0100</pubDate>
       <category>Racesport</category>
-    </item>
-    <item>
-      <title>Quiles: "Coi fratelli Marquez condivido il modo di vivere la vita all'insegna della felicità"</title>
-      <link>https://www.gpone.com/it/2026/12/16/moto3/quiles-coi-fratelli-marquez-condivido-il-modo-di-vivere-la-vita-allinsegna-della-felicita.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/16/moto3/quiles-coi-fratelli-marquez-condivido-il-modo-di-vivere-la-vita-allinsegna-della-felicita.html</guid>
-      <pubDate>Wed, 16 Dec 2026 13:12:01 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Domenicali chooses between the MotoGP and WorldSBK titles: "Márquez's feat is more important"</title>
-      <link>https://www.motosan.es/motogp/domenicali-elige-entre-el-titulo-de-motogp-y-worldsbk-la-hazana-de-marquez-es-mas-importante/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/domenicali-elige-entre-el-titulo-de-motogp-y-worldsbk-la-hazana-de-marquez-es-mas-importante/</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:36 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>

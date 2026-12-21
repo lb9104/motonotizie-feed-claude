@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:51:14 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:57:26 +0100</lastBuildDate>
+    <item>
+      <title>100 km, Marquez e non solo: gli speciali di Natale</title>
+      <link>https://sport.sky.it/motogp/2026/12/21/100-km-campioni-valentino-rossi-dove-vedere-tv-streaming</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/21/100-km-campioni-valentino-rossi-dove-vedere-tv-streaming</guid>
+      <pubDate>Mon, 21 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Sky Sport MotoGP</category>
+    </item>
+    <item>
+      <title>Fynn Kratochwil: On the way to the Moto3 World Championship with CF-Moto-Aspar in 2027</title>
+      <link>https://www.speedweek.com/a/moto3/fynn-kratochwil-2027-mit-cf-moto-aspar-auf-dem-weg-in-die-moto3-wm</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/moto3/fynn-kratochwil-2027-mit-cf-moto-aspar-auf-dem-weg-in-die-moto3-wm</guid>
+      <pubDate>Mon, 21 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>“I am aware of the great opportunity I have”</title>
+      <link>https://as.com/motor/motociclismo/soy-consciente-de-la-gran-oportunidad-que-tengo-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/soy-consciente-de-la-gran-oportunidad-que-tengo-f202612-n/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:12:31 +0100</pubDate>
+      <category>AS</category>
+    </item>
     <item>
       <title>Liberty is looking for the same kind of business in MotoGP that it built with Formula 1</title>
       <link>https://palco23.mundodeportivo.com/competiciones/liberty-busca-en-motogp-el-negocio-que-construyo-con-la-formula-1</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.crash.net/bsb/interview/1112275/1/bsb-winner-chasing-ultimate-performance-2027-ducati-move</guid>
       <pubDate>Thu, 17 Dec 2026 11:00:00 +0100</pubDate>
       <category>Crash</category>
-    </item>
-    <item>
-      <title>Manu Gonzalez in Trackhouse: sostituirà Fernandez</title>
-      <link>https://sport.sky.it/motogp/2026/12/15/motogp-manu-gonzalez-aprilia-trackhouse-news</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/15/motogp-manu-gonzalez-aprilia-trackhouse-news</guid>
-      <pubDate>Thu, 17 Dec 2026 10:46:00 +0100</pubDate>
-      <category>Sky Sport MotoGP</category>
-    </item>
-    <item>
-      <title>Massimo Rivola (Aprilia) to Ferrari? Is the next sensational staff move coming?</title>
-      <link>https://www.speedweek.com/a/motogp/massimo-rivola-aprilia-zu-ferrari-kommt-die-naechste-personal-sensation</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/massimo-rivola-aprilia-zu-ferrari-kommt-die-naechste-personal-sensation</guid>
-      <pubDate>Thu, 17 Dec 2026 10:46:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Rivola e il giorno in cui l'Aprilia diventò Rocky per sfidare la Ducati</title>
-      <link>https://www.gpone.com/it/2026/12/17/motogp/rivola-e-il-giorno-in-cui-laprilia-divento-rocky-per-sfidare-la-ducati.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/17/motogp/rivola-e-il-giorno-in-cui-laprilia-divento-rocky-per-sfidare-la-ducati.html</guid>
-      <pubDate>Thu, 17 Dec 2026 10:41:37 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
