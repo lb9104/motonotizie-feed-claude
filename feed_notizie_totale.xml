@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:51:40 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:11:50 +0100</lastBuildDate>
     <item>
       <title>Il PILOTA MotoGP, il suo TECNICO e come RAGIONANO insieme: DOVI intervista MAX BARTOLINI</title>
       <link>https://www.youtube.com/watch?v=tuFC8OzPmaY</link>
@@ -40,6 +40,13 @@
       <guid isPermaLink="true">https://as.com/motor/bautista-se-marcha-a-estados-unidos-con-ducati-f202612-n/</guid>
       <pubDate>Tue, 22 Dec 2026 19:55:45 +0100</pubDate>
       <category>AS</category>
+    </item>
+    <item>
+      <title>Valentino Rossi already has a family car to take his daughters to school. It has 727 hp and a V8 engine</title>
+      <link>https://www.todocircuito.com/noticias/43843-valentino-rossi-ya-tiene-familiar-para-llevar-a-sus-hijas-al-colegio.-tiene-727-cv-y-un-motor-v8.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43843-valentino-rossi-ya-tiene-familiar-para-llevar-a-sus-hijas-al-colegio.-tiene-727-cv-y-un-motor-v8.html</guid>
+      <pubDate>Tue, 22 Dec 2026 18:55:00 +0100</pubDate>
+      <category>Todocircuito</category>
     </item>
     <item>
       <title>UFFICIALE – Bautista in MotoAmerica con la Ducati, è sfida a Petrucci</title>
@@ -2097,13 +2104,6 @@
       <link>https://motomatters.com/page/16_down_6_to_go_keeping_score_of_the.html</link>
       <guid isPermaLink="true">https://motomatters.com/page/16_down_6_to_go_keeping_score_of_the.html</guid>
       <pubDate>Thu, 17 Dec 2026 18:30:12 +0100</pubDate>
-      <category>MotoMatters</category>
-    </item>
-    <item>
-      <title>Paddock Pass Podcast Episode 598: Greatness Dissected - What Made Marc Marquez Special?</title>
-      <link>https://motomatters.com/podcast/2026/12/17/paddock_pass_podcast_episode_598.html</link>
-      <guid isPermaLink="true">https://motomatters.com/podcast/2026/12/17/paddock_pass_podcast_episode_598.html</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:24 +0100</pubDate>
       <category>MotoMatters</category>
     </item>
   </channel>

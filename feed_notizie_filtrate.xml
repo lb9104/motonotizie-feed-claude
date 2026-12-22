@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:51:40 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:11:50 +0100</lastBuildDate>
     <item>
       <title>Il PILOTA MotoGP, il suo TECNICO e come RAGIONANO insieme: DOVI intervista MAX BARTOLINI</title>
       <link>https://www.youtube.com/watch?v=tuFC8OzPmaY</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/fruehe-attacke-welche-motogp-piloten-bereits-2027-um-ihre-zukunft-fahren</guid>
       <pubDate>Tue, 22 Dec 2026 20:14:00 +0100</pubDate>
       <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Valentino Rossi already has a family car to take his daughters to school. It has 727 hp and a V8 engine</title>
+      <link>https://www.todocircuito.com/noticias/43843-valentino-rossi-ya-tiene-familiar-para-llevar-a-sus-hijas-al-colegio.-tiene-727-cv-y-un-motor-v8.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43843-valentino-rossi-ya-tiene-familiar-para-llevar-a-sus-hijas-al-colegio.-tiene-727-cv-y-un-motor-v8.html</guid>
+      <pubDate>Tue, 22 Dec 2026 18:55:00 +0100</pubDate>
+      <category>Todocircuito</category>
     </item>
     <item>
       <title>UFFICIALE – Bautista in MotoAmerica con la Ducati, è sfida a Petrucci</title>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://it.motorsport.com/f1/news/un-anno-di-motori-da-antonelli-a-marquez-tutti-gli-speciali-di-sky-sport-durante-le-feste/10883502/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
       <pubDate>Fri, 18 Dec 2026 15:26:01 +0100</pubDate>
       <category>Motorsport.com</category>
-    </item>
-    <item>
-      <title>KTM crew chief on Pedro Acosta: "He has definitely matured"</title>
-      <link>https://www.motorsport-total.com/motogp/news/ktm-crewchief-ueber-pedro-acosta-er-ist-definitiv-gereift-26121802</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/ktm-crewchief-ueber-pedro-acosta-er-ist-definitiv-gereift-26121802</guid>
-      <pubDate>Fri, 18 Dec 2026 14:58:04 +0100</pubDate>
-      <category>Motorsport-Total Motorrad</category>
     </item>
   </channel>
 </rss>
