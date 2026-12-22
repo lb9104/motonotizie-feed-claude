@@ -5,13 +5,34 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:51:17 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:51:45 +0100</lastBuildDate>
+    <item>
+      <title>Aprilia, dai titoli del 2026 alla coppia Pecco-Bez che numeri!</title>
+      <link>https://sport.sky.it/motogp/2026/12/22/motogp-aprilia-bagnaia-bezzecchi-piloti-piu-vincenti</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/22/motogp-aprilia-bagnaia-bezzecchi-piloti-piu-vincenti</guid>
+      <pubDate>Tue, 22 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Sky Sport MotoGP</category>
+    </item>
+    <item>
+      <title>MotoGP rookie Agius on the Adelaide street circuit: I'm proud of Australia</title>
+      <link>https://www.speedweek.com/a/motogp/motogp-rookie-agius-stadtkurs-adelaide</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-rookie-agius-stadtkurs-adelaide</guid>
+      <pubDate>Tue, 22 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Valera: “Martin dovrà avere molta pazienza: se ce l'ha fatta con Aprilia, ce la farà anche con Yamaha”</title>
       <link>https://www.gpone.com/it/2026/12/22/motogp/valera-martin-dovra-avere-molta-pazienza-se-ce-lha-fatta-aprilia-ce-la-fara-anche-con-yamaha.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/motogp/valera-martin-dovra-avere-molta-pazienza-se-ce-lha-fatta-aprilia-ce-la-fara-anche-con-yamaha.html</guid>
       <pubDate>Tue, 22 Dec 2026 07:48:25 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>Joan Mir explains: Vision problems caused his exhaustion</title>
+      <link>https://www.motorsport-total.com/motogp/news/joan-mir-klaert-auf-sehprobleme-loesten-seine-erschoepfung-aus-26122201</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/joan-mir-klaert-auf-sehprobleme-loesten-seine-erschoepfung-aus-26122201</guid>
+      <pubDate>Tue, 22 Dec 2026 07:36:04 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
     </item>
     <item>
       <title>Aki Ajo warns of a MotoGP revolution in 2027: “It’s a huge challenge, and nobody is ready for it”</title>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261217/1004264364/alex-marquez-saca-lado-navideno-sorprende-quiere-brindar-fiestas.html</guid>
       <pubDate>Thu, 17 Dec 2026 19:39:23 +0100</pubDate>
       <category>Mundo Deportivo</category>
-    </item>
-    <item>
-      <title>Yamaha is on the rise</title>
-      <link>https://as.com/motor/motociclismo/yamaha-se-viene-arriba-f202612-n/</link>
-      <guid isPermaLink="true">https://as.com/motor/motociclismo/yamaha-se-viene-arriba-f202612-n/</guid>
-      <pubDate>Thu, 17 Dec 2026 19:26:23 +0100</pubDate>
-      <category>AS</category>
-    </item>
-    <item>
-      <title>Honda non si ferma: ultimo test 2026 per Johnny Rea a Sepang!</title>
-      <link>https://www.gpone.com/it/2026/12/17/wsbk/honda-non-si-ferma-ultimo-test-2026-per-johnny-rea-a-sepang.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/17/wsbk/honda-non-si-ferma-ultimo-test-2026-per-johnny-rea-a-sepang.html</guid>
-      <pubDate>Thu, 17 Dec 2026 19:17:38 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Tardozzi: “In Ducati 18 italiani in 12 anni. Abbiamo aiutato il nostro motociclismo”</title>
-      <link>https://www.gpone.com/it/2026/12/17/motogp/tardozzi-risponde-a-rivola-ducati-18-italiani-aprilia-4-chi-e-la-nazionale.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/17/motogp/tardozzi-risponde-a-rivola-ducati-18-italiani-aprilia-4-chi-e-la-nazionale.html</guid>
-      <pubDate>Thu, 17 Dec 2026 18:47:34 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
