@@ -5,13 +5,48 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:51:30 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:52:02 +0100</lastBuildDate>
+    <item>
+      <title>I nuovi box: dal 2027 la MotoGP avrà tante nuove coppie di piloti</title>
+      <link>https://www.motosprint.it/news/edicola/2026/12/22-9400665/i_nuovi_box</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/edicola/2026/12/22-9400665/i_nuovi_box</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:00 +0100</pubDate>
+      <category>Motosprint</category>
+    </item>
+    <item>
+      <title>MotoGP rookie Bulega on Marquez: "I'd like to ask him 200 questions"</title>
+      <link>https://www.speedweek.com/a/motogp/motogp-rookie-bulega-ueber-marquez-200-fragen</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-rookie-bulega-ueber-marquez-200-fragen</guid>
+      <pubDate>Tue, 22 Dec 2026 11:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Pecco Bagnaia spiega il peso delle critiche e cita Motegi 2025: "In Italia si parlava più della mia vittoria che del nono titolo di Marquez"</title>
+      <link>https://www.moto.it/MotoGP/pecco-bagnaia-spiega-peso-critiche-cita-motegi-2025-italia-parlava-piu-mia-vittoria-che-nono-titolo-marquez.html</link>
+      <guid isPermaLink="true">https://www.moto.it/MotoGP/pecco-bagnaia-spiega-peso-critiche-cita-motegi-2025-italia-parlava-piu-mia-vittoria-che-nono-titolo-marquez.html</guid>
+      <pubDate>Tue, 22 Dec 2026 11:39:30 +0100</pubDate>
+      <category>Moto.it motogp</category>
+    </item>
     <item>
       <title>Meno due mesi al via del Mondiale, ma il regolamento Superbike dov’è?</title>
       <link>https://www.gpone.com/it/2026/12/22/wsbk/meno-due-mesi-al-via-del-mondiale-ma-il-regolamento-superbike-dove.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/wsbk/meno-due-mesi-al-via-del-mondiale-ma-il-regolamento-superbike-dove.html</guid>
       <pubDate>Tue, 22 Dec 2026 11:17:03 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>Manu González: "I'm 100% ready to race in MotoGP"</title>
+      <link>https://www.motosan.es/motogp/manu-gonzalez-estoy-preparado-al-100-para-luchar-en-motogp/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/manu-gonzalez-estoy-preparado-al-100-para-luchar-en-motogp/</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:18 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
+    <item>
+      <title>Marc Marquez recalls moment of “liberation” in his MotoGP career</title>
+      <link>https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career</link>
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0100</pubDate>
+      <category>Crash</category>
     </item>
     <item>
       <title>MotoGP | Viaggio all'interno della sala ingegneri di Ducati: ecco come vengono prese le decisioni</title>
@@ -28,11 +63,32 @@
       <category>GpOne</category>
     </item>
     <item>
+      <title>Post-race talk: Dutch racing talent is not a given</title>
+      <link>https://www.racesport.nl/finishpraat-nederlands-racetalent-is-niet-vanzelfsprekend/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/finishpraat-nederlands-racetalent-is-niet-vanzelfsprekend/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:31:41 +0100</pubDate>
+      <category>Racesport</category>
+    </item>
+    <item>
+      <title>Lorenzo and why he would go to dinner with Marc Márquez, Rossi and Agostini</title>
+      <link>https://www.marca.com/motor/motogp/2026/12/22/lorenzo-iria-cena-marc-marquez-rossi-agostini.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/22/lorenzo-iria-cena-marc-marquez-rossi-agostini.html</guid>
+      <pubDate>Tue, 22 Dec 2026 09:10:22 +0100</pubDate>
+      <category>Marca</category>
+    </item>
+    <item>
       <title>Le pagelle di Carlo Pernat: 10 senza bacio all’Aprilia, 9 alla Ducati e 3 alla Yamaha</title>
       <link>https://www.gpone.com/it/2026/12/22/motogp/le-pagelle-di-carlo-pernat-10-senza-bacio-allaprilia-9-alla-ducati-e-3-alla-yamaha.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/motogp/le-pagelle-di-carlo-pernat-10-senza-bacio-allaprilia-9-alla-ducati-e-3-alla-yamaha.html</guid>
       <pubDate>Tue, 22 Dec 2026 09:08:44 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>How do MotoGP’s 2027 rookies stack up against previous generations?</title>
+      <link>https://www.crash.net/motogp/feature/1112265/1/how-do-motogps-2027-rookies-stack-against-previous-generations</link>
+      <guid isPermaLink="true">https://www.crash.net/motogp/feature/1112265/1/how-do-motogps-2027-rookies-stack-against-previous-generations</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0100</pubDate>
+      <category>Crash</category>
     </item>
     <item>
       <title>Aprilia, dai titoli del 2026 alla coppia Pecco-Bez che numeri!</title>
@@ -1349,62 +1405,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/18/motogp/da-roberts-a-rossi-padre-e-figlio-il-talento-non-sempre-si-eredita.html</guid>
       <pubDate>Fri, 18 Dec 2026 10:21:14 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>Valentino Rossi, Marc Márquez e Kimi Antonelli: il programma di Natale su Sky e NOW</title>
-      <link>https://www.gpone.com/it/2026/12/18/motogp/su-sky-il-natale-e-con-kimi-antonelli-marc-marquez-e-valentino-rossi.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/18/motogp/su-sky-il-natale-e-con-kimi-antonelli-marc-marquez-e-valentino-rossi.html</guid>
-      <pubDate>Fri, 18 Dec 2026 10:01:47 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>MotoGP | Perché Honda non è riuscita a tenere il passo delle rivali nel 2026</title>
-      <link>https://it.motorsport.com/motogp/news/motogp-perche-honda-non-e-riuscita-a-tenere-il-passo-delle-rivali-nel-2026/10882927/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-perche-honda-non-e-riuscita-a-tenere-il-passo-delle-rivali-nel-2026/10882927/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Fri, 18 Dec 2026 09:10:22 +0100</pubDate>
-      <category>Motorsport.com</category>
-    </item>
-    <item>
-      <title>Who can fill WorldSBK’s Nicolo Bulega-shaped cavern?</title>
-      <link>https://www.crash.net/wsbk/feature/1112262/1/who-can-fill-worldsbks-nicolo-bulega-shaped-cavern</link>
-      <guid isPermaLink="true">https://www.crash.net/wsbk/feature/1112262/1/who-can-fill-worldsbks-nicolo-bulega-shaped-cavern</guid>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
-      <category>Crash</category>
-    </item>
-    <item>
-      <title>Spain and its role in the history of Ducati</title>
-      <link>https://as.com/motor/espana-y-su-papel-en-la-historia-de-ducati-f202612-n/</link>
-      <guid isPermaLink="true">https://as.com/motor/espana-y-su-papel-en-la-historia-de-ducati-f202612-n/</guid>
-      <pubDate>Fri, 18 Dec 2026 08:19:37 +0100</pubDate>
-      <category>AS</category>
-    </item>
-    <item>
-      <title>Fynn Kratochwil in Goiania: best European, laps led and silver</title>
-      <link>https://www.speedweek.com/a/moto3/fynn-kratochwil-in-goiania-bester-europaeer-fuehrungskilometer-und-silber</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/moto3/fynn-kratochwil-in-goiania-bester-europaeer-fuehrungskilometer-und-silber</guid>
-      <pubDate>Fri, 18 Dec 2026 07:31:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Marquez praises Bagnaia on his farewell: "He was a real gentleman"</title>
-      <link>https://www.motorsport-total.com/motogp/news/marquez-lobt-bagnaia-zum-abschied-er-war-ein-echter-gentleman-26121801</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/marquez-lobt-bagnaia-zum-abschied-er-war-ein-echter-gentleman-26121801</guid>
-      <pubDate>Fri, 18 Dec 2026 07:26:05 +0100</pubDate>
-      <category>Motorsport-Total Motorrad</category>
-    </item>
-    <item>
-      <title>Pedrosa speaks out on future proposals: team boss, commentator, partner to Márquez or Lorenzo...</title>
-      <link>https://www.marca.com/motor/motogp/2026/12/18/pedrosa-moja-sobre-propuestas-futuro-jefe-equipo-comentarista-socio-marquez-lorenzo.html</link>
-      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/18/pedrosa-moja-sobre-propuestas-futuro-jefe-equipo-comentarista-socio-marquez-lorenzo.html</guid>
-      <pubDate>Fri, 18 Dec 2026 06:41:10 +0100</pubDate>
-      <category>Marca</category>
-    </item>
-    <item>
-      <title>The Intertwined Lives of Pedro Acosta and Raúl Fernández</title>
-      <link>https://www.motociclismo.es/mundial-motogp/vidas-cruzadas-pedro-acosta-raul-fernandez_338005_102.html</link>
-      <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/vidas-cruzadas-pedro-acosta-raul-fernandez_338005_102.html</guid>
-      <pubDate>Thu, 17 Dec 2026 20:50:00 +0100</pubDate>
-      <category>Motociclismo</category>
     </item>
   </channel>
 </rss>
