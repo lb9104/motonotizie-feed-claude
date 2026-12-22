@@ -1,18 +1,32 @@
-DATA: 2026-12-21
+DATA: 2026-12-22
 
 #rassegnastampa
-21 dicembre 2026
+22 dicembre 2026
 https://t.me/moto_notizie
 https://motonotizie.substack.com
 
 MotoGP
-⏰ Ezpeleta spiega perché nel 2027 le gare partiranno più tardi
-https://www.motorsport-total.com/motogp/news/carlos-ezpeleta-warum-2027-die-rennen-spaeter-starten-werden-26122003
+🏟️ La Junta inietta 4,5 milioni in Cirjesa: sale al 43,4% per i lavori richiesti da FIM e MotoGP a Jerez
+https://www.diariodejerez.es/jerez/junta-inyecta-millones-cirjesa-asegurar-motogp-jerez_0_2008792060.html
+🏁 Moreira e Bou dominano il TT Xmas 2026 tra velocità e trial
+https://www.motosprint.it/foto/mondo-racing/2026/12/21-9399309/velocita_e_trial_uniti_nel_flat_track_moreira_e_bou_dominano_al_tt_xmas_2026
+
+Moto3
+🚀 Kratochwil (MotoJunior) sale nel Mondiale con CF-Moto-Aspar nel 2027
+https://www.speedweek.com/a/moto3/fynn-kratochwil-2027-mit-cf-moto-aspar-auf-dem-weg-in-die-moto3-wm
 
 WSBK
-🗓️ In discussione l'allungamento delle FP1 e la riduzione dei giorni di test
-https://www.gpone.com/it/2026/12/20/wsbk/la-superbike-si-rinnova-sul-tavolo-un-nuovo-format-per-il-venerdi.html
+🔙 Il team Grillini torna in Superbike nel 2027 con la Kawasaki: due wild card
+https://www.gpone.com/it/2026/12/21/wsbk/a-volte-ritornano-grillini-sara-al-via-della-superbike-con-la-kawasaki.html
+🏍️ Bimota KB998 Rimini Elite 'Nero': solo 10 esemplari nel 2027
+https://www.gpone.com/it/2026/12/21/wsbk/bimota-kb998-rimini-elite-nero-solo-10-esemplari-per-ledizione-limitata-2027.html
 
-WorldWCR
-🙏 Astrid Madrigal, grave incidente in Brasile: silenzio sulle condizioni
-https://www.corsedimoto.com/in-pista/astrid-madrigal-grave-incidente-intercontinental-games-brasile-perche-silenzio
+CIV
+✍️ Giannini resta con la Scuderia Improve nel CIV Superbike 2027: terza stagione, con Savioli
+https://www.gpone.com/it/2026/12/21/civ/gabriele-giannini-continua-con-improve-edoardo-savioli-lo-affianchera-nel-civ-sbk-2027.html
+✍️ Saltarelli lascia Broncos e corre con la Ducati di RR Racing nel CIV Superbike 2027, con Amadori
+https://www.corsedimoto.com/in-pista/rr-racing-team-raddoppia-con-simone-saltarelli-nel-civ-superbike
+
+EWC
+🔄 Merckelbagh lascia l'IDM Superbike e lancia un team Aprilia nell'Endurance
+https://www.speedweek.com/en/a/idm-superbike/merckelbagh-leaves-the-idm-superbike-launches-his-own-aprilia-team-in-the-ewc
