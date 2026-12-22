@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:28 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:51:11 +0100</lastBuildDate>
+    <item>
+      <title>Il PILOTA MotoGP, il suo TECNICO e come RAGIONANO insieme: DOVI intervista MAX BARTOLINI</title>
+      <link>https://www.youtube.com/watch?v=tuFC8OzPmaY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=tuFC8OzPmaY</guid>
+      <pubDate>Tue, 22 Dec 2026 20:45:33 +0100</pubDate>
+      <category>04Bar</category>
+    </item>
     <item>
       <title>UFFICIALE – Bautista in MotoAmerica con la Ducati, è sfida a Petrucci</title>
       <link>https://www.gpone.com/it/2026/12/22/motoamerica/ufficiale-bautista-in-motoamerica-con-la-ducati-e-sfida-a-petrucci.html</link>
@@ -1397,13 +1404,6 @@
       <link>https://www.speedweek.com/a/moto2/moto2-strategie-msi-und-die-honda-racing-corporation-arbeiten-zusammen</link>
       <guid isPermaLink="true">https://www.speedweek.com/a/moto2/moto2-strategie-msi-und-die-honda-racing-corporation-arbeiten-zusammen</guid>
       <pubDate>Fri, 18 Dec 2026 14:50:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>A must-have for Superbike fans: The 2026 season yearbook is now available</title>
-      <link>https://www.speedweek.com/a/superbike-wm/superbike-wm-jahrbuch-2026-erhaeltlich</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/superbike-wm-jahrbuch-2026-erhaeltlich</guid>
-      <pubDate>Fri, 18 Dec 2026 14:15:00 +0100</pubDate>
       <category>Speedweek</category>
     </item>
   </channel>
