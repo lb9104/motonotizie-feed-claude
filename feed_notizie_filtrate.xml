@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:50:58 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:51:32 +0100</lastBuildDate>
+    <item>
+      <title>Aki Ajo warns of a MotoGP revolution in 2027: “It’s a huge challenge, and nobody is ready for it”</title>
+      <link>https://www.racesport.nl/aki-ajo-waarschuwt-voor-motogp-revolutie-in-2027-het-is-een-enorme-uitdaging-en-niemand-is-er-klaar-voor/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/aki-ajo-waarschuwt-voor-motogp-revolutie-in-2027-het-is-een-enorme-uitdaging-en-niemand-is-er-klaar-voor/</guid>
+      <pubDate>Mon, 21 Dec 2026 21:42:11 +0100</pubDate>
+      <category>Racesport</category>
+    </item>
+    <item>
+      <title>TOP 5 MotoGP riders with the most podiums in a season: Marc Márquez's historic 2019 before his injuries</title>
+      <link>https://www.motosan.es/motogp/top-5-pilotos-de-motogp-con-mas-podios-en-una-temporada-la-historica-2019-de-marc-marquez-antes-de-sus-lesiones/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/top-5-pilotos-de-motogp-con-mas-podios-en-una-temporada-la-historica-2019-de-marc-marquez-antes-de-sus-lesiones/</guid>
+      <pubDate>Mon, 21 Dec 2026 21:00:41 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Tardozzi: "We won't know the true potential of each bike until we get to Buriram"</title>
       <link>https://www.speedweek.com/a/motogp/tardozzi-potenzial-bikes-buriram-motogp-2027</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.moto.it/MotoGP/statistiche-motogp-le-in-motogp-nel-2026.html</guid>
       <pubDate>Thu, 17 Dec 2026 18:42:00 +0100</pubDate>
       <category>Moto.it motogp</category>
-    </item>
-    <item>
-      <title>CHE MOTORISTA SEI? #motorismo #proveliberepodcast #storiedimotori</title>
-      <link>https://www.youtube.com/shorts/D0490wUCnTM</link>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/D0490wUCnTM</guid>
-      <pubDate>Thu, 17 Dec 2026 18:41:00 +0100</pubDate>
-      <category>Prove Libere Podcast</category>
-    </item>
-    <item>
-      <title>Full House: The Full List Of 2027 MotoGP Rider Contract Announcements</title>
-      <link>https://motomatters.com/page/16_down_6_to_go_keeping_score_of_the.html</link>
-      <guid isPermaLink="true">https://motomatters.com/page/16_down_6_to_go_keeping_score_of_the.html</guid>
-      <pubDate>Thu, 17 Dec 2026 18:30:12 +0100</pubDate>
-      <category>MotoMatters</category>
     </item>
   </channel>
 </rss>
