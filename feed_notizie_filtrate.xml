@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:51:32 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:51:17 +0100</lastBuildDate>
+    <item>
+      <title>Valera: “Martin dovrà avere molta pazienza: se ce l'ha fatta con Aprilia, ce la farà anche con Yamaha”</title>
+      <link>https://www.gpone.com/it/2026/12/22/motogp/valera-martin-dovra-avere-molta-pazienza-se-ce-lha-fatta-aprilia-ce-la-fara-anche-con-yamaha.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/motogp/valera-martin-dovra-avere-molta-pazienza-se-ce-lha-fatta-aprilia-ce-la-fara-anche-con-yamaha.html</guid>
+      <pubDate>Tue, 22 Dec 2026 07:48:25 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Aki Ajo warns of a MotoGP revolution in 2027: “It’s a huge challenge, and nobody is ready for it”</title>
       <link>https://www.racesport.nl/aki-ajo-waarschuwt-voor-motogp-revolutie-in-2027-het-is-een-enorme-uitdaging-en-niemand-is-er-klaar-voor/</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/17/motogp/tardozzi-risponde-a-rivola-ducati-18-italiani-aprilia-4-chi-e-la-nazionale.html</guid>
       <pubDate>Thu, 17 Dec 2026 18:47:34 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>Statistiche. Le cadute in MotoGP nel 2026</title>
-      <link>https://www.moto.it/MotoGP/statistiche-motogp-le-in-motogp-nel-2026.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/statistiche-motogp-le-in-motogp-nel-2026.html</guid>
-      <pubDate>Thu, 17 Dec 2026 18:42:00 +0100</pubDate>
-      <category>Moto.it motogp</category>
     </item>
   </channel>
 </rss>
