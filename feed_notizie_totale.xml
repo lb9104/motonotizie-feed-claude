@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:11:50 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:55:42 +0100</lastBuildDate>
+    <item>
+      <title>Márquez's physiotherapist: "I was clear that he needed a fourth operation to fix his arm"</title>
+      <link>https://www.motosan.es/motogp/el-fisioterapeuta-de-marquez-tenia-una-hipotesis-de-que-el-humero-estaba-rotado/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/el-fisioterapeuta-de-marquez-tenia-una-hipotesis-de-que-el-humero-estaba-rotado/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:28 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Il PILOTA MotoGP, il suo TECNICO e come RAGIONANO insieme: DOVI intervista MAX BARTOLINI</title>
       <link>https://www.youtube.com/watch?v=tuFC8OzPmaY</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.youtube.com/shorts/D0490wUCnTM</guid>
       <pubDate>Thu, 17 Dec 2026 18:41:00 +0100</pubDate>
       <category>Prove Libere Podcast</category>
-    </item>
-    <item>
-      <title>Full House: The Full List Of 2027 MotoGP Rider Contract Announcements</title>
-      <link>https://motomatters.com/page/16_down_6_to_go_keeping_score_of_the.html</link>
-      <guid isPermaLink="true">https://motomatters.com/page/16_down_6_to_go_keeping_score_of_the.html</guid>
-      <pubDate>Thu, 17 Dec 2026 18:30:12 +0100</pubDate>
-      <category>MotoMatters</category>
     </item>
   </channel>
 </rss>
