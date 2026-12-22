@@ -8,7 +8,7 @@
 "youtube.com/watch?v=13T1b2ZvH-Q"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50",
+"ultimo_ok": "22/12 20:14",
 "ultimo_errore": "22/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
@@ -86,10 +86,11 @@
 "as.com/motor/motociclismo/soy-consciente-de-la-gran-oportunidad-que-tengo-f202612-n",
 "as.com/motor/el-sueno-de-rossi-simoncelli-me-dice-que-habria-ganado-a-marquez-f202612-n",
 "as.com/motor/motociclismo/ducati-ha-apostado-todo-por-raul-fernandez-f202612-n",
-"as.com/motor/motociclismo/tragedia-en-las-obras-del-futuro-circuito-de-motogp-en-adelaida-f202612-n"
+"as.com/motor/motociclismo/tragedia-en-las-obras-del-futuro-circuito-de-motogp-en-adelaida-f202612-n",
+"as.com/motor/bautista-se-marcha-a-estados-unidos-con-ducati-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "circuito-valencia": {
 "visti": [
@@ -115,7 +116,7 @@
 "circuitricardotormo.com/pole-para-marco-bezzecchi-con-nuevo-record-absoluto-del-circuit-ricardo-tormo"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50",
+"ultimo_ok": "22/12 20:14",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -208,10 +209,11 @@
 "corsedimoto.com/in-pista/momoven-racing-massimo-capanna-motojunior-moto3-2027",
 "corsedimoto.com/motogp/il-segreto-del-mondiale-di-marquez-la-rivelazione-del-capotecnico-rigamonti",
 "corsedimoto.com/in-pista/motogp-moto2-mezzo-punto-sacrifici-sogno-straordinaria-scalata-manuel-gonzalez",
-"corsedimoto.com/motogp/tragedia-cantiere-circuito-motogp-adelaide-riaccende-polemica"
+"corsedimoto.com/motogp/tragedia-cantiere-circuito-motogp-adelaide-riaccende-polemica",
+"corsedimoto.com/in-pista/alvaro-bautista-ritiro-motoamerica-superbike-ducati-team-strack-2027"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "crash": {
 "visti": [
@@ -302,7 +304,7 @@
 "crash.net/motogp/news/1112454/1/motogp-devastated-after-worker-dies-adelaide-track"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "diario-de-jerez": {
 "visti": [
@@ -334,7 +336,7 @@
 "diariodejerez.es/jerez/junta-inyecta-millones-cirjesa-asegurar-motogp-jerez_0_2008792060.html"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "dura-la-vita": {
 "visti": [
@@ -356,7 +358,7 @@
 "youtube.com/watch?v=tIaFKvwytYk"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50",
+"ultimo_ok": "22/12 20:14",
 "ultimo_errore": "22/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
@@ -416,7 +418,7 @@
 "elperiodico.com/es/deportes/20261215/marquez-accidente-jerez-hizo-valorar-137474585"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "gazzetta": {
 "visti": [
@@ -471,7 +473,7 @@
 "gazzetta.it/Moto/moto-GP/22-12-2026/la-squadra-di-simoncelli-venduta-agli-australiani-la-sic58-passa-ad-amt-nel-2027.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "marca": {
 "visti": [
@@ -562,7 +564,7 @@
 "marca.com/motor/motogp/2026/12/22/motogp-luto-accidente-tragico-circuito-urbano-adelaida.html"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "moto-it-motogp": {
 "visti": [
@@ -628,7 +630,7 @@
 "moto.it/MotoGP/una-ragazza-morta-cantiere-per-nuova-pista-motogp-adelaide.html"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "moto-it-superbike": {
 "visti": [
@@ -651,7 +653,7 @@
 "moto.it/superbike/sbk-presentata-la-kb998-rimini-elite-nero-2027.html"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "motociclismo": {
 "visti": [
@@ -683,7 +685,7 @@
 "motociclismo.es/mundial-motogp/marco-bezzecchi-plata-ley_338180_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "motomatters": {
 "visti": [
@@ -713,7 +715,7 @@
 "motomatters.com/analysis/2026/12/22/what_exactly_can_we_expect_from_the.html"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "motorsport-com": {
 "visti": [
@@ -814,10 +816,12 @@
 "it.motorsport.com/motogp/news/motogp-ecco-come-acosta-e-passato-da-essere-incostante-a-diventare-uno-dei-piloti-piu-affidabili-de/10883761",
 "it.motorsport.com/motogp/news/motogp-perche-aprilia-rischia-di-pentirsi-di-non-aver-puntato-su-raul-fernandez/10884152",
 "it.motorsport.com/motogp/news/motogp-viaggio-interno-della-sala-ingegneri-di-ducati-ecco-come-vengono-prese-le-decisioni/10884142",
-"it.motorsport.com/motogp/news/motogp-valera-martin-ha-imparato-ad-avere-pazienza-se-ce-riuscito-con-aprilia-puo-farlo-anche-con-y/10884360"
+"it.motorsport.com/motogp/news/motogp-valera-martin-ha-imparato-ad-avere-pazienza-se-ce-riuscito-con-aprilia-puo-farlo-anche-con-y/10884360",
+"it.motorsport.com/motogp/news/motogp-perche-di-giannantonio-e-piu-preparato-che-mai-per-la-sua-prossima-sfida/10884341",
+"it.motorsport.com/motogp/news/motogp-unoperaia-muore-durante-i-lavori-del-nuovo-circuito-di-adelaide/10884416"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "motorsport-magazine": {
 "visti": [
@@ -837,7 +841,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/motogps-battle-of-the-brands-how-aprilia-beat-ducati-in-2026"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "motorsport-total": {
 "visti": [
@@ -934,7 +938,7 @@
 "motorsport-total.com/motogp/news/nicolo-bulega-vor-motogp-chance-will-eine-ganze-menge-beweisen-26122202"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "motosan": {
 "visti": [
@@ -1103,10 +1107,12 @@
 "motosan.es/motogp/dani-holgado-recuerda-su-ultimo-dia-con-marc-marquez-tuve-un-momento-unico-con-el-que-nunca-olvidare",
 "motosan.es/motogp/el-aviso-de-cal-crutchlow-sobre-pedro-acosta-en-ducati-tengo-alguna-reserva-con-ese-ambiente",
 "motosan.es/motogp/el-manager-de-jorge-martin-este-ano-ha-sido-el-unico-que-podia-ejercer-esa-presion-sobre-marquez",
-"motosan.es/motos/cuesta-100-000-euros-tiene-223-cv-y-solo-se-fabricaran-10-unidades"
+"motosan.es/motos/cuesta-100-000-euros-tiene-223-cv-y-solo-se-fabricaran-10-unidades",
+"motosan.es/motos/cinco-dias-de-frio-rutas-y-musica-en-directo-todo-lo-que-debes-saber-sobre-pinguinos-2027",
+"motosan.es/motogp/muere-una-trabajadora-en-plenas-obras-del-circuito-de-adelaida-de-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "motosprint": {
 "visti": [
@@ -1203,7 +1209,7 @@
 "motosprint.it/news/motomondiale/moto-gp/2026/12/22-9402604/tragedia_ad_adelaide_muore_un_addetta_alla_viglianza_nel_cantiere_del_nuovo_tracciato_motogp"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1335,7 +1341,7 @@
 "mundodeportivo.com/motor/motogp/20261222/1004266079/albert-valera-manager-jorge-martin-me-rompio-corazon-cayo-sabado-phillip-island-me-vino-mundo-encima-convencido-cien-cien-ganaria-titulo-motogp-regularidad-sometiendo-marc-marquez-presion-golpeando-martillo-smd.html"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "palco23": {
 "visti": [
@@ -1344,7 +1350,7 @@
 "palco23.mundodeportivo.com/equipamiento/la-junta-de-andalucia-inyecta-45-millones-al-circuito-de-jerez-para-mantener-motogp-hasta-2031"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50",
+"ultimo_ok": "22/12 20:14",
 "ultimo_errore": "22/12 05:25 TimeoutError: The read operation timed out"
 },
 "racesport": {
@@ -1407,10 +1413,11 @@
 "racesport.nl/aki-ajo-waarschuwt-voor-motogp-revolutie-in-2027-het-is-een-enorme-uitdaging-en-niemand-is-er-klaar-voor",
 "racesport.nl/club-motul-viert-kerst-met-20-korting-en-een-extra-cadeau",
 "racesport.nl/finishpraat-nederlands-racetalent-is-niet-vanzelfsprekend",
-"racesport.nl/10-coureurs-10-vragen-luuk-de-vries-in-2027-wil-ik-laten-zien-wat-ik-kan-op-een-motor"
+"racesport.nl/10-coureurs-10-vragen-luuk-de-vries-in-2027-wil-ik-laten-zien-wat-ik-kan-op-een-motor",
+"racesport.nl/dodelijk-arbeidsongeval-bij-werkzaamheden-nieuw-motogp-circuit-in-adelaide"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50",
+"ultimo_ok": "22/12 20:14",
 "ultimo_errore": "21/12 14:51 HTTPError: HTTP Error 403: Forbidden"
 },
 "sky-sport-motogp": {
@@ -1470,7 +1477,7 @@
 "sport.sky.it/motogp/2026/12/22/motogp-aprilia-bagnaia-bezzecchi-piloti-piu-vincenti"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "speedweek": {
 "visti": [
@@ -1619,16 +1626,17 @@
 "speedweek.com/a/moto3/simoncelli-erklaert-seinen-ruecktritt-kein-deal-ohne-den-geist-von-sic58",
 "speedweek.com/a/motogp/toprak-razgatlioglu-training-motorrad-gokart-porsche-911-gt3",
 "speedweek.com/a/moto2/werde-moto2-weltmeister-und-tue-gutes-intact-gp-mit-grosszuegiger-spende",
-"speedweek.com/a/superbike-wm/jack-miller-yamaha-pause-superbike-debuet-phillip-island"
+"speedweek.com/a/superbike-wm/jack-miller-yamaha-pause-superbike-debuet-phillip-island",
+"speedweek.com/a/motogp/fruehe-attacke-welche-motogp-piloten-bereits-2027-um-ihre-zukunft-fahren"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50",
+"ultimo_ok": "22/12 20:14",
 "ultimo_errore": "21/12 08:54 HTTPError: HTTP Error 403: Forbidden"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "the-race": {
 "visti": [
@@ -1655,7 +1663,7 @@
 "the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "todocircuito": {
 "visti": [
@@ -1815,10 +1823,13 @@
 "todocircuito.com/noticias/43840-motogp-lamenta-la-muerte-de-una-joven-en-las-obras-del-circuito-que-sustituira-a-phillip-island.html",
 "todocircuito.com/noticias/43839-cfmoto-vende-una-trail-de-113-cv-por-menos-de-10.000-euros-y-ahora-te-regala-un-airbag-espanol.html",
 "todocircuito.com/noticias/43842-jerez-se-asegura-cinco-anos-mas-de-motogp-y-recibira-45-millones-de-euros-para-ponerse-al-dia.html",
-"todocircuito.com/noticias/43841-zontes-ya-vende-mas-motos-que-nadie-en-espana-y-ahora-llega-a-uno-de-los-templos-moteros-de-madrid.html"
+"todocircuito.com/noticias/43841-zontes-ya-vende-mas-motos-que-nadie-en-espana-y-ahora-llega-a-uno-de-los-templos-moteros-de-madrid.html",
+"todocircuito.com/noticias/43845-oficial:-alvaro-bautista-cruzara-el-charco-en-2027.html",
+"todocircuito.com/noticias/43844-ktm-ya-prueba-su-nueva-490-duke-y-podria-acabar-vendiendonos-una-550.html",
+"todocircuito.com/noticias/43843-valentino-rossi-ya-tiene-familiar-para-llevar-a-sus-hijas-al-colegio.-tiene-727-cv-y-un-motor-v8.html"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "gpone": {
 "visti": [
@@ -1998,10 +2009,12 @@
 "gpone.com/it/2026/12/22/motogp/parla-paco-sanchez-dalla-riunione-segreta-in-leopard-alla-ducati-cosi-laprilia-ha-perso-fernandez.html",
 "gpone.com/it/2026/12/22/motogp/le-pagelle-di-carlo-pernat-10-senza-bacio-allaprilia-9-alla-ducati-e-3-alla-yamaha.html",
 "gpone.com/it/2026/12/22/civ/civ-minimoto-arriva-il-trofeo-marco-simoncelli-ecco-novita-e-calendario-2027.html",
-"gpone.com/it/2026/12/22/motogp/adelaide-muore-una-ragazza-nel-cantiere-del-nuovo-circuito-motogp.html"
+"gpone.com/it/2026/12/22/motogp/adelaide-muore-una-ragazza-nel-cantiere-del-nuovo-circuito-motogp.html",
+"gpone.com/it/2026/12/22/motoamerica/ufficiale-bautista-in-motoamerica-con-la-ducati-e-sfida-a-petrucci.html",
+"gpone.com/it/2026/12/22/motogp/a-natale-siamo-tutti-piu-buoni-tranne-scalera-ecco-gli-auguri-di-marc-marquez.html"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -2028,7 +2041,7 @@
 "youtube.com/shorts/J6TtEtB7n7o"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50",
+"ultimo_ok": "22/12 20:14",
 "ultimo_errore": "22/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "fim": {
@@ -2041,7 +2054,7 @@
 "fim-moto.com/en/news/news-detail/article/mxgp-celebrates-30-years-with-born-on-dirt"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50",
+"ultimo_ok": "22/12 20:14",
 "ultimo_errore": "17/12 11:05 URLError: <urlopen error [Errno 101] Network is unreachable>"
 },
 "motojunior": {
@@ -2058,6 +2071,6 @@
 "fimmotojunior.com/news/2026/2027-applications-are-now-open"
 ],
 "errori": 0,
-"ultimo_ok": "22/12 17:50"
+"ultimo_ok": "22/12 20:14"
 }
 }
