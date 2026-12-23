@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:21:47 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:51:14 +0100</lastBuildDate>
+    <item>
+      <title>Fede, scaramanzia e routine: tutti i rituali pre-gara dei piloti di MotoGP</title>
+      <link>https://www.gpone.com/it/2026/12/23/motogp/fede-scaramanzia-e-routine-tutti-i-rituali-pre-gara-dei-piloti-di-motogp.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/23/motogp/fede-scaramanzia-e-routine-tutti-i-rituali-pre-gara-dei-piloti-di-motogp.html</guid>
+      <pubDate>Wed, 23 Dec 2026 20:31:09 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>The Final Piece Of The 2027 MotoGP Puzzle: Trackhouse Racing Confirms Manu Gonzalez For 2027</title>
       <link>https://motomatters.com/news/2026/12/23/the_final_piece_of_the_2027_motogp.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/el-manager-de-raul-fernandez-da-detalles-del-acuerdo-con-ducati-tendremos-la-moto-y-el-equipo-para-aspirar-al-titulo/</guid>
       <pubDate>Sat, 19 Dec 2026 16:00:16 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Jason O’Halloran reveals what he “missed” about BSB during title-winning EWC season</title>
-      <link>https://www.crash.net/bsb/news/1112276/1/jason-ohalloran-reveals-what-he-missed-about-bsb-during-title-winning-ewc-season</link>
-      <guid isPermaLink="true">https://www.crash.net/bsb/news/1112276/1/jason-ohalloran-reveals-what-he-missed-about-bsb-during-title-winning-ewc-season</guid>
-      <pubDate>Sat, 19 Dec 2026 16:00:00 +0100</pubDate>
-      <category>Crash</category>
     </item>
   </channel>
 </rss>

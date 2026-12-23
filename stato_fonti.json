@@ -9,7 +9,7 @@
 "youtube.com/watch?v=tuFC8OzPmaY"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21",
+"ultimo_ok": "23/12 20:50",
 "ultimo_errore": "23/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
@@ -94,7 +94,7 @@
 "as.com/motor/motociclismo/manugasss-cierra-definitivamente-la-parrilla-de-motogp-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "circuito-valencia": {
 "visti": [
@@ -120,7 +120,7 @@
 "circuitricardotormo.com/pole-para-marco-bezzecchi-con-nuevo-record-absoluto-del-circuit-ricardo-tormo"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21",
+"ultimo_ok": "23/12 20:50",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -223,10 +223,11 @@
 "corsedimoto.com/in-pista/i-movimenti-del-civ-superbike-nuovi-team-al-via-atomico-racing-punta-sulla-continuta",
 "corsedimoto.com/in-pista/british-superbike-kyle-ryde-puo-vincere-anche-con-la-honda-occhio-a-ryan-vickers",
 "corsedimoto.com/motogp/motogp-2026-bezzecchi-marquez-punti-sprint",
-"corsedimoto.com/in-pista/alvaro-bautista-addio-zavorra-cosa-dice-regolamento-motoamerica-superbike"
+"corsedimoto.com/in-pista/alvaro-bautista-addio-zavorra-cosa-dice-regolamento-motoamerica-superbike",
+"corsedimoto.com/in-pista/i-movimenti-del-civ-superbike-nuovi-team-al-via-atomico-racing-punta-sulla-continuita"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "crash": {
 "visti": [
@@ -323,7 +324,7 @@
 "crash.net/motogp/news/1112316/1/trackhouse-announces-manu-gonzalez-raul-fernandezs-motogp-replacement"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "diario-de-jerez": {
 "visti": [
@@ -355,7 +356,7 @@
 "diariodejerez.es/jerez/junta-inyecta-millones-cirjesa-asegurar-motogp-jerez_0_2008792060.html"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "dura-la-vita": {
 "visti": [
@@ -377,7 +378,7 @@
 "youtube.com/watch?v=tIaFKvwytYk"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21",
+"ultimo_ok": "23/12 20:50",
 "ultimo_errore": "23/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
@@ -437,7 +438,7 @@
 "elperiodico.com/es/deportes/20261215/marquez-accidente-jerez-hizo-valorar-137474585"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "gazzetta": {
 "visti": [
@@ -493,7 +494,7 @@
 "gazzetta.it/Motori/23-12-2026/giacomo-agostini-rossi-marquez-finiscano-cassano.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "marca": {
 "visti": [
@@ -585,7 +586,7 @@
 "marca.com/motor/motogp/2026/12/23/manu-gonzalez-ocupara-sitio-raul-fernandez-trackhouse.html"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "moto-it-motogp": {
 "visti": [
@@ -659,7 +660,7 @@
 "moto.it/MotoGP/giacomo-agostini-ingegnere-honoris-causa-e-sempre-un-piacere-eguagliare-enzo-ferrari.html"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "moto-it-superbike": {
 "visti": [
@@ -683,7 +684,7 @@
 "moto.it/superbike/sbk-ora-e-ufficiale-bautista-nel-motoamerica-con-ducati-strack-racing.html"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "motociclismo": {
 "visti": [
@@ -716,7 +717,7 @@
 "motociclismo.es/mundial-motogp/manu-gonzalez-ficha-trackhouse-completa-parrilla-motogp-2027_337993_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "motomatters": {
 "visti": [
@@ -748,7 +749,7 @@
 "motomatters.com/news/2026/12/23/the_final_piece_of_the_2027_motogp.html"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "motorsport-com": {
 "visti": [
@@ -857,7 +858,7 @@
 "it.motorsport.com/motogp/news/motogp-ecco-cosa-manchera-ai-piloti-dei-razzi-1000cc/10884553"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "motorsport-magazine": {
 "visti": [
@@ -877,7 +878,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/motogps-battle-of-the-brands-how-aprilia-beat-ducati-in-2026"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "motorsport-total": {
 "visti": [
@@ -977,7 +978,7 @@
 "motorsport-total.com/motogp/news/motogp-2027-trackhouse-aprilia-holt-moto2-weltmeister-manuel-gonzalez-26122303"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "motosan": {
 "visti": [
@@ -1163,7 +1164,7 @@
 "motosan.es/motogp/rossi-confiesa-que-gano-a-biaggi-con-doce-puntos-de-sutura-por-circuncision"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "motosprint": {
 "visti": [
@@ -1263,7 +1264,7 @@
 "motosprint.it/news/motomondiale/moto-gp/2026/12/23-9405187/l_occasione_di_una_vita_gonzlez_sale_in_motogp_con_il_team_trackhouse"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1397,7 +1398,7 @@
 "mundodeportivo.com/motor/motogp/20261223/1004266392/oficial-trackhouse-anuncia-fichaje-manu-gonzalez-corrige-error-garrafal.html"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "palco23": {
 "visti": [
@@ -1406,7 +1407,7 @@
 "palco23.mundodeportivo.com/equipamiento/la-junta-de-andalucia-inyecta-45-millones-al-circuito-de-jerez-para-mantener-motogp-hasta-2031"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21",
+"ultimo_ok": "23/12 20:50",
 "ultimo_errore": "22/12 05:25 TimeoutError: The read operation timed out"
 },
 "racesport": {
@@ -1479,7 +1480,7 @@
 "racesport.nl/nieuwe-honda-topman-wil-terug-naar-de-roots-goed-nieuws-voor-fabio-quartararo"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21",
+"ultimo_ok": "23/12 20:50",
 "ultimo_errore": "23/12 06:51 ParseError: mismatched tag: line 93, column 2"
 },
 "sky-sport-motogp": {
@@ -1539,7 +1540,7 @@
 "sport.sky.it/motogp/2026/12/22/motogp-aprilia-bagnaia-bezzecchi-piloti-piu-vincenti"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "speedweek": {
 "visti": [
@@ -1702,13 +1703,13 @@
 "speedweek.com/a/motogp/nach-motogp-vertrag-fuer-manu-gonzalez-intact-gp-boss-juergen-lingg-exklusiv"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21",
+"ultimo_ok": "23/12 20:50",
 "ultimo_errore": "21/12 08:54 HTTPError: HTTP Error 403: Forbidden"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "the-race": {
 "visti": [
@@ -1737,7 +1738,7 @@
 "the-race.com/motogp/the-least-understood-motorsport-maths-in-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "todocircuito": {
 "visti": [
@@ -1910,7 +1911,7 @@
 "todocircuito.com/noticias/43851-tuvieron-una-hora-para-ver-62-motos-en-una-nave-de-mexico-y-se-llevaron-18-ducati-de-motogp.html"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "gpone": {
 "visti": [
@@ -2099,10 +2100,11 @@
 "gpone.com/it/2026/12/23/motogp/raul-fernandez-come-marc-marquez-troppo-stress-siamo-sempre-al-limite.html",
 "gpone.com/it/2026/12/23/civ/kevin-manfredi-ancora-in-rosso-correra-con-latomico-racing-team-anche-nel-2027.html",
 "gpone.com/it/2026/12/23/motogp/ufficiale-gonzalez-in-motogp-con-aprilia-trackhouse.html",
-"gpone.com/it/2026/12/23/motogp/lin-jarvis-nel-2015-valentinon-rossi-stuzzico-lorso-ma-marc-marquez-reagi-diversamente-dagli-altri.html"
+"gpone.com/it/2026/12/23/motogp/lin-jarvis-nel-2015-valentinon-rossi-stuzzico-lorso-ma-marc-marquez-reagi-diversamente-dagli-altri.html",
+"gpone.com/it/2026/12/23/motogp/fede-scaramanzia-e-routine-tutti-i-rituali-pre-gara-dei-piloti-di-motogp.html"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -2130,7 +2132,7 @@
 "youtube.com/watch?v=ZJ0Rx3U3SfY"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21",
+"ultimo_ok": "23/12 20:50",
 "ultimo_errore": "23/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "fim": {
@@ -2146,7 +2148,7 @@
 "fim-moto.com/en/news/news-detail/article/cwmythig-hill-to-host-fim-6daysr-enduro-of-nations-in-2027"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21",
+"ultimo_ok": "23/12 20:50",
 "ultimo_errore": "17/12 11:05 URLError: <urlopen error [Errno 101] Network is unreachable>"
 },
 "motojunior": {
@@ -2163,6 +2165,6 @@
 "fimmotojunior.com/news/2026/2027-applications-are-now-open"
 ],
 "errori": 0,
-"ultimo_ok": "23/12 20:21"
+"ultimo_ok": "23/12 20:50"
 }
 }
