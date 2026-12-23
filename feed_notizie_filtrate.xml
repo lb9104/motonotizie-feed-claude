@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:51:32 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:52:45 +0100</lastBuildDate>
+    <item>
+      <title>Jerez ottiene 4,5 milioni di euro per aggiornarsi</title>
+      <link>https://www.moto.it/MotoGP/jerez-ottiene-4-5-milioni-di-euro-per-aggiornarsi.html</link>
+      <guid isPermaLink="true">https://www.moto.it/MotoGP/jerez-ottiene-4-5-milioni-di-euro-per-aggiornarsi.html</guid>
+      <pubDate>Wed, 23 Dec 2026 17:33:13 +0100</pubDate>
+      <category>Moto.it motogp</category>
+    </item>
+    <item>
+      <title>Indi Schunselaar in 2027 with new VLR Racing Academy in R7 World Cup</title>
+      <link>https://www.racesport.nl/indi-schunselaar-in-2027-met-nieuwe-vlr-racing-academy-in-r7-world-cup/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/indi-schunselaar-in-2027-met-nieuwe-vlr-racing-academy-in-r7-world-cup/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:58:37 +0100</pubDate>
+      <category>Racesport</category>
+    </item>
     <item>
       <title>Ufficiale, Manu Gonzalez in MotoGP con Aprilia Trackhouse</title>
       <link>https://www.gpone.com/it/2026/12/23/motogp/ufficiale-gonzalez-in-motogp-con-aprilia-trackhouse.html</link>
@@ -26,6 +40,13 @@
       <guid isPermaLink="true">https://www.the-race.com/motogp/moto2-champion-secures-long-awaited-motogp-move/</guid>
       <pubDate>Wed, 23 Dec 2026 16:25:06 +0100</pubDate>
       <category>The Race</category>
+    </item>
+    <item>
+      <title>Former MotoGP racer and WorldSBK champion confirms next career move</title>
+      <link>https://www.crash.net/wsbk/news/1112455/1/former-motogp-racer-and-worldsbk-champion-confirms-next-career-move</link>
+      <guid isPermaLink="true">https://www.crash.net/wsbk/news/1112455/1/former-motogp-racer-and-worldsbk-champion-confirms-next-career-move</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:48 +0100</pubDate>
+      <category>Crash</category>
     </item>
     <item>
       <title>Lin Jarvis: “Nel 2015 Valentino Rossi stuzzicò l’orso, ma Marc Marquez reagì diversamente dagli altri”</title>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/19/motogp/martinez-il-coach-di-marc-marquez-per-vincere-il-10deg-mondiale-ha-imparato-ad-accontentarsi.html</guid>
       <pubDate>Sat, 19 Dec 2026 15:39:35 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>Momoven Racing affida a Massimo Capanna la direzione tecnica della Moto3 per il 2027</title>
-      <link>https://www.gpone.com/it/2026/12/19/moto3/momoven-racing-affida-a-massimo-capanna-la-direzione-tecnica-della-moto3-per-il-2027.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/19/moto3/momoven-racing-affida-a-massimo-capanna-la-direzione-tecnica-della-moto3-per-il-2027.html</guid>
-      <pubDate>Sat, 19 Dec 2026 14:45:30 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Alex Marquez emotional about Gresini: "Like a second life"</title>
-      <link>https://www.motorsport-total.com/motogp/news/alex-marquez-emotional-ueber-gresini-wie-ein-zweites-leben-26121902</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/alex-marquez-emotional-ueber-gresini-wie-ein-zweites-leben-26121902</guid>
-      <pubDate>Sat, 19 Dec 2026 14:39:04 +0100</pubDate>
-      <category>Motorsport-Total Motorrad</category>
-    </item>
-    <item>
-      <title>Marco Bezzecchi: Guest at Kimi Antonelli's World Championship celebration in Imola</title>
-      <link>https://www.speedweek.com/a/motogp/marco-bezzecchi-wm-feier-kimi-antonelli-imola</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marco-bezzecchi-wm-feier-kimi-antonelli-imola</guid>
-      <pubDate>Sat, 19 Dec 2026 14:10:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
