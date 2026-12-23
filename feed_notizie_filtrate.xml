@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:55:42 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:51:42 +0100</lastBuildDate>
+    <item>
+      <title>Márquez's physiotherapist: "I was clear that he needed a fourth operation to fix his arm"</title>
+      <link>https://www.motosan.es/motogp/el-fisioterapeuta-de-marquez-tenia-una-hipotesis-de-que-el-humero-estaba-rotado/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/el-fisioterapeuta-de-marquez-tenia-una-hipotesis-de-que-el-humero-estaba-rotado/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:28 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Il PILOTA MotoGP, il suo TECNICO e come RAGIONANO insieme: DOVI intervista MAX BARTOLINI</title>
       <link>https://www.youtube.com/watch?v=tuFC8OzPmaY</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/hodgson-le-costo-marquez-a-rossi-el-titulo-de-2015-por-supuesto-pero-habia-una-razon-para-ello/</guid>
       <pubDate>Fri, 18 Dec 2026 16:00:35 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Un anno di motori: da Antonelli a Marquez, tutti gli speciali di Sky Sport durante le Feste</title>
-      <link>https://it.motorsport.com/f1/news/un-anno-di-motori-da-antonelli-a-marquez-tutti-gli-speciali-di-sky-sport-durante-le-feste/10883502/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/f1/news/un-anno-di-motori-da-antonelli-a-marquez-tutti-gli-speciali-di-sky-sport-durante-le-feste/10883502/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Fri, 18 Dec 2026 15:26:01 +0100</pubDate>
-      <category>Motorsport.com</category>
     </item>
   </channel>
 </rss>
