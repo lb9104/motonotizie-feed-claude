@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:52:45 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:21:47 +0100</lastBuildDate>
+    <item>
+      <title>The Final Piece Of The 2027 MotoGP Puzzle: Trackhouse Racing Confirms Manu Gonzalez For 2027</title>
+      <link>https://motomatters.com/news/2026/12/23/the_final_piece_of_the_2027_motogp.html</link>
+      <guid isPermaLink="true">https://motomatters.com/news/2026/12/23/the_final_piece_of_the_2027_motogp.html</guid>
+      <pubDate>Wed, 23 Dec 2026 18:05:45 +0100</pubDate>
+      <category>MotoMatters</category>
+    </item>
     <item>
       <title>Jerez ottiene 4,5 milioni di euro per aggiornarsi</title>
       <link>https://www.moto.it/MotoGP/jerez-ottiene-4-5-milioni-di-euro-per-aggiornarsi.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.crash.net/bsb/news/1112276/1/jason-ohalloran-reveals-what-he-missed-about-bsb-during-title-winning-ewc-season</guid>
       <pubDate>Sat, 19 Dec 2026 16:00:00 +0100</pubDate>
       <category>Crash</category>
-    </item>
-    <item>
-      <title>Martinez, il coach di Marc Marquez: "per vincere il 10° mondiale ha imparato ad accontentarsi"</title>
-      <link>https://www.gpone.com/it/2026/12/19/motogp/martinez-il-coach-di-marc-marquez-per-vincere-il-10deg-mondiale-ha-imparato-ad-accontentarsi.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/19/motogp/martinez-il-coach-di-marc-marquez-per-vincere-il-10deg-mondiale-ha-imparato-ad-accontentarsi.html</guid>
-      <pubDate>Sat, 19 Dec 2026 15:39:35 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
