@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:45:51 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:51:04 +0100</lastBuildDate>
+    <item>
+      <title>Dovizioso: "Toprak has enormous talent, but in MotoGP that's not enough"</title>
+      <link>https://www.motosan.es/motogp/dovizioso-toprak-tiene-un-talento-descomunal-pero-en-motogp-eso-no-es-suficiente/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/dovizioso-toprak-tiene-un-talento-descomunal-pero-en-motogp-eso-no-es-suficiente/</guid>
+      <pubDate>Wed, 23 Dec 2026 14:06:29 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
+    <item>
+      <title>SBK – Ora è ufficiale: Bautista nel MotoAmerica con Ducati Strack Racing</title>
+      <link>https://www.moto.it/superbike/sbk-ora-e-ufficiale-bautista-nel-motoamerica-con-ducati-strack-racing.html</link>
+      <guid isPermaLink="true">https://www.moto.it/superbike/sbk-ora-e-ufficiale-bautista-nel-motoamerica-con-ducati-strack-racing.html</guid>
+      <pubDate>Wed, 23 Dec 2026 13:56:31 +0100</pubDate>
+      <category>Moto.it superbike</category>
+    </item>
     <item>
       <title>MotoGP | Raul Fernandez e il calendario impegnativo: "La stagione è troppo lunga, abbiamo troppo stress"</title>
       <link>https://it.motorsport.com/motogp/news/motogp-raul-fernandez-e-il-calendario-impegnativo-la-stagione-e-troppo-lunga-abbiamo-troppo-stress/10882937/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/padre-rossi-cree-en-reconciliacion-con-marquez-tiempo-puede-cambiar-rivalidades_337959_102.html</guid>
       <pubDate>Fri, 18 Dec 2026 11:51:00 +0100</pubDate>
       <category>Motociclismo</category>
-    </item>
-    <item>
-      <title>Formula 1 team principal at Ferrari? Tech3 KTM boss Günther Steiner dismisses the idea</title>
-      <link>https://www.speedweek.com/a/motogp/formel-1-teamchef-bei-ferrari-tech3-ktm-boss-guenther-steiner-winkt-ab</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/formel-1-teamchef-bei-ferrari-tech3-ktm-boss-guenther-steiner-winkt-ab</guid>
-      <pubDate>Fri, 18 Dec 2026 11:51:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Valentino Rossi, da eroe nazionale a eroe divisivo: è cambiato lui o siamo cambiati noi?</title>
-      <link>https://www.moto.it/MotoGP/valentino-rossi-eroe-nazionale-eroe-divisivo-cambiato-lui-siamo-cambiati-noi.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/valentino-rossi-eroe-nazionale-eroe-divisivo-cambiato-lui-siamo-cambiati-noi.html</guid>
-      <pubDate>Fri, 18 Dec 2026 11:49:27 +0100</pubDate>
-      <category>Moto.it motogp</category>
     </item>
   </channel>
 </rss>
