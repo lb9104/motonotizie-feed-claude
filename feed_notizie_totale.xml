@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:51:04 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:51:30 +0100</lastBuildDate>
     <item>
       <title>Dovizioso: "Toprak has enormous talent, but in MotoGP that's not enough"</title>
       <link>https://www.motosan.es/motogp/dovizioso-toprak-tiene-un-talento-descomunal-pero-en-motogp-eso-no-es-suficiente/</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="true">https://www.moto.it/superbike/sbk-ora-e-ufficiale-bautista-nel-motoamerica-con-ducati-strack-racing.html</guid>
       <pubDate>Wed, 23 Dec 2026 13:56:31 +0100</pubDate>
       <category>Moto.it superbike</category>
+    </item>
+    <item>
+      <title>For Bezzecchi fans: AGV presents the "Signature Helmet" with the number 72</title>
+      <link>https://www.speedweek.com/a/motogp/agv-signature-helm-bezzecchi-72</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/agv-signature-helm-bezzecchi-72</guid>
+      <pubDate>Wed, 23 Dec 2026 13:45:00 +0100</pubDate>
+      <category>Speedweek</category>
     </item>
     <item>
       <title>MotoGP | Raul Fernandez e il calendario impegnativo: "La stagione è troppo lunga, abbiamo troppo stress"</title>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.racesport.nl/tardozzi-verdedigt-keuze-voor-raul-fernandez-en-haalt-uit-naar-aprilia/</guid>
       <pubDate>Fri, 18 Dec 2026 11:52:30 +0100</pubDate>
       <category>Racesport</category>
-    </item>
-    <item>
-      <title>Rossi's father believes in a reconciliation with Márquez: "Time can change rivalries"</title>
-      <link>https://www.motociclismo.es/mundial-motogp/padre-rossi-cree-en-reconciliacion-con-marquez-tiempo-puede-cambiar-rivalidades_337959_102.html</link>
-      <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/padre-rossi-cree-en-reconciliacion-con-marquez-tiempo-puede-cambiar-rivalidades_337959_102.html</guid>
-      <pubDate>Fri, 18 Dec 2026 11:51:00 +0100</pubDate>
-      <category>Motociclismo</category>
     </item>
   </channel>
 </rss>
