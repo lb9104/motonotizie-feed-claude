@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:52:09 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:51:30 +0100</lastBuildDate>
+    <item>
+      <title>Chi è Manu González, Campione Moto2 che ha dovuto affrontare tante difficoltà prima di passare alla MotoGP</title>
+      <link>https://it.motorsport.com/motogp/news/chi-e-manu-gonzalez-campione-moto2-che-ha-dovuto-affrontare-tante-difficolta-prima-di-passare-alla-/10884745/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/chi-e-manu-gonzalez-campione-moto2-che-ha-dovuto-affrontare-tante-difficolta-prima-di-passare-alla-/10884745/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Thu, 24 Dec 2026 11:48:03 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
+    <item>
+      <title>Le pagelle di Carlo Pernat: “Bagnaia è un capitale nostro”, ma gli dà 4. Márquez 10 e lode, Acosta 9</title>
+      <link>https://www.gpone.com/it/2026/12/24/motogp/le-pagelle-di-carlo-pernat-10-e-lode-a-marquez-9-ad-acosta-e-4-a-bagnaia.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/24/motogp/le-pagelle-di-carlo-pernat-10-e-lode-a-marquez-9-ad-acosta-e-4-a-bagnaia.html</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:01 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Bulega: What he likes better about the 850 Ducati compared to the 1000</title>
       <link>https://www.speedweek.com/a/motogp/bulega-850er-ducati-vs-1000er</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/pecco-bagnaia-hasser-groesste-fans-aprilia-2027</guid>
       <pubDate>Sat, 19 Dec 2026 20:50:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Render, ecco come funziona il flussometro che frena la Ducati in Superbike</title>
-      <link>https://www.corsedimoto.com/superbike/render-ecco-come-funziona-il-flussometro-che-frena-la-ducati-in-superbike</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/superbike/render-ecco-come-funziona-il-flussometro-che-frena-la-ducati-in-superbike</guid>
-      <pubDate>Sat, 19 Dec 2026 20:30:00 +0100</pubDate>
-      <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Márquez's assistant: "Marc decided to enjoy racing more and focus more on his own happiness"</title>
-      <link>https://www.motosan.es/motogp/el-asistente-de-marquez-marc-decidio-disfrutar-mas-de-las-carreras-y-centrarse-mas-en-su-propia-felicidad/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/el-asistente-de-marquez-marc-decidio-disfrutar-mas-de-las-carreras-y-centrarse-mas-en-su-propia-felicidad/</guid>
-      <pubDate>Sat, 19 Dec 2026 20:00:17 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
