@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:40 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:51:31 +0100</lastBuildDate>
+    <item>
+      <title>Zambenedetti: “Ducati non è contenta delle nuove regole Superbike 2027: serve maggiore chiarezza”</title>
+      <link>https://www.gpone.com/it/2026/12/24/wsbk/zambenedetti-ducati-non-e-contenta-delle-nuove-regole-serve-maggiore-chiarezza.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/24/wsbk/zambenedetti-ducati-non-e-contenta-delle-nuove-regole-serve-maggiore-chiarezza.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:09:41 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Martín loses count of his operations: "It saddens me a bit, it's crazy at my age"</title>
       <link>https://www.motosan.es/motogp/martin-pierde-la-cuenta-de-sus-operaciones-me-entristece-un-poco-es-una-locura-para-mi-edad/</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/18-9394030/botta_e_risposta_tra_aprilia_e_ducati_chi_sar_la_nazionale_italiana_della_motogp_</guid>
       <pubDate>Fri, 18 Dec 2026 19:17:00 +0100</pubDate>
       <category>Motosprint</category>
-    </item>
-    <item>
-      <title>Moto2, Boscoscuro rimpiazza Lunetta con Zurutuza</title>
-      <link>https://sport.sky.it/motogp/2026/12/18/moto-2-lunetta-boscoscuro-separazione-news</link>
-      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/18/moto-2-lunetta-boscoscuro-separazione-news</guid>
-      <pubDate>Fri, 18 Dec 2026 19:17:00 +0100</pubDate>
-      <category>Sky Sport MotoGP</category>
     </item>
   </channel>
 </rss>
