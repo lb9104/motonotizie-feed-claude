@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:51:53 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:41:38 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP | Ecco come si sono comportati i tanti sostituti scesi in pista nel 2026</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-ecco-come-si-sono-comportati-i-tanti-sostituti-scesi-in-pista-nel-2026/10882576/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-ecco-come-si-sono-comportati-i-tanti-sostituti-scesi-in-pista-nel-2026/10882576/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Thu, 24 Dec 2026 18:28:04 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
     <item>
       <title>One sentence stuck in my mind: When Marquez realized that he was a role model</title>
       <link>https://www.speedweek.com/a/motogp/marquez-begriff-vorbild-rolle</link>
@@ -19,6 +26,13 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/chinesische-rennfahrer-superbike-wm</guid>
       <pubDate>Thu, 24 Dec 2026 17:51:00 +0100</pubDate>
       <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Happy Holidays, Happy New Year: A Brief Hiatus And Immense Gratitude</title>
+      <link>https://motomatters.com/blog_entry/2026/12/24/happy_holidays_happy_new_year_a_brief.html</link>
+      <guid isPermaLink="true">https://motomatters.com/blog_entry/2026/12/24/happy_holidays_happy_new_year_a_brief.html</guid>
+      <pubDate>Thu, 24 Dec 2026 17:44:30 +0100</pubDate>
+      <category>MotoMatters</category>
     </item>
     <item>
       <title>KTM Technical Director Sebastian Risse On Developing The 850, Pedro Acosta's Feedback, And The Value Of Pol Espargaro</title>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/carlos-ezpeleta-warum-2027-die-rennen-spaeter-starten-werden-26122003</guid>
       <pubDate>Sun, 20 Dec 2026 14:41:05 +0100</pubDate>
       <category>Motorsport-Total Motorrad</category>
-    </item>
-    <item>
-      <title>Francesco Bagnaia on Márquez's dominance, the criticism and his new challenge</title>
-      <link>https://www.racesport.nl/francesco-bagnaia-over-de-dominantie-van-marquez-de-kritiek-en-zijn-nieuwe-uitdaging/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/francesco-bagnaia-over-de-dominantie-van-marquez-de-kritiek-en-zijn-nieuwe-uitdaging/</guid>
-      <pubDate>Sun, 20 Dec 2026 14:35:18 +0100</pubDate>
-      <category>Racesport</category>
-    </item>
-    <item>
-      <title>Pernat: "Riders always carry death as a passenger"</title>
-      <link>https://www.motosan.es/motogp/pernat-los-pilotos-siempre-llevan-a-la-muerte-como-pasajera/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/pernat-los-pilotos-siempre-llevan-a-la-muerte-como-pasajera/</guid>
-      <pubDate>Sun, 20 Dec 2026 14:00:47 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
