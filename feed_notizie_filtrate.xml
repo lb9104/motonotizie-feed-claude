@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:51:54 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:51:18 +0100</lastBuildDate>
+    <item>
+      <title>40 cadute in meno nel 2026 in Superbike! Bassani il migliore</title>
+      <link>https://www.gpone.com/it/2026/12/24/wsbk/40-cadute-in-meno-nel-2026-in-superbike-bassani-il-migliore.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/24/wsbk/40-cadute-in-meno-nel-2026-in-superbike-bassani-il-migliore.html</guid>
+      <pubDate>Thu, 24 Dec 2026 14:35:44 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
+    <item>
+      <title>TVS Apache RTE, l’elettrica indiana vola a 288 km/h</title>
+      <link>https://www.gpone.com/it/2026/12/24/news/tvs-apache-rte-lelettrica-indiana-vola-a-288-kmh.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/24/news/tvs-apache-rte-lelettrica-indiana-vola-a-288-kmh.html</guid>
+      <pubDate>Thu, 24 Dec 2026 13:03:41 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Aprilia has found a place to put two fans on the front wheel of its bikes</title>
       <link>https://www.todocircuito.com/noticias/43858-aprilia-ha-encontrado-un-sitio-para-poner-dos-ventiladores-en-la-rueda-delantera-de-sus-motos.html</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/valentino-rossi-nennt-seine-favoriten-fuer-den-motogp-titel-2027-26122002</guid>
       <pubDate>Sun, 20 Dec 2026 09:40:30 +0100</pubDate>
       <category>Motorsport-Total Motorrad</category>
-    </item>
-    <item>
-      <title>Women’s European Championship: il 2027 scatta a Misano, gran finale a Vallelunga</title>
-      <link>https://www.gpone.com/it/2026/12/20/wsbk/womens-european-championship-il-2027-scatta-a-misano-gran-finale-a-vallelunga.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/20/wsbk/womens-european-championship-il-2027-scatta-a-misano-gran-finale-a-vallelunga.html</guid>
-      <pubDate>Sun, 20 Dec 2026 09:23:22 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Marquez entra in Ducati al Camp Nou e dà il calcio d’inizio a Barcellona-Real Sociedad</title>
-      <link>https://www.gpone.com/it/2026/12/20/motogp/marquez-entra-in-ducati-al-camp-nou-e-da-il-calcio-dinizio-a-barcellona-real-sociedad.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/20/motogp/marquez-entra-in-ducati-al-camp-nou-e-da-il-calcio-dinizio-a-barcellona-real-sociedad.html</guid>
-      <pubDate>Sun, 20 Dec 2026 09:05:11 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
