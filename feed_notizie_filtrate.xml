@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:41:38 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:51:10 +0100</lastBuildDate>
+    <item>
+      <title>Gradara Corse sbarca nel CIV Superbike 2027 con un’Aprilia per Davide Conte</title>
+      <link>https://www.gpone.com/it/2026/12/24/civ/gradara-corse-sbarca-nel-civ-superbike-2027-con-unaprilia-per-davide-conte.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/24/civ/gradara-corse-sbarca-nel-civ-superbike-2027-con-unaprilia-per-davide-conte.html</guid>
+      <pubDate>Thu, 24 Dec 2026 19:21:02 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>MotoGP | Ecco come si sono comportati i tanti sostituti scesi in pista nel 2026</title>
       <link>https://it.motorsport.com/motogp/news/motogp-ecco-come-si-sono-comportati-i-tanti-sostituti-scesi-in-pista-nel-2026/10882576/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/superbike-wm-michelin-motogp-piloten-vorteil</guid>
       <pubDate>Sun, 20 Dec 2026 14:50:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Carlos Ezpeleta: Why the races will start later in 2027</title>
-      <link>https://www.motorsport-total.com/motogp/news/carlos-ezpeleta-warum-2027-die-rennen-spaeter-starten-werden-26122003</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/carlos-ezpeleta-warum-2027-die-rennen-spaeter-starten-werden-26122003</guid>
-      <pubDate>Sun, 20 Dec 2026 14:41:05 +0100</pubDate>
-      <category>Motorsport-Total Motorrad</category>
     </item>
   </channel>
 </rss>
