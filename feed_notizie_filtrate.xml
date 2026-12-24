@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:51:37 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:40 +0100</lastBuildDate>
+    <item>
+      <title>Martín loses count of his operations: "It saddens me a bit, it's crazy at my age"</title>
+      <link>https://www.motosan.es/motogp/martin-pierde-la-cuenta-de-sus-operaciones-me-entristece-un-poco-es-una-locura-para-mi-edad/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/martin-pierde-la-cuenta-de-sus-operaciones-me-entristece-un-poco-es-una-locura-para-mi-edad/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:00:44 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Fede, scaramanzia e routine: tutti i rituali pre-gara dei piloti di MotoGP</title>
       <link>https://www.gpone.com/it/2026/12/23/motogp/fede-scaramanzia-e-routine-tutti-i-rituali-pre-gara-dei-piloti-di-motogp.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/sachsenring-agostini-comeback</guid>
       <pubDate>Sat, 19 Dec 2026 18:36:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>MotoGP | Alex Rins rivela: "Gli anni in Yamaha sono stati più duri mentalmente che fisicamente"</title>
-      <link>https://it.motorsport.com/motogp/news/motogp-alex-rins-rivela-gli-anni-in-yamaha-sono-stati-piu-duri-mentalmente-che-fisicamente/10883764/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-alex-rins-rivela-gli-anni-in-yamaha-sono-stati-piu-duri-mentalmente-che-fisicamente/10883764/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Sat, 19 Dec 2026 18:28:26 +0100</pubDate>
-      <category>Motorsport.com</category>
     </item>
   </channel>
 </rss>
