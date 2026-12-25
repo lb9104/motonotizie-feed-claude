@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:51:58 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:56:18 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP 2027, la griglia: 22 piloti, 11 squadre e una rivoluzione che promette spettacolo...</title>
+      <link>https://www.gazzetta.it/Moto/moto-GP/25-12-2026/moto-gp-la-griglia-2027-tutto-quello-che-c-e-da-sapere.shtml</link>
+      <guid isPermaLink="true">https://www.gazzetta.it/Moto/moto-GP/25-12-2026/moto-gp-la-griglia-2027-tutto-quello-che-c-e-da-sapere.shtml</guid>
+      <pubDate>Fri, 25 Dec 2026 21:09:01 +0100</pubDate>
+      <category>Gazzetta</category>
+    </item>
+    <item>
+      <title>This is how MotoGP riders prepare before heading out onto the track: superstitions, prayers, and chats with their bikes</title>
+      <link>https://www.motosan.es/motogp/asi-se-preparan-los-pilotos-de-motogp-antes-de-salir-a-pista-manias-rezos-y-conversaciones-con-sus-motos/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/asi-se-preparan-los-pilotos-de-motogp-antes-de-salir-a-pista-manias-rezos-y-conversaciones-con-sus-motos/</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:34 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Who will be the next MotoGP star? Marc Marquez doesn't think much of comparisons</title>
       <link>https://www.speedweek.com/a/motogp/naechster-motogp-star-marc-marquez-vergleiche</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://as.com/motor/motociclismo/marquez-ahora-tengo-que-entender-que-es-la-vida-f202612-n/</guid>
       <pubDate>Sun, 20 Dec 2026 12:50:57 +0100</pubDate>
       <category>AS</category>
-    </item>
-    <item>
-      <title>Marc Márquez rides into Camp Nou on a Ducati and performs the kick-off for FC Barcelona</title>
-      <link>https://www.racesport.nl/marc-marquez-rijdt-op-ducati-camp-nou-binnen-en-verricht-aftrap-bij-fc-barcelona/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/marc-marquez-rijdt-op-ducati-camp-nou-binnen-en-verricht-aftrap-bij-fc-barcelona/</guid>
-      <pubDate>Sun, 20 Dec 2026 12:04:20 +0100</pubDate>
-      <category>Racesport</category>
-    </item>
-    <item>
-      <title>Gigi Dall'Igna: "We knew we couldn't afford to make any mistakes"</title>
-      <link>https://www.speedweek.com/a/motogp/gigi-dalligna-ducati-corse-motogp-2026-marquez-wm-titel</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/gigi-dalligna-ducati-corse-motogp-2026-marquez-wm-titel</guid>
-      <pubDate>Sun, 20 Dec 2026 11:51:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
