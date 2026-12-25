@@ -1,75 +1,5 @@
 [
 {
-"quando": "2026-12-18 17:52",
-"fonte": "Corsedimoto",
-"titolo": "La sella MotoGP che sembrava impossibile: Manuel Gonzalez e la mano del destino",
-"link": "https://www.corsedimoto.com/motogp/sella-motogp-aprilia-sembrava-impossibile-manuel-gonzalez-mano-destino",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-18 17:52",
-"fonte": "Crash",
-"titolo": "Pecco Bagnaia reflects on “reluctant” end to Ducati MotoGP stint",
-"link": "https://www.crash.net/motogp/news/1112350/1/pecco-bagnaia-reflects-reluctant-end-ducati-motogp-stint",
-"motivo": "fuori dal filtrato"
-},
-{
-"quando": "2026-12-18 17:52",
-"fonte": "FIM",
-"titolo": "Christmas sales now on at the official FIM merchandising store",
-"link": "https://www.fim-moto.com/en/news/news-detail/article/christmas-sales-now-on-at-the-official-fim-merchandising-store",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-18 17:52",
-"fonte": "FIM",
-"titolo": "FIM announces 2027 Bajas World Cup calendar",
-"link": "https://www.fim-moto.com/en/news/news-detail/article/fim-announces-2027-bajas-world-cup-calendar",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-18 17:52",
-"fonte": "GpOne",
-"titolo": "Ricky Brabec si ritira: la Dakar 2027 sarà la sua ultima gara in moto",
-"link": "https://www.gpone.com/it/2026/12/18/dakar/ricky-brabec-si-ritira-la-dakar-2027-sara-la-sua-ultima-gara-in-moto.html",
-"motivo": "fuori dal filtrato"
-},
-{
-"quando": "2026-12-18 17:52",
-"fonte": "Motosan Corse",
-"titolo": "El futuro de Dani Pedrosa: él mismo responde las alternativas",
-"link": "https://www.motosan.es/motogp/el-futuro-de-dani-pedrosa-el-mismo-responde-las-alternativas/",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-18 17:52",
-"fonte": "Motosan Corse",
-"titolo": "A la venta una de las pocas unidades de la V4 de dos tiempos creada por Suter",
-"link": "https://www.motosan.es/motos/a-la-venta-una-de-las-pocas-unidades-de-la-v4-de-dos-tiempos-creada-por-suter/",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-18 17:52",
-"fonte": "Sky Sport MotoGP",
-"titolo": "Tardozzi: \"Aprilia nazionale? Ducati 18 italiani in 12 anni...\" a gpone Le parole del team manager Ducati a GpOne dopo l'annuncio di Raul Fernandez al posto di Marc... 18 dic - 16:45",
-"link": "https://sport.sky.it/motogp/2026/12/18/ducati-raul-fernandez-tardozzi-intervista",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-18 17:52",
-"fonte": "Todocircuito",
-"titolo": "El único estadounidense que ha ganado el Dakar en moto anuncia su retirada a los 35 años",
-"link": "https://www.todocircuito.com/noticias/43817-el-unico-estadounidense-que-ha-ganado-el-dakar-en-moto-anuncia-su-retirada-a-los-35-anos.html",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-18 17:52",
-"fonte": "Todocircuito",
-"titolo": "Ducati ya tiene scooter para sus pilotos de MotoGP y lo fabrica una empresa española",
-"link": "https://www.todocircuito.com/noticias/43815-ducati-ya-tiene-scooter-para-sus-pilotos-de-motogp-y-lo-fabrica-una-empresa-espanola.html",
-"motivo": "scartata dal task"
-},
-{
 "quando": "2026-12-18 20:51",
 "fonte": "Motosprint",
 "titolo": "Clamoroso in Moto2: Lunetta e Boscoscuro si separano!",
@@ -1258,5 +1188,33 @@
 "titolo": "Ezpeleta wants to introduce a transfer window in MotoGP: but legal obstacles are looming",
 "link": "https://www.racesport.nl/ezpeleta-wil-transferperiode-in-motogp-invoeren-maar-juridische-obstakels-liggen-op-de-loer/",
 "motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-25 20:51",
+"fonte": "AS",
+"titolo": "“Rossi was a victim of the Spanish gang”",
+"link": "https://as.com/motor/motociclismo/rossi-fue-victima-de-la-banda-espanola-f202612-n/",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-25 20:51",
+"fonte": "Motosan Corse",
+"titolo": "Up to €2,000 off and suitcases for €1: This is how this Japanese brand is wrapping up the year",
+"link": "https://www.motosan.es/sin_categoria/hasta-2-000-euros-de-descuento-y-maletas-por-1-euro-asi-cierra-el-ano-esta-marca-japonesa/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-25 20:51",
+"fonte": "Motosan Corse",
+"titolo": "Pedrosa explains how Márquez used an opposite riding approach in MotoGP to the usual one",
+"link": "https://www.motosan.es/motogp/pedrosa-explica-como-marquez-utilizo-un-enfoque-de-pilotaje-opuesto-en-motogp-a-lo-habitual/",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-25 20:51",
+"fonte": "Motosan Corse",
+"titolo": "If you were thinking of buying a 125cc motorcycle, watch out for this change that the Traffic Department is planning for 2027",
+"link": "https://www.motosan.es/motos/si-pensabas-comprarte-una-moto-de-125cc-ojo-con-este-cambio-que-prepara-trafico-para-2027/",
+"motivo": "scartata dal task"
 }
 ]

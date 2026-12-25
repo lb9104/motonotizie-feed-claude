@@ -5,7 +5,35 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:51:21 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:51:58 +0100</lastBuildDate>
+    <item>
+      <title>Who will be the next MotoGP star? Marc Marquez doesn't think much of comparisons</title>
+      <link>https://www.speedweek.com/a/motogp/naechster-motogp-star-marc-marquez-vergleiche</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/naechster-motogp-star-marc-marquez-vergleiche</guid>
+      <pubDate>Fri, 25 Dec 2026 20:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Superbike 2027, si riparte da zero: piloti, regolamento, test e calendario</title>
+      <link>https://www.corsedimoto.com/superbike/superbike-2027-si-riparte-da-zero-piloti-regolamento-test-e-calendario</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/superbike/superbike-2027-si-riparte-da-zero-piloti-regolamento-test-e-calendario</guid>
+      <pubDate>Fri, 25 Dec 2026 20:00:00 +0100</pubDate>
+      <category>Corsedimoto</category>
+    </item>
+    <item>
+      <title>A better Jerez with Marc Márquez's curve</title>
+      <link>https://www.diariodejerez.es/motos-jerez/jerez-mejor-curva-marc-marquez_0_2008812306.html</link>
+      <guid isPermaLink="true">https://www.diariodejerez.es/motos-jerez/jerez-mejor-curva-marc-marquez_0_2008812306.html</guid>
+      <pubDate>Fri, 25 Dec 2026 19:40:35 +0100</pubDate>
+      <category>Diario de Jerez</category>
+    </item>
+    <item>
+      <title>DUE CADUTE, QUASI UN RECORD #motorismo #proveliberepodcast #storiedimotori</title>
+      <link>https://www.youtube.com/shorts/8cTiY3kxwYs</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/8cTiY3kxwYs</guid>
+      <pubDate>Fri, 25 Dec 2026 18:00:33 +0100</pubDate>
+      <category>Prove Libere Podcast</category>
+    </item>
     <item>
       <title>Behind Stefano Manzi's mask: vertebral fracture still causing pain</title>
       <link>https://www.speedweek.com/a/superbike-wm/stefano-manzi-wirbelbruch-schmerzen</link>
@@ -1377,34 +1405,6 @@
       <guid isPermaLink="true">https://www.motosprint.it/news/mondo-racing/2026/12/18-9392442/ducati_900_ss_la_moto_con_cui_mike_hailwood_riscrisse_la_storia_del_tourist_trophy</guid>
       <pubDate>Mon, 21 Dec 2026 11:50:00 +0100</pubDate>
       <category>Motosprint</category>
-    </item>
-    <item>
-      <title>Moreno Codeluppi: "Siamo stati sul pezzo tutta la stagione" | ESCLUSIVA</title>
-      <link>https://www.motosprint.it/news/pista/endurance/2026/12/21-9396063/moreno_codeluppi_siamo_stati_sul_pezzo_tutta_la_stagione_esclusiva</link>
-      <guid isPermaLink="true">https://www.motosprint.it/news/pista/endurance/2026/12/21-9396063/moreno_codeluppi_siamo_stati_sul_pezzo_tutta_la_stagione_esclusiva</guid>
-      <pubDate>Mon, 21 Dec 2026 11:50:00 +0100</pubDate>
-      <category>Motosprint</category>
-    </item>
-    <item>
-      <title>Quartararo: His "Yamaha uncle" will miss him more than you think</title>
-      <link>https://www.speedweek.com/a/motogp/quartararo-sein-yamaha-onkel-wird-ihn-mehr-vermissen-als-man-denkt</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/quartararo-sein-yamaha-onkel-wird-ihn-mehr-vermissen-als-man-denkt</guid>
-      <pubDate>Mon, 21 Dec 2026 11:50:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Non solo la Moto2, Marc VDS chiude anche il progetto Endurance</title>
-      <link>https://www.gpone.com/it/2026/12/21/wsbk/non-solo-la-moto2-marc-vds-chiude-anche-il-progetto-endurance.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/21/wsbk/non-solo-la-moto2-marc-vds-chiude-anche-il-progetto-endurance.html</guid>
-      <pubDate>Mon, 21 Dec 2026 11:23:09 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Dani Holgado, il rookie che si ispira a Marquez: il team Gresini sa come lanciarlo</title>
-      <link>https://www.corsedimoto.com/motogp/dani-holgado-rookie-ispira-marquez-team-gresini-sa-come-lanciarlo</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/dani-holgado-rookie-ispira-marquez-team-gresini-sa-come-lanciarlo</guid>
-      <pubDate>Mon, 21 Dec 2026 11:10:00 +0100</pubDate>
-      <category>Corsedimoto</category>
     </item>
   </channel>
 </rss>
