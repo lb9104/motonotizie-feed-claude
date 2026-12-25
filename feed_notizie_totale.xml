@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:51:57 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:51:17 +0100</lastBuildDate>
+    <item>
+      <title>Alex Escrig turns the Forward project into a success story</title>
+      <link>https://www.racesport.nl/alex-escrig-maakt-van-het-forward-project-een-succesverhaal/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/alex-escrig-maakt-van-het-forward-project-een-succesverhaal/</guid>
+      <pubDate>Fri, 25 Dec 2026 13:15:20 +0100</pubDate>
+      <category>Racesport</category>
+    </item>
+    <item>
+      <title>10 drivers, 10 questions | Loris Veneman: “Never give up!”</title>
+      <link>https://www.racesport.nl/10-coureurs-10-vragen-loris-veneman-nooit-opgeven/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/10-coureurs-10-vragen-loris-veneman-nooit-opgeven/</guid>
+      <pubDate>Fri, 25 Dec 2026 12:15:56 +0100</pubDate>
+      <category>Racesport</category>
+    </item>
     <item>
       <title>How to get Marc Marquez’s MotoGP bike in GTA 6</title>
       <link>https://www.crash.net/motogp/news/1112452/1/how-get-marc-marquezs-motogp-bike-gta-6</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://as.com/motor/motociclismo/martin-confia-en-yamaha-f202612-n/</guid>
       <pubDate>Sat, 19 Dec 2026 21:06:56 +0100</pubDate>
       <category>AS</category>
-    </item>
-    <item>
-      <title>Mamola: "You can already see it in Rossi's 100 km, but Márquez isn't invited to that"</title>
-      <link>https://www.motosan.es/motogp/mamola-ya-se-ve-en-los-100-km-de-rossi-pero-a-marquez-no-le-invitan-a-eso/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/mamola-ya-se-ve-en-los-100-km-de-rossi-pero-a-marquez-no-le-invitan-a-eso/</guid>
-      <pubDate>Sat, 19 Dec 2026 21:00:43 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Pecco Bagnaia: "I consider my haters to be my biggest fans"</title>
-      <link>https://www.speedweek.com/a/motogp/pecco-bagnaia-hasser-groesste-fans-aprilia-2027</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/pecco-bagnaia-hasser-groesste-fans-aprilia-2027</guid>
-      <pubDate>Sat, 19 Dec 2026 20:50:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
