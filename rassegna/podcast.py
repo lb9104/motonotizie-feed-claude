@@ -3,6 +3,7 @@
 
   python3 -I rassegna/podcast.py copione [--data AAAA-MM-GG]
       Stampa il testo da leggere: senza link, foto e simboli, con le pronunce corrette.
+      Se c'e' rassegna/podcast/AAAA-MM-GG.txt (copione scritto per la voce) usa quello.
 
   python3 -I rassegna/podcast.py audio --out FILE.mp3 [--data AAAA-MM-GG] [--voce giovanni|FILE] [--modello italian_24l]
       Legge il copione con Pocket TTS. --voce accetta una voce del catalogo, una registrazione
@@ -23,8 +24,8 @@ PRONUNCE = {
     "BSB": "British Superbaik", "EWC": "Mondiale Endurance", "GP": "Gi Pi", "GPOne": "Gi Pi Uan",
     "CIV": "Civ", "FIM": "Fim", "IVA": "iva", "FP1": "prime prove libere", "CV": "cavalli", "kg": "chili",
     "HRC": "acca erre ci", "IDM": "i di emme", "AMT": "a emme ti", "R&B": "erre e bi",
-    "Superbike": "Superbaik", "Trackhouse": "Trec-haus", "Racing": "Reising", "Team": "Tim", "team": "tim",
-    "Aruba.it": "Aruba", "shakedown": "sceic daun", "Milwaukee": "Miluoki", "paddock": "peddoc",
+    "Superbike": "Superbaik", "Trackhouse": "Trechaus", "Racing": "Reising", "Team": "Tiim", "team": "tiim",
+    "Aruba.it": "Aruba", "shakedown": "sceic daun", "Milwaukee": "Milwoki", "Aprilia": "Aprìlia", "paddock": "peddoc",
     "Speedweek": "Spid-uik", "Superbikes": "Superbaiks",
 }
 RE_PRONUNCE = re.compile(r"(?<!\w)(" + "|".join(sorted(map(re.escape, PRONUNCE), key=len, reverse=True)) + r")(?!\w)")
@@ -78,54 +79,87 @@ def leggibile(t):
     return re.sub(r"\s+", " ", re.sub(r"[*_#]", "", t)).strip()
 
 
-def spezza(p, limite=130):
-    """Frasi brevi: oltre 50 token Pocket TTS puo' saltare parole."""
+def spezza(p, limite=170):
+    """Una frase alla volta, come vuole il modello. Quelle troppo lunghe (oltre 50 token salta parole)
+    si dividono solo alla virgola piu' vicina a meta': altrove la cadenza diventa innaturale."""
     for frase in re.split(r"(?<=[.!?;:])\s+", p):
-        while len(frase) > limite:
-            tagli = [m.end() for m in re.finditer(r",\s|\s(?=(?:e|ma|che|con|per|nel|al|in|di|del|della)\s)", frase[:limite])]
-            virgole = [x for x in tagli if frase[x - 2] == "," and x > 40]
-            k = (virgole or [x for x in tagli if x > 40] or [limite])[-1]
-            yield frase[:k].strip()
-            frase = frase[k:].strip()
-        if frase:
+        virgole = [m.end() for m in re.finditer(r",\s", frase)]
+        if len(frase) > limite and virgole:
+            k = min(virgole, key=lambda x: abs(x - len(frase) / 2))
+            yield from spezza(frase[:k].strip(), limite)
+            yield from spezza(frase[k:].strip(), limite)
+        elif frase:
             yield frase
 
 
+PASSAGGI = ["Partiamo dalla {}.", "Passiamo alla {}.", "Andiamo ora alla {}.", "Spazio anche alla {}."]
+NOMI = {"CIV": "Campionato Italiano Velocità", "BSB": "British Superbike", "EWC": "Mondiale Endurance",
+        "Endurance": "Mondiale Endurance", "WorldWCR": "Mondiale femminile", "CIV Minimoto": "CIV Minimoto"}
+
+
 def copione(md):
-    """Paragrafi da leggere, nell'ordine."""
-    out = []
+    """Paragrafi da leggere, dalla bozza Substack. I titoli delle notizie si saltano: letti da soli
+    suonano come etichette e ripetono la frase che segue."""
+    out, sezioni = [], 0
     for p in re.split(r"\n\s*\n", md.replace("\r", "")):
         p = p.strip()
-        if not p or p.startswith(("<http", "http", "*Foto", "\\[FOTO")):
+        if not p or p.startswith(("<http", "http", "*Foto", "\\[FOTO", "### ")):
             continue
-        t = leggibile(p.lstrip("# "))
         if p.startswith("# "):
-            t = f"Ciao, e benvenuti a Moto Notizie. {t}."
-        elif p.startswith("#") and t[-1] not in ".!?":
-            t += "."
-        out.append(t)
+            p = f"Ciao, e benvenuti a Moto Notizie! Questa è la {p[2:3].lower()}{p[3:]}."
+        elif p.startswith("## "):
+            nome = p[3:].strip()
+            frase = PASSAGGI[0 if not sezioni else 1 + (sezioni - 1) % 3].format(NOMI.get(nome, nome))
+            if nome in NOMI:  # nomi maschili
+                frase = frase.replace("dalla", "dal").replace("alla", "al")
+            p, sezioni = frase, sezioni + 1
+        out.append(leggibile(p))
     if not out:
         sys.exit("La bozza e' vuota.")
-    return out + ["È tutto per oggi. I link agli articoli sono sul canale Telegram Moto Notizie. A domani!"]
+    return out + ["È tutto, per oggi! I link agli articoli li trovate sul canale Telegram, Moto Notizie. A domani!"]
+
+
+def carica(data):
+    """Il copione scritto per la voce (rassegna/podcast/DATA.txt), se c'e'; altrimenti quello ricavato dalla bozza."""
+    f = os.path.join(HERE, "podcast", f"{data}.txt")
+    if os.path.exists(f):
+        return [leggibile(p) for p in re.split(r"\n\s*\n", open(f, encoding="utf-8").read()) if p.strip()]
+    f = os.path.join(HERE, "substack", f"{data}.md")
+    if not os.path.exists(f):
+        sys.exit(f"Manca la bozza {f}")
+    return copione(open(f, encoding="utf-8").read())
+
+
+def prepara(voce, modello):
+    global M, STATO, torch
+    import torch
+    from pocket_tts import TTSModel
+    torch.set_num_threads(2)
+    M = TTSModel.load_model(language=modello)
+    STATO = M.get_state_for_audio_prompt(voce)
+
+
+def leggi(frase):
+    torch.manual_seed(1)  # stessa frase, stessa lettura
+    return M.sample_rate, M.generate_audio(STATO, frase).numpy().astype("float32")
 
 
 def audio(paragrafi, voce, modello, uscita):
     import numpy as np
-    from pocket_tts import TTSModel
-    m = TTSModel.load_model(language=modello)
-    stato = m.get_state_for_audio_prompt(voce)
-    pausa = np.zeros(int(m.sample_rate * 0.5), dtype=np.float32)
-    respiro = pausa[:len(pausa) // 5]
-    pezzi = []
-    for p in paragrafi:
-        for frase in spezza(p):
-            pezzi += [m.generate_audio(stato, frase).numpy().astype(np.float32), respiro]
-        pezzi.append(pausa)
+    from concurrent.futures import ProcessPoolExecutor
+    from multiprocessing import get_context
+    frasi = [(f, k == len(q) - 1) for q in (list(spezza(p)) for p in paragrafi) for k, f in enumerate(q)]
+    with ProcessPoolExecutor(2, get_context("spawn"), prepara, (voce, modello)) as pool:
+        letture = list(pool.map(leggi, [f for f, _ in frasi]))
+    hz, pezzi = letture[0][0], []
+    for (frase, fine_paragrafo), (_, x) in zip(frasi, letture):
+        sec = 0.7 if fine_paragrafo else 0.08 if frase.endswith(",") else 0.3
+        pezzi += [x, np.zeros(int(hz * sec), dtype=np.float32)]
     pcm = np.concatenate(pezzi)
     # volume standard dei podcast (-16 LUFS)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(m.sample_rate), "-ac", "1", "-i", "-",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(hz), "-ac", "1", "-i", "-",
                     "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-b:a", "96k", uscita], input=pcm.tobytes(), check=True)
-    print(f"{uscita}: {len(pcm) / m.sample_rate:.0f} secondi")
+    print(f"{uscita}: {len(pcm) / hz:.0f} secondi")
 
 
 def main():
@@ -136,10 +170,7 @@ def main():
     ap.add_argument("--modello", default="italian_24l")
     ap.add_argument("--out")
     a = ap.parse_args()
-    f = os.path.join(HERE, "substack", f"{a.data}.md")
-    if not os.path.exists(f):
-        sys.exit(f"Manca la bozza {f}")
-    testo = copione(open(f, encoding="utf-8").read())
+    testo = carica(a.data)
     if a.cmd == "copione":
         print("\n\n".join(testo))
     elif not a.out:
