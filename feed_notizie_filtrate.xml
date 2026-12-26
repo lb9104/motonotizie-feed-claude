@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:55:09 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:51:36 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP | Chi è Raul Fernandez, il pilota che prenderà il posto di Marc Marquez in Ducati</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-chi-e-raul-fernandez-il-pilota-che-prendera-il-posto-di-marc-marquez-in-ducati/10884584/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-chi-e-raul-fernandez-il-pilota-che-prendera-il-posto-di-marc-marquez-in-ducati/10884584/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Sat, 26 Dec 2026 10:30:17 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
     <item>
       <title>Petrucci: “Volevo smettere, avevo paura ad andare alle gare: la Yamaha è un giocattolo”</title>
       <link>https://www.gpone.com/it/2026/12/26/wsbk/petrucci-volevo-smettere-avevo-paura-ad-andare-alle-gare-la-yamaha-e-un-giocattolo.html</link>
@@ -1397,13 +1404,6 @@
       <link>https://www.gpone.com/it/2026/12/21/news/trofei-wrs-tre-borse-di-studio-per-il-junior-trophy-2027-selezione-a-lombardore.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/21/news/trofei-wrs-tre-borse-di-studio-per-il-junior-trophy-2027-selezione-a-lombardore.html</guid>
       <pubDate>Mon, 21 Dec 2026 13:35:26 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Insta360 Luna Ultra si aggiorna: arriva la modalità Ritratto Leica con due stili</title>
-      <link>https://www.gpone.com/it/2026/12/21/playtime-tech/insta360-luna-ultra-modalita-ritratto-leica-splendore-istantaneo.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/21/playtime-tech/insta360-luna-ultra-modalita-ritratto-leica-splendore-istantaneo.html</guid>
-      <pubDate>Mon, 21 Dec 2026 13:09:37 +0100</pubDate>
       <category>GpOne</category>
     </item>
   </channel>
