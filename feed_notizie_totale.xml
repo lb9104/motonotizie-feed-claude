@@ -5,13 +5,27 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:51:25 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:51:51 +0100</lastBuildDate>
+    <item>
+      <title>Return to the GP paddock: How Nicolo Bulega plans to withstand the pressure</title>
+      <link>https://www.speedweek.com/a/motogp/nicolo-bulega-rueckkehr-gp-paddock-druck</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/nicolo-bulega-rueckkehr-gp-paddock-druck</guid>
+      <pubDate>Sat, 26 Dec 2026 14:51:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Pierfrancesco Chili: "Nel 2015 Rossi sbagliò con Márquez, fu un boomerang. Ma a Valencia Marc difese Lorenzo"</title>
       <link>https://www.gpone.com/it/2026/12/26/motogp/pierfrancesco-chili-nel-2015-rossi-sbaglio-con-marquez-fu-un-boomerang-ma-a-valencia-marc-difese.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/26/motogp/pierfrancesco-chili-nel-2015-rossi-sbaglio-con-marquez-fu-un-boomerang-ma-a-valencia-marc-difese.html</guid>
       <pubDate>Sat, 26 Dec 2026 14:23:42 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>MotoGP rookie Diogo Moreira: "I exceeded my expectations"</title>
+      <link>https://www.motorsport-total.com/motogp/news/motogp-rookie-diogo-moreira-habe-meine-erwartungen-uebertroffen-26122602</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-rookie-diogo-moreira-habe-meine-erwartungen-uebertroffen-26122602</guid>
+      <pubDate>Sat, 26 Dec 2026 14:11:04 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
     </item>
     <item>
       <title>“Pedro Acosta started crying and didn't want to race. He said he was scared.”</title>
@@ -47,6 +61,13 @@
       <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261226/1004266919/motogp-queda-gran-reclamo-comercial-marc-marquez-urge-llenar-vacio.html</guid>
       <pubDate>Sat, 26 Dec 2026 12:34:33 +0100</pubDate>
       <category>Mundo Deportivo</category>
+    </item>
+    <item>
+      <title>10 drivers, 10 questions | Casper Pennings: "I was only 0.005 seconds short of the podium"</title>
+      <link>https://www.racesport.nl/10-coureurs-10-vragen-casper-pennings-ik-kwam-slechts-0005-seconde-tekort-voor-het-podium/</link>
+      <guid isPermaLink="true">https://www.racesport.nl/10-coureurs-10-vragen-casper-pennings-ik-kwam-slechts-0005-seconde-tekort-voor-het-podium/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:20:36 +0100</pubDate>
+      <category>Racesport</category>
     </item>
     <item>
       <title>From Marc Márquez's pit box to the memory of Simoncelli: "My first minimoto was also Marco's first"</title>
@@ -2084,27 +2105,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/moto3/fynn-kratochwil-2027-mit-cf-moto-aspar-auf-dem-weg-in-die-moto3-wm</guid>
       <pubDate>Mon, 21 Dec 2026 08:50:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>“I am aware of the great opportunity I have”</title>
-      <link>https://as.com/motor/motociclismo/soy-consciente-de-la-gran-oportunidad-que-tengo-f202612-n/</link>
-      <guid isPermaLink="true">https://as.com/motor/motociclismo/soy-consciente-de-la-gran-oportunidad-que-tengo-f202612-n/</guid>
-      <pubDate>Mon, 21 Dec 2026 08:12:31 +0100</pubDate>
-      <category>AS</category>
-    </item>
-    <item>
-      <title>Liberty is looking for the same kind of business in MotoGP that it built with Formula 1</title>
-      <link>https://palco23.mundodeportivo.com/competiciones/liberty-busca-en-motogp-el-negocio-que-construyo-con-la-formula-1</link>
-      <guid isPermaLink="true">https://palco23.mundodeportivo.com/competiciones/liberty-busca-en-motogp-el-negocio-que-construyo-con-la-formula-1</guid>
-      <pubDate>Mon, 21 Dec 2026 05:00:01 +0100</pubDate>
-      <category>Palco23</category>
-    </item>
-    <item>
-      <title>What Exactly Can We Expect From The 850cc MotoGP Machines? Lessons From The Valencia Test</title>
-      <link>https://motomatters.com/analysis/2026/12/20/what_exactly_can_we_expect_from_the.html</link>
-      <guid isPermaLink="true">https://motomatters.com/analysis/2026/12/20/what_exactly_can_we_expect_from_the.html</guid>
-      <pubDate>Sun, 20 Dec 2026 23:36:42 +0100</pubDate>
-      <category>MotoMatters</category>
     </item>
   </channel>
 </rss>
