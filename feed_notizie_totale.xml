@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:51:14 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:51:45 +0100</lastBuildDate>
+    <item>
+      <title>The new BMW M1000RR: Why beauty didn't matter at the Valencia test</title>
+      <link>https://www.speedweek.com/a/superbike-wm/bmw-m1000rr-2027-hybrid-valencia-test</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/bmw-m1000rr-2027-hybrid-valencia-test</guid>
+      <pubDate>Sat, 26 Dec 2026 17:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Il Bez, il sogno e il grande incubo: l'assurda stagione di Bezzecchi (con Venturato, Flamigni, Rivola e Sterlacchini) [VIDEO]</title>
       <link>https://www.moto.it/MotoGP/bezzecchi-documentario-motogp-2026-il-bez-il-sogno-e-il-grande-incubo-assurda-stagione-video.html</link>
@@ -26,6 +33,13 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/26/civ/giannini-il-mondiale-sbk-non-e-piu-unossessione-ora-punto-al-titolo-nel-civ.html</guid>
       <pubDate>Sat, 26 Dec 2026 16:51:23 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>From the 500cc class to MotoGP: What has never changed for Mick Doohan</title>
+      <link>https://www.speedweek.com/a/motogp/mick-doohan-motogp-500er-aera-vergleich</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/mick-doohan-motogp-500er-aera-vergleich</guid>
+      <pubDate>Sat, 26 Dec 2026 16:40:00 +0100</pubDate>
+      <category>Speedweek</category>
     </item>
     <item>
       <title>TOP 10 best rookie debuts by future MotoGP champions: The unbeatable cases of Márquez and Roberts</title>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43828-el-independentismo-catalan-se-ceba-injustamente-con-marc-marquez.html</guid>
       <pubDate>Mon, 21 Dec 2026 10:31:18 +0100</pubDate>
       <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>Intercontinental Games, quanto costa alla FIM un’Olimpiade delle moto che in pochi hanno visto?</title>
-      <link>https://www.gpone.com/it/blog/paolo-scalera/2026/12/21/intercontinental-games-quanto-costa-alla-fim-unolimpiade-delle-moto-che-in-pochi-hanno-visto.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/blog/paolo-scalera/2026/12/21/intercontinental-games-quanto-costa-alla-fim-unolimpiade-delle-moto-che-in-pochi-hanno-visto.html</guid>
-      <pubDate>Mon, 21 Dec 2026 10:13:00 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>The head of KTM issues a warning to MotoGP for 2027: "Nobody is ready, for sure."</title>
-      <link>https://www.motosan.es/motogp/el-jefe-de-ktm-lanza-un-aviso-a-motogp-de-cara-a-2027-nadie-esta-preparado-seguro/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/el-jefe-de-ktm-lanza-un-aviso-a-motogp-de-cara-a-2027-nadie-esta-preparado-seguro/</guid>
-      <pubDate>Mon, 21 Dec 2026 10:00:17 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>

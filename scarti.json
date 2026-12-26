@@ -1,40 +1,5 @@
 [
 {
-"quando": "2026-12-19 14:51",
-"fonte": "Corsedimoto",
-"titolo": "Scossoni Moto2 e Moto3: Boscoscuro appieda Lunetta, svolta SIC58",
-"link": "https://www.corsedimoto.com/in-pista/scossoni-moto2-moto3-boscoscuro-appieda-lunetta-sic58-venduto",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-19 14:51",
-"fonte": "Corsedimoto",
-"titolo": "Raul Fernandez in Ducati, il manager punge Aprilia: \"L'ha sottovalutato\"",
-"link": "https://www.corsedimoto.com/motogp/raul-fernandez-ducati-manager-punge-aprilia-ha-sottovalutato",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-19 14:51",
-"fonte": "Motosan Corse",
-"titolo": "Would you be able to ride a motorcycle 1,600 kilometers in one day? The Rebel Monkey Ride is back in 2027",
-"link": "https://www.motosan.es/motos/serias-capaz-de-recorrer-en-moto-1-600-kilometros-en-un-dia-the-rebel-monkey-ride-vuelve-en-2027/",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-19 14:51",
-"fonte": "Todocircuito",
-"titolo": "Marc Márquez is already working in an office after leaving MotoGP, and he has María Pombo as his partner.",
-"link": "https://www.todocircuito.com/noticias/43819-asi-es-la-vida-de-marc-marquez-despues-de-motogp-y-el-negocio-que-comparte-con-su-hermano.html",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-19 14:51",
-"fonte": "Motosan Corse",
-"titolo": "Paolo Simoncelli sells his team in the World Championship: Here's what we know",
-"link": "https://www.motosan.es/moto3/paolo-simoncelli-vende-su-equipo-en-el-mundial-esto-es-lo-que-sabemos/",
-"motivo": "fuori dal filtrato"
-},
-{
 "quando": "2026-12-19 17:51",
 "fonte": "Moto.it motogp",
 "titolo": "Valentino Rossi svela un retroscena di Valencia 2023 tra Marquez e Bezzecchi: \"L'anno prossimo quando avrò pure io una Ducati ti farò un c**o così\"",
@@ -1223,5 +1188,26 @@
 "titolo": "A butcher shop gives each of its employees a motorcycle for Christmas",
 "link": "https://www.todocircuito.com/noticias/43872-una-carniceria-regala-una-moto-a-cada-uno-de-sus-empleados-por-navidad.html",
 "motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-26 17:51",
+"fonte": "Motosan Corse",
+"titolo": "Aerodynamics, radar, and up to 218 hp: Ducati's formula to stay ahead in 2027",
+"link": "https://www.motosan.es/motos/aerodinamica-radar-y-hasta-218-cv-la-formula-de-ducati-para-seguir-por-delante-en-2027/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-26 17:51",
+"fonte": "Corsedimoto",
+"titolo": "Moto2, Intact GP cerca l'erede di Gonzalez: chance per Luca Lunetta?",
+"link": "https://www.corsedimoto.com/in-pista/motogp-moto2-intact-gp-cerca-post-gonzalez-lunetta-in-ballo",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-26 17:51",
+"fonte": "Motosan Corse",
+"titolo": "“Marc Márquez did everything he could to overtake Valentino Rossi”",
+"link": "https://www.motosan.es/motogp/marc-marquez-hizo-todo-lo-posible-por-superar-a-valentino-rossi/",
+"motivo": "fuori dal filtrato"
 }
 ]
