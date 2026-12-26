@@ -131,12 +131,12 @@ def carica(data):
     return copione(open(f, encoding="utf-8").read())
 
 
-def prepara(voce, modello):
+def prepara(voce, modello, brio):
     global M, STATO, W, torch
     import torch
     from pocket_tts import TTSModel
     torch.set_num_threads(2)
-    M = TTSModel.load_model(language=modello)
+    M = TTSModel.load_model(language=modello, temp=brio)
     STATO = M.get_state_for_audio_prompt(voce)
     try:
         from faster_whisper import WhisperModel
@@ -170,29 +170,37 @@ def leggi(frase):
         voto = somiglianza(frase, x) if W else 1
         if voto > migliore[0]:
             migliore = (voto, x)
-        if voto >= 0.8:
+        if voto >= 0.92:
             break
     return M.sample_rate, migliore[1], migliore[0], seme
 
 
-def audio(paragrafi, voce, modello, uscita):
+def senza_silenzi(x, hz):
+    """Toglie il silenzio ai bordi: le pause le decide lo script."""
+    import numpy as np
+    voce = np.flatnonzero(np.abs(x) > 0.01)
+    m = int(hz * 0.04)
+    return x[max(voce[0] - m, 0):voce[-1] + m] if len(voce) else x
+
+
+def audio(paragrafi, voce, modello, uscita, brio, velocita):
     import numpy as np
     from concurrent.futures import ProcessPoolExecutor
     from multiprocessing import get_context
     frasi = [(f, k == len(q) - 1) for q in (list(spezza(p)) for p in paragrafi) for k, f in enumerate(q)]
-    with ProcessPoolExecutor(2, get_context("spawn"), prepara, (voce, modello)) as pool:
+    with ProcessPoolExecutor(2, get_context("spawn"), prepara, (voce, modello, brio)) as pool:
         letture = list(pool.map(leggi, [f for f, _ in frasi]))
     hz, pezzi = letture[0][0], []
     for (frase, fine_paragrafo), (_, x, voto, prove) in zip(frasi, letture):
         if prove > 1:
-            print(f"{'DA CONTROLLARE' if voto < 0.8 else 'ok'} dopo {prove} prove ({voto:.2f}): {frase}")
-        sec = 0.7 if fine_paragrafo else 0.08 if frase.endswith(",") else 0.3
-        pezzi += [x, np.zeros(int(hz * sec), dtype=np.float32)]
+            print(f"{'DA CONTROLLARE' if voto < 0.92 else 'ok'} dopo {prove} prove ({voto:.2f}): {frase}")
+        sec = 0.5 if fine_paragrafo else 0.1 if frase.endswith(",") else 0.22
+        pezzi += [senza_silenzi(x, hz), np.zeros(int(hz * sec), dtype=np.float32)]
     pcm = np.concatenate(pezzi)
     # volume standard dei podcast (-16 LUFS)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(hz), "-ac", "1", "-i", "-",
-                    "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-b:a", "96k", uscita], input=pcm.tobytes(), check=True)
-    print(f"{uscita}: {len(pcm) / hz:.0f} secondi")
+                    "-af", f"atempo={velocita},loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-b:a", "96k", uscita], input=pcm.tobytes(), check=True)
+    print(f"{uscita}: {len(pcm) / hz / velocita:.0f} secondi")
 
 
 def main():
@@ -201,6 +209,8 @@ def main():
     ap.add_argument("--data", default=datetime.now(ZoneInfo("Europe/Rome")).date().isoformat())
     ap.add_argument("--voce", default="giovanni")
     ap.add_argument("--modello", default="italian_24l")
+    ap.add_argument("--brio", type=float, default=0.5, help="espressivita' (temperatura del modello)")
+    ap.add_argument("--velocita", type=float, default=1.05)
     ap.add_argument("--out")
     a = ap.parse_args()
     testo = carica(a.data)
@@ -209,7 +219,7 @@ def main():
     elif not a.out:
         sys.exit("serve --out")
     else:
-        audio(testo, a.voce, a.modello, a.out)
+        audio(testo, a.voce, a.modello, a.out, a.brio, a.velocita)
 
 
 if __name__ == "__main__":
