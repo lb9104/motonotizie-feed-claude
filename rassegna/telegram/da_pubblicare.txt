@@ -1,20 +1,24 @@
-DATA: 2026-12-24
+DATA: 2026-12-26
 
 #rassegnastampa
-24 dicembre 2026
+26 dicembre 2026
 https://t.me/moto_notizie
 https://motonotizie.substack.com
 
 MotoGP
-✍️ Ufficiale: Manu Gonzalez con Trackhouse (Aprilia) nel 2027 al posto di Fernandez
-https://www.gpone.com/it/2026/12/23/motogp/ufficiale-gonzalez-in-motogp-con-aprilia-trackhouse.html
-🎓 Agostini, laurea honoris causa in Ingegneria Meccanica a Catania: manca il via del ministero
-https://www.moto.it/MotoGP/giacomo-agostini-ingegnere-honoris-causa-e-sempre-un-piacere-eguagliare-enzo-ferrari.html
+🛞 Pirelli nel 2027 solo tre slick, Soft, Medium e Hard, uguali per tutti i team, più rain e intermedia
+https://lat.motorsport.com/motogp/news/solo-tres-slicks-2027-que-hay-detras-plan-pirelli-motogp/10884953/
+🗓️ Ezpeleta: tutti i team approvano la finestra di mercato piloti, partenza possibile con i contratti 2028
+https://it.motorsport.com/motogp/news/motogp-le-squadre-approvano-introduzione-di-un-periodo-definito-per-effettuare-il-mercato/10884761/
 
 WSBK
-🔧 Aruba.it Ducati rinnova tutto per il 2027, dall'abbigliamento al box
-https://www.speedweek.com/a/superbike-wm/aruba-it-ducati-neu-2027-superbike-wm
+🩺 Manzi: la frattura vertebrale gli provoca ancora dolore
+https://www.speedweek.com/a/superbike-wm/stefano-manzi-wirbelbruch-schmerzen
+
+WorldSSP
+🌏 Kofler (Yamaha) nel 2027 solo gare europee in WorldSSP Challenge: una trasferta costa 40mila euro in più
+https://speedweek.com/en/a/worldssp/no-overseas-races-andreas-kofler-supersport-world-championship-2027
 
 CIV
-✍️ Manfredi rinnova con Atomico Racing (Ducati) nel CIV Superbike 2027: compagno Lolli
-https://www.gpone.com/it/2026/12/23/civ/kevin-manfredi-ancora-in-rosso-correra-con-latomico-racing-team-anche-nel-2027.html
+✍️ Gradara Corse debutta nel CIV Superbike 2027 con Conte (Aprilia); Miura con Terranova (Ducati)
+https://www.gpone.com/it/2026/12/24/civ/gradara-corse-sbarca-nel-civ-superbike-2027-con-unaprilia-per-davide-conte.html
