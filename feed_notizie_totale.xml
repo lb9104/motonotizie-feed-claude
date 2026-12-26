@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:51:45 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:45:58 +0100</lastBuildDate>
+    <item>
+      <title>This is Jové's bet for the new MotoGP: "They are the biggest favorites"</title>
+      <link>https://www.motosan.es/motogp/esta-es-la-apuesta-de-jove-para-el-nuevo-motogp-son-los-mayores-favoritos/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/esta-es-la-apuesta-de-jove-para-el-nuevo-motogp-son-los-mayores-favoritos/</guid>
+      <pubDate>Sat, 26 Dec 2026 20:00:20 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
+    <item>
+      <title>How to get Marc Márquez's MotoGP bike in GTA 6</title>
+      <link>https://www.motosan.es/motogp/como-conseguir-la-moto-de-motogp-de-marc-marquez-en-gta-6/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/como-conseguir-la-moto-de-motogp-de-marc-marquez-en-gta-6/</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:57 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>The new BMW M1000RR: Why beauty didn't matter at the Valencia test</title>
       <link>https://www.speedweek.com/a/superbike-wm/bmw-m1000rr-2027-hybrid-valencia-test</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://as.com/motor/el-sueno-de-rossi-simoncelli-me-dice-que-habria-ganado-a-marquez-f202612-n/</guid>
       <pubDate>Mon, 21 Dec 2026 10:33:04 +0100</pubDate>
       <category>AS</category>
-    </item>
-    <item>
-      <title>Moto2, Luca Lunetta potrebbe trovarsi senza una sella per il 2027</title>
-      <link>https://www.moto.it/MotoGP/moto2-luca-lunetta-potrebbe-trovarsi-senza-una-sella-per-il-2027.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/moto2-luca-lunetta-potrebbe-trovarsi-senza-una-sella-per-il-2027.html</guid>
-      <pubDate>Mon, 21 Dec 2026 10:31:42 +0100</pubDate>
-      <category>Moto.it motogp</category>
-    </item>
-    <item>
-      <title>Catalan separatism unfairly targets Marc Márquez</title>
-      <link>https://www.todocircuito.com/noticias/43828-el-independentismo-catalan-se-ceba-injustamente-con-marc-marquez.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43828-el-independentismo-catalan-se-ceba-injustamente-con-marc-marquez.html</guid>
-      <pubDate>Mon, 21 Dec 2026 10:31:18 +0100</pubDate>
-      <category>Todocircuito</category>
     </item>
   </channel>
 </rss>
