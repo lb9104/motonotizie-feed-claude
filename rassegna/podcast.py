@@ -7,12 +7,13 @@
 
   python3 -I rassegna/podcast.py audio --out FILE.mp3 [--data AAAA-MM-GG] [--voce giovanni|FILE] [--modello italian_24l]
       Legge il copione con Pocket TTS. --voce accetta una voce del catalogo, una registrazione
-      (per clonarla) o un file .safetensors. Servono pocket-tts (con tokenizers<1) e ffmpeg; per clonare serve anche
+      (per clonarla) o un file .safetensors. Servono pocket-tts (con tokenizers<1) e ffmpeg; con faster-whisper ogni frase
+      viene riascoltata e, se il modello ha saltato parole, riletta; per clonare serve anche
       un token Hugging Face che abbia accettato le condizioni di kyutai/pocket-tts.
 
 La repo e' pubblica: registrazioni e file .safetensors della voce NON vanno mai salvati qui.
 """
-import argparse, os, re, subprocess, sys
+import argparse, difflib, os, re, subprocess, sys, unicodedata
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -26,7 +27,7 @@ PRONUNCE = {
     "HRC": "acca erre ci", "IDM": "i di emme", "AMT": "a emme ti", "R&B": "erre e bi",
     "Superbike": "Superbaik", "Trackhouse": "Trechaus", "Racing": "Reising", "Team": "Tiim", "team": "tiim",
     "Aruba.it": "Aruba", "shakedown": "sceic daun", "Milwaukee": "Milwoki", "Aprilia": "Aprìlia", "paddock": "peddoc",
-    "Speedweek": "Spid-uik", "Superbikes": "Superbaiks",
+    "Speedweek": "Spid-uik", "Superbikes": "Superbaiks", "Kevin": "Chevin", "honoris": "onoris",
 }
 RE_PRONUNCE = re.compile(r"(?<!\w)(" + "|".join(sorted(map(re.escape, PRONUNCE), key=len, reverse=True)) + r")(?!\w)")
 MESI = "gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre"
@@ -131,17 +132,47 @@ def carica(data):
 
 
 def prepara(voce, modello):
-    global M, STATO, torch
+    global M, STATO, W, torch
     import torch
     from pocket_tts import TTSModel
     torch.set_num_threads(2)
     M = TTSModel.load_model(language=modello)
     STATO = M.get_state_for_audio_prompt(voce)
+    try:
+        from faster_whisper import WhisperModel
+        W = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=2)
+    except ImportError:
+        W = None
+
+
+def lettere(t):
+    t = unicodedata.normalize("NFD", numeri(RE_PRONUNCE.sub(lambda m: PRONUNCE[m[1]], t)).lower())
+    return re.sub(r"[^a-z]", "", t)
+
+
+def somiglianza(frase, x):
+    """Quanto la lettura corrisponde al testo (0-1), contando a parte il finale: e' li' che il modello taglia."""
+    import numpy as np
+    n = int(len(x) * 16000 / M.sample_rate)
+    y = np.interp(np.arange(n) * M.sample_rate / 16000, np.arange(len(x)), x).astype("float32")
+    sentito = lettere(" ".join(p.text for p in W.transcribe(y, language="it", beam_size=1)[0]))
+    atteso = lettere(frase)
+    simile = lambda a, b: difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
+    return min(simile(atteso, sentito), simile(atteso[-12:], sentito[-12:]) + 0.25)
 
 
 def leggi(frase):
-    torch.manual_seed(1)  # stessa frase, stessa lettura
-    return M.sample_rate, M.generate_audio(STATO, frase).numpy().astype("float32")
+    migliore = (-1, None)
+    for seme in range(1, 6):
+        torch.manual_seed(seme)
+        M.eos_threshold = -4.0 if seme == 1 else 0.0  # se ha tagliato il finale, piu' restio a fermarsi
+        x = M.generate_audio(STATO, frase).numpy().astype("float32")
+        voto = somiglianza(frase, x) if W else 1
+        if voto > migliore[0]:
+            migliore = (voto, x)
+        if voto >= 0.8:
+            break
+    return M.sample_rate, migliore[1], migliore[0], seme
 
 
 def audio(paragrafi, voce, modello, uscita):
@@ -152,7 +183,9 @@ def audio(paragrafi, voce, modello, uscita):
     with ProcessPoolExecutor(2, get_context("spawn"), prepara, (voce, modello)) as pool:
         letture = list(pool.map(leggi, [f for f, _ in frasi]))
     hz, pezzi = letture[0][0], []
-    for (frase, fine_paragrafo), (_, x) in zip(frasi, letture):
+    for (frase, fine_paragrafo), (_, x, voto, prove) in zip(frasi, letture):
+        if prove > 1:
+            print(f"{'DA CONTROLLARE' if voto < 0.8 else 'ok'} dopo {prove} prove ({voto:.2f}): {frase}")
         sec = 0.7 if fine_paragrafo else 0.08 if frase.endswith(",") else 0.3
         pezzi += [x, np.zeros(int(hz * sec), dtype=np.float32)]
     pcm = np.concatenate(pezzi)
