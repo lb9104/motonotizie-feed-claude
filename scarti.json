@@ -1,54 +1,5 @@
 [
 {
-"quando": "2026-12-19 05:51",
-"fonte": "Motosan Corse",
-"titolo": "From leading sales to conquering Madrid with a new dealership",
-"link": "https://www.motosan.es/motos/de-liderar-las-ventas-a-conquistar-madrid-con-un-nuevo-concesionario/",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-19 08:51",
-"fonte": "Motorsport-Total Motorrad",
-"titolo": "MotoGP vs. Formel 1: Steiner spricht über die großen Unterschiede",
-"link": "https://www.motorsport-total.com/motogp/news/motogp-vs-formel-1-steiner-spricht-ueber-die-grossen-unterschiede-26121901",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-19 11:51",
-"fonte": "Corsedimoto",
-"titolo": "Marc VDS, dopo la Moto2 lascia anche il Mondiale Endurance",
-"link": "https://www.corsedimoto.com/in-pista/marc-vds-dopo-la-moto2-lascia-anche-il-mondiale-endurance",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-19 11:51",
-"fonte": "Motosan Corse",
-"titolo": "Jorge Lorenzo, on Rossi and 2015: \"He knew how to sell his story, and people believed him; we were the bad guys.\"",
-"link": "https://www.motosan.es/motogp/jorge-lorenzo-sobre-rossi-y-2015-supo-vender-su-historia-y-la-gente-le-creyo-nosotros-eramos-los-malos/",
-"motivo": "fuori dal filtrato"
-},
-{
-"quando": "2026-12-19 11:51",
-"fonte": "Motosan Corse",
-"titolo": "Jorge Martín puts an end to doubts about the future of MotoGP: \"Was Marc Márquez's title worth less without Rossi?\"",
-"link": "https://www.motosan.es/motogp/jorge-martin-frena-las-dudas-sobre-el-futuro-de-motogp-acaso-valio-menos-el-titulo-de-marc-marquez-sin-rossi/",
-"motivo": "fuori dal filtrato"
-},
-{
-"quando": "2026-12-19 11:51",
-"fonte": "Sky Sport MotoGP",
-"titolo": "Sic58 Squadra Corse passa agli australiani di AMT Di Rosario Triolo",
-"link": "https://sport.sky.it/motogp/2026/12/19/sic58-squadra-corse-simoncelli-cessione-australiani",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-19 11:51",
-"fonte": "Todocircuito",
-"titolo": "One year in MotoGP has been enough for Günther Steiner to realize his mistake with the riders",
-"link": "https://www.todocircuito.com/noticias/43818-un-ano-en-motogp-le-ha-bastado-a-guenther-steiner-para-reconocer-su-error-con-los-pilotos.html",
-"motivo": "scartata dal task"
-},
-{
 "quando": "2026-12-19 14:51",
 "fonte": "Corsedimoto",
 "titolo": "Scossoni Moto2 e Moto3: Boscoscuro appieda Lunetta, svolta SIC58",
@@ -1201,6 +1152,55 @@
 "fonte": "Motosan Corse",
 "titolo": "Up to €2,000 off and suitcases for €1: This is how this Japanese brand is wrapping up the year",
 "link": "https://www.motosan.es/motos/hasta-2-000-euros-de-descuento-y-maletas-por-1-euro-asi-cierra-el-ano-esta-marca-japonesa/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-26 11:52",
+"fonte": "Corsedimoto",
+"titolo": "MotoGP, scaramanzie e rituali: cosa fanno i piloti prima di scendere in pista",
+"link": "https://www.corsedimoto.com/motogp/motogp-scaramanzie-e-rituali-cosa-fanno-i-piloti-prima-di-scendere-in-pista",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-26 11:52",
+"fonte": "Racesport",
+"titolo": "Ten Kate Motoren celebrates the end of 2026 with a 20% discount and a Christmas baubles promotion",
+"link": "https://www.racesport.nl/ten-kate-motoren-sluit-2026-feestelijk-af-met-20-korting-en-kerstballenactie/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-26 11:52",
+"fonte": "Todocircuito",
+"titolo": "GTA 6 hides the bikes of Marc Márquez and Jorge Martín, and one of them is hanging from a tree",
+"link": "https://www.todocircuito.com/noticias/43873-gta-6-esconde-las-motos-de-marc-marquez-y-jorge-martin-y-una-de-ellas-esta-colgada-de-un-arbol.html",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-26 11:52",
+"fonte": "Todocircuito",
+"titolo": "Joan Mir breaks his silence: \"I got so tired that I couldn't even open my eyes\"",
+"link": "https://www.todocircuito.com/noticias/43871-joan-mir-rompe-su-silencio:-llegue-a-estar-tan-cansado-que-no-podia-ni-abrir-los-ojos.html",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-26 11:52",
+"fonte": "Todocircuito",
+"titolo": "A crash in a supermoto race ends up in court and could change track days forever",
+"link": "https://www.todocircuito.com/noticias/43870-un-choque-en-una-tanda-de-supermotard-acaba-en-juicio-y-puede-cambiar-los-track-days-para-siempre.html",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-26 11:52",
+"fonte": "Todocircuito",
+"titolo": "Cyberattack on the DGT forces all deadlines to be extended: fines, licenses, and registrations",
+"link": "https://www.todocircuito.com/noticias/43869-el-ciberataque-a-la-dgt-obliga-a-ampliar-todos-los-plazos:-multas-permisos-y-matriculaciones.html",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-26 11:52",
+"fonte": "Todocircuito",
+"titolo": "A brand-new 1985 Yamaha RZ500 is going up for auction: it has been in its box for 40 years",
+"link": "https://www.todocircuito.com/noticias/43867-sale-a-subasta-una-yamaha-rz500-de-1985-sin-estrenar:-lleva-40-anos-metida-en-su-caja.html",
 "motivo": "scartata dal task"
 }
 ]
