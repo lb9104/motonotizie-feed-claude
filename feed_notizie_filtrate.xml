@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:52:03 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:51:25 +0100</lastBuildDate>
+    <item>
+      <title>Pierfrancesco Chili: "Nel 2015 Rossi sbagliò con Márquez, fu un boomerang. Ma a Valencia Marc difese Lorenzo"</title>
+      <link>https://www.gpone.com/it/2026/12/26/motogp/pierfrancesco-chili-nel-2015-rossi-sbaglio-con-marquez-fu-un-boomerang-ma-a-valencia-marc-difese.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/26/motogp/pierfrancesco-chili-nel-2015-rossi-sbaglio-con-marquez-fu-un-boomerang-ma-a-valencia-marc-difese.html</guid>
+      <pubDate>Sat, 26 Dec 2026 14:23:42 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
+    <item>
+      <title>MotoGP | Pirelli spiega il suo approccio semplificato: tre mescole slick per coprire tutte le condizioni</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-pirelli-spiega-il-suo-approccio-semplificato-tre-mescole-slick-per-coprire-tutte-le-condizio/10884996/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-pirelli-spiega-il-suo-approccio-semplificato-tre-mescole-slick-per-coprire-tutte-le-condizio/10884996/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Sat, 26 Dec 2026 12:55:00 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
     <item>
       <title>Jorge Martín reportedly rejected Ducati's offer, while manager Valera remains tight-lipped.</title>
       <link>https://www.racesport.nl/jorge-martin-zou-ducati-aanbod-hebben-afgewezen-manager-valera-houdt-zich-op-de-vlakte/</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/el-ceo-de-ducati-con-valentino-rossi-tuvimos-mala-suerte-stoner-tenia-una-intuicion-en-la-conduccion-impresionante/</guid>
       <pubDate>Mon, 21 Dec 2026 16:00:42 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>MotoGP, dura la vita da tester: Aleix Espargaro ammette un grande errore</title>
-      <link>https://www.corsedimoto.com/motogp/tester-honda-aleix-espargaro-ammette-grande-errore</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/tester-honda-aleix-espargaro-ammette-grande-errore</guid>
-      <pubDate>Mon, 21 Dec 2026 15:30:00 +0100</pubDate>
-      <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>The Regional Government injects €4.5 million into Cirjesa to secure MotoGP in Jerez</title>
-      <link>https://www.diariodejerez.es/jerez/junta-inyecta-millones-cirjesa-asegurar-motogp-jerez_0_2008792060.html</link>
-      <guid isPermaLink="true">https://www.diariodejerez.es/jerez/junta-inyecta-millones-cirjesa-asegurar-motogp-jerez_0_2008792060.html</guid>
-      <pubDate>Mon, 21 Dec 2026 15:24:54 +0100</pubDate>
-      <category>Diario de Jerez</category>
     </item>
   </channel>
 </rss>
