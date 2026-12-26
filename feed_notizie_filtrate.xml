@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:41:22 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:51:14 +0100</lastBuildDate>
+    <item>
+      <title>Giannini: “Il Mondiale SBK non è più un’ossessione. Ora punto al titolo nel CIV”</title>
+      <link>https://www.gpone.com/it/2026/12/26/civ/giannini-il-mondiale-sbk-non-e-piu-unossessione-ora-punto-al-titolo-nel-civ.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/26/civ/giannini-il-mondiale-sbk-non-e-piu-unossessione-ora-punto-al-titolo-nel-civ.html</guid>
+      <pubDate>Sat, 26 Dec 2026 16:51:23 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>MotoGP | Quanto sono migliorate le 1.000cc tra il 2012 e il 2026?</title>
       <link>https://it.motorsport.com/motogp/news/motogp-quanto-sono-migliorate-le-1000cc-tra-il-2012-e-il-2026/10884987/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/motogp-2027-perche-le-850-tornano-a-chiedere-i-dischi-da-355-mm</guid>
       <pubDate>Mon, 21 Dec 2026 20:10:00 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Petrucci, on the Rossi-Márquez controversy: "Only the two of them really know the details"</title>
-      <link>https://www.motosan.es/motogp/petrucci-ante-la-polemica-rossi-marquez-solo-ellos-dos-conocen-de-verdad-los-detalles/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/petrucci-ante-la-polemica-rossi-marquez-solo-ellos-dos-conocen-de-verdad-los-detalles/</guid>
-      <pubDate>Mon, 21 Dec 2026 20:00:06 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
