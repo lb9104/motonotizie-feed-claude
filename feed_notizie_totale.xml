@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:45:58 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:51:37 +0100</lastBuildDate>
+    <item>
+      <title>Marc Marquez: Which sports icon encouraged him to retire</title>
+      <link>https://www.speedweek.com/a/motogp/marc-marquez-ruecktritt-sportikone-vorbild-nadal</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marc-marquez-ruecktritt-sportikone-vorbild-nadal</guid>
+      <pubDate>Sat, 26 Dec 2026 20:45:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>This is Jové's bet for the new MotoGP: "They are the biggest favorites"</title>
       <link>https://www.motosan.es/motogp/esta-es-la-apuesta-de-jove-para-el-nuevo-motogp-son-los-mayores-favoritos/</link>
@@ -19,6 +26,13 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/como-conseguir-la-moto-de-motogp-de-marc-marquez-en-gta-6/</guid>
       <pubDate>Sat, 26 Dec 2026 18:00:57 +0100</pubDate>
       <category>Motosan Corse</category>
+    </item>
+    <item>
+      <title>PAPÀ, NON ANDAVO A SCIARE #motorismo #proveliberepodcast #storiedimotori</title>
+      <link>https://www.youtube.com/shorts/aKsVqchpw_I</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/aKsVqchpw_I</guid>
+      <pubDate>Sat, 26 Dec 2026 18:00:36 +0100</pubDate>
+      <category>Prove Libere Podcast</category>
     </item>
     <item>
       <title>The new BMW M1000RR: Why beauty didn't matter at the Valencia test</title>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43829-johann-zarco:-ser-companero-de-marc-marquez-puede-destrozarte-la-carrera.html</guid>
       <pubDate>Mon, 21 Dec 2026 10:54:45 +0100</pubDate>
       <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>Il team Grillini prepara il ritorno in Superbike con Kawasaki: due wild card nel programma 2027</title>
-      <link>https://www.gpone.com/it/2026/12/21/wsbk/a-volte-ritornano-grillini-sara-al-via-della-superbike-con-la-kawasaki.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/21/wsbk/a-volte-ritornano-grillini-sara-al-via-della-superbike-con-la-kawasaki.html</guid>
-      <pubDate>Mon, 21 Dec 2026 10:49:16 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Rossi's dream: “Simoncelli tells me I would have beaten Márquez”</title>
-      <link>https://as.com/motor/el-sueno-de-rossi-simoncelli-me-dice-que-habria-ganado-a-marquez-f202612-n/</link>
-      <guid isPermaLink="true">https://as.com/motor/el-sueno-de-rossi-simoncelli-me-dice-que-habria-ganado-a-marquez-f202612-n/</guid>
-      <pubDate>Mon, 21 Dec 2026 10:33:04 +0100</pubDate>
-      <category>AS</category>
     </item>
   </channel>
 </rss>
