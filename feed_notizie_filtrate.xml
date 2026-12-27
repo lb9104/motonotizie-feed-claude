@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:51:35 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:51:32 +0100</lastBuildDate>
+    <item>
+      <title>Moreira charged over Christmas Eve drink-driving incident</title>
+      <link>https://www.the-race.com/motogp/moreira-charged-over-christmas-eve-drink-driving-incident/</link>
+      <guid isPermaLink="true">https://www.the-race.com/motogp/moreira-charged-over-christmas-eve-drink-driving-incident/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:53:20 +0100</pubDate>
+      <category>The Race</category>
+    </item>
+    <item>
+      <title>Diogo Moreira denunciato: positivo all’alcool test dopo aver provocato un incidente</title>
+      <link>https://www.gpone.com/it/2026/12/27/motogp/diogo-moreira-denunciato-positivo-allalcool-test-dopo-aver-provocato-un-incidente.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/27/motogp/diogo-moreira-denunciato-positivo-allalcool-test-dopo-aver-provocato-un-incidente.html</guid>
+      <pubDate>Sun, 27 Dec 2026 12:49:52 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>MotoGP | Moreira positivo all'etilometro dopo un incidente in Spagna</title>
       <link>https://it.motorsport.com/motogp/news/motogp-moreira-positivo-etilometro-dopo-un-incidente-in-spagna/10885111/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/civ/civ-minimoto-arriva-il-trofeo-marco-simoncelli-ecco-novita-e-calendario-2027.html</guid>
       <pubDate>Tue, 22 Dec 2026 13:16:14 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>Cal Crutchlow's warning about Pedro Acosta at Ducati: "I have some reservations about that environment"</title>
-      <link>https://www.motosan.es/motogp/el-aviso-de-cal-crutchlow-sobre-pedro-acosta-en-ducati-tengo-alguna-reserva-con-ese-ambiente/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/el-aviso-de-cal-crutchlow-sobre-pedro-acosta-en-ducati-tengo-alguna-reserva-con-ese-ambiente/</guid>
-      <pubDate>Tue, 22 Dec 2026 13:00:33 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Ai Ogura rates his breakout 2026 MotoGP season</title>
-      <link>https://www.crash.net/motogp/news/1112382/1/ai-ogura-rates-his-breakout-2026-motogp-season</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112382/1/ai-ogura-rates-his-breakout-2026-motogp-season</guid>
-      <pubDate>Tue, 22 Dec 2026 13:00:00 +0100</pubDate>
-      <category>Crash</category>
     </item>
   </channel>
 </rss>
