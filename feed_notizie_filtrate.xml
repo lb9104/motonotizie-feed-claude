@@ -5,13 +5,27 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:51:58 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:51:21 +0100</lastBuildDate>
+    <item>
+      <title>Quando la moglie di Luigi Taveri scrisse a Soichiro Honda: "Faccia correre mio marito per lei"</title>
+      <link>https://www.gpone.com/it/2026/12/27/motogp/quando-la-moglie-di-luigi-taveri-scrisse-a-soichiro-honda-faccia-correre-mio-marito-per-lei.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/27/motogp/quando-la-moglie-di-luigi-taveri-scrisse-a-soichiro-honda-faccia-correre-mio-marito-per-lei.html</guid>
+      <pubDate>Sun, 27 Dec 2026 18:30:56 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Suzuki has brought one of Formula 1's most controversial inventions to motorcycles</title>
       <link>https://www.todocircuito.com/noticias/43882-suzuki-ha-llevado-a-las-motos-uno-de-los-inventos-mas-polemicos-de-la-formula-1.html</link>
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43882-suzuki-ha-llevado-a-las-motos-uno-de-los-inventos-mas-polemicos-de-la-formula-1.html</guid>
       <pubDate>Sun, 27 Dec 2026 18:26:07 +0100</pubDate>
       <category>Todocircuito</category>
+    </item>
+    <item>
+      <title>MotoGP | Pedrosa racconta com'è stata la sua conversazione con Marquez quando Marc valutava il ritiro</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-pedrosa-racconta-come-stata-la-sua-conversazione-con-marquez-quando-marc-valutava-il-ritiro/10885161/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-pedrosa-racconta-come-stata-la-sua-conversazione-con-marquez-quando-marc-valutava-il-ritiro/10885161/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Sun, 27 Dec 2026 18:00:21 +0100</pubDate>
+      <category>Motorsport.com</category>
     </item>
     <item>
       <title>Moreira si scusa dopo l’incidente: “Mi assumo la responsabilità delle mie azioni”</title>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43842-jerez-se-asegura-cinco-anos-mas-de-motogp-y-recibira-45-millones-de-euros-para-ponerse-al-dia.html</guid>
       <pubDate>Tue, 22 Dec 2026 18:09:10 +0100</pubDate>
       <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>MotoGP | Un'operaia muore durante i lavori del nuovo circuito di Adelaide</title>
-      <link>https://it.motorsport.com/motogp/news/motogp-unoperaia-muore-durante-i-lavori-del-nuovo-circuito-di-adelaide/10884416/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-unoperaia-muore-durante-i-lavori-del-nuovo-circuito-di-adelaide/10884416/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Tue, 22 Dec 2026 18:02:39 +0100</pubDate>
-      <category>Motorsport.com</category>
-    </item>
-    <item>
-      <title>MotoGP's battle of the brands: How Aprilia beat Ducati in 2026</title>
-      <link>https://www.motorsportmagazine.com/articles/motorcycles/motogp/motogps-battle-of-the-brands-how-aprilia-beat-ducati-in-2026/</link>
-      <guid isPermaLink="true">https://www.motorsportmagazine.com/articles/motorcycles/motogp/motogps-battle-of-the-brands-how-aprilia-beat-ducati-in-2026/</guid>
-      <pubDate>Tue, 22 Dec 2026 17:50:00 +0100</pubDate>
-      <category>Motorsport Magazine MotoGP</category>
     </item>
   </channel>
 </rss>
