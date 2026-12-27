@@ -9,7 +9,7 @@
 "youtube.com/watch?v=tuFC8OzPmaY"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50",
+"ultimo_ok": "27/12 17:28",
 "ultimo_errore": "27/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
@@ -104,7 +104,7 @@
 "as.com/motor/motociclismo/los-pilotos-no-querian-compartir-informacion-especialmente-rossi-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "circuito-valencia": {
 "visti": [
@@ -131,7 +131,7 @@
 "circuitricardotormo.com/el-circuit-bate-su-record-de-actividad-y-supera-los-338-000-espectadores-en-2026"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50",
+"ultimo_ok": "27/12 17:28",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -250,10 +250,11 @@
 "corsedimoto.com/in-pista/motogp-moto2-intact-gp-cerca-post-gonzalez-lunetta-in-ballo",
 "corsedimoto.com/superbike/svolta-carboceramica-sbk-lecuona-boccia-nuovi-freni-brembo-motivi",
 "corsedimoto.com/in-pista/calendario-moto-2027-gare-test",
-"corsedimoto.com/motogp/motogp-moreira-incidente-vigilia-natale-alcol-test-positivo"
+"corsedimoto.com/motogp/motogp-moreira-incidente-vigilia-natale-alcol-test-positivo",
+"corsedimoto.com/motogp/motogp-scuse-diogo-moreira-incidente-natale"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "crash": {
 "visti": [
@@ -358,7 +359,7 @@
 "crash.net/bsb/news/1112279/1/asbk-calendar-change-creates-great-opportunity-australian-bsb-star"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "diario-de-jerez": {
 "visti": [
@@ -391,7 +392,7 @@
 "diariodejerez.es/motos-jerez/jerez-mejor-curva-marc-marquez_0_2008812306.html"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "dura-la-vita": {
 "visti": [
@@ -413,7 +414,7 @@
 "youtube.com/watch?v=tIaFKvwytYk"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50",
+"ultimo_ok": "27/12 17:28",
 "ultimo_errore": "27/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
@@ -473,7 +474,7 @@
 "elperiodico.com/es/deportes/20261215/marquez-accidente-jerez-hizo-valorar-137474585"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "gazzetta": {
 "visti": [
@@ -532,7 +533,7 @@
 "gazzetta.it/Motori/27-12-2026/motogp-diogo-moreira-guida-in-stato-di-ebbrezza-e-causa-incidente-stradale-denunciato.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "marca": {
 "visti": [
@@ -627,7 +628,7 @@
 "marca.com/motor/motogp/2026/12/27/diogo-moreira-da-positivo-alcoholemia-chocar-seis-coches-lleida.html"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "moto-it-motogp": {
 "visti": [
@@ -702,10 +703,11 @@
 "moto.it/MotoGP/raul-fernandez-e-manu-gonzalez-dall-essere-senza-sella-all-essere-sulla-migliore-moto-o-quasi-grazie-al-ritiro-di-marquez.html",
 "moto.it/MotoGP/da-jorge-lorenzo-rossi-valentino-vasco-passando-per-marquez-aprilia-sofia-goggia-10-articoli-motogp-piu-letti-2026.html",
 "moto.it/MotoGP/da-uccio-salucci-a-marc-marquez-passando-piloti-capotecnici-retroscena-10-interviste-motogp-piu-viste-2026-video.html",
-"moto.it/MotoGP/bezzecchi-documentario-motogp-2026-il-bez-il-sogno-e-il-grande-incubo-assurda-stagione-video.html"
+"moto.it/MotoGP/bezzecchi-documentario-motogp-2026-il-bez-il-sogno-e-il-grande-incubo-assurda-stagione-video.html",
+"moto.it/MotoGP/diogo-moreira-natale-da-dimenticare-sei-auto-centrate-e-alcol-test-positivo-chiedo-scusa-a-tutti.html"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "moto-it-superbike": {
 "visti": [
@@ -729,7 +731,7 @@
 "moto.it/superbike/sbk-ora-e-ufficiale-bautista-nel-motoamerica-con-ducati-strack-racing.html"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "motociclismo": {
 "visti": [
@@ -762,7 +764,7 @@
 "motociclismo.es/mundial-motogp/manu-gonzalez-ficha-trackhouse-completa-parrilla-motogp-2027_337993_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "motomatters": {
 "visti": [
@@ -796,7 +798,7 @@
 "motomatters.com/blog_entry/2026/12/24/happy_holidays_happy_new_year_a_brief.html"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "motorsport-com": {
 "visti": [
@@ -912,10 +914,12 @@
 "it.motorsport.com/motogp/news/motogp-chi-e-raul-fernandez-il-pilota-che-prendera-il-posto-di-marc-marquez-in-ducati/10884584",
 "it.motorsport.com/motogp/news/motogp-pirelli-spiega-il-suo-approccio-semplificato-tre-mescole-slick-per-coprire-tutte-le-condizio/10884996",
 "it.motorsport.com/motogp/news/motogp-quanto-sono-migliorate-le-1000cc-tra-il-2012-e-il-2026/10884987",
-"it.motorsport.com/motogp/news/motogp-moreira-positivo-etilometro-dopo-un-incidente-in-spagna/10885111"
+"it.motorsport.com/motogp/news/motogp-moreira-positivo-etilometro-dopo-un-incidente-in-spagna/10885111",
+"it.motorsport.com/motogp/news/motogp-diogo-moreira-si-scusa-dopo-il-suo-incidente-la-notte-di-natale/10885170",
+"it.motorsport.com/motogp/news/motogp-ai-ogura-sembra-timido-ma-la-gente-fraintende-la-sua-personalita/10884635"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "motorsport-magazine": {
 "visti": [
@@ -935,7 +939,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/motogps-battle-of-the-brands-how-aprilia-beat-ducati-in-2026"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50",
+"ultimo_ok": "27/12 17:28",
 "ultimo_errore": "26/12 17:50 HTTPError: HTTP Error 520: <none>"
 },
 "motorsport-total": {
@@ -1045,7 +1049,7 @@
 "motorsport-total.com/motogp/news/motogp-fahrer-moreira-positiver-alkoholtest-nach-verkehrsunfall-26122702"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "motosan": {
 "visti": [
@@ -1260,10 +1264,12 @@
 "motosan.es/motogp/top-10-de-pilotos-mas-veteranos-en-ser-campeones-de-motogp-marc-marquez-llega-al-podio-de-los-mas-longevos-en-coronarse",
 "motosan.es/motogp/lin-jarvis-se-sincera-por-las-tensiones-entre-rossi-y-marquez-en-2015-creo-que-provoco-al-oso-y-eso-es-peligroso",
 "motosan.es/motos/top5-scooters-urbanos-de-125cc-potencia-tecnologia-y-precio-frente-a-frente",
-"motosan.es/motogp/diogo-moreira-denunciado-por-un-accidente-de-trafico-en-nochebuena"
+"motosan.es/motogp/diogo-moreira-denunciado-por-un-accidente-de-trafico-en-nochebuena",
+"motosan.es/motogp/moreira-tras-su-denuncia-por-conducir-ebrio-no-hay-excusas-ni-justificaciones",
+"motosan.es/motos/8-000-w-y-marcha-atras-las-nuevas-motos-electricas-que-desafian-al-off-road-mas-tradicional"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "motosprint": {
 "visti": [
@@ -1363,7 +1369,7 @@
 "motosprint.it/news/motomondiale/moto-gp/2026/12/23-9405187/l_occasione_di_una_vita_gonzlez_sale_in_motogp_con_il_team_trackhouse"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1500,10 +1506,11 @@
 "mundodeportivo.com/motor/motogp/20261225/1004266742/aleix-espargaro-diogo-moreira-hubiese-sido-mazazo-no-subirlo-equipo-oficial-honda-hrc-poner-directamente-puesto-rookie-david-alonso-haber-sido-campeon-mundo-moto2-2025-ano-ido-rapido-e-conseguido-podio-motogp-creo-smd.html",
 "mundodeportivo.com/motor/motogp/20261226/1004266919/motogp-queda-gran-reclamo-comercial-marc-marquez-urge-llenar-vacio.html",
 "mundodeportivo.com/motor/motogp/20261227/1004267104/lin-jarvis-exjefe-valentino-rossi-jorge-lorenzo-yamaha-le-dijimos-no-siguiera-camino-alterado-furioso-cargado-adrenalina-enfadado-realmente-no-puedes-controlarle-no-puedes-motogp-smd.html",
-"mundodeportivo.com/motor/motogp/20261227/1004267128/denunciado-conducir-ebrio-piloto-motogp-diogo-moreira-aparatoso-accidente-nochebuena.html"
+"mundodeportivo.com/motor/motogp/20261227/1004267128/denunciado-conducir-ebrio-piloto-motogp-diogo-moreira-aparatoso-accidente-nochebuena.html",
+"mundodeportivo.com/motor/motogp/20261227/1004267175/aleix-espargaro-sobre-cambio-equipo-exjefe-tecnico-marc-marquez-motogp-sido-cosa-honda-smd.html"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "palco23": {
 "visti": [
@@ -1512,7 +1519,7 @@
 "palco23.mundodeportivo.com/equipamiento/la-junta-de-andalucia-inyecta-45-millones-al-circuito-de-jerez-para-mantener-motogp-hasta-2031"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50",
+"ultimo_ok": "27/12 17:28",
 "ultimo_errore": "25/12 10:34 TimeoutError: The read operation timed out"
 },
 "racesport": {
@@ -1596,10 +1603,12 @@
 "racesport.nl/column-dreigt-de-motogp-haar-sportieve-ziel-te-verliezen",
 "racesport.nl/van-onzekerheid-naar-succes-het-bijzondere-seizoen-van-filip-salac",
 "racesport.nl/diogo-moreira-volgens-catalaanse-media-betrokken-bij-ongeval-na-rijden-onder-invloed",
-"racesport.nl/10-coureurs-10-vragen-van-drie-operaties-naar-een-nieuw-avontuur-jaimie-van-sikkelerus-kijkt-uit-naar-de-isle-of-man-tt"
+"racesport.nl/10-coureurs-10-vragen-van-drie-operaties-naar-een-nieuw-avontuur-jaimie-van-sikkelerus-kijkt-uit-naar-de-isle-of-man-tt",
+"racesport.nl/diogo-moreira-biedt-excuses-aan-na-verkeersongeval-er-zijn-geen-excuses",
+"racesport.nl/honda-kijkt-al-naar-2028-ivan-ortola-zou-contract-als-opvolger-johann-zarco-op-zak-hebben"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50",
+"ultimo_ok": "27/12 17:28",
 "ultimo_errore": "27/12 03:30 ParseError: mismatched tag: line 93, column 2"
 },
 "sky-sport-motogp": {
@@ -1662,7 +1671,7 @@
 "sport.sky.it/motogp/2026/12/27/marc-marquez-numeri-vittorie-record-carriera"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "speedweek": {
 "visti": [
@@ -1847,16 +1856,19 @@
 "speedweek.com/a/superbike-wm/superbike-wm-phillip-island-abschied-jack-miller",
 "speedweek.com/a/motogp/trackhouse-motogp-team-herausstechen",
 "speedweek.com/a/motogp/dani-pedrosa-erklaert-marc-marquez-fahrstil",
-"speedweek.com/a/motogp/diogo-moreira-unfall-alkoholfahrt-medienbericht"
+"speedweek.com/a/motogp/diogo-moreira-unfall-alkoholfahrt-medienbericht",
+"speedweek.com/a/sportbike-wm/stefan-laux-suzuki-gsx-r8-sportbike-wm-2027",
+"speedweek.com/a/superbike-wm/kolumne-yamaha-r1-aus-superbike-wm",
+"speedweek.com/a/motogp/alex-marquez-motogp-sprints-weniger-sprints-formel1-vorbild"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50",
+"ultimo_ok": "27/12 17:28",
 "ultimo_errore": "21/12 08:54 HTTPError: HTTP Error 403: Forbidden"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "the-race": {
 "visti": [
@@ -1887,7 +1899,7 @@
 "the-race.com/motogp/moreira-charged-over-christmas-eve-drink-driving-incident"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "todocircuito": {
 "visti": [
@@ -2083,10 +2095,13 @@
 "todocircuito.com/noticias/43878-por-que-siete-de-los-nueve-pilotos-de-ducati-seguiran-corriendo-con-la-antigua-panigale-v2.html",
 "todocircuito.com/noticias/43877-la-suzuki-gsx-10r-ya-tiene-precio-en-europa:-es-la-1000-mas-barata-del-mercado-(y-con-diferencia).html",
 "todocircuito.com/noticias/43876-dejo-a-su-hijo-de-seis-anos-conducir-una-honda-de-alquiler-y-le-han-caido-cuatro-meses-de-carcel.html",
-"todocircuito.com/noticias/43875-diogo-moreira-da-positivo-en-alcohol-tras-llevarse-por-delante-seis-coches-en-nochebuena.html"
+"todocircuito.com/noticias/43875-diogo-moreira-da-positivo-en-alcohol-tras-llevarse-por-delante-seis-coches-en-nochebuena.html",
+"todocircuito.com/noticias/43881-lin-jarvis-11-anos-despues-de-sepang-2015:-valentino-provoco-al-oso.html",
+"todocircuito.com/noticias/43880-moreira-habla-tras-su-positivo-en-alcohol:-podria-haber-tenido-consecuencias-mucho-peores.html",
+"todocircuito.com/noticias/43879-melandri-tiene-una-teoria-sobre-el-fichaje-de-raul-fernandez-que-no-gustara-en-aprilia.html"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "gpone": {
 "visti": [
@@ -2298,7 +2313,7 @@
 "gpone.com/it/2026/12/27/motogp/diogo-moreira-denunciato-positivo-allalcool-test-dopo-aver-provocato-un-incidente.html"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -2329,7 +2344,7 @@
 "youtube.com/shorts/aKsVqchpw_I"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50",
+"ultimo_ok": "27/12 17:28",
 "ultimo_errore": "27/12 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "fim": {
@@ -2345,7 +2360,7 @@
 "fim-moto.com/en/news/news-detail/article/cwmythig-hill-to-host-fim-6daysr-enduro-of-nations-in-2027"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50",
+"ultimo_ok": "27/12 17:28",
 "ultimo_errore": "17/12 11:05 URLError: <urlopen error [Errno 101] Network is unreachable>"
 },
 "motojunior": {
@@ -2362,6 +2377,6 @@
 "fimmotojunior.com/news/2026/2027-applications-are-now-open"
 ],
 "errori": 0,
-"ultimo_ok": "27/12 14:50"
+"ultimo_ok": "27/12 17:28"
 }
 }
