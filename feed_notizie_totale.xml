@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:51:06 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:51:35 +0100</lastBuildDate>
     <item>
       <title>MotoGP rider Diogo Moreira charged with drunk driving after a spectacular crash on Christmas Eve</title>
       <link>https://www.mundodeportivo.com/motor/motogp/20261227/1004267128/denunciado-conducir-ebrio-piloto-motogp-diogo-moreira-aparatoso-accidente-nochebuena.html</link>
@@ -96,6 +96,13 @@
       <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261227/1004267104/lin-jarvis-exjefe-valentino-rossi-jorge-lorenzo-yamaha-le-dijimos-no-siguiera-camino-alterado-furioso-cargado-adrenalina-enfadado-realmente-no-puedes-controlarle-no-puedes-motogp-smd.html</guid>
       <pubDate>Sun, 27 Dec 2026 09:32:39 +0100</pubDate>
       <category>Mundo Deportivo</category>
+    </item>
+    <item>
+      <title>Calendario moto 2027: 105 appuntamenti di gara e tutti i test, la guida da conservare</title>
+      <link>https://www.corsedimoto.com/in-pista/calendario-moto-2027-gare-test</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/calendario-moto-2027-gare-test</guid>
+      <pubDate>Sun, 27 Dec 2026 09:02:00 +0100</pubDate>
+      <category>Corsedimoto</category>
     </item>
     <item>
       <title>How exciting can MotoGP really be without Marc Marquez?</title>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/21/news/trofei-wrs-tre-borse-di-studio-per-il-junior-trophy-2027-selezione-a-lombardore.html</guid>
       <pubDate>Mon, 21 Dec 2026 13:35:26 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>Moto3 team built in honour of Marco Simoncelli bought by Australian newcomers</title>
-      <link>https://www.crash.net/moto3/news/1112447/1/moto3-team-built-honour-marco-simoncelli-bought-australian-newcomers</link>
-      <guid isPermaLink="true">https://www.crash.net/moto3/news/1112447/1/moto3-team-built-honour-marco-simoncelli-bought-australian-newcomers</guid>
-      <pubDate>Mon, 21 Dec 2026 13:12:24 +0100</pubDate>
-      <category>Crash</category>
     </item>
   </channel>
 </rss>
