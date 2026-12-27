@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:51:20 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:51:47 +0100</lastBuildDate>
+    <item>
+      <title>Swan song from Phillip Island: Jack Miller doesn't understand the decision</title>
+      <link>https://www.speedweek.com/a/superbike-wm/superbike-wm-phillip-island-abschied-jack-miller</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/superbike-wm-phillip-island-abschied-jack-miller</guid>
+      <pubDate>Sun, 27 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>More than just a MotoGP team: How Trackhouse wants to stand out</title>
+      <link>https://www.speedweek.com/a/motogp/trackhouse-motogp-team-herausstechen</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/trackhouse-motogp-team-herausstechen</guid>
+      <pubDate>Sun, 27 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>What Ducati engineers really do after each session</title>
+      <link>https://www.motorsport-total.com/motogp/news/was-die-ducati-ingenieure-nach-jeder-session-wirklich-machen-26122701</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/was-die-ducati-ingenieure-nach-jeder-session-wirklich-machen-26122701</guid>
+      <pubDate>Sun, 27 Dec 2026 08:37:04 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
+    </item>
     <item>
       <title>They also dominate</title>
       <link>https://as.com/motor/motociclismo/ellas-tambien-dominan-f202612-n/</link>
@@ -2084,27 +2105,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/motogp/dani-holgado-rookie-ispira-marquez-team-gresini-sa-come-lanciarlo</guid>
       <pubDate>Mon, 21 Dec 2026 11:10:00 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Segnatevi i nuovi orari della MotoGP: cambiano - slittano - tutti!</title>
-      <link>https://www.moto.it/MotoGP/segnatevi-i-nuovi-orari-della-motogp-cambiano-slittano-tutti.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/segnatevi-i-nuovi-orari-della-motogp-cambiano-slittano-tutti.html</guid>
-      <pubDate>Mon, 21 Dec 2026 11:02:10 +0100</pubDate>
-      <category>Moto.it motogp</category>
-    </item>
-    <item>
-      <title>Ricard Jové names the culprit of the war between Rossi and Márquez in 2015: "He put some demons in his head"</title>
-      <link>https://www.motosan.es/motogp/ricard-jove-pone-nombre-al-culpable-de-la-guerra-entre-rossi-y-marquez-en-2015-le-inculco-unos-fantasmas/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/ricard-jove-pone-nombre-al-culpable-de-la-guerra-entre-rossi-y-marquez-en-2015-le-inculco-unos-fantasmas/</guid>
-      <pubDate>Mon, 21 Dec 2026 11:00:18 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Fabio Quartararo picks Yamaha MotoGP highlight: “Nobody expected me to do anything”</title>
-      <link>https://www.crash.net/motogp/news/1112356/1/fabio-quartararo-picks-yamaha-motogp-highlight-nobody-expected-me-do-anything</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112356/1/fabio-quartararo-picks-yamaha-motogp-highlight-nobody-expected-me-do-anything</guid>
-      <pubDate>Mon, 21 Dec 2026 11:00:00 +0100</pubDate>
-      <category>Crash</category>
     </item>
   </channel>
 </rss>

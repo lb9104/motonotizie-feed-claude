@@ -5,7 +5,35 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:51:20 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:51:47 +0100</lastBuildDate>
+    <item>
+      <title>Swan song from Phillip Island: Jack Miller doesn't understand the decision</title>
+      <link>https://www.speedweek.com/a/superbike-wm/superbike-wm-phillip-island-abschied-jack-miller</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/superbike-wm-phillip-island-abschied-jack-miller</guid>
+      <pubDate>Sun, 27 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>More than just a MotoGP team: How Trackhouse wants to stand out</title>
+      <link>https://www.speedweek.com/a/motogp/trackhouse-motogp-team-herausstechen</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/trackhouse-motogp-team-herausstechen</guid>
+      <pubDate>Sun, 27 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>What Ducati engineers really do after each session</title>
+      <link>https://www.motorsport-total.com/motogp/news/was-die-ducati-ingenieure-nach-jeder-session-wirklich-machen-26122701</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/was-die-ducati-ingenieure-nach-jeder-session-wirklich-machen-26122701</guid>
+      <pubDate>Sun, 27 Dec 2026 08:37:04 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
+    </item>
+    <item>
+      <title>They also dominate</title>
+      <link>https://as.com/motor/motociclismo/ellas-tambien-dominan-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/ellas-tambien-dominan-f202612-n/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:44 +0100</pubDate>
+      <category>AS</category>
+    </item>
     <item>
       <title>Farewell 1000cc: How MotoGP's greatest bikes were spoiled</title>
       <link>https://www.the-race.com/motogp/farewell-1000cc-how-motogps-greatest-bikes-were-spoiled/</link>
@@ -1377,34 +1405,6 @@
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career</guid>
       <pubDate>Tue, 22 Dec 2026 11:00:00 +0100</pubDate>
       <category>Crash</category>
-    </item>
-    <item>
-      <title>MotoGP | Viaggio all'interno della sala ingegneri di Ducati: ecco come vengono prese le decisioni</title>
-      <link>https://it.motorsport.com/motogp/news/motogp-viaggio-interno-della-sala-ingegneri-di-ducati-ecco-come-vengono-prese-le-decisioni/10884142/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-viaggio-interno-della-sala-ingegneri-di-ducati-ecco-come-vengono-prese-le-decisioni/10884142/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Tue, 22 Dec 2026 10:00:52 +0100</pubDate>
-      <category>Motorsport.com</category>
-    </item>
-    <item>
-      <title>Parla Paco Sanchez: dalla riunione segreta in Leopard alla Ducati, così Aprilia ha perso Fernandez</title>
-      <link>https://www.gpone.com/it/2026/12/22/motogp/parla-paco-sanchez-dalla-riunione-segreta-in-leopard-alla-ducati-cosi-laprilia-ha-perso-fernandez.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/motogp/parla-paco-sanchez-dalla-riunione-segreta-in-leopard-alla-ducati-cosi-laprilia-ha-perso-fernandez.html</guid>
-      <pubDate>Tue, 22 Dec 2026 09:42:47 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Post-race talk: Dutch racing talent is not a given</title>
-      <link>https://www.racesport.nl/finishpraat-nederlands-racetalent-is-niet-vanzelfsprekend/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/finishpraat-nederlands-racetalent-is-niet-vanzelfsprekend/</guid>
-      <pubDate>Tue, 22 Dec 2026 09:31:41 +0100</pubDate>
-      <category>Racesport</category>
-    </item>
-    <item>
-      <title>Lorenzo and why he would go to dinner with Marc Márquez, Rossi and Agostini</title>
-      <link>https://www.marca.com/motor/motogp/2026/12/22/lorenzo-iria-cena-marc-marquez-rossi-agostini.html</link>
-      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/22/lorenzo-iria-cena-marc-marquez-rossi-agostini.html</guid>
-      <pubDate>Tue, 22 Dec 2026 09:10:22 +0100</pubDate>
-      <category>Marca</category>
     </item>
   </channel>
 </rss>
