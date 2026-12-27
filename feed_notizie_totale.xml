@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:51:42 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:54:32 +0100</lastBuildDate>
+    <item>
+      <title>Poggialli: "Acosta is a talent we all know about. He'll definitely be among the contenders for the title."</title>
+      <link>https://www.motosan.es/motogp/poggialli-acosta-es-un-talento-que-todos-conocemos-no-faltara-entre-los-candidatos-al-titulo/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/poggialli-acosta-es-un-talento-que-todos-conocemos-no-faltara-entre-los-candidatos-al-titulo/</guid>
+      <pubDate>Sun, 27 Dec 2026 21:10:22 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Máximo Quiles: Sword of Damocles</title>
       <link>https://www.motociclismo.es/mundial-motogp/maximo-quiles-espada-damocles_338385_102.html</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/motogp-rookie-agius-stadtkurs-adelaide</guid>
       <pubDate>Tue, 22 Dec 2026 08:50:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Valera: “Martin dovrà avere molta pazienza: se ce l'ha fatta con Aprilia, ce la farà anche con Yamaha”</title>
-      <link>https://www.gpone.com/it/2026/12/22/motogp/valera-martin-dovra-avere-molta-pazienza-se-ce-lha-fatta-aprilia-ce-la-fara-anche-con-yamaha.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/motogp/valera-martin-dovra-avere-molta-pazienza-se-ce-lha-fatta-aprilia-ce-la-fara-anche-con-yamaha.html</guid>
-      <pubDate>Tue, 22 Dec 2026 07:48:25 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
