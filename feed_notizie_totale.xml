@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:51:21 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:51:42 +0100</lastBuildDate>
     <item>
       <title>Máximo Quiles: Sword of Damocles</title>
       <link>https://www.motociclismo.es/mundial-motogp/maximo-quiles-espada-damocles_338385_102.html</link>
@@ -19,6 +19,13 @@
       <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/106-victorias-marc-marquez-categorias-motos-anos-circuitos-pilotos_338384_102.html</guid>
       <pubDate>Sun, 27 Dec 2026 20:50:00 +0100</pubDate>
       <category>Motociclismo</category>
+    </item>
+    <item>
+      <title>Marc Marquez after his retirement: Is he tempted by the idea of having his own MotoGP team?</title>
+      <link>https://www.speedweek.com/a/motogp/marc-marquez-ruecktritt-eigenes-motogp-team</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marc-marquez-ruecktritt-eigenes-motogp-team</guid>
+      <pubDate>Sun, 27 Dec 2026 20:50:00 +0100</pubDate>
+      <category>Speedweek</category>
     </item>
     <item>
       <title>Giacomo Agostini merita solo stima e rispetto</title>
@@ -42,11 +49,25 @@
       <category>GpOne</category>
     </item>
     <item>
+      <title>Chi sono i piloti passati dalla Superbike alla MotoGP prima di Bulega</title>
+      <link>https://www.corsedimoto.com/motogp/chi-sono-piloti-passati-superbike-motogp-prima-bulega</link>
+      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/chi-sono-piloti-passati-superbike-motogp-prima-bulega</guid>
+      <pubDate>Sun, 27 Dec 2026 18:30:00 +0100</pubDate>
+      <category>Corsedimoto</category>
+    </item>
+    <item>
       <title>Suzuki has brought one of Formula 1's most controversial inventions to motorcycles</title>
       <link>https://www.todocircuito.com/noticias/43882-suzuki-ha-llevado-a-las-motos-uno-de-los-inventos-mas-polemicos-de-la-formula-1.html</link>
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43882-suzuki-ha-llevado-a-las-motos-uno-de-los-inventos-mas-polemicos-de-la-formula-1.html</guid>
       <pubDate>Sun, 27 Dec 2026 18:26:07 +0100</pubDate>
       <category>Todocircuito</category>
+    </item>
+    <item>
+      <title>ROSSI E MARQUEZ: PACE IMPOSSIBILE #motorismo #proveliberepodcast #storiedimotori</title>
+      <link>https://www.youtube.com/shorts/-z7oZcTpi7U</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/-z7oZcTpi7U</guid>
+      <pubDate>Sun, 27 Dec 2026 18:00:31 +0100</pubDate>
+      <category>Prove Libere Podcast</category>
     </item>
     <item>
       <title>MotoGP | Pedrosa racconta com'è stata la sua conversazione con Marquez quando Marc valutava il ritiro</title>
@@ -2084,27 +2105,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/motogp/valera-martin-dovra-avere-molta-pazienza-se-ce-lha-fatta-aprilia-ce-la-fara-anche-con-yamaha.html</guid>
       <pubDate>Tue, 22 Dec 2026 07:48:25 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>Joan Mir explains: Vision problems caused his exhaustion</title>
-      <link>https://www.motorsport-total.com/motogp/news/joan-mir-klaert-auf-sehprobleme-loesten-seine-erschoepfung-aus-26122201</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/joan-mir-klaert-auf-sehprobleme-loesten-seine-erschoepfung-aus-26122201</guid>
-      <pubDate>Tue, 22 Dec 2026 07:36:04 +0100</pubDate>
-      <category>Motorsport-Total Motorrad</category>
-    </item>
-    <item>
-      <title>Aki Ajo warns of a MotoGP revolution in 2027: “It’s a huge challenge, and nobody is ready for it”</title>
-      <link>https://www.racesport.nl/aki-ajo-waarschuwt-voor-motogp-revolutie-in-2027-het-is-een-enorme-uitdaging-en-niemand-is-er-klaar-voor/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/aki-ajo-waarschuwt-voor-motogp-revolutie-in-2027-het-is-een-enorme-uitdaging-en-niemand-is-er-klaar-voor/</guid>
-      <pubDate>Mon, 21 Dec 2026 21:42:11 +0100</pubDate>
-      <category>Racesport</category>
-    </item>
-    <item>
-      <title>TOP 5 MotoGP riders with the most podiums in a season: Marc Márquez's historic 2019 before his injuries</title>
-      <link>https://www.motosan.es/motogp/top-5-pilotos-de-motogp-con-mas-podios-en-una-temporada-la-historica-2019-de-marc-marquez-antes-de-sus-lesiones/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/top-5-pilotos-de-motogp-con-mas-podios-en-una-temporada-la-historica-2019-de-marc-marquez-antes-de-sus-lesiones/</guid>
-      <pubDate>Mon, 21 Dec 2026 21:00:41 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>

@@ -1,26 +1,5 @@
 [
 {
-"quando": "2026-12-20 17:51",
-"fonte": "Motosan Corse",
-"titolo": "Sold out in 46 minutes: This is the Founders Edition that paves the way for the Roadster 400 Series",
-"link": "https://www.motosan.es/motos/agotada-en-46-minutos-asi-es-la-founders-edition-que-da-paso-a-la-roadster-400-serie/",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-20 17:51",
-"fonte": "Speedweek",
-"titolo": "Boscoscuro chaos: Lunetta dismissed early, Zurutuza joins SpeedRS",
-"link": "https://www.speedweek.com/a/moto2/boscoscuro-chaos-lunetta-vorzeitig-entlassen-zurutuza-kommt-zu-speedrs",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-20 17:51",
-"fonte": "Todocircuito",
-"titolo": "From a teenager's scooter to a 90-hp beast. This is how this Malaguti Phantom ended up.",
-"link": "https://www.todocircuito.com/noticias/43827-de-scooter-de-adolescente-a-bestia-de-90-cv.-asi-ha-acabado-este-malaguti-phantom.html",
-"motivo": "scartata dal task"
-},
-{
 "quando": "2026-12-20 20:51",
 "fonte": "Marca",
 "titolo": "Rossi también desvela un rifirrafe entre Márquez y Bezzecchi: \"Te daré una paliza con una Ducati...\"",
@@ -1334,6 +1313,13 @@
 "fonte": "Todocircuito",
 "titolo": "Melandri has a theory about the signing of Raúl Fernández that won't go down well at Aprilia",
 "link": "https://www.todocircuito.com/noticias/43879-melandri-tiene-una-teoria-sobre-el-fichaje-de-raul-fernandez-que-no-gustara-en-aprilia.html",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-27 20:51",
+"fonte": "Motosan Corse",
+"titolo": "For €1,888 and with a 5-year warranty: the Indian scooter that wants to break up urban monotony",
+"link": "https://www.motosan.es/motos/por-1-888-euros-y-con-5-anos-de-garantia-el-scooter-indio-que-quiere-romper-la-monotonia-urbana/",
 "motivo": "scartata dal task"
 }
 ]
