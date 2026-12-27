@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 27 Dec 2026 14:51:32 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:52:14 +0100</lastBuildDate>
+    <item>
+      <title>Why seven of the nine Ducati riders will continue to race with the old Panigale V2</title>
+      <link>https://www.todocircuito.com/noticias/43878-por-que-siete-de-los-nueve-pilotos-de-ducati-seguiran-corriendo-con-la-antigua-panigale-v2.html</link>
+      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43878-por-que-siete-de-los-nueve-pilotos-de-ducati-seguiran-corriendo-con-la-antigua-panigale-v2.html</guid>
+      <pubDate>Sun, 27 Dec 2026 15:19:29 +0100</pubDate>
+      <category>Todocircuito</category>
+    </item>
     <item>
       <title>Moreira charged over Christmas Eve drink-driving incident</title>
       <link>https://www.the-race.com/motogp/moreira-charged-over-christmas-eve-drink-driving-incident/</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://motomatters.com/podcast/2026/12/22/paddock_pass_podcast_episode_599_2026_a.html</guid>
       <pubDate>Tue, 22 Dec 2026 13:22:49 +0100</pubDate>
       <category>MotoMatters</category>
-    </item>
-    <item>
-      <title>CIV Minimoto, arriva il Trofeo Marco Simoncelli: ecco novità e calendario 2027</title>
-      <link>https://www.gpone.com/it/2026/12/22/civ/civ-minimoto-arriva-il-trofeo-marco-simoncelli-ecco-novita-e-calendario-2027.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/civ/civ-minimoto-arriva-il-trofeo-marco-simoncelli-ecco-novita-e-calendario-2027.html</guid>
-      <pubDate>Tue, 22 Dec 2026 13:16:14 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
