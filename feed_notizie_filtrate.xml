@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:29:22 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:51:19 +0100</lastBuildDate>
+    <item>
+      <title>Moreira si scusa dopo l’incidente: “Mi assumo la responsabilità delle mie azioni”</title>
+      <link>https://www.gpone.com/it/2026/12/27/motogp/moreira-si-scusa-dopo-lincidente-mi-assumo-la-responsabilita-delle-mie-azioni.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/27/motogp/moreira-si-scusa-dopo-lincidente-mi-assumo-la-responsabilita-delle-mie-azioni.html</guid>
+      <pubDate>Sun, 27 Dec 2026 17:38:40 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
+    <item>
+      <title>Mick Doohan: “Marc Marquez avrebbe conquistato più titoli senza gli infortuni”</title>
+      <link>https://www.gpone.com/it/2026/12/27/motogp/mick-doohan-marc-marquez-avrebbe-conquistato-piu-titoli-senza-gli-infortuni.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/27/motogp/mick-doohan-marc-marquez-avrebbe-conquistato-piu-titoli-senza-gli-infortuni.html</guid>
+      <pubDate>Sun, 27 Dec 2026 17:32:52 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>MotoGP | Diogo Moreira si scusa dopo il suo incidente la notte di Natale</title>
       <link>https://it.motorsport.com/motogp/news/motogp-diogo-moreira-si-scusa-dopo-il-suo-incidente-la-notte-di-natale/10885170/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
@@ -1391,20 +1405,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43840-motogp-lamenta-la-muerte-de-una-joven-en-las-obras-del-circuito-que-sustituira-a-phillip-island.html</guid>
       <pubDate>Tue, 22 Dec 2026 15:25:07 +0100</pubDate>
       <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>Adelaide, muore un’addetta alla vigilanza colpita da un escavatore nel cantiere del nuovo circuito MotoGP</title>
-      <link>https://www.gpone.com/it/2026/12/22/motogp/adelaide-muore-una-ragazza-nel-cantiere-del-nuovo-circuito-motogp.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/motogp/adelaide-muore-una-ragazza-nel-cantiere-del-nuovo-circuito-motogp.html</guid>
-      <pubDate>Tue, 22 Dec 2026 15:10:10 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Nicolo Bulega ahead of MotoGP opportunity: "I want to prove a lot"</title>
-      <link>https://www.motorsport-total.com/motogp/news/nicolo-bulega-vor-motogp-chance-will-eine-ganze-menge-beweisen-26122202</link>
-      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/nicolo-bulega-vor-motogp-chance-will-eine-ganze-menge-beweisen-26122202</guid>
-      <pubDate>Tue, 22 Dec 2026 14:06:38 +0100</pubDate>
-      <category>Motorsport-Total Motorrad</category>
     </item>
   </channel>
 </rss>
