@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sun, 27 Dec 2026 10:20:17 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:51:06 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP | Moreira positivo all'etilometro dopo un incidente in Spagna</title>
+      <link>https://it.motorsport.com/motogp/news/motogp-moreira-positivo-etilometro-dopo-un-incidente-in-spagna/10885111/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
+      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-moreira-positivo-etilometro-dopo-un-incidente-in-spagna/10885111/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:15 +0100</pubDate>
+      <category>Motorsport.com</category>
+    </item>
+    <item>
+      <title>Melandri: "L'urlo di Marquez a Portimao significava il suo addio, Acosta? Attenzione a Fernandez"</title>
+      <link>https://www.gpone.com/it/2026/12/27/motogp/melandri-lurlo-di-marquez-a-portimao-significava-il-suo-addio-acosta-attenzione-a-fernandez.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/27/motogp/melandri-lurlo-di-marquez-a-portimao-significava-il-suo-addio-acosta-attenzione-a-fernandez.html</guid>
+      <pubDate>Sun, 27 Dec 2026 10:57:20 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
+    <item>
+      <title>Sei rookie a caccia di gloria in MotoGP nel 2027: Bulega favorito, ma occhio a Holgado e Alonso</title>
+      <link>https://www.gpone.com/it/2026/12/27/motogp/sei-rookie-a-caccia-di-gloria-in-motogp-nel-2027-bulega-favorito-ma-occhio-a-holgado-e-alonso.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/27/motogp/sei-rookie-a-caccia-di-gloria-in-motogp-nel-2027-bulega-favorito-ma-occhio-a-holgado-e-alonso.html</guid>
+      <pubDate>Sun, 27 Dec 2026 10:20:35 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Swan song from Phillip Island: Jack Miller doesn't understand the decision</title>
       <link>https://www.speedweek.com/a/superbike-wm/superbike-wm-phillip-island-abschied-jack-miller</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.moto.it/MotoGP/pecco-bagnaia-spiega-peso-critiche-cita-motegi-2025-italia-parlava-piu-mia-vittoria-che-nono-titolo-marquez.html</guid>
       <pubDate>Tue, 22 Dec 2026 11:39:30 +0100</pubDate>
       <category>Moto.it motogp</category>
-    </item>
-    <item>
-      <title>Meno due mesi al via del Mondiale, ma il regolamento Superbike dov’è?</title>
-      <link>https://www.gpone.com/it/2026/12/22/wsbk/meno-due-mesi-al-via-del-mondiale-ma-il-regolamento-superbike-dove.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/wsbk/meno-due-mesi-al-via-del-mondiale-ma-il-regolamento-superbike-dove.html</guid>
-      <pubDate>Tue, 22 Dec 2026 11:17:03 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>Manu González: "I'm 100% ready to race in MotoGP"</title>
-      <link>https://www.motosan.es/motogp/manu-gonzalez-estoy-preparado-al-100-para-luchar-en-motogp/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/manu-gonzalez-estoy-preparado-al-100-para-luchar-en-motogp/</guid>
-      <pubDate>Tue, 22 Dec 2026 11:00:18 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Marc Marquez recalls moment of “liberation” in his MotoGP career</title>
-      <link>https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career</guid>
-      <pubDate>Tue, 22 Dec 2026 11:00:00 +0100</pubDate>
-      <category>Crash</category>
     </item>
   </channel>
 </rss>
