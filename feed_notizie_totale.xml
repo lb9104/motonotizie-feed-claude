@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:51:37 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:51:20 +0100</lastBuildDate>
+    <item>
+      <title>They also dominate</title>
+      <link>https://as.com/motor/motociclismo/ellas-tambien-dominan-f202612-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/ellas-tambien-dominan-f202612-n/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:44 +0100</pubDate>
+      <category>AS</category>
+    </item>
+    <item>
+      <title>Farewell 1000cc: How MotoGP's greatest bikes were spoiled</title>
+      <link>https://www.the-race.com/motogp/farewell-1000cc-how-motogps-greatest-bikes-were-spoiled/</link>
+      <guid isPermaLink="true">https://www.the-race.com/motogp/farewell-1000cc-how-motogps-greatest-bikes-were-spoiled/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:09:35 +0100</pubDate>
+      <category>The Race</category>
+    </item>
     <item>
       <title>Marc Marquez: Which sports icon encouraged him to retire</title>
       <link>https://www.speedweek.com/a/motogp/marc-marquez-ruecktritt-sportikone-vorbild-nadal</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1112356/1/fabio-quartararo-picks-yamaha-motogp-highlight-nobody-expected-me-do-anything</guid>
       <pubDate>Mon, 21 Dec 2026 11:00:00 +0100</pubDate>
       <category>Crash</category>
-    </item>
-    <item>
-      <title>Moto3, Paolo Simoncelli cede la Sic58 Squadra Corse: il team passa in mani australiane</title>
-      <link>https://www.moto.it/MotoGP/moto3-paolo-simoncelli-cede-sic58-squadra-corse-team-passa-mani-australiane.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/moto3-paolo-simoncelli-cede-sic58-squadra-corse-team-passa-mani-australiane.html</guid>
-      <pubDate>Mon, 21 Dec 2026 10:55:12 +0100</pubDate>
-      <category>Moto.it motogp</category>
-    </item>
-    <item>
-      <title>Johann Zarco: "Being Marc Márquez's teammate can ruin your career"</title>
-      <link>https://www.todocircuito.com/noticias/43829-johann-zarco:-ser-companero-de-marc-marquez-puede-destrozarte-la-carrera.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43829-johann-zarco:-ser-companero-de-marc-marquez-puede-destrozarte-la-carrera.html</guid>
-      <pubDate>Mon, 21 Dec 2026 10:54:45 +0100</pubDate>
-      <category>Todocircuito</category>
     </item>
   </channel>
 </rss>

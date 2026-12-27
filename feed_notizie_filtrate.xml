@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:51:37 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:51:20 +0100</lastBuildDate>
+    <item>
+      <title>Farewell 1000cc: How MotoGP's greatest bikes were spoiled</title>
+      <link>https://www.the-race.com/motogp/farewell-1000cc-how-motogps-greatest-bikes-were-spoiled/</link>
+      <guid isPermaLink="true">https://www.the-race.com/motogp/farewell-1000cc-how-motogps-greatest-bikes-were-spoiled/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:09:35 +0100</pubDate>
+      <category>The Race</category>
+    </item>
     <item>
       <title>Marc Marquez: Which sports icon encouraged him to retire</title>
       <link>https://www.speedweek.com/a/motogp/marc-marquez-ruecktritt-sportikone-vorbild-nadal</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/22/lorenzo-iria-cena-marc-marquez-rossi-agostini.html</guid>
       <pubDate>Tue, 22 Dec 2026 09:10:22 +0100</pubDate>
       <category>Marca</category>
-    </item>
-    <item>
-      <title>Le pagelle di Carlo Pernat: 10 senza bacio all’Aprilia, 9 alla Ducati e 3 alla Yamaha</title>
-      <link>https://www.gpone.com/it/2026/12/22/motogp/le-pagelle-di-carlo-pernat-10-senza-bacio-allaprilia-9-alla-ducati-e-3-alla-yamaha.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/motogp/le-pagelle-di-carlo-pernat-10-senza-bacio-allaprilia-9-alla-ducati-e-3-alla-yamaha.html</guid>
-      <pubDate>Tue, 22 Dec 2026 09:08:44 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
