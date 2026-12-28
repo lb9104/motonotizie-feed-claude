@@ -1,12 +1,5 @@
 [
 {
-"quando": "2026-12-21 08:57",
-"fonte": "Motorsport-Total Motorrad",
-"titolo": "Gigi Dall'Igna: \"Crazy numbers, but my favorite number from 2026 is 102\"",
-"link": "https://www.motorsport-total.com/motogp/news/gigi-dalligna-irre-zahlen-aber-meine-lieblingszahl-aus-2026-ist-102-26122101",
-"motivo": "scartata dal task"
-},
-{
 "quando": "2026-12-21 11:52",
 "fonte": "Marca",
 "titolo": "Marc Márquez: \"I have to understand what life is now\"",
@@ -1313,6 +1306,62 @@
 "fonte": "Motorsport-Total Motorrad",
 "titolo": "Ai Ogura: What really lies behind his taciturn manner",
 "link": "https://www.motorsport-total.com/motogp/news/ai-ogura-was-hinter-seiner-wortkargen-art-wirklich-steckt-26122801",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-28 11:52",
+"fonte": "FIM",
+"titolo": "Two rounds, two wins for Toni Bou",
+"link": "https://www.fim-moto.com/en/news/news-detail/article/two-rounds-two-wins-for-toni-bou",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-28 11:52",
+"fonte": "Moto.it motogp",
+"titolo": "Dani Pedrosa racconta Marc Marquez: \"Lui partiva subito al 100%, io cercavo il feeling\"",
+"link": "https://www.moto.it/MotoGP/dani-pedrosa-racconta-marc-marquez-lui-partiva-subito-al-100-io-cercavo-il-feeling.html",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-28 11:52",
+"fonte": "Motosan Corse",
+"titolo": "Melandri warns after Márquez's retirement: \"Let's not take it for granted that Acosta will be so much better than Raúl Fernández\"",
+"link": "https://www.motosan.es/motogp/melandri-tras-la-retirada-de-marquez-no-demos-por-hecho-que-acosta-sera-tan-superior-a-raul-fernandez/",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-28 11:52",
+"fonte": "Motosprint",
+"titolo": "Da Bulega a Cano: i dieci rookie da tenere d’occhio nel Motomondiale 2027",
+"link": "https://www.motosprint.it/foto/motomondiale/2026/12/28-9399220/da_bulega_a_cano_i_dieci_rookie_da_tenere_d_occhio_nel_motomondiale_2027",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-28 11:52",
+"fonte": "Motosprint",
+"titolo": "Incidente alla vigilia di Natale per Moreira: positivo all’alcool test, denunciato",
+"link": "https://www.motosprint.it/news/motomondiale/2026/12/27-9409092/incidente_alla_vigilia_di_natale_per_moreira_positivo_allalcool_test_denunciato",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-28 11:52",
+"fonte": "Mundo Deportivo",
+"titolo": "Moreira apologizes for drunk driving and acknowledges his mistake: \"It can't happen again.\"",
+"link": "https://www.mundodeportivo.com/motor/motogp/20261228/1004267439/diogo-moreira-pide-disculpas-conducir-ebrio-asume-error-cosa-asi-no-volver-pasar.html",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-28 11:52",
+"fonte": "Racesport",
+"titolo": "Yamaha Racing Experience returns to Misano in 2027",
+"link": "https://www.racesport.nl/yamaha-racing-experience-keert-in-2027-terug-naar-misano/",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-28 11:52",
+"fonte": "Speedweek",
+"titolo": "Mick Doohan: He would have liked to have raced against this 500cc legend",
+"link": "https://www.speedweek.com/a/motogp/mick-doohan-500er-legende-wunschgegner",
 "motivo": "scartata dal task"
 }
 ]
