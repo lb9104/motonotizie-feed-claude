@@ -9,7 +9,7 @@
 "youtube.com/watch?v=tuFC8OzPmaY"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50",
+"ultimo_ok": "28/12 19:56",
 "ultimo_errore": "28/12 08:59 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
@@ -107,7 +107,7 @@
 "as.com/motor/motociclismo/a-rossi-no-le-salio-bien-la-jugada-con-marquez-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "circuito-valencia": {
 "visti": [
@@ -134,7 +134,7 @@
 "circuitricardotormo.com/el-circuit-bate-su-record-de-actividad-y-supera-los-338-000-espectadores-en-2026"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50",
+"ultimo_ok": "28/12 19:56",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -258,10 +258,11 @@
 "corsedimoto.com/motogp/chi-sono-piloti-passati-superbike-motogp-prima-bulega",
 "corsedimoto.com/motogp/motogp-addio-honda-rc213v-86-vittorie-ora-la-sfida-quartararo",
 "corsedimoto.com/superbike/superbike-freni-carboceramici-30-mila-euro-a-pilota-il-conto-delle-cadute",
-"corsedimoto.com/in-pista/ivan-ortola-moto2-2027-motogp"
+"corsedimoto.com/in-pista/ivan-ortola-moto2-2027-motogp",
+"corsedimoto.com/superbike/superbike-2027-sfida-yari-montella-confermare-2026-prima-vittoria"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "crash": {
 "visti": [
@@ -369,7 +370,7 @@
 "crash.net/motogp/news/1112345/1/new-850cc-motogp-bikes-more-fun-you-can-make-difference"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "diario-de-jerez": {
 "visti": [
@@ -402,7 +403,7 @@
 "diariodejerez.es/motos-jerez/jerez-mejor-curva-marc-marquez_0_2008812306.html"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "dura-la-vita": {
 "visti": [
@@ -421,10 +422,11 @@
 "youtube.com/watch?v=wCjvpsiPdQc",
 "youtube.com/watch?v=8x7qBeWAye8",
 "youtube.com/watch?v=ejR1Ao_AHe0",
-"youtube.com/watch?v=tIaFKvwytYk"
+"youtube.com/watch?v=tIaFKvwytYk",
+"youtube.com/watch?v=7vGb6p1E-p0"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50",
+"ultimo_ok": "28/12 19:56",
 "ultimo_errore": "28/12 05:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
@@ -485,7 +487,7 @@
 "elperiodico.com/es/deportes/20261228/parte-bebes-conduzcas-olvidaste-diogo-137865470"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "gazzetta": {
 "visti": [
@@ -545,7 +547,7 @@
 "gazzetta.it/Motori/28-12-2026/aprilia-brevetta-un-sistema-per-raffreddare-i-freni-dalla-motogp-alla-strada.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "marca": {
 "visti": [
@@ -641,7 +643,7 @@
 "marca.com/motor/motogp/2026/12/28/moreira-pide-perdon.html"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "moto-it-motogp": {
 "visti": [
@@ -723,10 +725,11 @@
 "moto.it/MotoGP/quando-pedro-acosta-aveva-paura-correre-inizio-piangere-non-voleva-partire.html",
 "moto.it/MotoGP/andrea-dovizioso-addio-ducati-gigi-dall-igna-altri-ingegneri-non-credevano-piu-tanto-in-me-io-non-avevo-piu-rapporto-sereno.html",
 "moto.it/MotoGP/in-gta-6-c-e-la-moto-di-marc-marquez-ecco-dove-trovarla-e-come-sbloccarla.html",
-"moto.it/MotoGP/sepang-2015-parla-lin-jarvis-rossi-stuzzico-l-orso-ma-marquez-reagi-a-un-altro-livello.html"
+"moto.it/MotoGP/sepang-2015-parla-lin-jarvis-rossi-stuzzico-l-orso-ma-marquez-reagi-a-un-altro-livello.html",
+"moto.it/MotoGP/trackhouse-mette-a-confronto-nascar-e-motogp-ecco-perche-nel-motomondiale-punta-sull-identita.html"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "moto-it-superbike": {
 "visti": [
@@ -750,7 +753,7 @@
 "moto.it/superbike/sbk-ora-e-ufficiale-bautista-nel-motoamerica-con-ducati-strack-racing.html"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "motociclismo": {
 "visti": [
@@ -783,10 +786,11 @@
 "motociclismo.es/mundial-motogp/manu-gonzalez-ficha-trackhouse-completa-parrilla-motogp-2027_337993_102.html",
 "motociclismo.es/mundial-motogp/maximo-quiles-espada-damocles_338385_102.html",
 "motociclismo.es/mundial-motogp/106-victorias-marc-marquez-categorias-motos-anos-circuitos-pilotos_338384_102.html",
-"motociclismo.es/mundial-motogp/motogp-retirara-m-homenaje-marc-marquez-pasara-llamarse-otogp_338387_102.html"
+"motociclismo.es/mundial-motogp/motogp-retirara-m-homenaje-marc-marquez-pasara-llamarse-otogp_338387_102.html",
+"motociclismo.es/mundial-motogp/manu-gonzalez-justicia-divina_338421_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "motomatters": {
 "visti": [
@@ -820,7 +824,7 @@
 "motomatters.com/blog_entry/2026/12/24/happy_holidays_happy_new_year_a_brief.html"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "motorsport-com": {
 "visti": [
@@ -944,7 +948,7 @@
 "it.motorsport.com/motogp/news/motogp-brembo-ecco-cosa-cambia-in-frenata-con-le-nuove-850cc/10884420"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "motorsport-magazine": {
 "visti": [
@@ -964,7 +968,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/motogps-battle-of-the-brands-how-aprilia-beat-ducati-in-2026"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50",
+"ultimo_ok": "28/12 19:56",
 "ultimo_errore": "26/12 17:50 HTTPError: HTTP Error 520: <none>"
 },
 "motorsport-total": {
@@ -1076,7 +1080,7 @@
 "motorsport-total.com/motogp/news/marc-marquez-warum-er-sich-nicht-mit-nadal-und-jordan-vergleichen-will-26122802"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "motosan": {
 "visti": [
@@ -1305,10 +1309,12 @@
 "motosan.es/motos/es-pequena-tiene-una-estetica-espectacular-y-parece-sacada-de-los-anos-80",
 "motosan.es/motogp/la-razon-por-la-que-dovizioso-dejo-ducati-ya-no-creian-tanto-en-mi",
 "motosan.es/motogp/la-peticion-especial-de-aleix-espargaro-a-su-mujer-en-su-regreso-a-sepang-tenia-miedo",
-"motosan.es/motos/casi-1-000-cc-y-106-cv-para-una-moto-que-no-quiere-pasar-desapercibida"
+"motosan.es/motos/casi-1-000-cc-y-106-cv-para-una-moto-que-no-quiere-pasar-desapercibida",
+"motosan.es/motos/una-nueva-supermoto-de-233cc-llega-a-la-familia-kawasaki-para-2027",
+"motosan.es/motogp/crutchlow-senala-al-heredero-moreira-tiene-un-poco-de-eso-de-marquez"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "motosprint": {
 "visti": [
@@ -1416,7 +1422,7 @@
 "motosprint.it/news/motomondiale/moto-gp/2026/12/28-9410423/l_evoluzione_della_motogp_in_14_anni_guadagnati_quasi_4_secondi_al_giro"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1559,7 +1565,7 @@
 "mundodeportivo.com/motor/motogp/20261228/1004267371/jorge-martin-necesitaba-pasar-marc-marquez-ultimo-dia-carrera-motogp-bus-nunca-estabamos-estuve-hablando-e-intentando-exprimir-ultimos-momentos-smd.html"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "palco23": {
 "visti": [
@@ -1568,7 +1574,7 @@
 "palco23.mundodeportivo.com/equipamiento/la-junta-de-andalucia-inyecta-45-millones-al-circuito-de-jerez-para-mantener-motogp-hasta-2031"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50",
+"ultimo_ok": "28/12 19:56",
 "ultimo_errore": "25/12 10:34 TimeoutError: The read operation timed out"
 },
 "racesport": {
@@ -1661,7 +1667,7 @@
 "racesport.nl/yamaha-president-shitara-we-zullen-alle-middelen-van-het-bedrijf-inzetten-om-weer-te-winnen-in-de-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50",
+"ultimo_ok": "28/12 19:56",
 "ultimo_errore": "27/12 03:30 ParseError: mismatched tag: line 93, column 2"
 },
 "sky-sport-motogp": {
@@ -1725,7 +1731,7 @@
 "sport.sky.it/motogp/2026/12/28/jorge-lorenzo-marquez-valentino-rossi-intervista-video"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "speedweek": {
 "visti": [
@@ -1920,16 +1926,18 @@
 "speedweek.com/a/superbike-wm/fim-versagen-sbk-wintertests-regelaenderung-2027",
 "speedweek.com/a/motogp/mick-doohan-500er-legende-wunschgegner",
 "speedweek.com/a/motogp/motogp-bikes-sollen-langsamer-werden-pirelli-ziele",
-"speedweek.com/a/motogp/honda-rc213v-ende-1000er-aera-museum"
+"speedweek.com/a/motogp/honda-rc213v-ende-1000er-aera-museum",
+"speedweek.com/a/superbike-wm/bmw-m1000rr-toprak-spezialrahmen-comeback",
+"speedweek.com/a/motogp/pit-beirer-ktm-hersteller-motogp-liberty-media"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50",
+"ultimo_ok": "28/12 19:56",
 "ultimo_errore": "21/12 08:54 HTTPError: HTTP Error 403: Forbidden"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "the-race": {
 "visti": [
@@ -1960,7 +1968,7 @@
 "the-race.com/motogp/moreira-charged-over-christmas-eve-drink-driving-incident"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "todocircuito": {
 "visti": [
@@ -2166,10 +2174,11 @@
 "todocircuito.com/noticias/43883-aleix-espargaro-se-sincera-sobre-su-vuelta-a-sepang:-llore-mucho-tenia-sensacion-de-miedo.html",
 "todocircuito.com/noticias/43888-corre-el-mundial-de-resistencia-con-kawasaki-y-el-lunes-vuelve-al-trabajo:-no-da-para-vivir.html",
 "todocircuito.com/noticias/43887-motogp-quiere-copiar-al-futbol-y-todos-los-equipos-estan-de-acuerdo-con-el-cambio.html",
-"todocircuito.com/noticias/43886-el-ingeniero-que-yamaha-ficho-de-ducati-admite-que-su-nuevo-v4-es-menos-potente-que-el-4-en-linea.html"
+"todocircuito.com/noticias/43886-el-ingeniero-que-yamaha-ficho-de-ducati-admite-que-su-nuevo-v4-es-menos-potente-que-el-4-en-linea.html",
+"todocircuito.com/noticias/43889-las-5-deportivas-chinas-que-mas-ganas-tenemos-de-probar-en-2027.html"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "gpone": {
 "visti": [
@@ -2387,10 +2396,13 @@
 "gpone.com/it/2026/12/28/motoamerica/danilo-petrucci-carioca-e-sospeso-su-rio-de-jaineiro-ma-quando-metti-la-testa-a-posto-petrux.html",
 "gpone.com/it/2026/12/28/motogp/scusate-ma-che-fine-ha-fatto-marco-bezzecchi-senza-le-sprint-sarebbe-campione-del-mondo.html",
 "gpone.com/it/2026/12/28/wsbk/dal-dramma-alla-speranza-advocates-punta-a-un-clamoroso-rientro-record.html",
-"gpone.com/it/2026/12/28/motogp/addio-honda-rc213v-la-moto-che-esalto-marquez-e-piego-lorenzo.html"
+"gpone.com/it/2026/12/28/motogp/addio-honda-rc213v-la-moto-che-esalto-marquez-e-piego-lorenzo.html",
+"gpone.com/it/2026/12/28/motogp/aleix-espargaro-ho-pianto-la-prima-volta-a-sepang-dopo-linfortunio-avevo-paura.html",
+"gpone.com/it/2026/12/28/motogp/motogp-2027-pernat-punta-sullaprilia-se-resta-rivola-bagnaia-ha-tutto-da-perdere.html",
+"gpone.com/it/2026/12/28/motogp/sete-gibernau-dalla-maledizione-di-valentino-rossi-alla-trappola-del-dittatore-africano.html"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -2422,7 +2434,7 @@
 "youtube.com/shorts/-z7oZcTpi7U"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50",
+"ultimo_ok": "28/12 19:56",
 "ultimo_errore": "28/12 08:59 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "fim": {
@@ -2439,7 +2451,7 @@
 "fim-moto.com/en/news/news-detail/article/two-rounds-two-wins-for-toni-bou"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50",
+"ultimo_ok": "28/12 19:56",
 "ultimo_errore": "17/12 11:05 URLError: <urlopen error [Errno 101] Network is unreachable>"
 },
 "motojunior": {
@@ -2456,6 +2468,6 @@
 "fimmotojunior.com/news/2026/2027-applications-are-now-open"
 ],
 "errori": 0,
-"ultimo_ok": "28/12 17:50"
+"ultimo_ok": "28/12 19:56"
 }
 }
