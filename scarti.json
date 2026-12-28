@@ -1,33 +1,5 @@
 [
 {
-"quando": "2026-12-20 20:51",
-"fonte": "Marca",
-"titolo": "Rossi también desvela un rifirrafe entre Márquez y Bezzecchi: \"Te daré una paliza con una Ducati...\"",
-"link": "https://www.marca.com/motor/motogp/2026/12/20/rossi-tambien-desvela-polemica-marquez-bezzecchi-te-dare-paliza-ducati.html",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-20 20:51",
-"fonte": "Motosan Corse",
-"titolo": "Pantalla TFT, control de tracción, Smart Key y seguro gratis: ¿cuánto cuesta este maxiscooter de SYM?",
-"link": "https://www.motosan.es/motos/pantalla-tft-control-de-traccion-smart-key-y-seguro-gratis-cuanto-cuesta-este-maxiscooter-de-sym/",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-20 20:51",
-"fonte": "Motosan Corse",
-"titolo": "Grave accidente de la piloto del Mundial Femenino Astrid Madrigal",
-"link": "https://www.motosan.es/motofem/grave-accidente-de-la-piloto-del-mundial-femenino-astrid-madrigal/",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-20 20:51",
-"fonte": "Prove Libere Podcast",
-"titolo": "COME NASCE FERRARI REX #motorismo #proveliberepodcast #storiedimotori",
-"link": "https://www.youtube.com/shorts/HTL1jKe4D4Q",
-"motivo": "scartata dal task"
-},
-{
 "quando": "2026-12-21 08:57",
 "fonte": "Motorsport-Total Motorrad",
 "titolo": "Gigi Dall'Igna: \"Crazy numbers, but my favorite number from 2026 is 102\"",
@@ -1320,6 +1292,13 @@
 "fonte": "Motosan Corse",
 "titolo": "For €1,888 and with a 5-year warranty: the Indian scooter that wants to break up urban monotony",
 "link": "https://www.motosan.es/motos/por-1-888-euros-y-con-5-anos-de-garantia-el-scooter-indio-que-quiere-romper-la-monotonia-urbana/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-28 05:51",
+"fonte": "Speedweek",
+"titolo": "Diogo Moreira apologizes after accident while under the influence of alcohol: \"No excuses\"",
+"link": "https://www.speedweek.com/a/motogp/diogo-moreira-entschuldigung-unfall-alkohol",
 "motivo": "scartata dal task"
 }
 ]
