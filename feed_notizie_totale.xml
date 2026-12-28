@@ -5,13 +5,27 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:51:31 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:52:00 +0100</lastBuildDate>
     <item>
       <title>MotoGP will remove the M as a tribute to Marc Márquez and will be renamed OtoGP</title>
       <link>https://www.motociclismo.es/mundial-motogp/motogp-retirara-m-homenaje-marc-marquez-pasara-llamarse-otogp_338387_102.html</link>
       <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/motogp-retirara-m-homenaje-marc-marquez-pasara-llamarse-otogp_338387_102.html</guid>
       <pubDate>Mon, 28 Dec 2026 08:51:00 +0100</pubDate>
       <category>Motociclismo</category>
+    </item>
+    <item>
+      <title>How Trackhouse plans to sponsor the next US MotoGP rider</title>
+      <link>https://www.speedweek.com/a/motogp/trackhouse-foerdert-naechsten-us-motogp-piloten</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/trackhouse-foerdert-naechsten-us-motogp-piloten</guid>
+      <pubDate>Mon, 28 Dec 2026 08:51:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>FIM failure before the SBK winter tests: All manufacturers were fishing in murky waters</title>
+      <link>https://www.speedweek.com/a/superbike-wm/fim-versagen-sbk-wintertests-regelaenderung-2027</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/fim-versagen-sbk-wintertests-regelaenderung-2027</guid>
+      <pubDate>Mon, 28 Dec 2026 08:51:00 +0100</pubDate>
+      <category>Speedweek</category>
     </item>
     <item>
       <title>Dovizioso: “Márquez won in a unique way”</title>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.racesport.nl/finishpraat-nederlands-racetalent-is-niet-vanzelfsprekend/</guid>
       <pubDate>Tue, 22 Dec 2026 09:31:41 +0100</pubDate>
       <category>Racesport</category>
-    </item>
-    <item>
-      <title>Lorenzo and why he would go to dinner with Marc Márquez, Rossi and Agostini</title>
-      <link>https://www.marca.com/motor/motogp/2026/12/22/lorenzo-iria-cena-marc-marquez-rossi-agostini.html</link>
-      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2026/12/22/lorenzo-iria-cena-marc-marquez-rossi-agostini.html</guid>
-      <pubDate>Tue, 22 Dec 2026 09:10:22 +0100</pubDate>
-      <category>Marca</category>
-    </item>
-    <item>
-      <title>Le pagelle di Carlo Pernat: 10 senza bacio all’Aprilia, 9 alla Ducati e 3 alla Yamaha</title>
-      <link>https://www.gpone.com/it/2026/12/22/motogp/le-pagelle-di-carlo-pernat-10-senza-bacio-allaprilia-9-alla-ducati-e-3-alla-yamaha.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/22/motogp/le-pagelle-di-carlo-pernat-10-senza-bacio-allaprilia-9-alla-ducati-e-3-alla-yamaha.html</guid>
-      <pubDate>Tue, 22 Dec 2026 09:08:44 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
