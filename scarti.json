@@ -1,47 +1,5 @@
 [
 {
-"quando": "2026-12-21 14:52",
-"fonte": "Crash",
-"titolo": "Moto3 team built in honour of Marco Simoncelli bought by Australian newcomers",
-"link": "https://www.crash.net/moto3/news/1112447/1/moto3-team-built-honour-marco-simoncelli-bought-australian-newcomers",
-"motivo": "fuori dal filtrato"
-},
-{
-"quando": "2026-12-21 14:52",
-"fonte": "Moto.it motogp",
-"titolo": "Il manager di Raul Fernandez: \"Aprilia lo ha sottovalutato, Dall'Igna lo segue dal 2021!\"",
-"link": "https://www.moto.it/MotoGP/manager-raul-fernandez-aprilia-lo-ha-sottovalutato-dall-igna-lo-segue-dal-2021.html",
-"motivo": "fuori dal filtrato"
-},
-{
-"quando": "2026-12-21 14:52",
-"fonte": "Motorsport-Total Motorrad",
-"titolo": "Fernandez zu Ducati: Warum Aprilia diesen Verlust bereuen könnte",
-"link": "https://www.motorsport-total.com/motogp/news/fernandez-zu-ducati-warum-aprilia-diesen-verlust-bereuen-koennte-26122102",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-21 14:52",
-"fonte": "Motosan Corse",
-"titolo": "154 kg, 24 CV y un precio por debajo de los 3.000 euros, la nueva tentación trail",
-"link": "https://www.motosan.es/motos/154-kg-24-cv-y-un-precio-por-debajo-de-los-3-000-euros-la-nueva-tentacion-trail/",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-21 14:52",
-"fonte": "Motosprint",
-"titolo": "MotoGP 2027, Valentino Rossi fa i pronostici: \"Bagnaia, Bezzecchi e...\"",
-"link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/21-9399014/motogp_2027_valentino_rossi_fa_i_pronostici_bagnaia_bezzecchi_e_",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-21 14:52",
-"fonte": "Speedweek",
-"titolo": "«Fußballfan» Marc Marquez: Triumphfahrt ins Camp Nou in Barcelona",
-"link": "https://www.speedweek.com/a/motogp/marc-marquez-triumphfahrt-camp-nou-barcelona",
-"motivo": "scartata dal task"
-},
-{
 "quando": "2026-12-21 17:52",
 "fonte": "Corsedimoto",
 "titolo": "SIC58, dal quasi addio al rilancio: nuovi alleati, stessa anima, sfida ambiziosa",
@@ -1334,6 +1292,34 @@
 "fonte": "Todocircuito",
 "titolo": "Mick Doohan knows what it's like to win with one and a half legs and has a lot to say about Márquez.",
 "link": "https://www.todocircuito.com/noticias/43885-mick-doohan-sabe-lo-que-es-ganar-con-una-pierna-y-media-y-tiene-mucho-que-decir-de-marquez.html",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-28 17:51",
+"fonte": "Motosan Corse",
+"titolo": "The reason why Dovizioso left Ducati: \"They no longer believed in me as much\"",
+"link": "https://www.motosan.es/motogp/la-razon-por-la-que-dovizioso-dejo-ducati-ya-no-creian-tanto-en-mi/",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-28 17:51",
+"fonte": "Motosan Corse",
+"titolo": "Almost 1,000 cc and 106 hp for a bike that doesn't want to go unnoticed",
+"link": "https://www.motosan.es/motos/casi-1-000-cc-y-106-cv-para-una-moto-que-no-quiere-pasar-desapercibida/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-28 17:51",
+"fonte": "Motosprint",
+"titolo": "Lin Jarvis sulle tensioni Rossi-Lorenzo: \"Valentino era favorevole al muro nel box\"",
+"link": "https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/28-9410415/lin_jarvis_sulle_tensioni_rossi-lorenzo_valentino_era_favorevole_al_muro_nel_box",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-28 17:51",
+"fonte": "Speedweek",
+"titolo": "End of the 1000cc era: Honda sends the successful RC213V to the museum",
+"link": "https://www.speedweek.com/a/motogp/honda-rc213v-ende-1000er-aera-museum",
 "motivo": "scartata dal task"
 }
 ]
