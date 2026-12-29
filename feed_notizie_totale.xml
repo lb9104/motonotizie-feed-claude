@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:51:37 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:29:42 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP faces the challenge of increasing attendance without Marc Márquez in 2027</title>
+      <link>https://www.motosan.es/motogp/motogp-tiene-el-reto-de-subir-las-asistencias-sin-marc-marquez-en-2027/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/motogp-tiene-el-reto-de-subir-las-asistencias-sin-marc-marquez-en-2027/</guid>
+      <pubDate>Tue, 29 Dec 2026 21:00:57 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Dovizioso on MM93: «He hasn't yet experienced life after racing»</title>
       <link>https://www.speedweek.com/a/motogp/dovizioso-ueber-marquez-leben-nach-rennsport</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.gazzetta.it/Motori/23-12-2026/giacomo-agostini-rossi-marquez-finiscano-cassano.shtml</guid>
       <pubDate>Wed, 23 Dec 2026 20:12:55 +0100</pubDate>
       <category>Gazzetta</category>
-    </item>
-    <item>
-      <title>Giacomo Agostini adds another title to his list of achievements, although this time it's not a sporting one.</title>
-      <link>https://www.motosan.es/motogp/giacomo-agostini-anade-un-titulo-mas-a-su-palmares-aunque-esta-vez-no-es-deportivo/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/giacomo-agostini-anade-un-titulo-mas-a-su-palmares-aunque-esta-vez-no-es-deportivo/</guid>
-      <pubDate>Wed, 23 Dec 2026 20:00:46 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
