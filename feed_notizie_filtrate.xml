@@ -5,13 +5,41 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:51:12 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:51:39 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP, the riders with the most race kilometres in 2026</title>
+      <link>https://sport.sky.it/motogp/2026/12/29/motogp-piloti-chilometri-percorsi-gara-2026-classifica</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/29/motogp-piloti-chilometri-percorsi-gara-2026-classifica</guid>
+      <pubDate>Tue, 29 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Sky Sport MotoGP</category>
+    </item>
+    <item>
+      <title>Jack Miller responds: "At the end of the day, we're dirty bikers"</title>
+      <link>https://www.speedweek.com/a/motogp/jack-miller-motogp-promotion-schmutzige-motorradfahrer</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/jack-miller-motogp-promotion-schmutzige-motorradfahrer</guid>
+      <pubDate>Tue, 29 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Bautista: “Non so se guarderò ancora la Superbike: in America guiderò libero come voglio la Ducati”</title>
       <link>https://www.gpone.com/it/2026/12/29/wsbk/bautista-non-so-se-guardero-ancora-la-superbike-in-america-guidero-libero-come-voglio-la-ducati.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/29/wsbk/bautista-non-so-se-guardero-ancora-la-superbike-in-america-guidero-libero-come-voglio-la-ducati.html</guid>
       <pubDate>Tue, 29 Dec 2026 08:43:44 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>"Now a better person": What Jorge Martin takes away from two years with Aprilia</title>
+      <link>https://www.motorsport-total.com/motogp/news/jetzt-ein-besserer-mensch-was-jorge-martin-aus-zwei-jahren-aprilia-mitnimmt-26122901</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/jetzt-ein-besserer-mensch-was-jorge-martin-aus-zwei-jahren-aprilia-mitnimmt-26122901</guid>
+      <pubDate>Tue, 29 Dec 2026 08:23:04 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
+    </item>
+    <item>
+      <title>MotoGP keeps its loyal fans at the racetracks, but the goal of growth remains elusive</title>
+      <link>https://www.mundodeportivo.com/motor/motogp/20261229/1004267590/motogp-mantiene-publico-fiel-circuitos-resiste-objetivo-crecimiento.html</link>
+      <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261229/1004267590/motogp-mantiene-publico-fiel-circuitos-resiste-objetivo-crecimiento.html</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 +0100</pubDate>
+      <category>Mundo Deportivo</category>
     </item>
     <item>
       <title>This is what the new MotoGP bikes will look like in 2027: all the technical details you need to know</title>
@@ -1377,34 +1405,6 @@
       <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/motogp-2027-die-crewchiefs-der-22-fahrer-im-ueberblick-26092303</guid>
       <pubDate>Thu, 24 Dec 2026 10:37:41 +0100</pubDate>
       <category>Motorsport-Total Motorrad</category>
-    </item>
-    <item>
-      <title>Pernat: "This year, Bezzecchi has proven to be the fastest rider of all, even faster than Márquez"</title>
-      <link>https://www.motosan.es/motogp/pernat-bezzecchi-este-ano-ha-demostrado-ser-el-piloto-mas-rapido-de-todos-incluso-mas-que-marquez/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/pernat-bezzecchi-este-ano-ha-demostrado-ser-el-piloto-mas-rapido-de-todos-incluso-mas-que-marquez/</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:43 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Domenicali: “Ducati's secret is kept in our safe”</title>
-      <link>https://as.com/motor/motociclismo/domenicali-el-secreto-de-ducati-esta-guardado-en-nuestra-caja-fuerte-f202612-n/</link>
-      <guid isPermaLink="true">https://as.com/motor/motociclismo/domenicali-el-secreto-de-ducati-esta-guardado-en-nuestra-caja-fuerte-f202612-n/</guid>
-      <pubDate>Thu, 24 Dec 2026 09:06:34 +0100</pubDate>
-      <category>AS</category>
-    </item>
-    <item>
-      <title>Le pagelle di Carlo Pernat: “Bagnaia è un capitale nostro”, ma gli dà 4. Márquez 10 e lode, Acosta 9</title>
-      <link>https://www.gpone.com/it/2026/12/24/motogp/le-pagelle-di-carlo-pernat-10-e-lode-a-marquez-9-ad-acosta-e-4-a-bagnaia.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/24/motogp/le-pagelle-di-carlo-pernat-10-e-lode-a-marquez-9-ad-acosta-e-4-a-bagnaia.html</guid>
-      <pubDate>Thu, 24 Dec 2026 09:00:01 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>How Marc Marquez utilised “opposite” riding approach in MotoGP</title>
-      <link>https://www.crash.net/motogp/news/1112285/1/how-marc-marquez-utilised-opposite-riding-approach-motogp</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112285/1/how-marc-marquez-utilised-opposite-riding-approach-motogp</guid>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
-      <category>Crash</category>
     </item>
   </channel>
 </rss>

@@ -5,13 +5,34 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:51:12 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:51:39 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP, the riders with the most race kilometres in 2026</title>
+      <link>https://sport.sky.it/motogp/2026/12/29/motogp-piloti-chilometri-percorsi-gara-2026-classifica</link>
+      <guid isPermaLink="true">https://sport.sky.it/motogp/2026/12/29/motogp-piloti-chilometri-percorsi-gara-2026-classifica</guid>
+      <pubDate>Tue, 29 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Sky Sport MotoGP</category>
+    </item>
+    <item>
+      <title>Jack Miller responds: "At the end of the day, we're dirty bikers"</title>
+      <link>https://www.speedweek.com/a/motogp/jack-miller-motogp-promotion-schmutzige-motorradfahrer</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/jack-miller-motogp-promotion-schmutzige-motorradfahrer</guid>
+      <pubDate>Tue, 29 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Bautista: “Non so se guarderò ancora la Superbike: in America guiderò libero come voglio la Ducati”</title>
       <link>https://www.gpone.com/it/2026/12/29/wsbk/bautista-non-so-se-guardero-ancora-la-superbike-in-america-guidero-libero-come-voglio-la-ducati.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/29/wsbk/bautista-non-so-se-guardero-ancora-la-superbike-in-america-guidero-libero-come-voglio-la-ducati.html</guid>
       <pubDate>Tue, 29 Dec 2026 08:43:44 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>"Now a better person": What Jorge Martin takes away from two years with Aprilia</title>
+      <link>https://www.motorsport-total.com/motogp/news/jetzt-ein-besserer-mensch-was-jorge-martin-aus-zwei-jahren-aprilia-mitnimmt-26122901</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/jetzt-ein-besserer-mensch-was-jorge-martin-aus-zwei-jahren-aprilia-mitnimmt-26122901</guid>
+      <pubDate>Tue, 29 Dec 2026 08:23:04 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
     </item>
     <item>
       <title>MotoGP keeps its loyal fans at the racetracks, but the goal of growth remains elusive</title>
@@ -2084,27 +2105,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/23/formula-1/ferrari-rivola-o-horner-elkann-si-ricordi-di-todt.html</guid>
       <pubDate>Wed, 23 Dec 2026 10:15:58 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>Marc Marquez “cut from the same cloth” as Marco Simoncelli</title>
-      <link>https://www.crash.net/motogp/news/1112284/1/marc-marquez-cut-same-cloth-marco-simoncelli</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112284/1/marc-marquez-cut-same-cloth-marco-simoncelli</guid>
-      <pubDate>Wed, 23 Dec 2026 10:00:00 +0100</pubDate>
-      <category>Crash</category>
-    </item>
-    <item>
-      <title>Jerez secures its MotoGP future until 2031 with an investment of €4.5 million</title>
-      <link>https://www.motosan.es/motogp/jerez-blinda-su-futuro-en-motogp-hasta-2031-con-una-inversion-de-45-millones/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/jerez-blinda-su-futuro-en-motogp-hasta-2031-con-una-inversion-de-45-millones/</guid>
-      <pubDate>Wed, 23 Dec 2026 10:00:00 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Il fisioterapista di Marquez racconta il calvario: "Ultima operazione decisiva"</title>
-      <link>https://www.corsedimoto.com/motogp/il-fisioterapista-di-marquez-racconta-il-calvario-ultima-operazione-decisiva</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/il-fisioterapista-di-marquez-racconta-il-calvario-ultima-operazione-decisiva</guid>
-      <pubDate>Wed, 23 Dec 2026 09:29:00 +0100</pubDate>
-      <category>Corsedimoto</category>
     </item>
   </channel>
 </rss>
