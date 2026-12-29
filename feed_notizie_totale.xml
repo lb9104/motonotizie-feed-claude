@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:51:57 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:56:18 +0100</lastBuildDate>
+    <item>
+      <title>Bautista on his new chapter in MotoAmerica: "I'm not going to the United States to retire"</title>
+      <link>https://www.motosan.es/motoamerica/bautista-en-su-nueva-etapa-en-motoamerica-no-voy-a-estados-unidos-para-retirarme/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motoamerica/bautista-en-su-nueva-etapa-en-motoamerica-no-voy-a-estados-unidos-para-retirarme/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:50 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Marquez da Oscar, Bezzecchi il più veloce, Martin redivivo, Bagnaia bocciato</title>
       <link>https://www.motosprint.it/news/motomondiale/2026/12/29-9412207/il_pagellone_della_motogp_2026_marquez_da_oscar_bezzecchi_il_pi_veloce_martin_redivivo_bagnaia_bocciato</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/rossi-confiesa-que-gano-a-biaggi-con-doce-puntos-de-sutura-por-circuncision/</guid>
       <pubDate>Wed, 23 Dec 2026 18:00:04 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Alvaro Bautista dice addio alla zavorra: cosa prevede il regolamento MotoAmerica Superbike</title>
-      <link>https://www.corsedimoto.com/in-pista/alvaro-bautista-addio-zavorra-cosa-dice-regolamento-motoamerica-superbike</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/alvaro-bautista-addio-zavorra-cosa-dice-regolamento-motoamerica-superbike</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:00 +0100</pubDate>
-      <category>Corsedimoto</category>
     </item>
   </channel>
 </rss>
