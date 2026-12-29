@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:53:37 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:51:11 +0100</lastBuildDate>
+    <item>
+      <title>Marc Marquez: "Se avessi un figlio, lo dissuaderei da fare il pilota"</title>
+      <link>https://www.gpone.com/it/2026/12/29/motogp/marc-marquez-se-avessi-un-figlio-lo-dissuaderei-da-fare-il-pilota.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/29/motogp/marc-marquez-se-avessi-un-figlio-lo-dissuaderei-da-fare-il-pilota.html</guid>
+      <pubDate>Tue, 29 Dec 2026 11:26:01 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Vosse, con Marquez come con Valentino? "Non so se mi divertirei allo stesso modo"</title>
       <link>https://www.gpone.com/it/2026/12/29/motogp/vosse-con-marquez-come-con-valentino-non-so-se-mi-divertirei-allo-stesso-modo.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/ai-ogura-motogp-saison-2026-rueckblick</guid>
       <pubDate>Thu, 24 Dec 2026 11:51:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Chi è Manu González, Campione Moto2 che ha dovuto affrontare tante difficoltà prima di passare alla MotoGP</title>
-      <link>https://it.motorsport.com/motogp/news/chi-e-manu-gonzalez-campione-moto2-che-ha-dovuto-affrontare-tante-difficolta-prima-di-passare-alla-/10884745/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/chi-e-manu-gonzalez-campione-moto2-che-ha-dovuto-affrontare-tante-difficolta-prima-di-passare-alla-/10884745/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Thu, 24 Dec 2026 11:48:03 +0100</pubDate>
-      <category>Motorsport.com</category>
     </item>
   </channel>
 </rss>
