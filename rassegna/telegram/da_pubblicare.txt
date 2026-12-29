@@ -1,24 +1,18 @@
-DATA: 2026-12-28
+DATA: 2026-12-29
 
 #rassegnastampa
-28 dicembre 2026
+29 dicembre 2026
 https://t.me/moto_notizie
 https://motonotizie.substack.com
 
 MotoGP
-🚨 Moreira denunciato a Lleida: alcol test positivo e sei auto urtate; si scusa
-https://www.gazzetta.it/Motori/27-12-2026/motogp-diogo-moreira-guida-in-stato-di-ebbrezza-e-causa-incidente-stradale-denunciato.shtml
-✍️ Honda guarda al 2028: secondo fonti Ortolá firmato per erede di Zarco
-https://www.racesport.nl/honda-kijkt-al-naar-2028-ivan-ortola-zou-contract-als-opvolger-johann-zarco-op-zak-hebben/
+🔧 Aprilia brevetta una ventola centrifuga per raffreddare il lato interno dei dischi freno in carbonio
+https://www.gazzetta.it/Motori/28-12-2026/aprilia-brevetta-un-sistema-per-raffreddare-i-freni-dalla-motogp-alla-strada.shtml
 
 WSBK
-Presentata in Giappone la Yamaha R1 Final Edition
-https://www.speedweek.com/a/superbike-wm/kolumne-yamaha-r1-aus-superbike-wm
-
-WorldSSP
-🔧 Solo Torres e Öttl con la nuova Panigale V2 a Phillip Island: 7 su 9 con il vecchio modello
-https://www.todocircuito.com/noticias/43878-por-que-siete-de-los-nueve-pilotos-de-ducati-seguiran-corriendo-con-la-antigua-panigale-v2.html
-
-WSPB
-🏍️ Laux porta la Suzuki GSX-R8 nel WorldSPB 2027 con VLR Racing; test a inizio anno
-https://speedweek.com/en/a/worldspb/stefan-laux-suzuki-gsx-r8-sportbike-wm-2027
+🔧 BMW riporta il telaio speciale 2024 di Toprak sulla M1000RR 2027; nuovo baricentro, test a gennaio
+https://speedweek.com/en/a/worldsbk-wc/bmw-m1000rr-toprak-special-frame-comeback
+🗓️ Regole 2027 ancora senza limiti ufficiali di giri e flusso benzina; 3 test privati dal 20 gennaio
+https://speedweek.com/en/a/worldsbk-wc/fim-failure-sbk-winter-tests-rule-change-2027
+👀 Advocates, dopo l'incendio del camion, punta a rientrare a Portimao il 27-28 gennaio con una Ducati V4 a noleggio
+https://www.gpone.com/it/2026/12/28/wsbk/dal-dramma-alla-speranza-advocates-punta-a-un-clamoroso-rientro-record.html
