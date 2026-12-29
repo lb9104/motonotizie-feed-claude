@@ -7,3 +7,5 @@ __pycache__/
 *.m4a
 *.ogg
 *.opus
+# avviso finale letto da Luca (voce di catalogo)
+!rassegna/podcast/avviso.mp3

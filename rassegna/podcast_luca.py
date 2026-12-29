@@ -3,7 +3,9 @@
 
 Uso:  SPEKO_API_KEY=... python3 -I rassegna/podcast_luca.py --data 2026-12-24 --out episodio.mp3
 
-Legge il copione parlato in rassegna/podcast/DATA.txt. Serve ffmpeg.
+Legge il copione parlato in rassegna/podcast/DATA.txt e in coda aggiunge l'avviso sull'IA
+(rassegna/podcast/avviso.mp3, letto veloce come negli spot dei farmaci). Serve ffmpeg.
+Il copione puo' iniziare con una riga "VELOCITA: 1.15" (0.9-1.4) per cambiare il ritmo di quel giorno.
 Il repo e' pubblico: la chiave sta solo nei secret, l'audio non va mai in git.
 """
 import argparse, array, json, os, re, subprocess, sys, tempfile, urllib.error, urllib.request, wave
@@ -13,6 +15,7 @@ URL = "https://api.speko.dev/v1/synthesize"
 VOCE = "it-IT-Luca:MAI-Voice-2.1"
 MODELLO = "azure:MAI-Voice-2.1"
 VELOCITA = 1.08   # Luca legge piano
+AVVISO = os.path.join(HERE, "podcast", "avviso.mp3")
 PAUSA = 0.55      # secondi: le pause piu' lunghe vengono accorciate
 
 
@@ -61,7 +64,7 @@ def accorcia_pause(f, uscita):
     with wave.open(uscita, "w") as w:
         w.setparams(par)
         w.writeframes(out.tobytes())
-    return len(out) / hz / VELOCITA
+    return len(out) / hz
 
 
 def main():
@@ -78,13 +81,18 @@ def main():
     if not os.path.exists(f):
         sys.exit(f"Manca il copione {f}")
     testo = open(f, encoding="utf-8").read().strip()
+    velocita = VELOCITA
+    if m := re.match(r"VELOCITA:\s*(\d(?:\.\d+)?)\s*\n", testo):
+        velocita, testo = min(1.4, max(0.9, float(m[1]))), testo[m.end():].strip()
     audio, tipo = sintesi(testo, chiave)
     with tempfile.TemporaryDirectory() as d:
         grezzo, corto = os.path.join(d, "a.wav"), os.path.join(d, "b.wav")
         in_wav(audio, tipo, grezzo)
-        durata = accorcia_pause(grezzo, corto)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", corto, "-af",
-                        f"atempo={VELOCITA},loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-ac", "1",
+        durata = accorcia_pause(grezzo, corto) / velocita
+        fmt = "aresample=44100,aformat=sample_fmts=fltp:channel_layouts=mono"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", corto, "-i", AVVISO, "-filter_complex",
+                        f"[0]atempo={velocita},loudnorm=I=-16:TP=-1.5,{fmt},apad=pad_dur=0.5[a];[1]{fmt}[b];"
+                        "[a][b]concat=n=2:v=0:a=1[c]", "-map", "[c]", "-ar", "44100", "-ac", "1",
                         "-b:a", "128k", a.out], check=True)
     parole = len(testo.split())
     print(f"{a.out}: {durata:.0f} secondi, {parole} parole, {len(testo)} caratteri")
