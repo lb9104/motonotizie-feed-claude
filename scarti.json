@@ -1,26 +1,5 @@
 [
 {
-"quando": "2026-12-22 05:51",
-"fonte": "Corsedimoto",
-"titolo": "Momoven Racing punta sull’esperienza di Massimo Capanna per lanciare le stelle del MotoJunior",
-"link": "https://www.corsedimoto.com/in-pista/momoven-racing-massimo-capanna-motojunior-moto3-2027",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-22 05:51",
-"fonte": "Motosan Corse",
-"titolo": "REVIEW | Rizoma AeroGuard: aerodynamics, design, and safety all in one",
-"link": "https://www.motosan.es/pruebas-motos/prueba-rizoma-aeroguard-aerodinamica-diseno-y-seguridad-en-una-sola-pieza/",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-22 08:51",
-"fonte": "Speedweek",
-"titolo": "Superbike fun for the well-heeled: the Bimota KB998 Rimini limited edition",
-"link": "https://www.speedweek.com/a/superbike-wm/bimota-kb998-rimini-kleinstserie-elite-nero-superbike",
-"motivo": "scartata dal task"
-},
-{
 "quando": "2026-12-22 11:52",
 "fonte": "Corsedimoto",
 "titolo": "Il segreto del Mondiale di Marquez: la rivelazione del capotecnico Rigamonti",
@@ -1257,6 +1236,48 @@
 "fonte": "Motosan Corse",
 "titolo": "Sportiness and comfort have never been so close",
 "link": "https://www.motosan.es/motos/deportividad-y-comodidad-nunca-habian-estado-tan-cerca/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-29 11:51",
+"fonte": "Corsedimoto",
+"titolo": "MotoGP, Adelaide nella bufera: oltre 200 sanitari contro il GP cittadino",
+"link": "https://www.corsedimoto.com/motogp/motogp-adelaide-nella-bufera-oltre-200-sanitari-contro-il-gp-cittadino",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-29 11:51",
+"fonte": "Motosan Corse",
+"titolo": "Brakes could be cooled in a very different way thanks to this Aprilia patent",
+"link": "https://www.motosan.es/motos/los-frenos-podrian-refrigerarse-de-una-forma-muy-diferente-gracias-a-esta-patente-de-aprilia/",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-29 11:51",
+"fonte": "Racesport",
+"titolo": "Arigato RC213V: After 86 Grand Prix victories and 19 world titles, Honda bids farewell to its iconic MotoGP machine",
+"link": "https://www.racesport.nl/arigato-rc213v-honda-neemt-na-86-grand-prix-zeges-en-19-wereldtitels-afscheid-van-iconische-motogp-machine/",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-29 11:51",
+"fonte": "Todocircuito",
+"titolo": "Italjet sold out 777 scooters in 46 minutes and is now back with one that's almost €2,000 cheaper",
+"link": "https://www.todocircuito.com/noticias/43890-italjet-agoto-777-scooters-en-46-minutos-y-ahora-vuelve-con-uno-casi-2.000-euros-mas-barato.html",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-29 11:51",
+"fonte": "Corsedimoto",
+"titolo": "CFMOTO accelera: ufficiale il reparto corse in Italia, lo guida un ex Ducati",
+"link": "https://www.corsedimoto.com/in-pista/cfmoto-accelera-ufficiale-reparto-corse-italia-guida-ex-ducati-sbk",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-29 11:51",
+"fonte": "Motosprint",
+"titolo": "Gran colpo per CFMoto: Marinelli Direttore del neo Dipartimento Racing",
+"link": "https://www.motosprint.it/news/mondo-racing/2026/12/29-9412081/gran_colpo_per_cfmoto_marinelli_direttore_del_neo_dipartimento_racing",
 "motivo": "scartata dal task"
 }
 ]
