@@ -5,6 +5,7 @@ Uso:  SPEKO_API_KEY=... python3 -I rassegna/podcast_luca.py --data 2026-12-24 --
 
 Legge il copione parlato in rassegna/podcast/DATA.txt e in coda aggiunge l'avviso sull'IA
 (rassegna/podcast/avviso.mp3, letto veloce come negli spot dei farmaci). Serve ffmpeg.
+I nomi in rassegna/podcast/pronunce.json vengono riscritti come si leggono solo per la voce.
 Il copione puo' iniziare con una riga "VELOCITA: 1.15" (0.9-1.4) per cambiare il ritmo di quel giorno.
 Il repo e' pubblico: la chiave sta solo nei secret, l'audio non va mai in git.
 """
@@ -17,6 +18,23 @@ MODELLO = "azure:MAI-Voice-2.1"
 VELOCITA = 1.08   # Luca legge piano
 AVVISO = os.path.join(HERE, "podcast", "avviso.mp3")
 PAUSA = 0.55      # secondi: le pause piu' lunghe vengono accorciate
+
+
+def testo_parlato(data):
+    """(testo da leggere, nomi riscritti): il copione con le grafie di pronunce.json."""
+    t = open(os.path.join(HERE, "podcast", f"{data}.txt"), encoding="utf-8").read()
+    f = os.path.join(HERE, "podcast", "pronunce.json")
+    voci = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+    voci = {k: v["leggi"] for k, v in voci.items() if v.get("leggi") and v["leggi"] != k}
+    if not voci:
+        return t, {}
+    usate = {}
+
+    def cambia(m):
+        usate[m[0]] = voci[m[0]]
+        return voci[m[0]]
+    nomi = "|".join(re.escape(k) for k in sorted(voci, key=len, reverse=True))
+    return re.sub(rf"(?<!\w)(?:{nomi})(?!\w)", cambia, t), usate
 
 
 def sintesi(testo, chiave):
@@ -80,7 +98,9 @@ def main():
     f = os.path.join(HERE, "podcast", f"{a.data}.txt")
     if not os.path.exists(f):
         sys.exit(f"Manca il copione {f}")
-    testo = open(f, encoding="utf-8").read().strip()
+    testo, usate = testo_parlato(a.data)
+    testo = testo.strip()
+    print("Pronunce:", usate or "nessuna")
     velocita = VELOCITA
     if m := re.match(r"VELOCITA:\s*(\d(?:\.\d+)?)\s*\n", testo):
         velocita, testo = min(1.4, max(0.9, float(m[1]))), testo[m.end():].strip()

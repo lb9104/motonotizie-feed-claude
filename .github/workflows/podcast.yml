@@ -4,7 +4,7 @@ name: podcast
 on:
   push:
     branches: [main]
-    paths: ["rassegna/podcast/*.txt", "rassegna/podcast/approvati.json"]
+    paths: ["rassegna/podcast/*.txt", "rassegna/podcast/pronunce.json", "rassegna/podcast/approvati.json"]
   workflow_dispatch:
 concurrency: podcast
 permissions:

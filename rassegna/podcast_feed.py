@@ -3,23 +3,27 @@
 
   python3 -I rassegna/podcast_feed.py episodi          (GitHub Action podcast.yml)
   python3 -I rassegna/podcast_feed.py feed             (riscrive solo podcast.xml)
+  python3 -I rassegna/podcast_feed.py note DATA        (note dell'episodio, le stesse del feed)
   python3 -I rassegna/podcast_feed.py attendi DATA --dir CARTELLA   (aspetta e scarica l'anteprima)
   python3 -I rassegna/podcast_feed.py approva DATA VERSIONE         (segna l'approvazione, poi commit e push)
 
-Ogni copione rassegna/podcast/DATA.txt ha una VERSIONE, l'impronta del testo: se cambia il testo
-nasce una nuova anteprima (anteprima-DATA-VERSIONE.mp3 nella release "podcast"). L'episodio entra
-nel feed, come DATA.mp3, solo quando approvati.json riporta la versione attuale per quel giorno.
+Ogni copione rassegna/podcast/DATA.txt ha una VERSIONE, l'impronta del testo letto dalla voce
+(nomi riscritti con pronunce.json compresi): se cambia, nasce una nuova anteprima (anteprima-DATA-VERSIONE.mp3 nella release "podcast"). L'episodio entra
+nel feed, come DATA.mp3, solo quando approvati.json riporta la versione ascoltata per quel giorno.
 Gli episodi pubblicati sono in episodi.json. Titolo e note vengono da rassegna/substack/DATA.md.
 """
 import argparse, glob, hashlib, json, os, re, subprocess, sys, tempfile, time as orologio
 import urllib.error, urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, time
+from datetime import datetime, time, timedelta
 from email.utils import format_datetime
 from html import escape
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from podcast_luca import testo_parlato
+
 ROOT = os.path.dirname(HERE)
 REGISTRO = os.path.join(HERE, "podcast", "episodi.json")
 APPROVATI = os.path.join(HERE, "podcast", "approvati.json")
@@ -29,7 +33,10 @@ TAG = "podcast"
 ROMA = ZoneInfo("Europe/Rome")
 TITOLO = "Moto Notizie - La rassegna"
 DESCRIZIONE = ("Le notizie del giorno dalle corse di moto, in un paio di minuti: MotoGP, Superbike, CIV e dintorni. "
-               "Testi ricavati dalla rassegna stampa di Moto Notizie, voce generata con l'intelligenza artificiale.")
+               "Podcast fatto con l'intelligenza artificiale.")
+CODA = "Podcast fatto con l'intelligenza artificiale."
+RIFERIMENTI = [("Canale Telegram", "https://t.me/moto_notizie"), ("Newsletter", "https://motonotizie.substack.com"),
+               ("Podcast, feed RSS", SITO + "podcast.xml")]
 EMAIL = ""  # facoltativa e PUBBLICA: Spotify la usa per verificare di chi e' il podcast
 MAX_CARATTERI = 4000  # freno alla spesa se un copione e' sbagliato
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio",
@@ -56,6 +63,12 @@ def copione(data):
 
 
 def versione(data):
+    copione(data)
+    return hashlib.sha256(testo_parlato(data)[0].encode()).hexdigest()[:8]
+
+
+def impronta(data):
+    """Il copione cosi' com'e' scritto: una nuova pronuncia non riapre gli episodi gia' usciti."""
     return hashlib.sha256(open(copione(data), "rb").read()).hexdigest()[:8]
 
 
@@ -75,6 +88,35 @@ def notizie(data):
         elif out and not out[-1][1] and (m := re.fullmatch(r"<(https?://\S+)>", r.strip())):
             out[-1][1] = m[1]
     return out
+
+
+def introduzione(data):
+    f = os.path.join(HERE, "substack", f"{data}.md")
+    if not os.path.exists(f):
+        return ""
+    testa = open(f, encoding="utf-8").read().split("\n## ")[0].split("\n\n")
+    return " ".join(p.strip() for p in testa if p.strip() and not p.lstrip().startswith(("#", "*", "<")))
+
+
+def note(data):
+    """Note dell'episodio: (testo semplice, HTML per il feed)."""
+    nn, intro = notizie(data), introduzione(data)
+    sito = lambda u: re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", u)
+    t, h = ([intro, ""], [f"<p>{escape(intro)}</p>"]) if intro else ([], [])
+    if nn:
+        t.append("In questa puntata:")
+        h.append("<p>In questa puntata:</p><ul>")
+        for titolo, u in nn:
+            t.append(f"- {titolo}" + (f" ({sito(u)}): {u}" if u else ""))
+            h.append(f'<li><a href="{escape(u)}">{escape(titolo)}</a> ({escape(sito(u))})</li>' if u
+                     else f"<li>{escape(titolo)}</li>")
+        t.append("")
+        h.append("</ul>")
+    t += ["Moto Notizie è anche qui:"] + [f"- {n}: {u}" for n, u in RIFERIMENTI] + ["", CODA]
+    h.append("<p>Moto Notizie è anche qui:</p><ul>" + "".join(
+        f'<li>{escape(n)}: <a href="{escape(u)}">{escape(u)}</a></li>' for n, u in RIFERIMENTI)
+        + f"</ul><p>{escape(CODA)}</p>")
+    return "\n".join(t), "".join(h)
 
 
 def gh(*a, **k):
@@ -111,7 +153,8 @@ def pubblica(data, v, prima):
         os.rename(a, f)
         gh("release", "upload", TAG, f, "--clobber")
         return {"pubblicato": prima.get("pubblicato") or datetime.now(ROMA).isoformat(timespec="seconds"),
-                "secondi": durata(f), "byte": os.path.getsize(f), "versione": v}
+                "secondi": durata(f), "byte": os.path.getsize(f), "versione": v,
+                "copione": impronta(data) if v == versione(data) else ""}
 
 
 def attendi(data, cartella):
@@ -125,7 +168,8 @@ def attendi(data, cartella):
             os.makedirs(cartella, exist_ok=True)
             open(f, "wb").write(dati)
             print(json.dumps({"file": os.path.abspath(f), "nome": os.path.basename(f), "versione": v,
-                              "byte": len(dati), "secondi": round(len(dati) / 16000)}))  # 128 kbit/s
+                              "byte": len(dati), "secondi": round(len(dati) / 16000),
+                              "pronunce": testo_parlato(data)[1], "note": note(data)[0]}, ensure_ascii=False))  # 128 kbit/s
             return
         except urllib.error.HTTPError as e:
             if e.code != 404:
@@ -166,11 +210,9 @@ def scrivi_feed(reg):
         esteso = f"{g.day} {MESI[g.month - 1]} {g.year}"
         x = el(ch, "item")
         el(x, "title", (f"{nn[0][0]} - " if nn else "Rassegna del ") + esteso)
-        coda = "Voce generata con l'intelligenza artificiale."
-        el(x, "description", " ".join(t.rstrip(".") + "." for t, _ in nn) + (" " if nn else "") + coda)
-        el(x, f"{{{CONTENT}}}encoded", "<p>In questa puntata:</p><ul>" + "".join(
-            f'<li><a href="{escape(u)}">{escape(t)}</a></li>' if u else f"<li>{escape(t)}</li>" for t, u in nn)
-            + f"</ul><p>{escape(coda)}</p>" if nn else f"<p>{escape(coda)}</p>")
+        testo_html = note(data)[1]
+        el(x, "description", testo_html)
+        el(x, f"{{{CONTENT}}}encoded", testo_html)
         el(x, "enclosure", url=f"https://github.com/{REPO}/releases/download/{TAG}/{data}.mp3",
            length=str(e["byte"]), type="audio/mpeg")
         el(x, "guid", f"motonotizie-podcast-{data}", isPermaLink="false")
@@ -183,7 +225,7 @@ def scrivi_feed(reg):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cosa", choices=["episodi", "feed", "attendi", "approva"])
+    ap.add_argument("cosa", choices=["episodi", "feed", "attendi", "approva", "note"])
     ap.add_argument("data", nargs="?", default="")
     ap.add_argument("versione", nargs="?", default="")
     ap.add_argument("--dir", default=".")
@@ -191,34 +233,41 @@ def main():
     if a.cosa == "attendi":
         return attendi(a.data, a.dir)
     if a.cosa == "approva":
-        if a.versione != versione(a.data):
-            sys.exit("Il copione e' cambiato dopo l'anteprima ascoltata: serve una nuova approvazione.")
+        copione(a.data)
+        if not re.fullmatch(r"[0-9a-f]{8}", a.versione):
+            sys.exit("Versione non valida.")
         salva(APPROVATI, {**leggi(APPROVATI), a.data: a.versione})
         return print(f"Approvato {a.data} {a.versione}")
+    if a.cosa == "note":
+        copione(a.data)
+        return print(note(a.data)[0])
     reg, ok, errori = leggi(REGISTRO), leggi(APPROVATI), []
     if a.cosa == "episodi":
         presenti = archivio()
+        limite = (datetime.now(ROMA) - timedelta(days=10)).strftime("%Y-%m-%d")  # niente spese per i giorni vecchi
         for f in sorted(glob.glob(os.path.join(HERE, "podcast", "????-??-??.txt"))):
             data = os.path.basename(f)[:-4]
-            v = versione(data)
-            if reg.get(data, {}).get("versione") == v:
-                continue
-            n = len(open(f, encoding="utf-8").read())
-            if n > MAX_CARATTERI:
-                errori.append(f"{data}: copione troppo lungo ({n} caratteri)")
-                continue
+            v, prima, si = versione(data), reg.get(data, {}), ok.get(data)
             try:
-                if nome_anteprima(data, v) not in presenti:
-                    anteprima(data, v)
-                    print(f"Anteprima pronta: {data} {v}")
-                if ok.get(data) != v:
+                if si and si != prima.get("versione"):  # approvata: esce proprio l'audio ascoltato
+                    if nome_anteprima(data, si) not in presenti:
+                        errori.append(f"{data}: manca l'anteprima approvata {si}")
+                        continue
+                    reg[data] = pubblica(data, si, prima)
+                    salva(REGISTRO, reg)
+                    print(f"Pubblicato: {data} {si}")
+                    for x in presenti:
+                        if x.startswith(f"anteprima-{data}-") and x != nome_anteprima(data, v):
+                            subprocess.run(["gh", "release", "delete-asset", TAG, x, "--yes", "--repo", REPO])
                     continue
-                reg[data] = pubblica(data, v, reg.get(data, {}))
-                salva(REGISTRO, reg)
-                print(f"Pubblicato: {data} {v}")
-                for x in presenti:
-                    if x.startswith(f"anteprima-{data}-"):
-                        subprocess.run(["gh", "release", "delete-asset", TAG, x, "--yes", "--repo", REPO])
+                if prima.get("copione") == impronta(data) or data < limite or nome_anteprima(data, v) in presenti:
+                    continue
+                n = len(testo_parlato(data)[0])
+                if n > MAX_CARATTERI:
+                    errori.append(f"{data}: copione troppo lungo ({n} caratteri)")
+                    continue
+                anteprima(data, v)
+                print(f"Anteprima pronta: {data} {v}")
             except subprocess.CalledProcessError as e:
                 errori.append(f"{data}: {e}")
     scrivi_feed(reg)
