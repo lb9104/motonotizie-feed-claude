@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:51:46 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:51:12 +0100</lastBuildDate>
+    <item>
+      <title>Bautista: “Non so se guarderò ancora la Superbike: in America guiderò libero come voglio la Ducati”</title>
+      <link>https://www.gpone.com/it/2026/12/29/wsbk/bautista-non-so-se-guardero-ancora-la-superbike-in-america-guidero-libero-come-voglio-la-ducati.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/29/wsbk/bautista-non-so-se-guardero-ancora-la-superbike-in-america-guidero-libero-come-voglio-la-ducati.html</guid>
+      <pubDate>Tue, 29 Dec 2026 08:43:44 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>This is what the new MotoGP bikes will look like in 2027: all the technical details you need to know</title>
       <link>https://www.motosan.es/motogp/asi-seran-las-nuevas-motogp-en-2027-todas-las-claves-tecnicas-que-debes-conocer/</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1112285/1/how-marc-marquez-utilised-opposite-riding-approach-motogp</guid>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
       <category>Crash</category>
-    </item>
-    <item>
-      <title>Bulega: What he likes better about the 850 Ducati compared to the 1000</title>
-      <link>https://www.speedweek.com/a/motogp/bulega-850er-ducati-vs-1000er</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/bulega-850er-ducati-vs-1000er</guid>
-      <pubDate>Thu, 24 Dec 2026 08:51:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
