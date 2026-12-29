@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Moto Notizie - La rassegna</title>
+    <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
+    <atom:link href="https://lb9104.github.io/motonotizie-feed-claude/podcast.xml" rel="self" type="application/rss+xml" />
+    <description>Le notizie del giorno dalle corse di moto, in un paio di minuti: MotoGP, Superbike, CIV e dintorni. Testi ricavati dalla rassegna stampa di Moto Notizie, voce generata con l'intelligenza artificiale.</description>
+    <language>it</language>
+    <itunes:author>Moto Notizie</itunes:author>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://lb9104.github.io/motonotizie-feed-claude/podcast.jpg" />
+    <itunes:category text="Sports" />
+    <image>
+      <url>https://lb9104.github.io/motonotizie-feed-claude/podcast.jpg</url>
+      <title>Moto Notizie - La rassegna</title>
+      <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
+    </image>
+    <item>
+      <title>Aprilia brevetta una ventola per i freni - 29 dicembre 2026</title>
+      <description>Aprilia brevetta una ventola per i freni. BMW riporta il telaio speciale di Toprak. Regole 2027 ancora senza limiti ufficiali. Advocates punta al rientro a Portimao. Voce generata con l'intelligenza artificiale.</description>
+      <content:encoded>&lt;p&gt;In questa puntata:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.gazzetta.it/Motori/28-12-2026/aprilia-brevetta-un-sistema-per-raffreddare-i-freni-dalla-motogp-alla-strada.shtml"&gt;Aprilia brevetta una ventola per i freni&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://speedweek.com/en/a/worldsbk-wc/bmw-m1000rr-toprak-special-frame-comeback"&gt;BMW riporta il telaio speciale di Toprak&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://speedweek.com/en/a/worldsbk-wc/fim-failure-sbk-winter-tests-rule-change-2027"&gt;Regole 2027 ancora senza limiti ufficiali&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.gpone.com/it/2026/12/28/wsbk/dal-dramma-alla-speranza-advocates-punta-a-un-clamoroso-rientro-record.html"&gt;Advocates punta al rientro a Portimao&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Voce generata con l&amp;#x27;intelligenza artificiale.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/lb9104/motonotizie-feed-claude/releases/download/podcast/2026-12-29.mp3" length="1474603" type="audio/mpeg" />
+      <guid isPermaLink="false">motonotizie-podcast-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 12:14:18 +0100</pubDate>
+      <itunes:duration>92</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Manu Gonzalez con Trackhouse nel 2027 - 24 dicembre 2026</title>
+      <description>Manu Gonzalez con Trackhouse nel 2027. Agostini ingegnere honoris causa. Aruba.it Ducati si rinnova per il 2027. Manfredi resta con Atomico Racing. Voce generata con l'intelligenza artificiale.</description>
+      <content:encoded>&lt;p&gt;In questa puntata:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.gpone.com/it/2026/12/23/motogp/ufficiale-gonzalez-in-motogp-con-aprilia-trackhouse.html"&gt;Manu Gonzalez con Trackhouse nel 2027&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.moto.it/MotoGP/giacomo-agostini-ingegnere-honoris-causa-e-sempre-un-piacere-eguagliare-enzo-ferrari.html"&gt;Agostini ingegnere honoris causa&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.speedweek.com/a/superbike-wm/aruba-it-ducati-neu-2027-superbike-wm"&gt;Aruba.it Ducati si rinnova per il 2027&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.gpone.com/it/2026/12/23/civ/kevin-manfredi-ancora-in-rosso-correra-con-latomico-racing-team-anche-nel-2027.html"&gt;Manfredi resta con Atomico Racing&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Voce generata con l&amp;#x27;intelligenza artificiale.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://github.com/lb9104/motonotizie-feed-claude/releases/download/podcast/2026-12-24.mp3" length="1334586" type="audio/mpeg" />
+      <guid isPermaLink="false">motonotizie-podcast-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <itunes:duration>83</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
