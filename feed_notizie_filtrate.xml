@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:51:42 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:51:26 +0100</lastBuildDate>
+    <item>
+      <title>CFMoto, l’ex Ducati Ernesto Marinelli guiderà il nuovo centro Racing: “Una squadra da costruire”</title>
+      <link>https://www.gpone.com/it/2026/12/29/news/cfmoto-punta-al-top-ernesto-marinelli-direttore-del-nuovo-dipartimento-racing.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/29/news/cfmoto-punta-al-top-ernesto-marinelli-direttore-del-nuovo-dipartimento-racing.html</guid>
+      <pubDate>Tue, 29 Dec 2026 13:11:38 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>OPERAZIONE RISCATTO</title>
       <link>https://www.motosprint.it/news/edicola/2026/12/29-9411656/operazione_riscatto</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.racesport.nl/albert-valera-tempert-verwachtingen-acosta-niet-per-definitie-de-titelfavoriet-voor-2027/</guid>
       <pubDate>Thu, 24 Dec 2026 16:41:26 +0100</pubDate>
       <category>Racesport</category>
-    </item>
-    <item>
-      <title>Domenicali vuole Marc Marquez in Ducati anche dopo il ritiro: “Cerchiamo un modo per collaborare”</title>
-      <link>https://www.gpone.com/it/2026/12/24/motogp/domenicali-apre-a-un-futuro-con-marc-marquez-cerchiamo-un-modo-per-collaborare.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/24/motogp/domenicali-apre-a-un-futuro-con-marc-marquez-cerchiamo-un-modo-per-collaborare.html</guid>
-      <pubDate>Thu, 24 Dec 2026 16:25:38 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
