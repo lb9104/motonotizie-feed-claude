@@ -1,0 +1,42 @@
+name: podcast
+# Un nuovo copione in rassegna/podcast/DATA.txt diventa un episodio: MP3 nella release "podcast", poi podcast.xml.
+on:
+  push:
+    branches: [main]
+    paths: ["rassegna/podcast/*.txt"]
+  workflow_dispatch:
+    inputs:
+      rifai:
+        description: "Rigenera l'audio di questo giorno (AAAA-MM-GG), vuoto per i soli episodi mancanti"
+        default: ""
+concurrency: podcast
+permissions:
+  contents: write
+jobs:
+  episodio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - name: Genera e archivia
+        env:
+          SPEKO_API_KEY: ${{ secrets.SPEKO_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          RIFAI: ${{ inputs.rifai }}
+        run: python3 -I rassegna/podcast_feed.py episodi --rifai "$RIFAI"
+      - name: Pubblica il feed
+        if: always()
+        run: |
+          git config user.name "podcast"
+          git config user.email "podcast@users.noreply.github.com"
+          git add podcast.xml rassegna/podcast
+          git diff --cached --quiet && exit 0
+          git commit -qm "Podcast: nuovo episodio"
+          for i in 1 2 3 4; do
+            git push origin HEAD:main && exit 0
+            git pull -q --rebase origin main
+          done
+          exit 1

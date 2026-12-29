@@ -1,2 +1,9 @@
 __pycache__/
 __pycache__/
+# voce del podcast: la repo e' pubblica, mai salvarla qui
+*.safetensors
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.opus
