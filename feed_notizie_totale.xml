@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:51:28 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:51:57 +0100</lastBuildDate>
+    <item>
+      <title>Marquez da Oscar, Bezzecchi il più veloce, Martin redivivo, Bagnaia bocciato</title>
+      <link>https://www.motosprint.it/news/motomondiale/2026/12/29-9412207/il_pagellone_della_motogp_2026_marquez_da_oscar_bezzecchi_il_pi_veloce_martin_redivivo_bagnaia_bocciato</link>
+      <guid isPermaLink="true">https://www.motosprint.it/news/motomondiale/2026/12/29-9412207/il_pagellone_della_motogp_2026_marquez_da_oscar_bezzecchi_il_pi_veloce_martin_redivivo_bagnaia_bocciato</guid>
+      <pubDate>Tue, 29 Dec 2026 17:50:00 +0100</pubDate>
+      <category>Motosprint</category>
+    </item>
+    <item>
+      <title>Marquez on the 2026 MotoGP season: "I've met a new Marc"</title>
+      <link>https://www.speedweek.com/a/motogp/marquez-motogp-saison-2026-neuer-marc</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marquez-motogp-saison-2026-neuer-marc</guid>
+      <pubDate>Tue, 29 Dec 2026 17:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>MotoGP | Caso Moreira, una lezione di "sobrietà": Honda irritata e c'è il nodo sponsor</title>
       <link>https://it.motorsport.com/motogp/news/motogp-caso-moreira-una-lezione-di-sobrieta-honda-irritata-e-ce-il-nodo-sponsor/10885485/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
@@ -61,6 +75,13 @@
       <guid isPermaLink="true">https://as.com/motor/motociclismo/nunca-me-sentire-el-mejor-de-la-historia-f202612-n/</guid>
       <pubDate>Tue, 29 Dec 2026 15:30:22 +0100</pubDate>
       <category>AS</category>
+    </item>
+    <item>
+      <title>"I know that look": Close confidant on Marquez's hunger for the World Championship</title>
+      <link>https://www.motorsport-total.com/motogp/news/diesen-blick-kenne-ich-enger-vertrauter-ueber-wm-hunger-von-marquez-26122902</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/diesen-blick-kenne-ich-enger-vertrauter-ueber-wm-hunger-von-marquez-26122902</guid>
+      <pubDate>Tue, 29 Dec 2026 15:17:59 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
     </item>
     <item>
       <title>Francesco Guidotti: "Fernandez aveva declinato la prima offerta di Ducati"</title>
@@ -2084,27 +2105,6 @@
       <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/alvaro-bautista-addio-zavorra-cosa-dice-regolamento-motoamerica-superbike</guid>
       <pubDate>Wed, 23 Dec 2026 18:00:00 +0100</pubDate>
       <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Manu González signs for Trackhouse and completes the 2027 MotoGP grid</title>
-      <link>https://www.motociclismo.es/mundial-motogp/manu-gonzalez-ficha-trackhouse-completa-parrilla-motogp-2027_337993_102.html</link>
-      <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/manu-gonzalez-ficha-trackhouse-completa-parrilla-motogp-2027_337993_102.html</guid>
-      <pubDate>Wed, 23 Dec 2026 17:50:00 +0100</pubDate>
-      <category>Motociclismo</category>
-    </item>
-    <item>
-      <title>Jerez ottiene 4,5 milioni di euro per aggiornarsi</title>
-      <link>https://www.moto.it/MotoGP/jerez-ottiene-4-5-milioni-di-euro-per-aggiornarsi.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/jerez-ottiene-4-5-milioni-di-euro-per-aggiornarsi.html</guid>
-      <pubDate>Wed, 23 Dec 2026 17:33:13 +0100</pubDate>
-      <category>Moto.it motogp</category>
-    </item>
-    <item>
-      <title>Indi Schunselaar in 2027 with new VLR Racing Academy in R7 World Cup</title>
-      <link>https://www.racesport.nl/indi-schunselaar-in-2027-met-nieuwe-vlr-racing-academy-in-r7-world-cup/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/indi-schunselaar-in-2027-met-nieuwe-vlr-racing-academy-in-r7-world-cup/</guid>
-      <pubDate>Wed, 23 Dec 2026 16:58:37 +0100</pubDate>
-      <category>Racesport</category>
     </item>
   </channel>
 </rss>
