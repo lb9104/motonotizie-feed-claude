@@ -1,14 +1,11 @@
 name: podcast
-# Un nuovo copione in rassegna/podcast/DATA.txt diventa un episodio: MP3 nella release "podcast", poi podcast.xml.
+# Un copione nuovo o corretto (rassegna/podcast/DATA.txt) diventa un'anteprima nella release "podcast".
+# L'episodio entra in podcast.xml solo dopo l'approvazione, scritta in rassegna/podcast/approvati.json.
 on:
   push:
     branches: [main]
-    paths: ["rassegna/podcast/*.txt"]
+    paths: ["rassegna/podcast/*.txt", "rassegna/podcast/approvati.json"]
   workflow_dispatch:
-    inputs:
-      rifai:
-        description: "Rigenera l'audio di questo giorno (AAAA-MM-GG), vuoto per i soli episodi mancanti"
-        default: ""
 concurrency: podcast
 permissions:
   contents: write
@@ -25,8 +22,7 @@ jobs:
         env:
           SPEKO_API_KEY: ${{ secrets.SPEKO_API_KEY }}
           GH_TOKEN: ${{ github.token }}
-          RIFAI: ${{ inputs.rifai }}
-        run: python3 -I rassegna/podcast_feed.py episodi --rifai "$RIFAI"
+        run: python3 -I rassegna/podcast_feed.py episodi
       - name: Pubblica il feed
         if: always()
         run: |
@@ -34,7 +30,7 @@ jobs:
           git config user.email "podcast@users.noreply.github.com"
           git add podcast.xml rassegna/podcast
           git diff --cached --quiet && exit 0
-          git commit -qm "Podcast: nuovo episodio"
+          git commit -qm "Podcast: feed aggiornato"
           for i in 1 2 3 4; do
             git push origin HEAD:main && exit 0
             git pull -q --rebase origin main
