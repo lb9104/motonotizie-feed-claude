@@ -1,33 +1,5 @@
 [
 {
-"quando": "2026-12-23 14:51",
-"fonte": "Motorsport-Total Motorrad",
-"titolo": "MotoGP street circuit in Adelaide: Construction halted after fatal accident",
-"link": "https://www.motorsport-total.com/motogp/news/motogp-stadtkurs-in-adelaide-baustopp-nach-toedlichem-unfall-26122302",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-23 14:51",
-"fonte": "Motosan Corse",
-"titolo": "The 125cc scooter segment has a new contender with plenty of personality",
-"link": "https://www.motosan.es/motos/el-segmento-de-los-scooter-125-tiene-un-nuevo-aspirante-con-mucha-personalidad/",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-23 14:51",
-"fonte": "Corsedimoto",
-"titolo": "Rubén Xaus contro Ducati: «Alex Marquez e Aldeguer pagati una miseria, poi si compra Fernandez»",
-"link": "https://www.corsedimoto.com/motogp/ruben-xaus-contro-ducati-alex-marquez-e-aldeguer-pagati-una-miseria-poi-si-compra-fernandez",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-23 14:51",
-"fonte": "Moto.it superbike",
-"titolo": "SBK – Ora è ufficiale: Bautista nel MotoAmerica con Ducati Strack Racing",
-"link": "https://www.moto.it/superbike/sbk-ora-e-ufficiale-bautista-nel-motoamerica-con-ducati-strack-racing.html",
-"motivo": "fuori dal filtrato"
-},
-{
 "quando": "2026-12-23 17:52",
 "fonte": "AS",
 "titolo": "‘Manugasss’ definitively closes the MotoGP grid",
@@ -1194,6 +1166,41 @@
 "fonte": "Todocircuito",
 "titolo": "A 9-year-old boy is caught riding an electric motorcycle at full speed in El Rocío",
 "link": "https://www.todocircuito.com/noticias/43901-pillan-a-un-nino-de-9-anos-en-el-rocio-pilotando-una-moto-electrica-a-toda-velocidad.html",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-30 17:51",
+"fonte": "Marca",
+"titolo": "\"Marc Márquez would also have won with the 850cc MotoGP\"",
+"link": "https://www.marca.com/motor/motogp/2026/12/30/marc-marquez-tambien-habria-ganado-motogp-850cc.html",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-30 17:51",
+"fonte": "Motosan Corse",
+"titolo": "Pedrosa: \"I could see how Márquez was suffering all year long; I relate that pain to my own experiences.\"",
+"link": "https://www.motosan.es/motogp/pedrosa-podia-leer-como-sufria-marquez-todo-el-ano-relaciono-ese-dolor-con-mis-tiempos/",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-30 17:51",
+"fonte": "Motosan Corse",
+"titolo": "The new generation of American cruisers has a clear frontrunner",
+"link": "https://www.motosan.es/motos/la-nueva-generacion-de-cruiser-americanas-tiene-una-clara-protagonista/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-30 17:51",
+"fonte": "Racesport",
+"titolo": "CFMOTO strengthens its racing division with former Ducati CEO Ernesto Marinelli",
+"link": "https://www.racesport.nl/cfmoto-versterkt-raceafdeling-met-voormalig-ducati-topman-ernesto-marinelli/",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-30 17:51",
+"fonte": "Todocircuito",
+"titolo": "\"Money didn't interest him\": Tardozzi recounts how Márquez told Ducati that he was leaving",
+"link": "https://www.todocircuito.com/noticias/43904-el-dinero-no-le-interesaba:-tardozzi-cuenta-como-le-dijo-marquez-a-ducati-que-se-retiraba.html",
 "motivo": "scartata dal task"
 }
 ]
