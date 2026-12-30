@@ -1,12 +1,16 @@
 {
  "2026-12-24": {
-  "byte": 1334586,
+  "byte": 1368859,
+  "copione": "31ba5976",
   "pubblicato": "2026-12-24T08:00:00+01:00",
-  "secondi": 83
+  "secondi": 85,
+  "versione": "31ba5976"
  },
  "2026-12-29": {
-  "byte": 1474603,
+  "byte": 1588705,
+  "copione": "d344de07",
   "pubblicato": "2026-12-29T12:14:18+01:00",
-  "secondi": 92
+  "secondi": 99,
+  "versione": "3d4114ed"
  }
 }
