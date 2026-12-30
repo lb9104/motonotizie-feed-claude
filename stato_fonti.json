@@ -8,9 +8,9 @@
 "youtube.com/watch?v=13T1b2ZvH-Q",
 "youtube.com/watch?v=tuFC8OzPmaY"
 ],
-"errori": 2,
+"errori": 3,
 "ultimo_ok": "30/12 00:29",
-"ultimo_errore": "30/12 05:50 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "30/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
 "visti": [
@@ -109,7 +109,7 @@
 "as.com/motor/motociclismo/nunca-me-sentire-el-mejor-de-la-historia-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "circuito-valencia": {
 "visti": [
@@ -136,7 +136,7 @@
 "circuitricardotormo.com/el-circuit-bate-su-record-de-actividad-y-supera-los-338-000-espectadores-en-2026"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50",
+"ultimo_ok": "30/12 08:51",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -266,10 +266,11 @@
 "corsedimoto.com/motogp/motogp-adelaide-nella-bufera-oltre-200-sanitari-contro-il-gp-cittadino",
 "corsedimoto.com/in-pista/cfmoto-accelera-ufficiale-reparto-corse-italia-guida-ex-ducati-sbk",
 "corsedimoto.com/motogp/aprilia-un-brevetto-per-raffreddare-i-freni-sfruttando-la-rotazione-della-ruota",
-"corsedimoto.com/motogp/marc-marquez-cristiano-ronaldo-non-diro-mai-che-sono-il-migliore"
+"corsedimoto.com/motogp/marc-marquez-cristiano-ronaldo-non-diro-mai-che-sono-il-migliore",
+"corsedimoto.com/motogp/yamaha-shitara-harada-intervista-motogp-2027"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "crash": {
 "visti": [
@@ -379,7 +380,7 @@
 "crash.net/motogp/news/1112387/1/marc-marquez-discovered-different-way-win-final-motogp-title"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "diario-de-jerez": {
 "visti": [
@@ -412,7 +413,7 @@
 "diariodejerez.es/motos-jerez/jerez-mejor-curva-marc-marquez_0_2008812306.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "dura-la-vita": {
 "visti": [
@@ -434,9 +435,9 @@
 "youtube.com/watch?v=tIaFKvwytYk",
 "youtube.com/watch?v=7vGb6p1E-p0"
 ],
-"errori": 2,
+"errori": 3,
 "ultimo_ok": "30/12 00:29",
-"ultimo_errore": "30/12 05:50 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "30/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
 "visti": [
@@ -496,7 +497,7 @@
 "elperiodico.com/es/deportes/20261228/parte-bebes-conduzcas-olvidaste-diogo-137865470"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "gazzetta": {
 "visti": [
@@ -556,7 +557,7 @@
 "gazzetta.it/Motori/28-12-2026/aprilia-brevetta-un-sistema-per-raffreddare-i-freni-dalla-motogp-alla-strada.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "marca": {
 "visti": [
@@ -655,7 +656,7 @@
 "marca.com/motor/motogp/2026/12/29/lorenzo-atiza-vez-rossi-deja-sorprenderme-reaccion.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "moto-it-motogp": {
 "visti": [
@@ -746,7 +747,7 @@
 "moto.it/MotoGP/mick-doohan-che-ha-vinto-senza-caviglia-praticamente-marquez-senza-jerez-2020-avrebbe-piu-titoli.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "moto-it-superbike": {
 "visti": [
@@ -771,7 +772,7 @@
 "moto.it/superbike/sbk-ernesto-marinelli-e-il-nuovo-road-racing-director-di-cfmoto.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "motociclismo": {
 "visti": [
@@ -808,7 +809,7 @@
 "motociclismo.es/mundial-motogp/manu-gonzalez-justicia-divina_338421_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "motomatters": {
 "visti": [
@@ -842,7 +843,7 @@
 "motomatters.com/blog_entry/2026/12/24/happy_holidays_happy_new_year_a_brief.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "motorsport-com": {
 "visti": [
@@ -969,7 +970,7 @@
 "it.motorsport.com/motogp/news/motogp-chi-e-caduto-di-piu-durante-la-stagione-2026/10882581"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "motorsport-magazine": {
 "visti": [
@@ -990,7 +991,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/ten-reasons-why-marc-marquez-is-the-goat"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50",
+"ultimo_ok": "30/12 08:51",
 "ultimo_errore": "26/12 17:50 HTTPError: HTTP Error 520: <none>"
 },
 "motorsport-total": {
@@ -1101,10 +1102,11 @@
 "motorsport-total.com/motogp/news/ai-ogura-was-hinter-seiner-wortkargen-art-wirklich-steckt-26122801",
 "motorsport-total.com/motogp/news/marc-marquez-warum-er-sich-nicht-mit-nadal-und-jordan-vergleichen-will-26122802",
 "motorsport-total.com/motogp/news/jetzt-ein-besserer-mensch-was-jorge-martin-aus-zwei-jahren-aprilia-mitnimmt-26122901",
-"motorsport-total.com/motogp/news/diesen-blick-kenne-ich-enger-vertrauter-ueber-wm-hunger-von-marquez-26122902"
+"motorsport-total.com/motogp/news/diesen-blick-kenne-ich-enger-vertrauter-ueber-wm-hunger-von-marquez-26122902",
+"motorsport-total.com/motogp/news/analyse-wie-viel-schneller-die-motogp-bikes-in-der-gesamten-1000er-aera-wurden-26123001"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "motosan": {
 "visti": [
@@ -1355,7 +1357,7 @@
 "motosan.es/motogp/motogp-tiene-el-reto-de-subir-las-asistencias-sin-marc-marquez-en-2027"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "motosprint": {
 "visti": [
@@ -1470,7 +1472,7 @@
 "motosprint.it/foto/foto/2026/12/29-9413693/natale_ad_alta_quota_vita_spericolata_per_petrucci_a_rio_de_janeiro"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1616,7 +1618,7 @@
 "mundodeportivo.com/motor/motogp/20261229/1004267836/marc-marquez-sincera-ultima-entrevista-ano-medito-todos-pasos-he-afrontado-mi-manera-final-mi-carrera.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "palco23": {
 "visti": [
@@ -1625,7 +1627,7 @@
 "palco23.mundodeportivo.com/equipamiento/la-junta-de-andalucia-inyecta-45-millones-al-circuito-de-jerez-para-mantener-motogp-hasta-2031"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50",
+"ultimo_ok": "30/12 08:51",
 "ultimo_errore": "25/12 10:34 TimeoutError: The read operation timed out"
 },
 "racesport": {
@@ -1722,7 +1724,7 @@
 "racesport.nl/valentino-rossi-en-vr46-riders-academy-onderscheiden-door-italiaanse-motorfederatie"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50",
+"ultimo_ok": "30/12 08:51",
 "ultimo_errore": "29/12 20:50 HTTPError: HTTP Error 403: Forbidden"
 },
 "sky-sport-motogp": {
@@ -1784,10 +1786,11 @@
 "sport.sky.it/motogp/2026/12/26/motogp-piloti-assenti-ritiro-2027",
 "sport.sky.it/motogp/2026/12/27/marc-marquez-numeri-vittorie-record-carriera",
 "sport.sky.it/motogp/2026/12/28/jorge-lorenzo-marquez-valentino-rossi-intervista-video",
-"sport.sky.it/motogp/2026/12/29/motogp-piloti-chilometri-percorsi-gara-2026-classifica"
+"sport.sky.it/motogp/2026/12/29/motogp-piloti-chilometri-percorsi-gara-2026-classifica",
+"sport.sky.it/motogp/2026/12/30/motogp-piloti-cadute-2026-classifica"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "speedweek": {
 "visti": [
@@ -1991,16 +1994,18 @@
 "speedweek.com/a/superbike-wm/ducati-limits-superbike-wm-2027",
 "speedweek.com/a/superbike-wm/cf-moto-superbike-wm-ernesto-marinelli",
 "speedweek.com/a/motogp/marquez-motogp-saison-2026-neuer-marc",
-"speedweek.com/a/motogp/dovizioso-ueber-marquez-leben-nach-rennsport"
+"speedweek.com/a/motogp/dovizioso-ueber-marquez-leben-nach-rennsport",
+"speedweek.com/a/superbike-wm/alvaro-bautista-superbike-wm-abschied-motoamerica",
+"speedweek.com/a/motogp/lin-jarvis-rossi-deal-yamaha-2004"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50",
+"ultimo_ok": "30/12 08:51",
 "ultimo_errore": "21/12 08:54 HTTPError: HTTP Error 403: Forbidden"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "the-race": {
 "visti": [
@@ -2032,7 +2037,7 @@
 "the-race.com/motogp/the-bagnaia-ducati-data-that-should-worry-aprilia"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "todocircuito": {
 "visti": [
@@ -2248,7 +2253,7 @@
 "todocircuito.com/noticias/43895-ducati-llamo-a-raul-fernandez-para-hacerle-piloto-oficial-y-su-primera-respuesta-fue-un-no.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "gpone": {
 "visti": [
@@ -2474,10 +2479,11 @@
 "gpone.com/it/2026/12/29/motogp/vosse-con-marquez-come-con-valentino-non-so-se-mi-divertirei-allo-stesso-modo.html",
 "gpone.com/it/2026/12/29/motogp/marc-marquez-se-avessi-un-figlio-lo-dissuaderei-da-fare-il-pilota.html",
 "gpone.com/it/2026/12/29/news/cfmoto-punta-al-top-ernesto-marinelli-direttore-del-nuovo-dipartimento-racing.html",
-"gpone.com/it/2026/12/29/motogp/francesco-guidotti-fernandez-aveva-declinato-la-prima-offerta-di-ducati.html"
+"gpone.com/it/2026/12/29/motogp/francesco-guidotti-fernandez-aveva-declinato-la-prima-offerta-di-ducati.html",
+"gpone.com/it/2026/12/30/motogp/diogo-moreira-come-pecco-bagnaia-ma-honda-sara-indulgente-come-ducati.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -2509,9 +2515,9 @@
 "youtube.com/shorts/-z7oZcTpi7U",
 "youtube.com/shorts/-X-oK7ghWWg"
 ],
-"errori": 2,
+"errori": 3,
 "ultimo_ok": "30/12 00:29",
-"ultimo_errore": "30/12 05:50 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "30/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "fim": {
 "visti": [
@@ -2527,7 +2533,7 @@
 "fim-moto.com/en/news/news-detail/article/two-rounds-two-wins-for-toni-bou"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50",
+"ultimo_ok": "30/12 08:51",
 "ultimo_errore": "17/12 11:05 URLError: <urlopen error [Errno 101] Network is unreachable>"
 },
 "motojunior": {
@@ -2544,6 +2550,6 @@
 "fimmotojunior.com/news/2026/2027-applications-are-now-open"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 05:50"
+"ultimo_ok": "30/12 08:51"
 }
 }
