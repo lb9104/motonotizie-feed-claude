@@ -1,18 +1,20 @@
-DATA: 2026-12-29
+DATA: 2026-12-30
 
 #rassegnastampa
-29 dicembre 2026
+30 dicembre 2026
 https://t.me/moto_notizie
 https://motonotizie.substack.com
 
 MotoGP
-🔧 Aprilia brevetta una ventola centrifuga per raffreddare il lato interno dei dischi freno in carbonio
-https://www.gazzetta.it/Motori/28-12-2026/aprilia-brevetta-un-sistema-per-raffreddare-i-freni-dalla-motogp-alla-strada.shtml
+🚨 Moreira, Honda lo ha contattato dopo l'incidente in auto: a rischio rapporto con Estrella Galicia
+https://it.motorsport.com/motogp/news/motogp-caso-moreira-una-lezione-di-sobrieta-honda-irritata-e-ce-il-nodo-sponsor/10885485/
+🏛️ Aleix Espargaró apre il museo privato in Andorra: moto dal 125 alla MotoGP e caschi dei rivali
+https://speedweek.com/en/a/motogp/aleix-espargaro-racing-museum-andorra
+🏟️ Presenze 2026: Le Mans guida con 311.638, Jerez perde il primato in Spagna per Valencia. Totale 3,6 milioni (-1,2%)
+https://www.crash.net/motogp/news/1112351/1/https%3A/2026-motogp-spectator-figures-which-grands-prix-attracted-the-biggest-crowds
 
 WSBK
-🔧 BMW riporta il telaio speciale 2024 di Toprak sulla M1000RR 2027; nuovo baricentro, test a gennaio
-https://speedweek.com/en/a/worldsbk-wc/bmw-m1000rr-toprak-special-frame-comeback
-🗓️ Regole 2027 ancora senza limiti ufficiali di giri e flusso benzina; 3 test privati dal 20 gennaio
-https://speedweek.com/en/a/worldsbk-wc/fim-failure-sbk-winter-tests-rule-change-2027
-👀 Advocates, dopo l'incendio del camion, punta a rientrare a Portimao il 27-28 gennaio con una Ducati V4 a noleggio
-https://www.gpone.com/it/2026/12/28/wsbk/dal-dramma-alla-speranza-advocates-punta-a-un-clamoroso-rientro-record.html
+🗓️ Dal 2027 tornano limiti di giri per costruttore oltre al flusso benzina; Domenicali e Dall'Igna critici
+https://www.speedweek.com/en/a/worldsbk-wc/ducati-limits-superbike-wm-2027
+✍️ CFMOTO ingaggia Marinelli (ex Ducati SBK) come Road Racing Director: obiettivo WorldSBK stabile dal 2028
+https://www.moto.it/superbike/sbk-ernesto-marinelli-e-il-nuovo-road-racing-director-di-cfmoto.html
