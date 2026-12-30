@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:51:52 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:39:40 +0100</lastBuildDate>
+    <item>
+      <title>Tardozzi: “A Marc Marquez non interessava intascare milioni correndo altri due anni”</title>
+      <link>https://www.gpone.com/it/2026/12/30/motogp/tardozzi-a-marc-marquez-non-interessava-intascare-milioni-correndo-altri-due-anni.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/30/motogp/tardozzi-a-marc-marquez-non-interessava-intascare-milioni-correndo-altri-due-anni.html</guid>
+      <pubDate>Wed, 30 Dec 2026 18:17:18 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Garcia after a curious GP career: "Letting go is the only way to find peace"</title>
       <link>https://www.speedweek.com/a/moto2/garcia-nach-kurioser-gp-karriere-loslassen-der-einzige-weg-zum-frieden</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-pirelli-spiega-il-suo-approccio-semplificato-tre-mescole-slick-per-coprire-tutte-le-condizio/10884996/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
       <pubDate>Sat, 26 Dec 2026 12:55:00 +0100</pubDate>
       <category>Motorsport.com</category>
-    </item>
-    <item>
-      <title>MotoGP is left without its major commercial draw, Marc Márquez, and there is an urgent need to fill the void.</title>
-      <link>https://www.mundodeportivo.com/motor/motogp/20261226/1004266919/motogp-queda-gran-reclamo-comercial-marc-marquez-urge-llenar-vacio.html</link>
-      <guid isPermaLink="true">https://www.mundodeportivo.com/motor/motogp/20261226/1004266919/motogp-queda-gran-reclamo-comercial-marc-marquez-urge-llenar-vacio.html</guid>
-      <pubDate>Sat, 26 Dec 2026 12:34:33 +0100</pubDate>
-      <category>Mundo Deportivo</category>
     </item>
   </channel>
 </rss>
