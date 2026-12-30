@@ -9,11 +9,36 @@
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
  },
+ "CFMoto": {
+  "fonte": null,
+  "ipa": null,
+  "leggi": "Ci Èffe Moto",
+  "lingua": "inglese/cinese",
+  "nota": "sigla letta lettera per lettera"
+ },
+ "Estrella Galicia": {
+  "fonte": "https://en.wikipedia.org/wiki/Estrella_Galicia",
+  "ipa": "esˈtɾeʎa ɣaˈliθja",
+  "leggi": "Estrèlia Galìsia",
+  "lingua": "spagnolo"
+ },
  "Gonschor": {
   "fonte": "https://en.wiktionary.org/wiki/Gonschor",
   "ipa": "ˈɡɔnʃoːɐ̯",
   "leggi": "Gònscior",
   "lingua": "tedesco, cognome di origine polacca (Gąsior)"
+ },
+ "Jerez": {
+  "fonte": "https://en.wiktionary.org/wiki/Jerez",
+  "ipa": "xeˈɾeθ",
+  "leggi": "Kherèt",
+  "lingua": "spagnolo"
+ },
+ "Le Mans": {
+  "fonte": "https://en.wiktionary.org/wiki/Le%20Mans",
+  "ipa": "lə mɑ̃",
+  "leggi": "Le Mòn",
+  "lingua": "francese"
  },
  "Milwaukee": {
   "fonte": "https://en.wiktionary.org/wiki/Milwaukee",
@@ -21,6 +46,12 @@
   "leggi": null,
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
+ },
+ "Moreira": {
+  "fonte": "https://en.wiktionary.org/wiki/Moreira",
+  "ipa": "moˈɾejɾɐ",
+  "leggi": "Moréira",
+  "lingua": "portoghese brasiliano"
  },
  "Portimao": {
   "fonte": "https://en.wiktionary.org/wiki/Portim%C3%A3o",
@@ -52,6 +83,13 @@
   "leggi": null,
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
+ },
+ "Valencia": {
+  "fonte": "https://en.wiktionary.org/wiki/Valencia",
+  "ipa": "baˈlenθja",
+  "leggi": "Valènsia",
+  "lingua": "spagnolo",
+  "nota": "stessa θ di Galicia"
  },
  "shakedown": {
   "leggi": null,
