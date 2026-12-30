@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:52:08 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:21:53 +0100</lastBuildDate>
+    <item>
+      <title>Dani Pedrosa could “read” how much Marc Marquez was struggling despite MotoGP title success</title>
+      <link>https://www.crash.net/motogp/news/1112389/1/dani-pedrosa-could-read-how-much-marc-marquez-was-struggling-despite-motogp</link>
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112389/1/dani-pedrosa-could-read-how-much-marc-marquez-was-struggling-despite-motogp</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Crash</category>
+    </item>
     <item>
       <title>Dovizioso warns Marc Márquez after retiring: "Life changes drastically"</title>
       <link>https://www.todocircuito.com/noticias/43899-dovizioso-avisa-a-marc-marquez-tras-retirarse:-la-vida-cambia-drasticamente.html</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43858-aprilia-ha-encontrado-un-sitio-para-poner-dos-ventiladores-en-la-rueda-delantera-de-sus-motos.html</guid>
       <pubDate>Thu, 24 Dec 2026 12:24:48 +0100</pubDate>
       <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>Ogura on 2026: "If I had to rate the season, it would be almost a 10"</title>
-      <link>https://www.speedweek.com/a/motogp/ai-ogura-motogp-saison-2026-rueckblick</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/ai-ogura-motogp-saison-2026-rueckblick</guid>
-      <pubDate>Thu, 24 Dec 2026 11:51:00 +0100</pubDate>
-      <category>Speedweek</category>
     </item>
   </channel>
 </rss>
