@@ -5,13 +5,20 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:51:20 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:52:02 +0100</lastBuildDate>
     <item>
       <title>Diogo Moreira come Pecco Bagnaia, ma Honda sarà indulgente come Ducati?</title>
       <link>https://www.gpone.com/it/2026/12/30/motogp/diogo-moreira-come-pecco-bagnaia-ma-honda-sara-indulgente-come-ducati.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/30/motogp/diogo-moreira-come-pecco-bagnaia-ma-honda-sara-indulgente-come-ducati.html</guid>
       <pubDate>Wed, 30 Dec 2026 08:50:48 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>Analysis: How much faster MotoGP bikes have become throughout the 1000cc era</title>
+      <link>https://www.motorsport-total.com/motogp/news/analyse-wie-viel-schneller-die-motogp-bikes-in-der-gesamten-1000er-aera-wurden-26123001</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/analyse-wie-viel-schneller-die-motogp-bikes-in-der-gesamten-1000er-aera-wurden-26123001</guid>
+      <pubDate>Wed, 30 Dec 2026 08:33:04 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
     </item>
     <item>
       <title>MotoGP faces the challenge of increasing attendance without Marc Márquez in 2027</title>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.racesport.nl/nieuwe-honda-topman-wil-terug-naar-de-roots-goed-nieuws-voor-fabio-quartararo/</guid>
       <pubDate>Wed, 23 Dec 2026 20:17:37 +0100</pubDate>
       <category>Racesport</category>
-    </item>
-    <item>
-      <title>I movimenti del CIV Superbike: nuovi team al via, Atomico Racing punta sulla continuità</title>
-      <link>https://www.corsedimoto.com/in-pista/i-movimenti-del-civ-superbike-nuovi-team-al-via-atomico-racing-punta-sulla-continuita</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/in-pista/i-movimenti-del-civ-superbike-nuovi-team-al-via-atomico-racing-punta-sulla-continuita</guid>
-      <pubDate>Wed, 23 Dec 2026 20:15:00 +0100</pubDate>
-      <category>Corsedimoto</category>
     </item>
   </channel>
 </rss>
