@@ -6,6 +6,7 @@
   python3 -I rassegna/podcast_feed.py note DATA        (note dell'episodio, le stesse del feed)
   python3 -I rassegna/podcast_feed.py attendi DATA --dir CARTELLA   (aspetta e scarica l'anteprima)
   python3 -I rassegna/podcast_feed.py approva DATA VERSIONE         (segna l'approvazione, poi commit e push)
+  python3 -I rassegna/podcast_feed.py pulisci          (elimina le anteprime degli episodi pubblicati)
 
 Ogni copione rassegna/podcast/DATA.txt ha una VERSIONE, l'impronta del testo letto dalla voce
 (nomi riscritti con pronunce.json compresi): se cambia, nasce una nuova anteprima (anteprima-DATA-VERSIONE.mp3 nella release "podcast"). L'episodio entra
@@ -157,10 +158,36 @@ def pubblica(data, v, prima):
                 "copione": impronta(data) if v == versione(data) else ""}
 
 
+def da_eliminare(reg, file):
+    """Anteprime dei giorni gia' usciti; file = {nome: byte} nella release.
+    Restano quelle dei giorni senza un DATA.mp3 integro e quella di una correzione ancora da approvare."""
+    out = []
+    for x in sorted(file):
+        m = re.fullmatch(r"anteprima-(\d{4}-\d\d-\d\d)-([0-9a-f]{8})\.mp3", x)
+        e = reg.get(m[1]) if m else None
+        if not e or file.get(f"{m[1]}.mp3") != e["byte"]:
+            continue
+        in_attesa = (m[2] != e["versione"] and os.path.exists(copione(m[1]))
+                     and e["copione"] != impronta(m[1]) and m[2] == versione(m[1]))
+        if not in_attesa:
+            out.append(x)
+    return out
+
+
+def pulisci():
+    """Dopo che feed e registro sono su main: via le anteprime degli episodi pubblicati."""
+    dati = json.loads(gh("release", "view", TAG, "--json", "assets", capture_output=True, text=True).stdout)
+    for x in da_eliminare(leggi(REGISTRO), {a["name"]: a["size"] for a in dati["assets"]}):
+        gh("release", "delete-asset", TAG, x, "--yes")
+        print(f"Eliminata: {x}")
+
+
 def attendi(data, cartella):
     v = versione(data)
     f = os.path.join(cartella, nome_anteprima(data, v))
     url = f"https://github.com/{REPO}/releases/download/{TAG}/{os.path.basename(f)}"
+    if leggi(REGISTRO).get(data, {}).get("versione") == v:  # gia' uscita: l'anteprima e' stata eliminata
+        url = f"https://github.com/{REPO}/releases/download/{TAG}/{data}.mp3"
     for _ in range(28):
         try:
             with urllib.request.urlopen(url, timeout=60) as r:
@@ -225,7 +252,7 @@ def scrivi_feed(reg):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cosa", choices=["episodi", "feed", "attendi", "approva", "note"])
+    ap.add_argument("cosa", choices=["episodi", "feed", "attendi", "approva", "note", "pulisci"])
     ap.add_argument("data", nargs="?", default="")
     ap.add_argument("versione", nargs="?", default="")
     ap.add_argument("--dir", default=".")
@@ -238,6 +265,8 @@ def main():
             sys.exit("Versione non valida.")
         salva(APPROVATI, {**leggi(APPROVATI), a.data: a.versione})
         return print(f"Approvato {a.data} {a.versione}")
+    if a.cosa == "pulisci":
+        return pulisci()
     if a.cosa == "note":
         copione(a.data)
         return print(note(a.data)[0])
@@ -256,9 +285,6 @@ def main():
                     reg[data] = pubblica(data, si, prima)
                     salva(REGISTRO, reg)
                     print(f"Pubblicato: {data} {si}")
-                    for x in presenti:
-                        if x.startswith(f"anteprima-{data}-") and x != nome_anteprima(data, v):
-                            subprocess.run(["gh", "release", "delete-asset", TAG, x, "--yes", "--repo", REPO])
                     continue
                 if prima.get("copione") == impronta(data) or data < limite or nome_anteprima(data, v) in presenti:
                     continue
