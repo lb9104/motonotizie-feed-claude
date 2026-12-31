@@ -97,5 +97,24 @@
   "leggi": null,
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
+ },
+ "Adelaide": {
+  "leggi": "Àdeleid",
+  "lingua": "inglese (Australia)",
+  "ipa": "ˈædəleɪd",
+  "fonte": "https://en.wiktionary.org/wiki/Adelaide"
+ },
+ "QJMotor": {
+  "leggi": "Cu Gi Motor",
+  "lingua": "cinese/inglese",
+  "ipa": null,
+  "fonte": "https://he.wikipedia.org/wiki/QJ_MOTOR",
+  "nota": "sigla letta lettera per lettera; pronuncia non verificata, da controllare"
+ },
+ "La Massana": {
+  "leggi": null,
+  "lingua": "catalano",
+  "ipa": "la maˈsana",
+  "fonte": "https://en.wikipedia.org/wiki/La_Massana"
  }
 }
