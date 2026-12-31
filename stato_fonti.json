@@ -9,7 +9,7 @@
 "youtube.com/watch?v=tuFC8OzPmaY"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51",
+"ultimo_ok": "31/12 01:09",
 "ultimo_errore": "30/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
@@ -112,7 +112,7 @@
 "as.com/motor/motociclismo/lorenzo-vuelve-al-ataque-rossi-no-deja-de-sorprenderme-f202612-n"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "circuito-valencia": {
 "visti": [
@@ -139,7 +139,7 @@
 "circuitricardotormo.com/el-circuit-bate-su-record-de-actividad-y-supera-los-338-000-espectadores-en-2026"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51",
+"ultimo_ok": "31/12 01:09",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -278,7 +278,7 @@
 "corsedimoto.com/motogp/motogp-carlo-pernat-intervista-liberty-media-marquez-2027"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "crash": {
 "visti": [
@@ -391,7 +391,7 @@
 "crash.net/motogp/news/1112459/1/australian-vet-arrested-over-adelaide-motogp-track-bomb-plot"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "diario-de-jerez": {
 "visti": [
@@ -424,7 +424,7 @@
 "diariodejerez.es/motos-jerez/jerez-mejor-curva-marc-marquez_0_2008812306.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "dura-la-vita": {
 "visti": [
@@ -447,7 +447,7 @@
 "youtube.com/watch?v=7vGb6p1E-p0"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51",
+"ultimo_ok": "31/12 01:09",
 "ultimo_errore": "30/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
@@ -508,7 +508,7 @@
 "elperiodico.com/es/deportes/20261228/parte-bebes-conduzcas-olvidaste-diogo-137865470"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "gazzetta": {
 "visti": [
@@ -568,7 +568,7 @@
 "gazzetta.it/Motori/28-12-2026/aprilia-brevetta-un-sistema-per-raffreddare-i-freni-dalla-motogp-alla-strada.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "marca": {
 "visti": [
@@ -669,7 +669,7 @@
 "marca.com/motor/motogp/2026/12/30/alex-rins-renuncia-nacionalidad-espanola-andorrano.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "moto-it-motogp": {
 "visti": [
@@ -762,7 +762,7 @@
 "moto.it/MotoGP/quale-coppia-2027-fatto-piu-punti-quest-anno-quella-si-e-assicurata-yamaha-martin-ogura.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "moto-it-superbike": {
 "visti": [
@@ -787,7 +787,7 @@
 "moto.it/superbike/sbk-ernesto-marinelli-e-il-nuovo-road-racing-director-di-cfmoto.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "motociclismo": {
 "visti": [
@@ -824,7 +824,7 @@
 "motociclismo.es/mundial-motogp/manu-gonzalez-justicia-divina_338421_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "motomatters": {
 "visti": [
@@ -858,7 +858,7 @@
 "motomatters.com/blog_entry/2026/12/24/happy_holidays_happy_new_year_a_brief.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "motorsport-com": {
 "visti": [
@@ -988,7 +988,7 @@
 "it.motorsport.com/motogp/news/motogp-jarvis-rossi-ha-cambiato-la-mentalita-e-la-dinamica-in-yamaha-ci-ha-dato-una-nuova-motivazio/10885180"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "motorsport-magazine": {
 "visti": [
@@ -1009,7 +1009,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/ten-reasons-why-marc-marquez-is-the-goat"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51",
+"ultimo_ok": "31/12 01:09",
 "ultimo_errore": "26/12 17:50 HTTPError: HTTP Error 520: <none>"
 },
 "motorsport-total": {
@@ -1125,7 +1125,7 @@
 "motorsport-total.com/motogp/news/ex-yamaha-chef-lin-jarvis-packt-aus-als-rossi-lorenzo-loswerden-wollte-26123002"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "motosan": {
 "visti": [
@@ -1384,10 +1384,12 @@
 "motosan.es/motogp/tardozzi-marc-marquez-nos-dijo-que-podria-haber-ganado-millones-pero-le-importaba-su-vida-normal",
 "motosan.es/motos/la-nueva-generacion-de-cruiser-americanas-tiene-una-clara-protagonista",
 "motosan.es/motogp/fonsi-nieto-senala-a-jorge-martin-como-sucesor-de-marc-marquez-cuando-se-van-los-grandes-se-queda-un-vacio",
-"motosan.es/motogp/top-5-de-pilotos-mas-jovenes-en-hacer-la-pole-en-motogp-quartararo-supero-a-marquez"
+"motosan.es/motogp/top-5-de-pilotos-mas-jovenes-en-hacer-la-pole-en-motogp-quartararo-supero-a-marquez",
+"motosan.es/motos/la-clasica-britanica-de-45-cv-que-ahora-cuesta-menos-de-5-000-euros",
+"motosan.es/motogp/parrilla-definitiva-de-motogp-para-las-850cc-en-2027-ya-sin-marc-marquez"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "motosprint": {
 "visti": [
@@ -1508,7 +1510,7 @@
 "motosprint.it/news/social/2026/12/30-9415375/la_ducati_di_marc_mrquez_su_gta_6_ecco_come_ottenerla"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1657,7 +1659,7 @@
 "mundodeportivo.com/motor/motogp/20261230/1004268385/alex-rins-ex-piloto-motogp-nacionaliza-andorrano.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "palco23": {
 "visti": [
@@ -1666,7 +1668,7 @@
 "palco23.mundodeportivo.com/equipamiento/la-junta-de-andalucia-inyecta-45-millones-al-circuito-de-jerez-para-mantener-motogp-hasta-2031"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51",
+"ultimo_ok": "31/12 01:09",
 "ultimo_errore": "25/12 10:34 TimeoutError: The read operation timed out"
 },
 "racesport": {
@@ -1767,8 +1769,8 @@
 "racesport.nl/veijer-en-van-den-goorbergh-schrijven-nederlandse-moto2-historie-in-portimao",
 "racesport.nl/cfmoto-versterkt-raceafdeling-met-voormalig-ducati-topman-ernesto-marinelli"
 ],
-"errori": 1,
-"ultimo_ok": "30/12 19:39",
+"errori": 0,
+"ultimo_ok": "31/12 01:09",
 "ultimo_errore": "30/12 20:51 HTTPError: HTTP Error 403: Forbidden"
 },
 "sky-sport-motogp": {
@@ -1834,7 +1836,7 @@
 "sport.sky.it/motogp/2026/12/30/motogp-piloti-cadute-2026-classifica"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "speedweek": {
 "visti": [
@@ -2049,13 +2051,13 @@
 "speedweek.com/a/motogp/stefan-bradl-neidisch-eifersuechtig-auf-marc-marquez"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51",
+"ultimo_ok": "31/12 01:09",
 "ultimo_errore": "21/12 08:54 HTTPError: HTTP Error 403: Forbidden"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "the-race": {
 "visti": [
@@ -2087,7 +2089,7 @@
 "the-race.com/motogp/the-bagnaia-ducati-data-that-should-worry-aprilia"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "todocircuito": {
 "visti": [
@@ -2312,7 +2314,7 @@
 "todocircuito.com/noticias/43904-el-dinero-no-le-interesaba:-tardozzi-cuenta-como-le-dijo-marquez-a-ducati-que-se-retiraba.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "gpone": {
 "visti": [
@@ -2547,7 +2549,7 @@
 "gpone.com/it/2026/12/30/motogp/tardozzi-a-marc-marquez-non-interessava-intascare-milioni-correndo-altri-due-anni.html"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -2581,7 +2583,7 @@
 "youtube.com/watch?v=hzTjuWlEqiw"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51",
+"ultimo_ok": "31/12 01:09",
 "ultimo_errore": "30/12 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "fim": {
@@ -2598,7 +2600,7 @@
 "fim-moto.com/en/news/news-detail/article/two-rounds-two-wins-for-toni-bou"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51",
+"ultimo_ok": "31/12 01:09",
 "ultimo_errore": "17/12 11:05 URLError: <urlopen error [Errno 101] Network is unreachable>"
 },
 "motojunior": {
@@ -2615,6 +2617,6 @@
 "fimmotojunior.com/news/2026/2027-applications-are-now-open"
 ],
 "errori": 0,
-"ultimo_ok": "30/12 20:51"
+"ultimo_ok": "31/12 01:09"
 }
 }

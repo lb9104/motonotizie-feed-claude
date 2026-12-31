@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:51:47 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:09:58 +0100</lastBuildDate>
+    <item>
+      <title>Final MotoGP grid for the 850cc class in 2027, now without Marc Márquez</title>
+      <link>https://www.motosan.es/motogp/parrilla-definitiva-de-motogp-para-las-850cc-en-2027-ya-sin-marc-marquez/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/parrilla-definitiva-de-motogp-para-las-850cc-en-2027-ya-sin-marc-marquez/</guid>
+      <pubDate>Wed, 30 Dec 2026 21:00:41 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
     <item>
       <title>Carlo Pernat scuote la MotoGP: «Vogliono fare business sulla pelle dei piloti»</title>
       <link>https://www.corsedimoto.com/motogp/motogp-carlo-pernat-intervista-liberty-media-marquez-2027</link>
@@ -2097,13 +2104,6 @@
       <link>https://www.crash.net/motogp/feature/1112367/1/top-10-motogp-riders-2026-who-shone-and-who-missed-out</link>
       <guid isPermaLink="true">https://www.crash.net/motogp/feature/1112367/1/top-10-motogp-riders-2026-who-shone-and-who-missed-out</guid>
       <pubDate>Fri, 25 Dec 2026 10:00:00 +0100</pubDate>
-      <category>Crash</category>
-    </item>
-    <item>
-      <title>Marc Marquez: Ranking all eight of his MotoGP world titles</title>
-      <link>https://www.crash.net/motogp/feature/1110572/1/marc-marquez-ranking-all-eight-his-motogp-world-titles</link>
-      <guid isPermaLink="true">https://www.crash.net/motogp/feature/1110572/1/marc-marquez-ranking-all-eight-his-motogp-world-titles</guid>
-      <pubDate>Fri, 25 Dec 2026 09:58:00 +0100</pubDate>
       <category>Crash</category>
     </item>
   </channel>
