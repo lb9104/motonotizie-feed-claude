@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:51:26 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:51:44 +0100</lastBuildDate>
+    <item>
+      <title>Rookie influx: A wave of ten newcomers is heading for the Moto3 World Championship</title>
+      <link>https://www.speedweek.com/a/moto3/rookie-flut-eine-welle-mit-zehn-neueinsteigern-rollt-auf-die-moto3-wm-zu</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/moto3/rookie-flut-eine-welle-mit-zehn-neueinsteigern-rollt-auf-die-moto3-wm-zu</guid>
+      <pubDate>Thu, 31 Dec 2026 08:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>(Not all) MotoGP riders will miss the "rockets" of the 1000cc era</title>
+      <link>https://www.motorsport-total.com/motogp/news/nicht-alle-motogp-fahrer-werden-die-raketen-der-1000er-aera-vermissen-26123101</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/nicht-alle-motogp-fahrer-werden-die-raketen-der-1000er-aera-vermissen-26123101</guid>
+      <pubDate>Thu, 31 Dec 2026 08:26:05 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
+    </item>
+    <item>
+      <title>Superbike legend Fred Merkel (64): His star shone brightly and briefly</title>
+      <link>https://www.speedweek.com/a/superbike-wm/superbike-star-fred-merkel-karriere-tragisch-usa</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/superbike-star-fred-merkel-karriere-tragisch-usa</guid>
+      <pubDate>Thu, 31 Dec 2026 07:10:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Final MotoGP grid for the 850cc class in 2027, now without Marc Márquez</title>
       <link>https://www.motosan.es/motogp/parrilla-definitiva-de-motogp-para-las-850cc-en-2027-ya-sin-marc-marquez/</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/26/civ/giannini-il-mondiale-sbk-non-e-piu-unossessione-ora-punto-al-titolo-nel-civ.html</guid>
       <pubDate>Sat, 26 Dec 2026 16:51:23 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>From the 500cc class to MotoGP: What has never changed for Mick Doohan</title>
-      <link>https://www.speedweek.com/a/motogp/mick-doohan-motogp-500er-aera-vergleich</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/mick-doohan-motogp-500er-aera-vergleich</guid>
-      <pubDate>Sat, 26 Dec 2026 16:40:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>TOP 10 best rookie debuts by future MotoGP champions: The unbeatable cases of Márquez and Roberts</title>
-      <link>https://www.motosan.es/motogp/top-10-mejores-debut-como-rookies-de-futuros-campeones-de-motogp-el-insuperable-caso-de-marquez-y-roberts/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/top-10-mejores-debut-como-rookies-de-futuros-campeones-de-motogp-el-insuperable-caso-de-marquez-y-roberts/</guid>
-      <pubDate>Sat, 26 Dec 2026 16:00:09 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>“Márquez admitted his mistakes, Rossi didn't”</title>
-      <link>https://as.com/motor/motociclismo/stoner-y-marquez-el-equipo-del-siglo-f202612-n/</link>
-      <guid isPermaLink="true">https://as.com/motor/motociclismo/stoner-y-marquez-el-equipo-del-siglo-f202612-n/</guid>
-      <pubDate>Sat, 26 Dec 2026 15:45:02 +0100</pubDate>
-      <category>AS</category>
     </item>
   </channel>
 </rss>
