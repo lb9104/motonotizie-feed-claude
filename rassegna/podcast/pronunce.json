@@ -116,5 +116,19 @@
   "lingua": "catalano",
   "ipa": "la maˈsana",
   "fonte": "https://en.wikipedia.org/wiki/La_Massana"
+ },
+ "GPOne": {
+  "leggi": "Gipiuàn",
+  "lingua": "inglese",
+  "ipa": null,
+  "fonte": null,
+  "nota": "indicazione dell'utente, 31 dicembre 2026"
+ },
+ "Alvaro": {
+  "leggi": "Àlvaro",
+  "lingua": "spagnolo",
+  "ipa": "ˈalβaɾo",
+  "fonte": "https://www.wikidata.org/wiki/Q3576980",
+  "nota": "indicazione dell'utente, 31 dicembre 2026"
  }
 }
