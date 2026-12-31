@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:51:16 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:51:39 +0100</lastBuildDate>
+    <item>
+      <title>A look back at Marc Marquez's fire drama: Why Ducati was so outraged</title>
+      <link>https://www.speedweek.com/a/motogp/marc-marquez-feuer-drama-ducati-empoert</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marc-marquez-feuer-drama-ducati-empoert</guid>
+      <pubDate>Thu, 31 Dec 2026 20:50:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
     <item>
       <title>Racesport.nl wraps up a successful 2026: a special 2027 lies ahead</title>
       <link>https://www.racesport.nl/racesport-nl-sluit-succesvol-2026-af-een-bijzonder-2027-in-het-vooruitzicht/</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/poggiali-recuerda-a-simoncelli-mi-primera-minimoto-fue-tambien-la-primera-de-marco/</guid>
       <pubDate>Sat, 26 Dec 2026 12:00:52 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Jorge Martín reportedly rejected Ducati's offer, while manager Valera remains tight-lipped.</title>
-      <link>https://www.racesport.nl/jorge-martin-zou-ducati-aanbod-hebben-afgewezen-manager-valera-houdt-zich-op-de-vlakte/</link>
-      <guid isPermaLink="true">https://www.racesport.nl/jorge-martin-zou-ducati-aanbod-hebben-afgewezen-manager-valera-houdt-zich-op-de-vlakte/</guid>
-      <pubDate>Sat, 26 Dec 2026 11:28:50 +0100</pubDate>
-      <category>Racesport</category>
     </item>
   </channel>
 </rss>

@@ -1,26 +1,5 @@
 [
 {
-"quando": "2026-12-24 17:51",
-"fonte": "Corsedimoto",
-"titolo": "MotoGP, Aleix Espargaró: «Una vertebra a millimetri dal midollo, pensavo di morire»",
-"link": "https://www.corsedimoto.com/motogp/motogp-aleix-espargaro-una-vertebra-a-millimetri-dal-midollo-pensavo-di-morire",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-24 17:51",
-"fonte": "Motorsport-Total Motorrad",
-"titolo": "All teams agree: MotoGP wants to introduce a transfer window",
-"link": "https://www.motorsport-total.com/motogp/news/alle-teams-einig-motogp-will-ein-transferfenster-einfuehren-26122402",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-24 17:51",
-"fonte": "Motosan Corse",
-"titolo": "If you're going to travel at Christmas, pay attention to the DGT: These are the new rules you need to know",
-"link": "https://www.motosan.es/motos/si-vas-a-viajar-en-navidad-atencion-a-la-dgt-estas-son-las-nuevas-normas-que-debes-conocer/",
-"motivo": "scartata dal task"
-},
-{
 "quando": "2026-12-25 11:51",
 "fonte": "Corsedimoto",
 "titolo": "Toprak Razgatlioglu, in MotoGP il talento non basta: Dovizioso lo mette in guardia",
@@ -1069,5 +1048,33 @@
 "titolo": "MotoGP, presunto sabotaggio ad Adelaide: arrestato un veterinario",
 "link": "https://www.corsedimoto.com/motogp/motogp-adelaide-presunto-sabotaggio-circuito",
 "motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-31 20:51",
+"fonte": "Gazzetta",
+"titolo": "Da Antonelli alle magie olimpiche, dal ritiro di Messi e CR7 al trionfo dei Knicks: le imprese del 2026",
+"link": "https://www.gazzetta.it/Calcio/storie/31-12-2026/un-anno-di-sport-da-antonelli-alle-magie-olimpiche-dal-ritiro-di-messi-e-cr7-al-trionfo/le-magie-di-arianna-e-fede.shtml",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-31 20:51",
+"fonte": "Gazzetta",
+"titolo": "Kimi a caccia del bis, il ritorno di Sinner e la Coppa America a Napoli: tutto lo sport del 2027",
+"link": "https://www.gazzetta.it/Formula-1/storie/31-12-2026/lo-sport-del-2027-tutti-gli-appuntamenti/formula-1-antonelli-a-caccia-del-bis.shtml",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-31 20:51",
+"fonte": "Prove Libere Podcast",
+"titolo": "CHE MOTORISTA SEI #motorismo #proveliberepodcast #storiedimotori",
+"link": "https://www.youtube.com/shorts/3vwHN29kkoM",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-31 20:51",
+"fonte": "Racesport",
+"titolo": "Racesport.nl wraps up a successful 2026: a special 2027 lies ahead",
+"link": "https://www.racesport.nl/racesport-nl-sluit-succesvol-2026-af-een-bijzonder-2027-in-het-vooruitzicht/",
+"motivo": "fuori dal filtrato"
 }
 ]
