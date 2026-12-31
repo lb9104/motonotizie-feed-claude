@@ -1,20 +1,18 @@
-DATA: 2026-12-30
+DATA: 2026-12-31
 
 #rassegnastampa
-30 dicembre 2026
+31 dicembre 2026
 https://t.me/moto_notizie
 https://motonotizie.substack.com
 
 MotoGP
-🚨 Moreira, Honda lo ha contattato dopo l'incidente in auto: a rischio rapporto con Estrella Galicia
-https://it.motorsport.com/motogp/news/motogp-caso-moreira-una-lezione-di-sobrieta-honda-irritata-e-ce-il-nodo-sponsor/10885485/
-🏛️ Aleix Espargaró apre il museo privato in Andorra: moto dal 125 alla MotoGP e caschi dei rivali
-https://speedweek.com/en/a/motogp/aleix-espargaro-racing-museum-andorra
-🏟️ Presenze 2026: Le Mans guida con 311.638, Jerez perde il primato in Spagna per Valencia. Totale 3,6 milioni (-1,2%)
-https://www.crash.net/motogp/news/1112351/1/https%3A/2026-motogp-spectator-figures-which-grands-prix-attracted-the-biggest-crowds
+🚨 Adelaide, arrestato un veterinario: voleva incendiare i mezzi del cantiere del GP; accuse anche per esplosivi
+https://www.crash.net/motogp/news/1112459/1/australian-vet-arrested-over-adelaide-motogp-track-bomb-plot
+🛂 Rins rinuncia alla cittadinanza spagnola e diventa andorrano: vive a La Massana da quasi dieci anni
+https://fanpage.it/sport/motori/alex-rins-rinuncia-alla-nazionalita-spagnola-per-diventare-cittadino-di-andorra-i-grandi-vantaggi-fiscali
+🗓️ Guidotti: Raúl Fernández rifiutò la prima offerta Ducati; poi accordo in due settimane e svincolo da Trackhouse
+https://motorcyclesports.net/it/francesco-guidotti-rivela-che-fernandez-ha-rifiutato-la-prima-offerta-della-ducati
 
 WSBK
-🗓️ Dal 2027 tornano limiti di giri per costruttore oltre al flusso benzina; Domenicali e Dall'Igna critici
-https://www.speedweek.com/en/a/worldsbk-wc/ducati-limits-superbike-wm-2027
-✍️ CFMOTO ingaggia Marinelli (ex Ducati SBK) come Road Racing Director: obiettivo WorldSBK stabile dal 2028
-https://www.moto.it/superbike/sbk-ernesto-marinelli-e-il-nuovo-road-racing-director-di-cfmoto.html
+👀 Secondo GPOne QJMotor punta alla Superbike nel 2028: sondato Bautista come collaudatore
+https://www.gpone.com/it/2026/12/30/wsbk/qjmotor-punta-alla-superbike-nel-2028-sondato-alvaro-bautista.html
