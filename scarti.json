@@ -1,19 +1,5 @@
 [
 {
-"quando": "2026-12-24 05:51",
-"fonte": "Corsedimoto",
-"titolo": "I movimenti del CIV Superbike: due nuovi team al via, Atomico Racing punta sulla continuità",
-"link": "https://www.corsedimoto.com/in-pista/i-movimenti-del-civ-superbike-due-nuovi-team-al-via-atomico-racing-punta-sulla-continuita",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-24 05:51",
-"fonte": "Motosan Corse",
-"titolo": "Las motos más míticas que compartieron pantalla con Clint Eastwood",
-"link": "https://www.motosan.es/motos/las-motos-mas-miticas-que-compartieron-pantalla-con-clint-eastwood/",
-"motivo": "scartata dal task"
-},
-{
 "quando": "2026-12-24 11:51",
 "fonte": "Corsedimoto",
 "titolo": "MotoGP 2027, Manuel Gonzalez nella storia: l'esordio vale un primato inedito",
@@ -1040,6 +1026,62 @@
 "fonte": "Motosan Corse",
 "titolo": "The classic British 45-hp car that now costs less than €5,000",
 "link": "https://www.motosan.es/motos/la-clasica-britanica-de-45-cv-que-ahora-cuesta-menos-de-5-000-euros/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-31 11:51",
+"fonte": "Corsedimoto",
+"titolo": "Ducati, Tardozzi spiega il ritiro di Marquez: \"I soldi non gli interessavano\"",
+"link": "https://www.corsedimoto.com/motogp/ducati-tardozzi-spiega-ritiro-marquez-soldi-non-interessavano",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-31 11:51",
+"fonte": "Motosan Corse",
+"titolo": "Bradl confiesa su envidia hacia Marc Márquez: «Parecía que siempre tenía todo preparado para él»",
+"link": "https://www.motosan.es/motogp/bradl-confiesa-su-envidia-hacia-marc-marquez-parecia-que-siempre-tenia-todo-preparado-para-el/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-31 11:51",
+"fonte": "Motosan Corse",
+"titolo": "Alex Rins toma la decisión de dejar de ser español",
+"link": "https://www.motosan.es/motogp/alex-rins-toma-la-decision-de-dejar-de-ser-espanol/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-31 11:51",
+"fonte": "Todocircuito",
+"titolo": "Goes enduro riding in the snow and almost drowns under his own bike",
+"link": "https://www.todocircuito.com/noticias/43909-sale-a-hacer-enduro-por-la-nieve-y-casi-muere-ahogado-debajo-de-su-propia-moto.html",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2026-12-31 11:51",
+"fonte": "Todocircuito",
+"titolo": "Crutchlow lo tiene claro: Márquez habría ganado con la 850 y Moreira puede ser la próxima estrella",
+"link": "https://www.todocircuito.com/noticias/43908-crutchlow-lo-tiene-claro:-marquez-habria-ganado-con-la-850-y-moreira-puede-ser-la-proxima-estrella.html",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-31 11:51",
+"fonte": "Todocircuito",
+"titolo": "Una marca china tantea a Álvaro Bautista para su desembarco en Superbike en 2028",
+"link": "https://www.todocircuito.com/noticias/43907-una-marca-china-tantea-a-alvaro-bautista-para-su-desembarco-en-superbike-en-2028.html",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-31 11:51",
+"fonte": "Todocircuito",
+"titolo": "Nace en Nepal la \"República de los Motoristas\": un hotel para moteros sobre un antiguo vertedero",
+"link": "https://www.todocircuito.com/noticias/43906-nace-en-nepal-la-republica-de-los-motoristas:-un-hotel-para-moteros-sobre-un-antiguo-vertedero.html",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2026-12-31 11:51",
+"fonte": "Todocircuito",
+"titolo": "El campeón que le quitó un título a Márquez confiesa: \"Le tenía una envidia feroz\"",
+"link": "https://www.todocircuito.com/noticias/43905-el-campeon-que-le-quito-un-titulo-a-marquez-confiesa:-le-tenia-una-envidia-feroz.html",
 "motivo": "scartata dal task"
 }
 ]
