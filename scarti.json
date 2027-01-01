@@ -1,61 +1,5 @@
 [
 {
-"quando": "2026-12-25 11:51",
-"fonte": "Corsedimoto",
-"titolo": "Toprak Razgatlioglu, in MotoGP il talento non basta: Dovizioso lo mette in guardia",
-"link": "https://www.corsedimoto.com/motogp/toprak-razgatlioglu-motogp-talento-non-basta-dovizioso-yamaha",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-25 11:51",
-"fonte": "Todocircuito",
-"titolo": "The Chinese invasion is for real: two out of every three motorcycles it manufactures end up outside the country",
-"link": "https://www.todocircuito.com/noticias/43863-la-invasion-china-va-en-serio:-dos-de-cada-tres-motos-que-fabrica-acaban-fuera-del-pais.html",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-25 11:51",
-"fonte": "Todocircuito",
-"titolo": "This is how Pol Tarrés rode a Ténéré 700 to 6,677 meters: Yamaha releases documentary about his record",
-"link": "https://www.todocircuito.com/noticias/43862-asi-subio-pol-tarres-una-tenere-700-a-6.677-metros:-yamaha-estrena-el-documental-de-su-record.html",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-25 11:51",
-"fonte": "Todocircuito",
-"titolo": "The Rieju engineer who will race the Dakar on the €4,649 bike he created himself",
-"link": "https://www.todocircuito.com/noticias/43861-el-ingeniero-de-rieju-que-correra-el-dakar-con-la-moto-de-4.649-euros-que-el-mismo-ha-creado.html",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-25 11:51",
-"fonte": "Todocircuito",
-"titolo": "Can you imagine Glovo making its own motorcycles? In Brazil, it already exists and is worth 1.2 billion.",
-"link": "https://www.todocircuito.com/noticias/43860-la-marca-de-motos-que-vale-1.200-millones-sin-vender-ni-una-sola-moto-a-particulares.html",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-25 11:51",
-"fonte": "Todocircuito",
-"titolo": "Crutchlow, sobre los sueldos en MotoGP: \"Las marcas europeas no pagan mucho\"",
-"link": "https://www.todocircuito.com/noticias/43866-crutchlow-sobre-los-sueldos-en-motogp:-las-marcas-europeas-no-pagan-mucho.html",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-25 11:51",
-"fonte": "Todocircuito",
-"titolo": "Un exdiseñador de Nissan mete el motor de la Suzuki Hayabusa en un Mazda MX-5: 100 unidades",
-"link": "https://www.todocircuito.com/noticias/43865-un-exdisenador-de-nissan-mete-el-motor-de-la-suzuki-hayabusa-en-un-mazda-mx-5:-100-unidades.html",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-25 11:51",
-"fonte": "Todocircuito",
-"titolo": "El muro entre Rossi y Lorenzo, según Lin Jarvis: \"Valentino estaba encantado\"",
-"link": "https://www.todocircuito.com/noticias/43864-el-muro-entre-rossi-y-lorenzo-segun-lin-jarvis:-valentino-estaba-encantado.html",
-"motivo": "scartata dal task"
-},
-{
 "quando": "2026-12-25 17:51",
 "fonte": "Racesport",
 "titolo": "Ezpeleta wants to introduce a transfer window in MotoGP: but legal obstacles are looming",
@@ -1111,5 +1055,26 @@
 "titolo": "This is what the CFMOTO V4 SR-RR sounds like and how it accelerates: first on-board videos of the Chinese superbike",
 "link": "https://www.todocircuito.com/noticias/43916-asi-suena-y-asi-acelera-la-cfmoto-v4-sr-rr:-primeras-video-on-board-de-la-superbike-china.html",
 "motivo": "scartata dal task"
+},
+{
+"quando": "2027-01-01 14:51",
+"fonte": "Marca",
+"titolo": "Alonso, Márquez's heir, and the 10 challenges facing motorsport in 2027",
+"link": "https://www.marca.com/motor/2027/01/01/alonso-heredero-marquez-10-retos-motor-2027.html",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2027-01-01 14:51",
+"fonte": "Todocircuito",
+"titolo": "Tardozzi reveals Márquez's condition after Indonesia: \"He wasn't able to take his helmet off by himself\"",
+"link": "https://www.todocircuito.com/noticias/43917-tardozzi-revela-el-estado-de-marquez-tras-indonesia:-no-era-capaz-de-quitarse-el-casco-solo.html",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2027-01-01 14:51",
+"fonte": "AS",
+"titolo": "“I was very jealous of Márquez”",
+"link": "https://as.com/motor/motociclismo/tenia-mucha-envidia-de-marquez-f202701-n/",
+"motivo": "fuori dal filtrato"
 }
 ]
