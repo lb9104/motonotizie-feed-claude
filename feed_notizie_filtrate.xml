@@ -5,7 +5,28 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:53:29 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:52:09 +0100</lastBuildDate>
+    <item>
+      <title>Uwe Theilacker – a German as "boss" in the big MotoGP paddock</title>
+      <link>https://www.speedweek.com/a/motogp/uwe-theilacker-boss-motogp-paddock</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/uwe-theilacker-boss-motogp-paddock</guid>
+      <pubDate>Fri, 01 Jan 2027 08:51:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>All the dates Superbike fans need to remember in 2027</title>
+      <link>https://www.speedweek.com/a/superbike-wm/superbike-wm-termine-2027-kalender</link>
+      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/superbike-wm-termine-2027-kalender</guid>
+      <pubDate>Fri, 01 Jan 2027 08:51:00 +0100</pubDate>
+      <category>Speedweek</category>
+    </item>
+    <item>
+      <title>Former Yamaha boss Lin Jarvis on Sepang 2015: "Valentino woke the bear"</title>
+      <link>https://www.motorsport-total.com/motogp/news/ex-yamaha-chef-lin-jarvis-ueber-sepang-2015-valentino-hat-den-baeren-geweckt-27010101</link>
+      <guid isPermaLink="true">https://www.motorsport-total.com/motogp/news/ex-yamaha-chef-lin-jarvis-ueber-sepang-2015-valentino-hat-den-baeren-geweckt-27010101</guid>
+      <pubDate>Fri, 01 Jan 2027 08:48:05 +0100</pubDate>
+      <category>Motorsport-Total Motorrad</category>
+    </item>
     <item>
       <title>MotoGP 2027 Race Schedule</title>
       <link>https://www.the-race.com/race-events/event-motogp/</link>
@@ -1384,27 +1405,6 @@
       <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marc-marquez-ruecktritt-eigenes-motogp-team</guid>
       <pubDate>Sun, 27 Dec 2026 20:50:00 +0100</pubDate>
       <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Giacomo Agostini merita solo stima e rispetto</title>
-      <link>https://www.moto.it/MotoGP/giacomo-agostini-merita-solo-stima-e-rispetto.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/giacomo-agostini-merita-solo-stima-e-rispetto.html</guid>
-      <pubDate>Sun, 27 Dec 2026 20:16:56 +0100</pubDate>
-      <category>Moto.it motogp</category>
-    </item>
-    <item>
-      <title>Márquez: "There won't be a second Marc, but there will be another rider"</title>
-      <link>https://www.motosan.es/motogp/marquez-no-habra-un-segundo-marc-pero-habra-otro-piloto/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/marquez-no-habra-un-segundo-marc-pero-habra-otro-piloto/</guid>
-      <pubDate>Sun, 27 Dec 2026 20:00:27 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Quando la moglie di Luigi Taveri scrisse a Soichiro Honda: "Faccia correre mio marito per lei"</title>
-      <link>https://www.gpone.com/it/2026/12/27/motogp/quando-la-moglie-di-luigi-taveri-scrisse-a-soichiro-honda-faccia-correre-mio-marito-per-lei.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/27/motogp/quando-la-moglie-di-luigi-taveri-scrisse-a-soichiro-honda-faccia-correre-mio-marito-per-lei.html</guid>
-      <pubDate>Sun, 27 Dec 2026 18:30:56 +0100</pubDate>
-      <category>GpOne</category>
     </item>
   </channel>
 </rss>
