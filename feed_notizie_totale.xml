@@ -5,7 +5,21 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:03:18 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:51:24 +0100</lastBuildDate>
+    <item>
+      <title>Marc Márquez, Pain and Glory</title>
+      <link>https://www.motociclismo.es/mundial-motogp/marc-marquez-dolor-gloria_338531_102.html</link>
+      <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/marc-marquez-dolor-gloria_338531_102.html</guid>
+      <pubDate>Fri, 01 Jan 2027 14:50:00 +0100</pubDate>
+      <category>Motociclismo</category>
+    </item>
+    <item>
+      <title>“I was very jealous of Márquez”</title>
+      <link>https://as.com/motor/motociclismo/tenia-mucha-envidia-de-marquez-f202701-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/tenia-mucha-envidia-de-marquez-f202701-n/</guid>
+      <pubDate>Fri, 01 Jan 2027 14:06:19 +0100</pubDate>
+      <category>AS</category>
+    </item>
     <item>
       <title>Fine anno col botto: Lorenzo Baldassarri si è sposato!</title>
       <link>https://www.gpone.com/it/2027/01/01/wsbk/fine-anno-col-botto-lorenzo-baldassarri-si-e-sposato.html</link>
@@ -2091,20 +2105,6 @@
       <guid isPermaLink="true">https://www.the-race.com/motogp/farewell-1000cc-how-motogps-greatest-bikes-were-spoiled/</guid>
       <pubDate>Sun, 27 Dec 2026 07:09:35 +0100</pubDate>
       <category>The Race</category>
-    </item>
-    <item>
-      <title>Marc Marquez: Which sports icon encouraged him to retire</title>
-      <link>https://www.speedweek.com/a/motogp/marc-marquez-ruecktritt-sportikone-vorbild-nadal</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/marc-marquez-ruecktritt-sportikone-vorbild-nadal</guid>
-      <pubDate>Sat, 26 Dec 2026 20:45:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>This is Jové's bet for the new MotoGP: "They are the biggest favorites"</title>
-      <link>https://www.motosan.es/motogp/esta-es-la-apuesta-de-jove-para-el-nuevo-motogp-son-los-mayores-favoritos/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/esta-es-la-apuesta-de-jove-para-el-nuevo-motogp-son-los-mayores-favoritos/</guid>
-      <pubDate>Sat, 26 Dec 2026 20:00:20 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
