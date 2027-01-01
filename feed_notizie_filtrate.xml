@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:51:39 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:53:29 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP 2027 Race Schedule</title>
+      <link>https://www.the-race.com/race-events/event-motogp/</link>
+      <guid isPermaLink="true">https://www.the-race.com/race-events/event-motogp/</guid>
+      <pubDate>Fri, 01 Jan 2027 02:00:14 +0100</pubDate>
+      <category>The Race</category>
+    </item>
     <item>
       <title>A look back at Marc Marquez's fire drama: Why Ducati was so outraged</title>
       <link>https://www.speedweek.com/a/motogp/marc-marquez-feuer-drama-ducati-empoert</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2026/12/27/motogp/quando-la-moglie-di-luigi-taveri-scrisse-a-soichiro-honda-faccia-correre-mio-marito-per-lei.html</guid>
       <pubDate>Sun, 27 Dec 2026 18:30:56 +0100</pubDate>
       <category>GpOne</category>
-    </item>
-    <item>
-      <title>Chi sono i piloti passati dalla Superbike alla MotoGP prima di Bulega</title>
-      <link>https://www.corsedimoto.com/motogp/chi-sono-piloti-passati-superbike-motogp-prima-bulega</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/chi-sono-piloti-passati-superbike-motogp-prima-bulega</guid>
-      <pubDate>Sun, 27 Dec 2026 18:30:00 +0100</pubDate>
-      <category>Corsedimoto</category>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:51:39 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:53:29 +0100</lastBuildDate>
+    <item>
+      <title>MotoGP 2027 Race Schedule</title>
+      <link>https://www.the-race.com/race-events/event-motogp/</link>
+      <guid isPermaLink="true">https://www.the-race.com/race-events/event-motogp/</guid>
+      <pubDate>Fri, 01 Jan 2027 02:00:14 +0100</pubDate>
+      <category>The Race</category>
+    </item>
     <item>
       <title>A look back at Marc Marquez's fire drama: Why Ducati was so outraged</title>
       <link>https://www.speedweek.com/a/motogp/marc-marquez-feuer-drama-ducati-empoert</link>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.racesport.nl/10-coureurs-10-vragen-casper-pennings-ik-kwam-slechts-0005-seconde-tekort-voor-het-podium/</guid>
       <pubDate>Sat, 26 Dec 2026 12:20:36 +0100</pubDate>
       <category>Racesport</category>
-    </item>
-    <item>
-      <title>From Marc Márquez's pit box to the memory of Simoncelli: "My first minimoto was also Marco's first"</title>
-      <link>https://www.motosan.es/motogp/poggiali-recuerda-a-simoncelli-mi-primera-minimoto-fue-tambien-la-primera-de-marco/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/poggiali-recuerda-a-simoncelli-mi-primera-minimoto-fue-tambien-la-primera-de-marco/</guid>
-      <pubDate>Sat, 26 Dec 2026 12:00:52 +0100</pubDate>
-      <category>Motosan Corse</category>
     </item>
   </channel>
 </rss>
