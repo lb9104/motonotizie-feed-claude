@@ -1,19 +1,79 @@
 {
+ "Adelaide": {
+  "leggi": "Àdeleid",
+  "lingua": "inglese (Australia)",
+  "ipa": "ˈædəleɪd",
+  "fonte": "https://en.wiktionary.org/wiki/Adelaide"
+ },
  "Advocates": {
   "leggi": null,
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
+ },
+ "Alvaro": {
+  "leggi": "Àlvaro",
+  "lingua": "spagnolo",
+  "ipa": "ˈalβaɾo",
+  "fonte": "https://www.wikidata.org/wiki/Q3576980",
+  "nota": "indicazione dell'utente, 31 dicembre 2026"
  },
  "Bridewell": {
   "leggi": null,
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
  },
+ "CFMoto": {
+  "fonte": null,
+  "ipa": null,
+  "leggi": "Ci Èffe Moto",
+  "lingua": "inglese/cinese",
+  "nota": "sigla letta lettera per lettera"
+ },
+ "Estrella Galicia": {
+  "fonte": "https://en.wikipedia.org/wiki/Estrella_Galicia",
+  "ipa": "esˈtɾeʎa ɣaˈliθja",
+  "leggi": "Estrèlia Galìsia",
+  "lingua": "spagnolo"
+ },
+ "GPOne": {
+  "leggi": "Gipiuàn",
+  "lingua": "inglese",
+  "ipa": null,
+  "fonte": null,
+  "nota": "indicazione dell'utente, 31 dicembre 2026"
+ },
  "Gonschor": {
   "fonte": "https://en.wiktionary.org/wiki/Gonschor",
   "ipa": "ˈɡɔnʃoːɐ̯",
   "leggi": "Gònscior",
   "lingua": "tedesco, cognome di origine polacca (Gąsior)"
+ },
+ "Guidotti": {
+  "leggi": "Guidòtti",
+  "lingua": "italiano",
+  "ipa": null,
+  "fonte": null,
+  "nota": "indicazione dell'utente, 31 dicembre 2026"
+ },
+ "Jerez": {
+  "fonte": "https://en.wiktionary.org/wiki/Jerez",
+  "ipa": "xeˈɾeθ",
+  "leggi": "Herès",
+  "lingua": "spagnolo",
+  "nota": "indicazione dell'utente, 30 dicembre 2026"
+ },
+ "La Massana": {
+  "leggi": null,
+  "lingua": "catalano",
+  "ipa": "la maˈsana",
+  "fonte": "https://en.wikipedia.org/wiki/La_Massana"
+ },
+ "Le Mans": {
+  "fonte": "https://en.wiktionary.org/wiki/Le%20Mans",
+  "ipa": "lə mɑ̃",
+  "leggi": "Le Man",
+  "lingua": "francese",
+  "nota": "indicazione dell'utente, 30 dicembre 2026"
  },
  "Milwaukee": {
   "fonte": "https://en.wiktionary.org/wiki/Milwaukee",
@@ -22,12 +82,25 @@
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
  },
+ "Moreira": {
+  "fonte": "https://en.wiktionary.org/wiki/Moreira",
+  "ipa": "moˈɾejɾɐ",
+  "leggi": "Moréira",
+  "lingua": "portoghese brasiliano"
+ },
  "Portimao": {
   "fonte": "https://en.wiktionary.org/wiki/Portim%C3%A3o",
   "ipa": "puɾtiˈmɐ̃w̃",
   "leggi": null,
   "lingua": "portoghese",
   "nota": "Luca lo legge gia' bene cosi'"
+ },
+ "QJMotor": {
+  "leggi": "Cu Gi Motor",
+  "lingua": "cinese/inglese",
+  "ipa": null,
+  "fonte": "https://he.wikipedia.org/wiki/QJ_MOTOR",
+  "nota": "sigla letta lettera per lettera; pronuncia non verificata, da controllare"
  },
  "Sepang": {
   "fonte": "https://howtopronounce.com/malay/sepang",
@@ -41,6 +114,12 @@
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
  },
+ "Tilke": {
+  "fonte": "https://en.wikipedia.org/wiki/Hermann_Tilke",
+  "ipa": "ˈtɪlkə",
+  "leggi": "Tìlke",
+  "lingua": "tedesco"
+ },
  "Toprak": {
   "fonte": "https://en.wikipedia.org/wiki/Toprak_Razgatl%C4%B1o%C4%9Flu",
   "ipa": "ˈtopɾak",
@@ -52,6 +131,13 @@
   "leggi": null,
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
+ },
+ "Valencia": {
+  "fonte": "https://en.wiktionary.org/wiki/Valencia",
+  "ipa": "baˈlenθja",
+  "leggi": "Valènsia",
+  "lingua": "spagnolo",
+  "nota": "stessa θ di Galicia"
  },
  "shakedown": {
   "leggi": null,

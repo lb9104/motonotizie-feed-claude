@@ -242,6 +242,17 @@
   "enabled": true
  },
  {
+  "sid": "mow-magazine",
+  "name": "MOW Magazine",
+  "type": "rss",
+  "url": "https://mowmag.com/topic/motogp",
+  "lang": "it",
+  "list": "black",
+  "criteria": "",
+  "hints": "",
+  "enabled": true
+ },
+ {
   "sid": "mundo-deportivo",
   "name": "Mundo Deportivo",
   "type": "rss",

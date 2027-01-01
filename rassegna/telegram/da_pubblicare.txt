@@ -1,18 +1,16 @@
-DATA: 2026-12-29
+DATA: 2027-01-01
 
 #rassegnastampa
-29 dicembre 2026
+1 gennaio 2027
 https://t.me/moto_notizie
 https://motonotizie.substack.com
 
 MotoGP
-🔧 Aprilia brevetta una ventola centrifuga per raffreddare il lato interno dei dischi freno in carbonio
-https://www.gazzetta.it/Motori/28-12-2026/aprilia-brevetta-un-sistema-per-raffreddare-i-freni-dalla-motogp-alla-strada.shtml
+🏁 GP d'Argentina: ingaggiato l'architetto Tilke per i lavori all'autodromo Oscar y Juan Galvez
+https://www.speedweek.com/a/motogp/mutprobe-argentinien-gp-mit-promi-architekt-tilke-soll-alles-glatt-gehen
+🪖 Conclusa la vicenda giudiziaria tra Melandri e Nolan con un risarcimento, esiguo, al pilota
+https://www.motosprint.it/news/motomondiale/moto-gp/2026/12/30-9414788/marco_melandri_e_la_battaglia_per_i_caschi_ottiene_molto_meno_di_quanto_richiesto_perche_
 
-WSBK
-🔧 BMW riporta il telaio speciale 2024 di Toprak sulla M1000RR 2027; nuovo baricentro, test a gennaio
-https://speedweek.com/en/a/worldsbk-wc/bmw-m1000rr-toprak-special-frame-comeback
-🗓️ Regole 2027 ancora senza limiti ufficiali di giri e flusso benzina; 3 test privati dal 20 gennaio
-https://speedweek.com/en/a/worldsbk-wc/fim-failure-sbk-winter-tests-rule-change-2027
-👀 Advocates, dopo l'incendio del camion, punta a rientrare a Portimao il 27-28 gennaio con una Ducati V4 a noleggio
-https://www.gpone.com/it/2026/12/28/wsbk/dal-dramma-alla-speranza-advocates-punta-a-un-clamoroso-rientro-record.html
+WorldWCR
+🏠 Astrid Madrigal, dimessa dopo il grave incidente in Brasile: è a casa in Messico, stabile; obiettivo 2027
+https://www.corsedimoto.com/in-pista/astrid-madrigal-prima-foto-dopo-incidente-brasile

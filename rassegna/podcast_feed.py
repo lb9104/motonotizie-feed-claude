@@ -6,11 +6,14 @@
   python3 -I rassegna/podcast_feed.py note DATA        (note dell'episodio, le stesse del feed)
   python3 -I rassegna/podcast_feed.py attendi DATA --dir CARTELLA   (aspetta e scarica l'anteprima)
   python3 -I rassegna/podcast_feed.py approva DATA VERSIONE         (segna l'approvazione, poi commit e push)
+  python3 -I rassegna/podcast_feed.py pulisci          (elimina le anteprime degli episodi pubblicati)
 
 Ogni copione rassegna/podcast/DATA.txt ha una VERSIONE, l'impronta del testo letto dalla voce
 (nomi riscritti con pronunce.json compresi): se cambia, nasce una nuova anteprima (anteprima-DATA-VERSIONE.mp3 nella release "podcast"). L'episodio entra
 nel feed, come DATA.mp3, solo quando approvati.json riporta la versione ascoltata per quel giorno.
-Gli episodi pubblicati sono in episodi.json. Titolo e note vengono da rassegna/substack/DATA.md.
+Gli episodi pubblicati sono in episodi.json. Le note vengono da rassegna/substack/DATA.md.
+Il nome della puntata e' "Rassegna stampa GG/MM/AA - <titolo>": il titolo sta in rassegna/podcast/titoli.json
+({"AAAA-MM-GG": "Moreira: tirata d'orecchie da Honda"}); se manca, e' quello della prima notizia.
 """
 import argparse, glob, hashlib, json, os, re, subprocess, sys, tempfile, time as orologio
 import urllib.error, urllib.request
@@ -26,21 +29,21 @@ from podcast_luca import testo_parlato
 
 ROOT = os.path.dirname(HERE)
 REGISTRO = os.path.join(HERE, "podcast", "episodi.json")
+TITOLI = os.path.join(HERE, "podcast", "titoli.json")
 APPROVATI = os.path.join(HERE, "podcast", "approvati.json")
 REPO = "lb9104/motonotizie-feed-claude"
 SITO = "https://lb9104.github.io/motonotizie-feed-claude/"
+COPERTINA = SITO + "copertina.jpg"  # se cambia l'immagine cambia anche il nome: le app tengono in memoria la vecchia
 TAG = "podcast"
 ROMA = ZoneInfo("Europe/Rome")
 TITOLO = "Moto Notizie - La rassegna"
 DESCRIZIONE = ("Le notizie del giorno dalle corse di moto, in un paio di minuti: MotoGP, Superbike, CIV e dintorni. "
-               "Podcast fatto con l'intelligenza artificiale.")
-CODA = "Podcast fatto con l'intelligenza artificiale."
+               "Podcast realizzato con intelligenza artificiale.")
+CODA = "Podcast realizzato con intelligenza artificiale."
 RIFERIMENTI = [("Canale Telegram", "https://t.me/moto_notizie"), ("Newsletter", "https://motonotizie.substack.com"),
                ("Podcast, feed RSS", SITO + "podcast.xml")]
 EMAIL = ""  # facoltativa e PUBBLICA: Spotify la usa per verificare di chi e' il podcast
 MAX_CARATTERI = 4000  # freno alla spesa se un copione e' sbagliato
-MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio",
-        "agosto", "settembre", "ottobre", "novembre", "dicembre"]
 ITUNES = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 ATOM = "http://www.w3.org/2005/Atom"
 CONTENT = "http://purl.org/rss/1.0/modules/content/"
@@ -90,6 +93,12 @@ def notizie(data):
     return out
 
 
+def nome_puntata(data):
+    nn = notizie(data)
+    titolo = leggi(TITOLI).get(data, "").strip() or (nn[0][0] if nn else "")
+    return f"Rassegna stampa {data[8:]}/{data[5:7]}/{data[2:4]}" + (f" - {titolo}" if titolo else "")
+
+
 def introduzione(data):
     f = os.path.join(HERE, "substack", f"{data}.md")
     if not os.path.exists(f):
@@ -116,7 +125,7 @@ def note(data):
     h.append("<p>Moto Notizie è anche qui:</p><ul>" + "".join(
         f'<li>{escape(n)}: <a href="{escape(u)}">{escape(u)}</a></li>' for n, u in RIFERIMENTI)
         + f"</ul><p>{escape(CODA)}</p>")
-    return "\n".join(t), "".join(h)
+    return "\n".join(["Titolo: " + nome_puntata(data), ""] + t), "".join(h)
 
 
 def gh(*a, **k):
@@ -157,10 +166,36 @@ def pubblica(data, v, prima):
                 "copione": impronta(data) if v == versione(data) else ""}
 
 
+def da_eliminare(reg, file):
+    """Anteprime dei giorni gia' usciti; file = {nome: byte} nella release.
+    Restano quelle dei giorni senza un DATA.mp3 integro e quella di una correzione ancora da approvare."""
+    out = []
+    for x in sorted(file):
+        m = re.fullmatch(r"anteprima-(\d{4}-\d\d-\d\d)-([0-9a-f]{8})\.mp3", x)
+        e = reg.get(m[1]) if m else None
+        if not e or file.get(f"{m[1]}.mp3") != e["byte"]:
+            continue
+        in_attesa = (m[2] != e["versione"] and os.path.exists(copione(m[1]))
+                     and e["copione"] != impronta(m[1]) and m[2] == versione(m[1]))
+        if not in_attesa:
+            out.append(x)
+    return out
+
+
+def pulisci():
+    """Dopo che feed e registro sono su main: via le anteprime degli episodi pubblicati."""
+    dati = json.loads(gh("release", "view", TAG, "--json", "assets", capture_output=True, text=True).stdout)
+    for x in da_eliminare(leggi(REGISTRO), {a["name"]: a["size"] for a in dati["assets"]}):
+        gh("release", "delete-asset", TAG, x, "--yes")
+        print(f"Eliminata: {x}")
+
+
 def attendi(data, cartella):
     v = versione(data)
     f = os.path.join(cartella, nome_anteprima(data, v))
     url = f"https://github.com/{REPO}/releases/download/{TAG}/{os.path.basename(f)}"
+    if leggi(REGISTRO).get(data, {}).get("versione") == v:  # gia' uscita: l'anteprima e' stata eliminata
+        url = f"https://github.com/{REPO}/releases/download/{TAG}/{data}.mp3"
     for _ in range(28):
         try:
             with urllib.request.urlopen(url, timeout=60) as r:
@@ -197,19 +232,18 @@ def scrivi_feed(reg):
     el(ch, it("author"), "Moto Notizie")
     el(ch, it("type"), "episodic")
     el(ch, it("explicit"), "false")
-    el(ch, it("image"), href=SITO + "podcast.jpg")
+    el(ch, it("image"), href=COPERTINA)
     el(ch, it("category"), text="Sports")
     img = el(ch, "image")
-    el(img, "url", SITO + "podcast.jpg"); el(img, "title", TITOLO); el(img, "link", SITO)
+    el(img, "url", COPERTINA); el(img, "title", TITOLO); el(img, "link", SITO)
     if EMAIL:
         o = el(ch, it("owner"))
         el(o, it("name"), "Moto Notizie"); el(o, it("email"), EMAIL)
     for data in sorted(reg, reverse=True):
-        e, g = reg[data], datetime.strptime(data, "%Y-%m-%d")
-        nn = notizie(data)
-        esteso = f"{g.day} {MESI[g.month - 1]} {g.year}"
+        e = reg[data]
         x = el(ch, "item")
-        el(x, "title", (f"{nn[0][0]} - " if nn else "Rassegna del ") + esteso)
+        el(x, "title", nome_puntata(data))
+        el(x, it("image"), href=COPERTINA)
         testo_html = note(data)[1]
         el(x, "description", testo_html)
         el(x, f"{{{CONTENT}}}encoded", testo_html)
@@ -225,7 +259,7 @@ def scrivi_feed(reg):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cosa", choices=["episodi", "feed", "attendi", "approva", "note"])
+    ap.add_argument("cosa", choices=["episodi", "feed", "attendi", "approva", "note", "pulisci"])
     ap.add_argument("data", nargs="?", default="")
     ap.add_argument("versione", nargs="?", default="")
     ap.add_argument("--dir", default=".")
@@ -238,6 +272,8 @@ def main():
             sys.exit("Versione non valida.")
         salva(APPROVATI, {**leggi(APPROVATI), a.data: a.versione})
         return print(f"Approvato {a.data} {a.versione}")
+    if a.cosa == "pulisci":
+        return pulisci()
     if a.cosa == "note":
         copione(a.data)
         return print(note(a.data)[0])
@@ -256,9 +292,6 @@ def main():
                     reg[data] = pubblica(data, si, prima)
                     salva(REGISTRO, reg)
                     print(f"Pubblicato: {data} {si}")
-                    for x in presenti:
-                        if x.startswith(f"anteprima-{data}-") and x != nome_anteprima(data, v):
-                            subprocess.run(["gh", "release", "delete-asset", TAG, x, "--yes", "--repo", REPO])
                     continue
                 if prima.get("copione") == impronta(data) or data < limite or nome_anteprima(data, v) in presenti:
                     continue
