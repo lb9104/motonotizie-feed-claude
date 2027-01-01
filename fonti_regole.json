@@ -73,5 +73,10 @@
  },
  "gpone": {
   "escludi": "/(moto-news|auto-news)/"
+ },
+ "mow-magazine": {
+  "parser": "html",
+  "includi": "mowmag\\.com/sport/[^/?#]+$",
+  "titolo_min": 25
  }
 }
