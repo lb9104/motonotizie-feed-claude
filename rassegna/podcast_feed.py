@@ -38,8 +38,8 @@ TAG = "podcast"
 ROMA = ZoneInfo("Europe/Rome")
 TITOLO = "Moto Notizie - La rassegna"
 DESCRIZIONE = ("Le notizie del giorno dalle corse di moto, in un paio di minuti: MotoGP, Superbike, CIV e dintorni. "
-               "Podcast fatto con l'intelligenza artificiale.")
-CODA = "Podcast fatto con l'intelligenza artificiale."
+               "Podcast realizzato con intelligenza artificiale.")
+CODA = "Podcast realizzato con intelligenza artificiale."
 RIFERIMENTI = [("Canale Telegram", "https://t.me/moto_notizie"), ("Newsletter", "https://motonotizie.substack.com"),
                ("Podcast, feed RSS", SITO + "podcast.xml")]
 EMAIL = ""  # facoltativa e PUBBLICA: Spotify la usa per verificare di chi e' il podcast
