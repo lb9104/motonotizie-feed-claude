@@ -9,7 +9,7 @@
 "youtube.com/watch?v=tuFC8OzPmaY"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02",
+"ultimo_ok": "01/01 13:03",
 "ultimo_errore": "01/01 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
@@ -117,7 +117,7 @@
 "as.com/motor/motociclismo/el-record-pendiente-de-vinales-f202701-n"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "circuito-valencia": {
 "visti": [
@@ -144,7 +144,7 @@
 "circuitricardotormo.com/el-circuit-bate-su-record-de-actividad-y-supera-los-338-000-espectadores-en-2026"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02",
+"ultimo_ok": "01/01 13:03",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -290,7 +290,7 @@
 "corsedimoto.com/motogp/motogp-2027-trackhouse-apre-le-danze-il-calendario-delle-presentazioni"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "crash": {
 "visti": [
@@ -406,7 +406,7 @@
 "crash.net/motogp/news/1112398/1/marc-marquez-details-extremely-difficult-valentino-rossi-trait-he-learned"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "diario-de-jerez": {
 "visti": [
@@ -439,7 +439,7 @@
 "diariodejerez.es/motos-jerez/jerez-mejor-curva-marc-marquez_0_2008812306.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "dura-la-vita": {
 "visti": [
@@ -462,7 +462,7 @@
 "youtube.com/watch?v=7vGb6p1E-p0"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02",
+"ultimo_ok": "01/01 13:03",
 "ultimo_errore": "01/01 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
@@ -524,7 +524,7 @@
 "elperiodico.com/es/deportes/20270101/marc-x-rey-motogp-pronto-137837461"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "gazzetta": {
 "visti": [
@@ -586,7 +586,7 @@
 "gazzetta.it/Formula-1/storie/31-12-2026/lo-sport-del-2027-tutti-gli-appuntamenti/formula-1-antonelli-a-caccia-del-bis.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "marca": {
 "visti": [
@@ -691,7 +691,7 @@
 "marca.com/motor/motogp/2027/01/01/marc-marquez-piensa-futuro-sufle-alto.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "moto-it-motogp": {
 "visti": [
@@ -787,7 +787,7 @@
 "moto.it/MotoGP/davide-tardozzi-racconta-ritiro-marquez-dopo-gara-indonesia-era-pezzi-non-riusciva-togliersi-casco-solo.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "moto-it-superbike": {
 "visti": [
@@ -813,7 +813,7 @@
 "moto.it/superbike/sbk-quale-produttore-cinese-debuttera-per-primo-nel-worldsbk.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "motociclismo": {
 "visti": [
@@ -852,7 +852,7 @@
 "motociclismo.es/mundial-motogp/marc-marquez-desvela-como-sera-su-relacion-con-alex-retirarse-motogp-ahora-sera-su-coach_338515_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "motomatters": {
 "visti": [
@@ -886,7 +886,7 @@
 "motomatters.com/blog_entry/2026/12/24/happy_holidays_happy_new_year_a_brief.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "motorsport-com": {
 "visti": [
@@ -1019,7 +1019,7 @@
 "it.motorsport.com/motogp/news/motogp-marc-marquez-avra-un-team-tutto-suo-in-futuro-ecco-la-sua-risposta-dopo-il-ritiro/10885167"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "motorsport-magazine": {
 "visti": [
@@ -1040,7 +1040,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/ten-reasons-why-marc-marquez-is-the-goat"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02",
+"ultimo_ok": "01/01 13:03",
 "ultimo_errore": "26/12 17:50 HTTPError: HTTP Error 520: <none>"
 },
 "motorsport-total": {
@@ -1159,7 +1159,7 @@
 "motorsport-total.com/motogp/news/ex-yamaha-chef-lin-jarvis-ueber-sepang-2015-valentino-hat-den-baeren-geweckt-27010101"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "motosan": {
 "visti": [
@@ -1430,7 +1430,7 @@
 "motosan.es/motogp/todo-el-mundo-estaba-pensando-marc-marquez-esta-a-punto-de-hacer-el-ultimo-milagro"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "motosprint": {
 "visti": [
@@ -1551,7 +1551,7 @@
 "motosprint.it/news/social/2026/12/30-9415375/la_ducati_di_marc_mrquez_su_gta_6_ecco_come_ottenerla"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1703,7 +1703,7 @@
 "mundodeportivo.com/motor/motogp/20270101/1004268831/davide-brivio-me-dijo-fuera-camara-habiamos-cerrado-acuerdo-casey-stoner-yamaha-manager-valentino-rossi-intervino-finalmente-no-firmo-smd.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "palco23": {
 "visti": [
@@ -1712,7 +1712,7 @@
 "palco23.mundodeportivo.com/equipamiento/la-junta-de-andalucia-inyecta-45-millones-al-circuito-de-jerez-para-mantener-motogp-hasta-2031"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02",
+"ultimo_ok": "01/01 13:03",
 "ultimo_errore": "25/12 10:34 TimeoutError: The read operation timed out"
 },
 "racesport": {
@@ -1822,7 +1822,7 @@
 "racesport.nl/moto2-wereldkampioen-manuel-gonzalez-als-held-onthaald-in-zijn-woonplaats-torrelodones"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02",
+"ultimo_ok": "01/01 13:03",
 "ultimo_errore": "01/01 05:51 HTTPError: HTTP Error 403: Forbidden"
 },
 "sky-sport-motogp": {
@@ -1890,7 +1890,7 @@
 "sport.sky.it/motogp/2026/12/31/motogp-piloti-auguri-capodanno-2027-video"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "speedweek": {
 "visti": [
@@ -2113,16 +2113,17 @@
 "speedweek.com/a/motogp/marc-marquez-feuer-drama-ducati-empoert",
 "speedweek.com/a/motogp/uwe-theilacker-boss-motogp-paddock",
 "speedweek.com/a/superbike-wm/superbike-wm-termine-2027-kalender",
-"speedweek.com/a/motogp/lage-in-adelaide-bleibt-hitzig-festnahme-nach-sabotage-am-motogp-projekt"
+"speedweek.com/a/motogp/lage-in-adelaide-bleibt-hitzig-festnahme-nach-sabotage-am-motogp-projekt",
+"speedweek.com/a/superbike-wm/brad-binder-bmw-premiere-valencia-test"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02",
+"ultimo_ok": "01/01 13:03",
 "ultimo_errore": "21/12 08:54 HTTPError: HTTP Error 403: Forbidden"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "the-race": {
 "visti": [
@@ -2155,7 +2156,7 @@
 "the-race.com/race-events/event-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "todocircuito": {
 "visti": [
@@ -2394,7 +2395,7 @@
 "todocircuito.com/noticias/43917-tardozzi-revela-el-estado-de-marquez-tras-indonesia:-no-era-capaz-de-quitarse-el-casco-solo.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "gpone": {
 "visti": [
@@ -2636,7 +2637,7 @@
 "gpone.com/it/2027/01/01/wsbk/fine-anno-col-botto-lorenzo-baldassarri-si-e-sposato.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -2671,7 +2672,7 @@
 "youtube.com/shorts/3vwHN29kkoM"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02",
+"ultimo_ok": "01/01 13:03",
 "ultimo_errore": "01/01 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "fim": {
@@ -2688,7 +2689,7 @@
 "fim-moto.com/en/news/news-detail/article/two-rounds-two-wins-for-toni-bou"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02",
+"ultimo_ok": "01/01 13:03",
 "ultimo_errore": "17/12 11:05 URLError: <urlopen error [Errno 101] Network is unreachable>"
 },
 "motojunior": {
@@ -2705,6 +2706,27 @@
 "fimmotojunior.com/news/2026/2027-applications-are-now-open"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 13:02"
+"ultimo_ok": "01/01 13:03"
+},
+"mow-magazine": {
+"visti": [
+"mowmag.com/sport/diogo-moreira-guida-ubriaco-incidente-sanzione-hrc-liberty-media",
+"mowmag.com/sport/massimo-rivola-ferrari-si-meno-scontato-previsto-ceo-aprilia-richieste-chiarissime",
+"mowmag.com/sport/festeggiamenti-kimi-antonelli-imola-messaggio-ferrari-promessa-sgarbo-bezzecchi",
+"mowmag.com/sport/ufficiale-raul-fernandez-ducati-trackhouse-6-milioni-motivi-sorridere-manu-gonzalez-ringrazia",
+"mowmag.com/sport/marc-marquez-ducati-bologna-mondiali-motogp-sbk-non-ci-lasceremo-mai",
+"mowmag.com/sport/sentita-risposta-marc-marquez-valentino-rossi-preferisco-ricordare-versione-visto-mezzo-pure-jorge-lorenzo",
+"mowmag.com/sport/massimo-rivola-christian-horner-perche-ceo-aprilia-sarebbe-vero-nome-ferrari",
+"mowmag.com/sport/la-crisi-di-pecco-bagnaia-in-ducati-spiegata-coi-piedi-video",
+"mowmag.com/sport/valentino-rossi-jannik-sinner-regalo-kimi-antonelli-gotha-sport-italiano",
+"mowmag.com/sport/perche-marc-marquez-ha-annullato-la-festa-per-il-10-titolo-a-cervera",
+"mowmag.com/sport/marco-melandri-valentino-rossi-soffre-marc-marquez-perche-vasco-rossi",
+"mowmag.com/sport/sul-lato-selvaggio-della-motogp-video-reportage-dall-indonesia-delle-corse-tra-poverta-e-opulenza",
+"mowmag.com/sport/valentino-rossi-bsmt-gazzoli-divisivo-mai-agostini-fatti-i-c-tuoi-con-marquez-infangato-paga-stoner-biaggi-antonelli",
+"mowmag.com/sport/michelin-lascia-la-motogp-taramasso-racconta-il-sorteggio-delle-gomme-quella-telefonata-di-valentino-rossi-e-marc-marquez",
+"mowmag.com/sport/marc-marquez-valentino-rossi-max-verstappen-gt-kimi-antonelli"
+],
+"errori": 0,
+"ultimo_ok": "01/01 13:03"
 }
 }
