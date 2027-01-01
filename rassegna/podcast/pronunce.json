@@ -1,8 +1,21 @@
 {
+ "Adelaide": {
+  "leggi": "Àdeleid",
+  "lingua": "inglese (Australia)",
+  "ipa": "ˈædəleɪd",
+  "fonte": "https://en.wiktionary.org/wiki/Adelaide"
+ },
  "Advocates": {
   "leggi": null,
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
+ },
+ "Alvaro": {
+  "leggi": "Àlvaro",
+  "lingua": "spagnolo",
+  "ipa": "ˈalβaɾo",
+  "fonte": "https://www.wikidata.org/wiki/Q3576980",
+  "nota": "indicazione dell'utente, 31 dicembre 2026"
  },
  "Bridewell": {
   "leggi": null,
@@ -22,11 +35,25 @@
   "leggi": "Estrèlia Galìsia",
   "lingua": "spagnolo"
  },
+ "GPOne": {
+  "leggi": "Gipiuàn",
+  "lingua": "inglese",
+  "ipa": null,
+  "fonte": null,
+  "nota": "indicazione dell'utente, 31 dicembre 2026"
+ },
  "Gonschor": {
   "fonte": "https://en.wiktionary.org/wiki/Gonschor",
   "ipa": "ˈɡɔnʃoːɐ̯",
   "leggi": "Gònscior",
   "lingua": "tedesco, cognome di origine polacca (Gąsior)"
+ },
+ "Guidotti": {
+  "leggi": "Guidòtti",
+  "lingua": "italiano",
+  "ipa": null,
+  "fonte": null,
+  "nota": "indicazione dell'utente, 31 dicembre 2026"
  },
  "Jerez": {
   "fonte": "https://en.wiktionary.org/wiki/Jerez",
@@ -34,6 +61,12 @@
   "leggi": "Herès",
   "lingua": "spagnolo",
   "nota": "indicazione dell'utente, 30 dicembre 2026"
+ },
+ "La Massana": {
+  "leggi": null,
+  "lingua": "catalano",
+  "ipa": "la maˈsana",
+  "fonte": "https://en.wikipedia.org/wiki/La_Massana"
  },
  "Le Mans": {
   "fonte": "https://en.wiktionary.org/wiki/Le%20Mans",
@@ -62,6 +95,13 @@
   "lingua": "portoghese",
   "nota": "Luca lo legge gia' bene cosi'"
  },
+ "QJMotor": {
+  "leggi": "Cu Gi Motor",
+  "lingua": "cinese/inglese",
+  "ipa": null,
+  "fonte": "https://he.wikipedia.org/wiki/QJ_MOTOR",
+  "nota": "sigla letta lettera per lettera; pronuncia non verificata, da controllare"
+ },
  "Sepang": {
   "fonte": "https://howtopronounce.com/malay/sepang",
   "ipa": "sˈɛpaŋ",
@@ -73,6 +113,12 @@
   "leggi": null,
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
+ },
+ "Tilke": {
+  "fonte": "https://en.wikipedia.org/wiki/Hermann_Tilke",
+  "ipa": "ˈtɪlkə",
+  "leggi": "Tìlke",
+  "lingua": "tedesco"
  },
  "Toprak": {
   "fonte": "https://en.wikipedia.org/wiki/Toprak_Razgatl%C4%B1o%C4%9Flu",
@@ -97,45 +143,5 @@
   "leggi": null,
   "lingua": "inglese",
   "nota": "Luca lo legge gia' bene cosi'"
- },
- "Adelaide": {
-  "leggi": "Àdeleid",
-  "lingua": "inglese (Australia)",
-  "ipa": "ˈædəleɪd",
-  "fonte": "https://en.wiktionary.org/wiki/Adelaide"
- },
- "QJMotor": {
-  "leggi": "Cu Gi Motor",
-  "lingua": "cinese/inglese",
-  "ipa": null,
-  "fonte": "https://he.wikipedia.org/wiki/QJ_MOTOR",
-  "nota": "sigla letta lettera per lettera; pronuncia non verificata, da controllare"
- },
- "La Massana": {
-  "leggi": null,
-  "lingua": "catalano",
-  "ipa": "la maˈsana",
-  "fonte": "https://en.wikipedia.org/wiki/La_Massana"
- },
- "GPOne": {
-  "leggi": "Gipiuàn",
-  "lingua": "inglese",
-  "ipa": null,
-  "fonte": null,
-  "nota": "indicazione dell'utente, 31 dicembre 2026"
- },
- "Alvaro": {
-  "leggi": "Àlvaro",
-  "lingua": "spagnolo",
-  "ipa": "ˈalβaɾo",
-  "fonte": "https://www.wikidata.org/wiki/Q3576980",
-  "nota": "indicazione dell'utente, 31 dicembre 2026"
- },
- "Guidotti": {
-  "leggi": "Guidòtti",
-  "lingua": "italiano",
-  "ipa": null,
-  "fonte": null,
-  "nota": "indicazione dell'utente, 31 dicembre 2026"
  }
 }
