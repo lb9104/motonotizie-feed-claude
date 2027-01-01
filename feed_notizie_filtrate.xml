@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:51:46 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:55:59 +0100</lastBuildDate>
+    <item>
+      <title>Honda warns Moreira after drink-driving crash - and may go further</title>
+      <link>https://www.the-race.com/motogp/honda-warns-moreira-after-drink-driving-crash-and-may-go-further/</link>
+      <guid isPermaLink="true">https://www.the-race.com/motogp/honda-warns-moreira-after-drink-driving-crash-and-may-go-further/</guid>
+      <pubDate>Fri, 01 Jan 2027 21:58:42 +0100</pubDate>
+      <category>The Race</category>
+    </item>
     <item>
       <title>MotoGP 'Nothing will be the same in 2027!' Mat Oxley's view of the MotoGP season ahead</title>
       <link>https://www.motorsportmagazine.com/articles/motorcycles/motogp/nothing-will-be-the-same-in-2027-mat-oxleys-view-of-the-motogp-season-ahead/</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/la-peticion-especial-de-aleix-espargaro-a-su-mujer-en-su-regreso-a-sepang-tenia-miedo/</guid>
       <pubDate>Mon, 28 Dec 2026 16:00:10 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>MotoGP | Brembo: ecco cosa cambia in frenata con le nuove 850cc</title>
-      <link>https://it.motorsport.com/motogp/news/motogp-brembo-ecco-cosa-cambia-in-frenata-con-le-nuove-850cc/10884420/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</link>
-      <guid isPermaLink="true">https://it.motorsport.com/motogp/news/motogp-brembo-ecco-cosa-cambia-in-frenata-con-le-nuove-850cc/10884420/?utm_source=RSS&amp;utm_medium=referral&amp;utm_campaign=RSS-MOTOGP&amp;utm_term=News&amp;utm_content=it</guid>
-      <pubDate>Mon, 28 Dec 2026 15:06:35 +0100</pubDate>
-      <category>Motorsport.com</category>
     </item>
   </channel>
 </rss>
