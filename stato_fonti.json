@@ -9,7 +9,7 @@
 "youtube.com/watch?v=tuFC8OzPmaY"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46",
+"ultimo_ok": "01/01 20:50",
 "ultimo_errore": "01/01 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
@@ -115,10 +115,11 @@
 "as.com/motor/motociclismo/adios-al-2026-y-a-una-era-f202612-n",
 "as.com/motor/motociclismo/a-marquez-no-le-interesaba-el-dinero-f202701-n",
 "as.com/motor/motociclismo/el-record-pendiente-de-vinales-f202701-n",
-"as.com/motor/motociclismo/tenia-mucha-envidia-de-marquez-f202701-n"
+"as.com/motor/motociclismo/tenia-mucha-envidia-de-marquez-f202701-n",
+"as.com/motor/motociclismo/ducati-se-ilusiona-con-acosta-f202701-n"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "circuito-valencia": {
 "visti": [
@@ -145,7 +146,7 @@
 "circuitricardotormo.com/el-circuit-bate-su-record-de-actividad-y-supera-los-338-000-espectadores-en-2026"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46",
+"ultimo_ok": "01/01 20:50",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -290,10 +291,12 @@
 "corsedimoto.com/motogp/motogp-2027-chi-ha-pescato-lasso-e-chi-ci-restera-di-sasso",
 "corsedimoto.com/motogp/motogp-2027-trackhouse-apre-le-danze-il-calendario-delle-presentazioni",
 "corsedimoto.com/motogp/motogp-quei-cinque-secondi-di-fuoco-tutti-i-segreti-della-partenza",
-"corsedimoto.com/superbike/superbike-binder-torna-a-scuola-la-bmw-gli-fa-riscoprire-la-moto2"
+"corsedimoto.com/superbike/superbike-binder-torna-a-scuola-la-bmw-gli-fa-riscoprire-la-moto2",
+"corsedimoto.com/motogp/motogp-valentino-rossi-e-il-dopo-pertamina-chi-sara-il-nuovo-sponsor",
+"corsedimoto.com/in-pista/motoamerica-2027-petrucci-bautista-calendario-regolamento"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "crash": {
 "visti": [
@@ -409,7 +412,7 @@
 "crash.net/motogp/news/1112398/1/marc-marquez-details-extremely-difficult-valentino-rossi-trait-he-learned"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "diario-de-jerez": {
 "visti": [
@@ -442,7 +445,7 @@
 "diariodejerez.es/motos-jerez/jerez-mejor-curva-marc-marquez_0_2008812306.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "dura-la-vita": {
 "visti": [
@@ -465,7 +468,7 @@
 "youtube.com/watch?v=7vGb6p1E-p0"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46",
+"ultimo_ok": "01/01 20:50",
 "ultimo_errore": "01/01 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
@@ -527,7 +530,7 @@
 "elperiodico.com/es/deportes/20270101/marc-x-rey-motogp-pronto-137837461"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "gazzetta": {
 "visti": [
@@ -589,7 +592,7 @@
 "gazzetta.it/Formula-1/storie/31-12-2026/lo-sport-del-2027-tutti-gli-appuntamenti/formula-1-antonelli-a-caccia-del-bis.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "marca": {
 "visti": [
@@ -694,7 +697,7 @@
 "marca.com/motor/motogp/2027/01/01/marc-marquez-piensa-futuro-sufle-alto.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "moto-it-motogp": {
 "visti": [
@@ -791,7 +794,7 @@
 "moto.it/MotoGP/marc-marquez-speciale-documentario-con-voi-o-senza-di-voi-la-rinascita-i-due-anni-in-ducati-video.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "moto-it-superbike": {
 "visti": [
@@ -817,7 +820,7 @@
 "moto.it/superbike/sbk-quale-produttore-cinese-debuttera-per-primo-nel-worldsbk.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "motociclismo": {
 "visti": [
@@ -857,7 +860,7 @@
 "motociclismo.es/mundial-motogp/marc-marquez-dolor-gloria_338531_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "motomatters": {
 "visti": [
@@ -891,7 +894,7 @@
 "motomatters.com/blog_entry/2026/12/24/happy_holidays_happy_new_year_a_brief.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "motorsport-com": {
 "visti": [
@@ -1026,7 +1029,7 @@
 "it.motorsport.com/motogp/news/motogp-addio-al-grande-marc-marquez-/10885779"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "motorsport-magazine": {
 "visti": [
@@ -1044,10 +1047,11 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/ducati-snatches-fernandez-from-trackhouse-for-e10-million",
 "motorsportmagazine.com/articles/motorcycles/motogp/weve-got-to-create-some-heroes-why-triumph-races-and-why-it-wont-go-to-motogp",
 "motorsportmagazine.com/articles/motorcycles/motogp/motogps-battle-of-the-brands-how-aprilia-beat-ducati-in-2026",
-"motorsportmagazine.com/articles/motorcycles/motogp/ten-reasons-why-marc-marquez-is-the-goat"
+"motorsportmagazine.com/articles/motorcycles/motogp/ten-reasons-why-marc-marquez-is-the-goat",
+"motorsportmagazine.com/articles/motorcycles/motogp/nothing-will-be-the-same-in-2027-mat-oxleys-view-of-the-motogp-season-ahead"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46",
+"ultimo_ok": "01/01 20:50",
 "ultimo_errore": "26/12 17:50 HTTPError: HTTP Error 520: <none>"
 },
 "motorsport-total": {
@@ -1167,7 +1171,7 @@
 "motorsport-total.com/motogp/news/mick-doohan-ueberzeugt-ohne-verletzung-haette-marc-noch-mehr-titel-27010102"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "motosan": {
 "visti": [
@@ -1437,10 +1441,12 @@
 "motosan.es/motos/la-moto-mas-vendida-del-mundo-en-2026-cuesta-menos-de-900-euros",
 "motosan.es/motogp/todo-el-mundo-estaba-pensando-marc-marquez-esta-a-punto-de-hacer-el-ultimo-milagro",
 "motosan.es/motogp/se-pone-en-duda-el-fichaje-de-raul-fernandez-por-ducati-no-veo-a-este-tipo-como-una-especie-de-superestrella-extraterrestre",
-"motosan.es/motos/tente-se-posiciona-como-el-mejor-regalo-para-los-amantes-de-las-motos"
+"motosan.es/motos/tente-se-posiciona-como-el-mejor-regalo-para-los-amantes-de-las-motos",
+"motosan.es/motos/top5-motos-a2-economicas-para-pedir-a-los-reyes-magos-este-2027",
+"motosan.es/motogp/valentino-rossi-cambia-el-nombre-de-su-equipo-de-motogp-para-2027"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "motosprint": {
 "visti": [
@@ -1561,7 +1567,7 @@
 "motosprint.it/news/social/2026/12/30-9415375/la_ducati_di_marc_mrquez_su_gta_6_ecco_come_ottenerla"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1713,7 +1719,7 @@
 "mundodeportivo.com/motor/motogp/20270101/1004268831/davide-brivio-me-dijo-fuera-camara-habiamos-cerrado-acuerdo-casey-stoner-yamaha-manager-valentino-rossi-intervino-finalmente-no-firmo-smd.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "palco23": {
 "visti": [
@@ -1722,7 +1728,7 @@
 "palco23.mundodeportivo.com/equipamiento/la-junta-de-andalucia-inyecta-45-millones-al-circuito-de-jerez-para-mantener-motogp-hasta-2031"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46",
+"ultimo_ok": "01/01 20:50",
 "ultimo_errore": "25/12 10:34 TimeoutError: The read operation timed out"
 },
 "racesport": {
@@ -1831,8 +1837,8 @@
 "racesport.nl/een-seizoen-lang-de-maatstaf-nicolo-bulega-domineert-worldsbk",
 "racesport.nl/moto2-wereldkampioen-manuel-gonzalez-als-held-onthaald-in-zijn-woonplaats-torrelodones"
 ],
-"errori": 1,
-"ultimo_ok": "01/01 17:50",
+"errori": 0,
+"ultimo_ok": "01/01 20:50",
 "ultimo_errore": "01/01 18:46 HTTPError: HTTP Error 403: Forbidden"
 },
 "sky-sport-motogp": {
@@ -1900,7 +1906,7 @@
 "sport.sky.it/motogp/2026/12/31/motogp-piloti-auguri-capodanno-2027-video"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "speedweek": {
 "visti": [
@@ -2127,16 +2133,17 @@
 "speedweek.com/a/superbike-wm/brad-binder-bmw-premiere-valencia-test",
 "speedweek.com/a/motogp/tech3-boss-guenther-steiner-team-laeuft-auch-ohne-mich",
 "speedweek.com/a/superbike-wm/michelin-statt-pirelli-van-der-mark-bmw-chance",
-"speedweek.com/a/motogp/marc-marquez-motogp-kind-rennsport"
+"speedweek.com/a/motogp/marc-marquez-motogp-kind-rennsport",
+"speedweek.com/a/motogp/alex-rins-suzuki-siege-rossi-marquez"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46",
+"ultimo_ok": "01/01 20:50",
 "ultimo_errore": "21/12 08:54 HTTPError: HTTP Error 403: Forbidden"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "the-race": {
 "visti": [
@@ -2169,7 +2176,7 @@
 "the-race.com/race-events/event-motogp"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "todocircuito": {
 "visti": [
@@ -2409,7 +2416,7 @@
 "todocircuito.com/noticias/43919-valentino-rossi-cambia-el-nombre-de-su-equipo-de-motogp-y-su-principal-patrocinador-desaparece.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "gpone": {
 "visti": [
@@ -2649,10 +2656,11 @@
 "gpone.com/it/2026/12/31/motogp/presunto-attentato-al-cantiere-di-adelaide-arrestato-un-veterinario.html",
 "gpone.com/it/2027/01/01/motogp/melandri-toprak-secondo-me-ha-gia-cercato-una-sella-per-il-2028.html",
 "gpone.com/it/2027/01/01/wsbk/fine-anno-col-botto-lorenzo-baldassarri-si-e-sposato.html",
-"gpone.com/it/2027/01/01/motogp/motogp-i-cinque-piloti-che-ricordero-con-piu-piacere-del-2026.html"
+"gpone.com/it/2027/01/01/motogp/motogp-i-cinque-piloti-che-ricordero-con-piu-piacere-del-2026.html",
+"gpone.com/it/2027/01/01/motogp/trackhouse-svela-le-aprilia-il-14-gennaio-doppia-presentazione-honda-il-27-a-jakarta.html"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -2688,7 +2696,7 @@
 "youtube.com/shorts/4uyS5sOHwdU"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46",
+"ultimo_ok": "01/01 20:50",
 "ultimo_errore": "01/01 08:51 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "fim": {
@@ -2705,7 +2713,7 @@
 "fim-moto.com/en/news/news-detail/article/two-rounds-two-wins-for-toni-bou"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46",
+"ultimo_ok": "01/01 20:50",
 "ultimo_errore": "17/12 11:05 URLError: <urlopen error [Errno 101] Network is unreachable>"
 },
 "motojunior": {
@@ -2722,7 +2730,7 @@
 "fimmotojunior.com/news/2026/2027-applications-are-now-open"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 },
 "mow-magazine": {
 "visti": [
@@ -2743,6 +2751,6 @@
 "mowmag.com/sport/marc-marquez-valentino-rossi-max-verstappen-gt-kimi-antonelli"
 ],
 "errori": 0,
-"ultimo_ok": "01/01 18:46"
+"ultimo_ok": "01/01 20:50"
 }
 }
