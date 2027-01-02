@@ -8,9 +8,9 @@
 "youtube.com/watch?v=13T1b2ZvH-Q",
 "youtube.com/watch?v=tuFC8OzPmaY"
 ],
-"errori": 0,
+"errori": 1,
 "ultimo_ok": "02/01 05:50",
-"ultimo_errore": "02/01 04:23 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "02/01 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "as": {
 "visti": [
@@ -119,7 +119,7 @@
 "as.com/motor/motociclismo/ducati-se-ilusiona-con-acosta-f202701-n"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "circuito-valencia": {
 "visti": [
@@ -146,7 +146,7 @@
 "circuitricardotormo.com/el-circuit-bate-su-record-de-actividad-y-supera-los-338-000-espectadores-en-2026"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50",
+"ultimo_ok": "02/01 08:50",
 "ultimo_errore": "15/12 20:50 HTTPError: HTTP Error 504: Gateway Timeout"
 },
 "corsedimoto": {
@@ -293,10 +293,12 @@
 "corsedimoto.com/motogp/motogp-quei-cinque-secondi-di-fuoco-tutti-i-segreti-della-partenza",
 "corsedimoto.com/superbike/superbike-binder-torna-a-scuola-la-bmw-gli-fa-riscoprire-la-moto2",
 "corsedimoto.com/motogp/motogp-valentino-rossi-e-il-dopo-pertamina-chi-sara-il-nuovo-sponsor",
-"corsedimoto.com/in-pista/motoamerica-2027-petrucci-bautista-calendario-regolamento"
+"corsedimoto.com/in-pista/motoamerica-2027-petrucci-bautista-calendario-regolamento",
+"corsedimoto.com/motogp/motogp-honda-non-perdona-moreira-il-caso-non-e-chiuso",
+"corsedimoto.com/motogp/parliamo-di-motogp-quello-che-nessuno-ha-ancora-detto-su-marco-bezzecchi"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "crash": {
 "visti": [
@@ -413,7 +415,7 @@
 "crash.net/motogp/news/1112462/1/honda-issues-statement-unacceptable-diogo-moreira-drink-driving-incident"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "diario-de-jerez": {
 "visti": [
@@ -446,7 +448,7 @@
 "diariodejerez.es/motos-jerez/jerez-mejor-curva-marc-marquez_0_2008812306.html"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "dura-la-vita": {
 "visti": [
@@ -468,9 +470,9 @@
 "youtube.com/watch?v=tIaFKvwytYk",
 "youtube.com/watch?v=7vGb6p1E-p0"
 ],
-"errori": 2,
+"errori": 3,
 "ultimo_ok": "01/01 23:55",
-"ultimo_errore": "02/01 05:50 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "02/01 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "el-periodico": {
 "visti": [
@@ -531,7 +533,7 @@
 "elperiodico.com/es/deportes/20270101/marc-x-rey-motogp-pronto-137837461"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "gazzetta": {
 "visti": [
@@ -594,7 +596,7 @@
 "gazzetta.it/Moto/moto-GP/01-01-2027/motogp-honda-manda-ultimatum-a-moreira.shtml"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "marca": {
 "visti": [
@@ -696,10 +698,11 @@
 "marca.com/motor/2026/12/31/2026-luces-sombras-fracaso-f1-gloria-eterna-marquez.html",
 "marca.com/motor/motogp/2026/12/31/marquez-despide-ano-especial-viaje-extraordinario.html",
 "marca.com/motor/2027/01/01/alonso-heredero-marquez-10-retos-motor-2027.html",
-"marca.com/motor/motogp/2027/01/01/marc-marquez-piensa-futuro-sufle-alto.html"
+"marca.com/motor/motogp/2027/01/01/marc-marquez-piensa-futuro-sufle-alto.html",
+"marca.com/motor/motogp/2027/01/02/asi-seran-motogp-2027-igualdad-facilidad-incognitas-candidato.html"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "moto-it-motogp": {
 "visti": [
@@ -797,7 +800,7 @@
 "moto.it/MotoGP/honda-interviene-incidente-diogo-moreira-guidare-sotto-effetto-alcol-inaccettabile.html"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "moto-it-superbike": {
 "visti": [
@@ -823,7 +826,7 @@
 "moto.it/superbike/sbk-quale-produttore-cinese-debuttera-per-primo-nel-worldsbk.html"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "motociclismo": {
 "visti": [
@@ -863,7 +866,7 @@
 "motociclismo.es/mundial-motogp/marc-marquez-dolor-gloria_338531_102.html"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "motomatters": {
 "visti": [
@@ -897,7 +900,7 @@
 "motomatters.com/blog_entry/2026/12/24/happy_holidays_happy_new_year_a_brief.html"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "motorsport-com": {
 "visti": [
@@ -1032,7 +1035,7 @@
 "it.motorsport.com/motogp/news/motogp-addio-al-grande-marc-marquez-/10885779"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "motorsport-magazine": {
 "visti": [
@@ -1054,7 +1057,7 @@
 "motorsportmagazine.com/articles/motorcycles/motogp/nothing-will-be-the-same-in-2027-mat-oxleys-view-of-the-motogp-season-ahead"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50",
+"ultimo_ok": "02/01 08:50",
 "ultimo_errore": "26/12 17:50 HTTPError: HTTP Error 520: <none>"
 },
 "motorsport-total": {
@@ -1174,7 +1177,7 @@
 "motorsport-total.com/motogp/news/mick-doohan-ueberzeugt-ohne-verletzung-haette-marc-noch-mehr-titel-27010102"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "motosan": {
 "visti": [
@@ -1451,7 +1454,7 @@
 "motosan.es/motogp/puede-que-marc-marquez-haya-superado-a-valentino-rossi-en-cuanto-a-titulos-pero-nunca-sera-como-el"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "motosprint": {
 "visti": [
@@ -1572,7 +1575,7 @@
 "motosprint.it/news/social/2026/12/30-9415375/la_ducati_di_marc_mrquez_su_gta_6_ecco_come_ottenerla"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "mundo-deportivo": {
 "visti": [
@@ -1725,7 +1728,7 @@
 "mundodeportivo.com/motor/motogp/20270101/1004269002/contundente-comunicado-honda-hrc-respuesta-positivo-control-alcoholemia-piloto-diogo-moreira.html"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "palco23": {
 "visti": [
@@ -1734,7 +1737,7 @@
 "palco23.mundodeportivo.com/equipamiento/la-junta-de-andalucia-inyecta-45-millones-al-circuito-de-jerez-para-mantener-motogp-hasta-2031"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50",
+"ultimo_ok": "02/01 08:50",
 "ultimo_errore": "25/12 10:34 TimeoutError: The read operation timed out"
 },
 "racesport": {
@@ -1845,7 +1848,7 @@
 "racesport.nl/honda-geeft-diogo-moreira-officiele-waarschuwing-en-sluit-verdere-sancties-niet-uit"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50",
+"ultimo_ok": "02/01 08:50",
 "ultimo_errore": "01/01 18:46 HTTPError: HTTP Error 403: Forbidden"
 },
 "sky-sport-motogp": {
@@ -1914,7 +1917,7 @@
 "sport.sky.it/motogp/2027/01/02/motogp-honda-richiama-moreira-incidente"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "speedweek": {
 "visti": [
@@ -2142,16 +2145,19 @@
 "speedweek.com/a/motogp/tech3-boss-guenther-steiner-team-laeuft-auch-ohne-mich",
 "speedweek.com/a/superbike-wm/michelin-statt-pirelli-van-der-mark-bmw-chance",
 "speedweek.com/a/motogp/marc-marquez-motogp-kind-rennsport",
-"speedweek.com/a/motogp/alex-rins-suzuki-siege-rossi-marquez"
+"speedweek.com/a/motogp/alex-rins-suzuki-siege-rossi-marquez",
+"speedweek.com/a/motogp/verwarnung-diogo-moreira-honda-autounfall-spanien",
+"speedweek.com/a/moto3/moto3-wm-2027-rammerstorfer-neues-team-ktm-neustart",
+"speedweek.com/a/superbike-wm/superbike-wm-2027-aenderungen-regeln-motorraeder-fahrer"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50",
+"ultimo_ok": "02/01 08:50",
 "ultimo_errore": "21/12 08:54 HTTPError: HTTP Error 403: Forbidden"
 },
 "sportico": {
 "visti": [],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "the-race": {
 "visti": [
@@ -2185,7 +2191,7 @@
 "the-race.com/motogp/honda-warns-moreira-after-drink-driving-crash-and-may-go-further"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "todocircuito": {
 "visti": [
@@ -2426,7 +2432,7 @@
 "todocircuito.com/noticias/43920-honda-amonesta-a-diogo-moreira-y-espera-al-informe-de-la-policia-para-decidir-si-va-mas-alla.html"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "gpone": {
 "visti": [
@@ -2670,7 +2676,7 @@
 "gpone.com/it/2027/01/01/motogp/trackhouse-svela-le-aprilia-il-14-gennaio-doppia-presentazione-honda-il-27-a-jakarta.html"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "prove-libere-podcast": {
 "visti": [
@@ -2705,9 +2711,9 @@
 "youtube.com/shorts/3vwHN29kkoM",
 "youtube.com/shorts/4uyS5sOHwdU"
 ],
-"errori": 2,
+"errori": 3,
 "ultimo_ok": "01/01 23:55",
-"ultimo_errore": "02/01 05:50 HTTPError: HTTP Error 503: Service Unavailable"
+"ultimo_errore": "02/01 08:50 HTTPError: HTTP Error 503: Service Unavailable"
 },
 "fim": {
 "visti": [
@@ -2723,7 +2729,7 @@
 "fim-moto.com/en/news/news-detail/article/two-rounds-two-wins-for-toni-bou"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50",
+"ultimo_ok": "02/01 08:50",
 "ultimo_errore": "17/12 11:05 URLError: <urlopen error [Errno 101] Network is unreachable>"
 },
 "motojunior": {
@@ -2740,7 +2746,7 @@
 "fimmotojunior.com/news/2026/2027-applications-are-now-open"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 },
 "mow-magazine": {
 "visti": [
@@ -2761,6 +2767,6 @@
 "mowmag.com/sport/marc-marquez-valentino-rossi-max-verstappen-gt-kimi-antonelli"
 ],
 "errori": 0,
-"ultimo_ok": "02/01 05:50"
+"ultimo_ok": "02/01 08:50"
 }
 }
