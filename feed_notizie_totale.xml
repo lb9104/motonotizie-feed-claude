@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Tutte le notizie delle fonti attive (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:51:11 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:51:36 +0100</lastBuildDate>
     <item>
       <title>Jack Miller: "Molti piloti si prendono davvero sul serio, io l'ho fatto divertendomi"</title>
       <link>https://www.gpone.com/it/2027/01/02/motogp/miller-molti-piloti-si-prendono-davvero-sul-serio-io-lho-fatto-divertendomi.html</link>
@@ -33,6 +33,13 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2027/01/02/motogp/pedro-acosta-e-lipoteca-alla-barca-per-correre-ho-bussato-io-alla-porta-della-ducati.html</guid>
       <pubDate>Sat, 02 Jan 2027 11:38:22 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>2027 Calendar: WorldSBK and Ferrari Challenge are back, and the Circuit will close with MotoGP for another year</title>
+      <link>https://www.circuitricardotormo.com/calendario-2027-vuelve-worldsbk-y-ferrari-challenge-y-el-circuit-cerrara-motogp-un-ano-mas/</link>
+      <guid isPermaLink="true">https://www.circuitricardotormo.com/calendario-2027-vuelve-worldsbk-y-ferrari-challenge-y-el-circuit-cerrara-motogp-un-ano-mas/</guid>
+      <pubDate>Sat, 02 Jan 2027 11:33:32 +0100</pubDate>
+      <category>Circuito Valencia</category>
     </item>
     <item>
       <title>Jorge Lorenzo, in MARCA: "I invested €1,500 in my first business and sold it for €1.7 million in less than a year"</title>
@@ -2098,13 +2105,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/poggialli-acosta-es-un-talento-que-todos-conocemos-no-faltara-entre-los-candidatos-al-titulo/</guid>
       <pubDate>Sun, 27 Dec 2026 21:10:22 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Máximo Quiles: Sword of Damocles</title>
-      <link>https://www.motociclismo.es/mundial-motogp/maximo-quiles-espada-damocles_338385_102.html</link>
-      <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/maximo-quiles-espada-damocles_338385_102.html</guid>
-      <pubDate>Sun, 27 Dec 2026 20:50:00 +0100</pubDate>
-      <category>Motociclismo</category>
     </item>
   </channel>
 </rss>

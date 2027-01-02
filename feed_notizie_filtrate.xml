@@ -5,7 +5,7 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:51:11 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:51:36 +0100</lastBuildDate>
     <item>
       <title>Jack Miller: "Molti piloti si prendono davvero sul serio, io l'ho fatto divertendomi"</title>
       <link>https://www.gpone.com/it/2027/01/02/motogp/miller-molti-piloti-si-prendono-davvero-sul-serio-io-lho-fatto-divertendomi.html</link>
@@ -14,11 +14,60 @@
       <category>GpOne</category>
     </item>
     <item>
+      <title>This is what MotoGP will look like in 2027</title>
+      <link>https://www.marca.com/motor/motogp/2027/01/02/asi-seran-motogp-2027-video.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2027/01/02/asi-seran-motogp-2027-video.html</guid>
+      <pubDate>Sat, 02 Jan 2027 11:43:04 +0100</pubDate>
+      <category>Marca</category>
+    </item>
+    <item>
       <title>Pedro Acosta e l'ipoteca alla barca per correre: "Ho bussato io alla porta della Ducati"</title>
       <link>https://www.gpone.com/it/2027/01/02/motogp/pedro-acosta-e-lipoteca-alla-barca-per-correre-ho-bussato-io-alla-porta-della-ducati.html</link>
       <guid isPermaLink="true">https://www.gpone.com/it/2027/01/02/motogp/pedro-acosta-e-lipoteca-alla-barca-per-correre-ho-bussato-io-alla-porta-della-ducati.html</guid>
       <pubDate>Sat, 02 Jan 2027 11:38:22 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>2027 Calendar: WorldSBK and Ferrari Challenge are back, and the Circuit will close with MotoGP for another year</title>
+      <link>https://www.circuitricardotormo.com/calendario-2027-vuelve-worldsbk-y-ferrari-challenge-y-el-circuit-cerrara-motogp-un-ano-mas/</link>
+      <guid isPermaLink="true">https://www.circuitricardotormo.com/calendario-2027-vuelve-worldsbk-y-ferrari-challenge-y-el-circuit-cerrara-motogp-un-ano-mas/</guid>
+      <pubDate>Sat, 02 Jan 2027 11:33:32 +0100</pubDate>
+      <category>Circuito Valencia</category>
+    </item>
+    <item>
+      <title>Jorge Lorenzo, in MARCA: "I invested €1,500 in my first business and sold it for €1.7 million in less than a year"</title>
+      <link>https://www.marca.com/motor/motogp/2027/01/02/jorge-lorenzo-marca-inverti-1-500-mi-primer-negocio-ano-vendi-1-7-millones.html</link>
+      <guid isPermaLink="true">https://www.marca.com/motor/motogp/2027/01/02/jorge-lorenzo-marca-inverti-1-500-mi-primer-negocio-ano-vendi-1-7-millones.html</guid>
+      <pubDate>Sat, 02 Jan 2027 11:28:16 +0100</pubDate>
+      <category>Marca</category>
+    </item>
+    <item>
+      <title>García-Pelayo congratulates rider David Sánchez and presents him with the book on the Circuito de Jerez</title>
+      <link>https://www.diariodejerez.es/motos-jerez/garcia-pelayo-felicita-piloto-david-sanchez-libro-circuito-jerez_0_2008859593.html</link>
+      <guid isPermaLink="true">https://www.diariodejerez.es/motos-jerez/garcia-pelayo-felicita-piloto-david-sanchez-libro-circuito-jerez_0_2008859593.html</guid>
+      <pubDate>Sat, 02 Jan 2027 11:27:17 +0100</pubDate>
+      <category>Diario de Jerez</category>
+    </item>
+    <item>
+      <title>Marc Márquez reveals his return to the track… in a private get-together with friends: "I rode a bike for the first time"</title>
+      <link>https://www.motosan.es/motogp/marc-marquez-revela-su-vuelta-a-las-pistas-en-una-cita-privada-con-amigos-he-tocado-moto-por-primera-vez/</link>
+      <guid isPermaLink="true">https://www.motosan.es/motogp/marc-marquez-revela-su-vuelta-a-las-pistas-en-una-cita-privada-con-amigos-he-tocado-moto-por-primera-vez/</guid>
+      <pubDate>Sat, 02 Jan 2027 11:00:04 +0100</pubDate>
+      <category>Motosan Corse</category>
+    </item>
+    <item>
+      <title>“It's clear that Márquez would have won more titles without those injuries.”</title>
+      <link>https://as.com/motor/motociclismo/esta-claro-que-marquez-habria-ganado-mas-titulos-sin-esas-lesiones-f202701-n/</link>
+      <guid isPermaLink="true">https://as.com/motor/motociclismo/esta-claro-que-marquez-habria-ganado-mas-titulos-sin-esas-lesiones-f202701-n/</guid>
+      <pubDate>Sat, 02 Jan 2027 10:32:16 +0100</pubDate>
+      <category>AS</category>
+    </item>
+    <item>
+      <title>Date revealed for Fabio Quartararo’s first appearance in Honda MotoGP colours</title>
+      <link>https://www.crash.net/motogp/news/1112463/1/date-revealed-fabio-quartararos-first-appearance-honda-motogp-colours</link>
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112463/1/date-revealed-fabio-quartararos-first-appearance-honda-motogp-colours</guid>
+      <pubDate>Sat, 02 Jan 2027 10:23:19 +0100</pubDate>
+      <category>Crash</category>
     </item>
     <item>
       <title>MotoGP | Caso Moreira: Honda valuta altri provvedimenti una volta analizzato il verbale di polizia</title>
@@ -40,6 +89,13 @@
       <guid isPermaLink="true">https://www.gpone.com/it/2027/01/02/wsbk/supersport-la-nuova-ducati-v2-rischia-di-diventare-un-rebus-per-il-regolamento.html</guid>
       <pubDate>Sat, 02 Jan 2027 10:08:21 +0100</pubDate>
       <category>GpOne</category>
+    </item>
+    <item>
+      <title>Pol Espargaro reveals BPM figures for 850cc vs 1000cc MotoGP: “The difference is massive”</title>
+      <link>https://www.crash.net/motogp/news/1112373/1/pol-espargaro-reveals-bpm-figures-850cc-vs-1000cc-motogp-difference-massive</link>
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112373/1/pol-espargaro-reveals-bpm-figures-850cc-vs-1000cc-motogp-difference-massive</guid>
+      <pubDate>Sat, 02 Jan 2027 10:00:00 +0100</pubDate>
+      <category>Crash</category>
     </item>
     <item>
       <title>Honda richiama Diogo Moreira dopo l'incidente: «Inaccettabile guidare sotto l'effetto dell'alcol»</title>
@@ -1349,62 +1405,6 @@
       <guid isPermaLink="true">https://www.motosan.es/motogp/asi-seran-las-nuevas-motogp-en-2027-todas-las-claves-tecnicas-que-debes-conocer/</guid>
       <pubDate>Mon, 28 Dec 2026 21:00:54 +0100</pubDate>
       <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>MotoGP, Yamaha riparte senza Quartararo: Dovizioso frena le attese per il 2027</title>
-      <link>https://www.corsedimoto.com/motogp/dovizioso-yamaha-2027-martin-ogura-quartararo</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/motogp/dovizioso-yamaha-2027-martin-ogura-quartararo</guid>
-      <pubDate>Mon, 28 Dec 2026 20:30:00 +0100</pubDate>
-      <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Xaus predicts another war between Rossi and Márquez: "In three or four years it will start again"</title>
-      <link>https://www.motosan.es/motogp/xaus-augura-otra-guerra-entre-rossi-y-marquez-en-tres-o-cuatro-anos-volvera-a-empezar/</link>
-      <guid isPermaLink="true">https://www.motosan.es/motogp/xaus-augura-otra-guerra-entre-rossi-y-marquez-en-tres-o-cuatro-anos-volvera-a-empezar/</guid>
-      <pubDate>Mon, 28 Dec 2026 20:00:12 +0100</pubDate>
-      <category>Motosan Corse</category>
-    </item>
-    <item>
-      <title>Manu González: For Divine Justice</title>
-      <link>https://www.motociclismo.es/mundial-motogp/manu-gonzalez-justicia-divina_338421_102.html</link>
-      <guid isPermaLink="true">https://www.motociclismo.es/mundial-motogp/manu-gonzalez-justicia-divina_338421_102.html</guid>
-      <pubDate>Mon, 28 Dec 2026 19:56:00 +0100</pubDate>
-      <category>Motociclismo</category>
-    </item>
-    <item>
-      <title>BMW brings back Toprak's banned special frame – with compromises</title>
-      <link>https://www.speedweek.com/a/superbike-wm/bmw-m1000rr-toprak-spezialrahmen-comeback</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/superbike-wm/bmw-m1000rr-toprak-spezialrahmen-comeback</guid>
-      <pubDate>Mon, 28 Dec 2026 19:56:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Pit Beirer, KTM: Manufacturers should do more than just build MotoGP bikes</title>
-      <link>https://www.speedweek.com/a/motogp/pit-beirer-ktm-hersteller-motogp-liberty-media</link>
-      <guid isPermaLink="true">https://www.speedweek.com/a/motogp/pit-beirer-ktm-hersteller-motogp-liberty-media</guid>
-      <pubDate>Mon, 28 Dec 2026 19:56:00 +0100</pubDate>
-      <category>Speedweek</category>
-    </item>
-    <item>
-      <title>Superbike 2027, la sfida di Yari Montella: confermare il salto del 2026 e rompere il ghiaccio</title>
-      <link>https://www.corsedimoto.com/superbike/superbike-2027-sfida-yari-montella-confermare-2026-prima-vittoria</link>
-      <guid isPermaLink="true">https://www.corsedimoto.com/superbike/superbike-2027-sfida-yari-montella-confermare-2026-prima-vittoria</guid>
-      <pubDate>Mon, 28 Dec 2026 19:30:00 +0100</pubDate>
-      <category>Corsedimoto</category>
-    </item>
-    <item>
-      <title>Aleix Espargaró: “Ho pianto la prima volta a Sepang dopo l’infortunio, avevo paura”</title>
-      <link>https://www.gpone.com/it/2026/12/28/motogp/aleix-espargaro-ho-pianto-la-prima-volta-a-sepang-dopo-linfortunio-avevo-paura.html</link>
-      <guid isPermaLink="true">https://www.gpone.com/it/2026/12/28/motogp/aleix-espargaro-ho-pianto-la-prima-volta-a-sepang-dopo-linfortunio-avevo-paura.html</guid>
-      <pubDate>Mon, 28 Dec 2026 19:03:44 +0100</pubDate>
-      <category>GpOne</category>
-    </item>
-    <item>
-      <title>He races in the World Endurance Championship with Kawasaki and goes back to work on Monday: "It's not enough to live on"</title>
-      <link>https://www.todocircuito.com/noticias/43888-corre-el-mundial-de-resistencia-con-kawasaki-y-el-lunes-vuelve-al-trabajo:-no-da-para-vivir.html</link>
-      <guid isPermaLink="true">https://www.todocircuito.com/noticias/43888-corre-el-mundial-de-resistencia-con-kawasaki-y-el-lunes-vuelve-al-trabajo:-no-da-para-vivir.html</guid>
-      <pubDate>Mon, 28 Dec 2026 18:35:25 +0100</pubDate>
-      <category>Todocircuito</category>
     </item>
   </channel>
 </rss>
