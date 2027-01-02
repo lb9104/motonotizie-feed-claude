@@ -1,33 +1,5 @@
 [
 {
-"quando": "2026-12-25 20:51",
-"fonte": "AS",
-"titolo": "“Rossi was a victim of the Spanish gang”",
-"link": "https://as.com/motor/motociclismo/rossi-fue-victima-de-la-banda-espanola-f202612-n/",
-"motivo": "fuori dal filtrato"
-},
-{
-"quando": "2026-12-25 20:51",
-"fonte": "Motosan Corse",
-"titolo": "Up to €2,000 off and suitcases for €1: This is how this Japanese brand is wrapping up the year",
-"link": "https://www.motosan.es/sin_categoria/hasta-2-000-euros-de-descuento-y-maletas-por-1-euro-asi-cierra-el-ano-esta-marca-japonesa/",
-"motivo": "scartata dal task"
-},
-{
-"quando": "2026-12-25 20:51",
-"fonte": "Motosan Corse",
-"titolo": "Pedrosa explains how Márquez used an opposite riding approach in MotoGP to the usual one",
-"link": "https://www.motosan.es/motogp/pedrosa-explica-como-marquez-utilizo-un-enfoque-de-pilotaje-opuesto-en-motogp-a-lo-habitual/",
-"motivo": "fuori dal filtrato"
-},
-{
-"quando": "2026-12-25 20:51",
-"fonte": "Motosan Corse",
-"titolo": "If you were thinking of buying a 125cc motorcycle, watch out for this change that the Traffic Department is planning for 2027",
-"link": "https://www.motosan.es/motos/si-pensabas-comprarte-una-moto-de-125cc-ojo-con-este-cambio-que-prepara-trafico-para-2027/",
-"motivo": "scartata dal task"
-},
-{
 "quando": "2026-12-26 05:51",
 "fonte": "Gazzetta",
 "titolo": "MotoGP 2027, la griglia: 22 piloti, 11 squadre e una rivoluzione che promette spettacolo...",
@@ -1089,6 +1061,55 @@
 "fonte": "Motosan Corse",
 "titolo": "TOP 5 Affordable A2 Motorcycles to Ask Santa for in 2027",
 "link": "https://www.motosan.es/motos/top5-motos-a2-economicas-para-pedir-a-los-reyes-magos-este-2027/",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2027-01-02 05:51",
+"fonte": "Crash",
+"titolo": "Honda issues statement on “unacceptable” Diogo Moreira drink-driving incident",
+"link": "https://www.crash.net/motogp/news/1112462/1/honda-issues-statement-unacceptable-diogo-moreira-drink-driving-incident",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2027-01-02 05:51",
+"fonte": "Gazzetta",
+"titolo": "Honda dura con Moreira: \"Inaccettabile guidare sotto l’effetto dell'alcol. Valuteremo provvedimenti\"",
+"link": "https://www.gazzetta.it/Moto/moto-GP/01-01-2027/motogp-honda-manda-ultimatum-a-moreira.shtml",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2027-01-02 05:51",
+"fonte": "Moto.it motogp",
+"titolo": "Honda interviene sull'incidente di Diogo Moreira: \"Guidare sotto l'effetto dell'alcol è inaccettabile\"",
+"link": "https://www.moto.it/MotoGP/honda-interviene-incidente-diogo-moreira-guidare-sotto-effetto-alcol-inaccettabile.html",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2027-01-02 05:51",
+"fonte": "Racesport",
+"titolo": "Honda issues Diogo Moreira with an official warning and does not rule out further sanctions",
+"link": "https://www.racesport.nl/honda-geeft-diogo-moreira-officiele-waarschuwing-en-sluit-verdere-sancties-niet-uit/",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2027-01-02 05:51",
+"fonte": "Mundo Deportivo",
+"titolo": "Strong statement from Honda HRC in response to the positive breathalyzer test of MotoGP rider Diogo Moreira",
+"link": "https://www.mundodeportivo.com/motor/motogp/20270101/1004269002/contundente-comunicado-honda-hrc-respuesta-positivo-control-alcoholemia-piloto-diogo-moreira.html",
+"motivo": "fuori dal filtrato"
+},
+{
+"quando": "2027-01-02 05:51",
+"fonte": "Sky Sport MotoGP",
+"titolo": "Honda richiama Moreira: \"Inaccettabile guidare sotto effetto alcol\" DOPO L'INCIDENTE Richiamo formale della casa giapponese al pilota brasiliano coinvolto in un incidente stradale alla vigilia di Natale a Lleida in Spagna. HRC valuterà \"se saranno necessari... 02 gen - 00:02",
+"link": "https://sport.sky.it/motogp/2027/01/02/motogp-honda-richiama-moreira-incidente",
+"motivo": "scartata dal task"
+},
+{
+"quando": "2027-01-02 05:51",
+"fonte": "Todocircuito",
+"titolo": "Honda issues a warning to Diogo Moreira and is awaiting the police report to decide whether to take further action.",
+"link": "https://www.todocircuito.com/noticias/43920-honda-amonesta-a-diogo-moreira-y-espera-al-informe-de-la-policia-para-decidir-si-va-mas-alla.html",
 "motivo": "scartata dal task"
 }
 ]
