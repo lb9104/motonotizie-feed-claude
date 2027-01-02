@@ -5,7 +5,14 @@
     <link>https://lb9104.github.io/motonotizie-feed-claude/</link>
     <description>Whitelist per intero, blacklist solo con elementi nuovi (feed non ufficiale)</description>
     <language>it</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:43:37 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:51:11 +0100</lastBuildDate>
+    <item>
+      <title>Jack Miller: "Molti piloti si prendono davvero sul serio, io l'ho fatto divertendomi"</title>
+      <link>https://www.gpone.com/it/2027/01/02/motogp/miller-molti-piloti-si-prendono-davvero-sul-serio-io-lho-fatto-divertendomi.html</link>
+      <guid isPermaLink="true">https://www.gpone.com/it/2027/01/02/motogp/miller-molti-piloti-si-prendono-davvero-sul-serio-io-lho-fatto-divertendomi.html</guid>
+      <pubDate>Sat, 02 Jan 2027 11:45:03 +0100</pubDate>
+      <category>GpOne</category>
+    </item>
     <item>
       <title>Pedro Acosta e l'ipoteca alla barca per correre: "Ho bussato io alla porta della Ducati"</title>
       <link>https://www.gpone.com/it/2027/01/02/motogp/pedro-acosta-e-lipoteca-alla-barca-per-correre-ho-bussato-io-alla-porta-della-ducati.html</link>
@@ -1398,13 +1405,6 @@
       <guid isPermaLink="true">https://www.todocircuito.com/noticias/43888-corre-el-mundial-de-resistencia-con-kawasaki-y-el-lunes-vuelve-al-trabajo:-no-da-para-vivir.html</guid>
       <pubDate>Mon, 28 Dec 2026 18:35:25 +0100</pubDate>
       <category>Todocircuito</category>
-    </item>
-    <item>
-      <title>Trackhouse mette a confronto NASCAR e MotoGP: ecco perché nel Motomondiale punta sull’identità</title>
-      <link>https://www.moto.it/MotoGP/trackhouse-mette-a-confronto-nascar-e-motogp-ecco-perche-nel-motomondiale-punta-sull-identita.html</link>
-      <guid isPermaLink="true">https://www.moto.it/MotoGP/trackhouse-mette-a-confronto-nascar-e-motogp-ecco-perche-nel-motomondiale-punta-sull-identita.html</guid>
-      <pubDate>Mon, 28 Dec 2026 18:20:57 +0100</pubDate>
-      <category>Moto.it motogp</category>
     </item>
   </channel>
 </rss>
